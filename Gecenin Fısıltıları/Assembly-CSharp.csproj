@@ -61,11 +61,15 @@
     <Analyzer Include="C:\Program Files\Unity\Hub\Editor\6000.2.6f2\Editor\Data\Tools\Unity.SourceGenerators\Unity.UIToolkit.SourceGenerator.dll" />
   </ItemGroup>
   <ItemGroup>
-    <Compile Include="Assets\Scripts\HighlightOnHover.cs" />
+    <Compile Include="Assets\Scripts\Core\Typewriter.cs" />
+    <Compile Include="Assets\Scripts\Core\CircleOutlineOnHit.cs" />
     <Compile Include="Assets\Scripts\SceneEvent.cs" />
-    <Compile Include="Assets\Scripts\CircleOutlineOnHit.cs" />
-    <Compile Include="Assets\Scripts\RegionHighlighter.cs" />
-    <Compile Include="Assets\Scripts\Dialogue.cs" />
+    <Compile Include="Assets\Scripts\Core\HighlightOnHover.cs" />
+    <Compile Include="Assets\Scripts\Core\RegionHighlighter.cs" />
+    <Compile Include="Assets\Scripts\Core\NPCDialogue.cs" />
+    <Compile Include="Assets\Scripts\Core\DialogueNode.cs" />
+    <Compile Include="Assets\Scripts\Core\UIHoverRegion.cs" />
+    <Compile Include="Assets\Scripts\Core\DialogueManager.cs" />
   </ItemGroup>
   <ItemGroup>
     <None Include="Assets\TextMesh Pro\Shaders\TMPro.cginc" />
