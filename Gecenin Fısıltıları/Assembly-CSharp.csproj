@@ -61,14 +61,20 @@
     <Analyzer Include="C:\Program Files\Unity\Hub\Editor\6000.2.6f2\Editor\Data\Tools\Unity.SourceGenerators\Unity.UIToolkit.SourceGenerator.dll" />
   </ItemGroup>
   <ItemGroup>
+    <Compile Include="Assets\Scripts\Core\ItemDetailPanel.cs" />
     <Compile Include="Assets\Scripts\Core\Typewriter.cs" />
+    <Compile Include="Assets\Scripts\Core\InventoryManager.cs" />
     <Compile Include="Assets\Scripts\Core\CircleOutlineOnHit.cs" />
     <Compile Include="Assets\Scripts\SceneEvent.cs" />
     <Compile Include="Assets\Scripts\Core\HighlightOnHover.cs" />
     <Compile Include="Assets\Scripts\Core\RegionHighlighter.cs" />
+    <Compile Include="Assets\Scripts\Core\InventoryUI.cs" />
     <Compile Include="Assets\Scripts\Core\NPCDialogue.cs" />
     <Compile Include="Assets\Scripts\Core\DialogueNode.cs" />
+    <Compile Include="Assets\Scripts\Core\ItemData.cs" />
     <Compile Include="Assets\Scripts\Core\UIHoverRegion.cs" />
+    <Compile Include="Assets\Scripts\Core\PickupItem.cs" />
+    <Compile Include="Assets\Scripts\Core\InventorySlot.cs" />
     <Compile Include="Assets\Scripts\Core\DialogueManager.cs" />
   </ItemGroup>
   <ItemGroup>

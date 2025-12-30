@@ -1,26 +1,51 @@
 using UnityEngine;
 using UnityEngine.EventSystems;
+using UnityEngine.U2D;
 
 public class UIHoverRegion : MonoBehaviour,
     IPointerEnterHandler,
-    IPointerExitHandler
+    IPointerExitHandler,
+    IPointerClickHandler
 {
-    public GameObject hoverEffect;
+    public SpriteShapeController hoverEffect;
+
+    public float fadeSpeed = 8f;
+    private float alpha = 0f;
+    private bool hovering = false;
 
     void Start()
     {
-        hoverEffect.SetActive(false);
+        SetAlpha(0f);
+        hoverEffect.gameObject.SetActive(true);
+    }
+
+    void Update()
+    {
+        float target = hovering ? 1f : 0f;
+        alpha = Mathf.MoveTowards(alpha, target, Time.deltaTime * fadeSpeed);
+        SetAlpha(alpha);
     }
 
     public void OnPointerEnter(PointerEventData eventData)
     {
-        hoverEffect.SetActive(true);
-        hoverEffect.transform.localScale = Vector3.one * 1.1f;
+        hovering = true;
     }
 
     public void OnPointerExit(PointerEventData eventData)
     {
-        hoverEffect.SetActive(false);
-        hoverEffect.transform.localScale = Vector3.one;
+        hovering = false;
+    }
+
+    public void OnPointerClick(PointerEventData eventData)
+    {
+        Debug.Log(gameObject.name + " UI alanýna týklandý");
+    }
+
+    void SetAlpha(float a)
+    {
+        var sr = hoverEffect.GetComponent<SpriteShapeRenderer>();
+        Color c = sr.color;
+        c.a = a * 0.4f;
+        sr.color = c;
     }
 }
