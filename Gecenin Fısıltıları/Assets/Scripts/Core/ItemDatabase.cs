@@ -6,7 +6,7 @@ public class ItemDatabase : MonoBehaviour
     public static ItemDatabase Instance;
     public List<ItemData> items;
 
-    private Dictionary<string, ItemData> dict = new();
+    private readonly Dictionary<string, ItemData> dict = new();
 
     void Awake()
     {
