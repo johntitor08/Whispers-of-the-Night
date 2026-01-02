@@ -1,44 +1,51 @@
+using System.Collections.Generic;
 using UnityEngine;
 
 public class InventoryUI : MonoBehaviour
 {
     public static InventoryUI Instance;
 
-    public GameObject inventoryPanel;
+    public GameObject panel;
     public Transform content;
-    public InventorySlot slotPrefab;
+    public ItemSlot slotPrefab;
 
-    public ItemDetailPanel detailPanel;
+    List<ItemSlot> slots = new();
 
-    private void Awake()
+    void Awake()
     {
         Instance = this;
     }
 
-    private void Start()
+    void Start()
     {
-        InventoryManager.Instance.onInventoryChanged += Refresh;
+        InventoryManager.Instance.OnChanged += Refresh;
         Refresh();
     }
 
-    public void Toggle()
+    void Update()
     {
-        inventoryPanel.SetActive(!inventoryPanel.activeSelf);
+        if (Input.GetKeyDown(KeyCode.I))
+            panel.SetActive(!panel.activeSelf);
     }
 
     void Refresh()
     {
-        foreach (Transform t in content) Destroy(t.gameObject);
+        int index = 0;
 
-        foreach (var item in InventoryManager.Instance.items)
+        foreach (var pair in InventoryManager.Instance.GetItems())
         {
-            var slot = Instantiate(slotPrefab, content);
-            slot.Setup(item);
-        }
-    }
+            if (index >= slots.Count)
+            {
+                var s = Instantiate(slotPrefab, content);
+                slots.Add(s);
+            }
 
-    public void ShowItemDetail(ItemData item)
-    {
-        detailPanel.Show(item);
+            slots[index].Setup(pair.Key, pair.Value);
+            slots[index].gameObject.SetActive(true);
+            index++;
+        }
+
+        for (int i = index; i < slots.Count; i++)
+            slots[i].gameObject.SetActive(false);
     }
 }

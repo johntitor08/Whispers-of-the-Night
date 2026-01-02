@@ -1,15 +1,14 @@
 using UnityEngine;
+using UnityEngine.Events;
 
-[CreateAssetMenu(fileName = "ItemData", menuName = "Scriptable Objects/ItemData")]
+[CreateAssetMenu(fileName = "ItemData", menuName = "Inventory/ItemData")]
 public class ItemData : ScriptableObject
 {
     public string itemID;
     public string itemName;
-    [TextArea] public string description;
     public Sprite icon;
+    [TextArea] public string description;
+    public bool useable;
 
-    public bool usable;
-    public bool consumable;
-
-    public string useEventID;
+    public UnityEvent onUse;
 }

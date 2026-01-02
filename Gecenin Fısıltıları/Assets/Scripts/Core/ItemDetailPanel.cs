@@ -1,35 +1,52 @@
-using UnityEngine;
 using TMPro;
+using UnityEngine;
 using UnityEngine.UI;
 
 public class ItemDetailPanel : MonoBehaviour
 {
+    public static ItemDetailPanel Instance;
+
     public TextMeshProUGUI title;
+    public Image icon;
+    public TextMeshProUGUI quantityText;
     public TextMeshProUGUI description;
     public Button useButton;
 
     ItemData currentItem;
 
+    void Awake()
+    {
+        if (Instance == null) Instance = this;
+        else Destroy(gameObject);
+
+        gameObject.SetActive(false);
+    }
+
     public void Show(ItemData item)
     {
         currentItem = item;
-        gameObject.SetActive(true);
 
+        icon.sprite = item.icon;
         title.text = item.itemName;
         description.text = item.description;
 
-        useButton.gameObject.SetActive(item.usable);
+        int qty = InventoryManager.Instance.GetQuantity(item);
+        quantityText.text = "Sahip olunan: " + qty;
+
+        useButton.gameObject.SetActive(item.useable);
+        gameObject.SetActive(true);
     }
 
     public void UseItem()
     {
-        if (!currentItem.usable) return;
+        if (currentItem == null) return;
 
-        //SceneEventManager.Instance.TriggerEvent(currentItem.useEventID);
+        currentItem.onUse?.Invoke();
+        InventoryManager.Instance.RemoveItem(currentItem, 1);
 
-        if (currentItem.consumable)
-            InventoryManager.Instance.RemoveItem(currentItem);
-
-        gameObject.SetActive(false);
+        if (InventoryManager.Instance.GetQuantity(currentItem) <= 0)
+            gameObject.SetActive(false);
+        else
+            Show(currentItem);
     }
 }

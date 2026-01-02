@@ -1,7 +1,6 @@
 using UnityEngine;
 using UnityEngine.U2D;
 
-[RequireComponent(typeof(Collider2D))]
 public class SceneEvent : MonoBehaviour
 {
     public GameObject bg1;

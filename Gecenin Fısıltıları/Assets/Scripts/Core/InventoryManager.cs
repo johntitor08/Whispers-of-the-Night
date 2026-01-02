@@ -5,34 +5,49 @@ public class InventoryManager : MonoBehaviour
 {
     public static InventoryManager Instance;
 
-    public List<ItemData> items = new List<ItemData>();
+    Dictionary<string, int> items = new();
+    Dictionary<string, ItemData> database = new();
 
-    public delegate void OnInventoryChanged();
-    public event OnInventoryChanged onInventoryChanged;
+    public delegate void InventoryChanged();
+    public event InventoryChanged OnChanged;
 
-    private void Awake()
+    void Awake()
     {
         if (Instance == null) Instance = this;
         else Destroy(gameObject);
     }
 
-    public void AddItem(ItemData item)
+    public void AddItem(ItemData item, int amount)
     {
-        items.Add(item);
-        onInventoryChanged?.Invoke();
+        if (!database.ContainsKey(item.itemID))
+            database[item.itemID] = item;
+
+        if (items.ContainsKey(item.itemID)) items[item.itemID] += amount;
+        else items.Add(item.itemID, amount);
+
+        OnChanged?.Invoke();
     }
 
-    public void RemoveItem(ItemData item)
+    public void RemoveItem(ItemData item, int amount)
     {
-        items.Remove(item);
-        onInventoryChanged?.Invoke();
+        if (!items.ContainsKey(item.itemID)) return;
+
+        items[item.itemID] -= amount;
+        if (items[item.itemID] <= 0) items.Remove(item.itemID);
+
+        OnChanged?.Invoke();
     }
 
-    public bool HasItem(string id)
-    {
-        foreach (var item in items)
-            if (item.itemID == id) return true;
+    public Dictionary<string, int> GetItems() => items;
 
-        return false;
+    public ItemData GetItem(string id) => database[id];
+
+    public int GetQuantity(ItemData item) =>
+        items.ContainsKey(item.itemID) ? items[item.itemID] : 0;
+
+    public void Clear()
+    {
+        items.Clear();
+        OnChanged?.Invoke();
     }
 }

@@ -4,6 +4,8 @@ using UnityEngine.UI;
 
 public class DialogueManager : MonoBehaviour
 {
+    public static DialogueManager Instance;
+
     [Header("UI")]
     public TextMeshProUGUI dialogueText;
     public GameObject dialoguePanel;
@@ -18,16 +20,17 @@ public class DialogueManager : MonoBehaviour
     int lineIndex;
     bool showingChoices;
 
+    void Awake()
+    {
+        Instance = this;
+    }
+
     void Update()
     {
-        if (!dialoguePanel.activeSelf) return;
+        if (!dialoguePanel.activeSelf || currentNode == null || showingChoices) return;
 
-        if (showingChoices) return;
-
-        if (Input.GetKeyDown(KeyCode.Space) || Input.GetMouseButtonDown(0) && !dialogueBtn.activeInHierarchy)
-        {
+        if ((Input.GetKeyDown(KeyCode.Space) || Input.GetMouseButtonDown(0)) && !dialogueBtn.activeInHierarchy)
             OnSpacePressed();
-        }
     }
 
     public void StartDialogue(DialogueNode startNode)
@@ -40,6 +43,7 @@ public class DialogueManager : MonoBehaviour
         lineIndex = 0;
         showingChoices = false;
 
+        currentNode.onEnter?.Invoke();
         ClearChoices();
         ShowLine();
     }
@@ -67,10 +71,7 @@ public class DialogueManager : MonoBehaviour
             lineIndex++;
             ShowLine();
         }
-        else
-        {
-            ShowChoicesOrEnd();
-        }
+        else ShowChoicesOrEnd();
     }
 
     void ShowChoicesOrEnd()
@@ -88,20 +89,32 @@ public class DialogueManager : MonoBehaviour
 
         foreach (var choice in currentNode.choices)
         {
+            if (choice.requiresFlag && !StoryFlags.Has(choice.requiredFlag)) continue;
+            if (choice.requiresItem && InventoryManager.Instance.GetQuantity(choice.requiredItem) <= 0) continue;
+
             Button btn = Instantiate(choiceButtonPrefab, choicesParent);
             btn.GetComponentInChildren<TextMeshProUGUI>().text = choice.choiceText;
 
-            btn.onClick.AddListener(() =>
-            {
-                showingChoices = false;
-                currentNode = choice.nextNode;
-                lineIndex = 0;
-                choicesParent.gameObject.SetActive(false);
-
-                ClearChoices();
-                ShowLine();
-            });
+            btn.onClick.AddListener(() => SelectChoice(choice));
         }
+    }
+
+    void SelectChoice(DialogueChoice choice)
+    {
+        if (choice.consumeItem)
+            InventoryManager.Instance.RemoveItem(choice.requiredItem, 1);
+
+        if (choice.setFlag)
+            StoryFlags.Add(choice.flagToSet);
+
+        currentNode = choice.nextNode;
+        lineIndex = 0;
+        showingChoices = false;
+        choicesParent.gameObject.SetActive(false);
+
+        ClearChoices();
+        currentNode.onEnter?.Invoke();
+        ShowLine();
     }
 
     void ClearChoices()
