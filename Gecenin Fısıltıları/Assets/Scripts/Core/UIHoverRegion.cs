@@ -45,7 +45,7 @@ public class UIHoverRegion : MonoBehaviour,
     {
         var sr = hoverEffect.GetComponent<SpriteShapeRenderer>();
         Color c = sr.color;
-        c.a = a * 0.4f;
+        c.a = a * 0.2f;
         sr.color = c;
     }
 }
