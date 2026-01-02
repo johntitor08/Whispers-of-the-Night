@@ -6,7 +6,7 @@ public class ItemDatabase : MonoBehaviour
     public static ItemDatabase Instance;
     public List<ItemData> items;
 
-    Dictionary<string, ItemData> dict = new();
+    private Dictionary<string, ItemData> dict = new();
 
     void Awake()
     {
@@ -14,8 +14,22 @@ public class ItemDatabase : MonoBehaviour
         else Destroy(gameObject);
 
         foreach (var i in items)
-            dict[i.itemID] = i;
+        {
+            if (!dict.ContainsKey(i.itemID))
+                dict.Add(i.itemID, i);
+            else
+                Debug.LogError("Ayný itemID iki kez var: " + i.itemID);
+        }
     }
 
-    public ItemData GetByID(string id) => dict[id];
+    public ItemData GetByID(string id)
+    {
+        if (!dict.ContainsKey(id))
+        {
+            Debug.LogError("ItemDatabase'de yok: " + id);
+            return null;
+        }
+
+        return dict[id];
+    }
 }
