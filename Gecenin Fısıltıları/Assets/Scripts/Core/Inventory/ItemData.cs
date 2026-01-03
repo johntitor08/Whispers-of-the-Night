@@ -9,6 +9,8 @@ public class ItemData : ScriptableObject
     public Sprite icon;
     [TextArea] public string description;
     public bool useable;
+    public StatType affectedStat;
+    public int statAmount;
 
     public UnityEvent onUse;
 }

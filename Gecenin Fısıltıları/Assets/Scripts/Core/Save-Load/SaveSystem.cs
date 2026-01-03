@@ -1,4 +1,4 @@
-using System.IO;
+﻿using System.IO;
 using UnityEngine;
 using UnityEngine.SceneManagement;
 
@@ -19,6 +19,18 @@ public static class SaveSystem
         data.currentScene = SceneManager.GetActiveScene().name;
         data.storyFlags.AddRange(StoryFlags.flags);
 
+        if (TimePhaseManager.Instance != null)
+            data.timePhase = TimePhaseManager.Instance.currentPhase;
+
+        data.statTypes.Clear();
+        data.statValues.Clear();
+
+        foreach (var s in PlayerStats.Instance.stats)
+        {
+            data.statTypes.Add(s.type);
+            data.statValues.Add(s.currentValue);
+        }
+
         File.WriteAllText(Path, JsonUtility.ToJson(data, true));
     }
 
@@ -37,6 +49,16 @@ public static class SaveSystem
         }
 
         StoryFlags.flags = new(data.storyFlags);
+
+        if (TimePhaseManager.Instance != null)
+            TimePhaseManager.Instance.SetPhase(data.timePhase);
+
+        if (PlayerStats.Instance != null)
+        {
+            for (int i = 0; i < data.statTypes.Count; i++)
+                PlayerStats.Instance.Modify(data.statTypes[i],
+                    data.statValues[i] - PlayerStats.Instance.Get(data.statTypes[i]));
+        }
 
         if (!string.IsNullOrEmpty(data.currentScene))
             SceneManager.LoadScene(data.currentScene);
