@@ -1,8 +1,13 @@
 public enum StatType
 {
     Health,
+    MaxHealth,
     Energy,
+    MaxEnergy,
     Charisma,
     Strength,
-    Intelligence
+    Intelligence,
+    Defense,
+    Speed,
+    Luck
 }
