@@ -21,6 +21,11 @@ public class SaveData
     public int currentDay = 1;
     public float phaseTimer = 0f;
     public List<EquippedItemSave> equippedItems = new();
+    public List<CurrencyType> currencyTypes = new();
+    public List<int> currencyAmounts = new();
+    public List<string> completedScenarios = new();
+    public string activeScenarioID = "";
+    public int activeScenarioStep = 0;
 }
 
 [System.Serializable]

@@ -1,4 +1,5 @@
-﻿using System.IO;
+﻿using System.Collections.Generic;
+using System.IO;
 using UnityEngine;
 using UnityEngine.SceneManagement;
 
@@ -79,6 +80,30 @@ public static class SaveSystem
             }
         }
 
+        if (CurrencyManager.Instance != null)
+        {
+            data.currencyTypes.Clear();
+            data.currencyAmounts.Clear();
+
+            var currencies = CurrencyManager.Instance.GetAllCurrencies();
+            foreach (var kvp in currencies)
+            {
+                data.currencyTypes.Add(kvp.Key);
+                data.currencyAmounts.Add(kvp.Value);
+            }
+        }
+
+        if (ScenarioManager.Instance != null)
+        {
+            data.completedScenarios.AddRange(ScenarioManager.Instance.GetCompletedScenarios());
+
+            if (ScenarioManager.Instance.IsScenarioActive())
+            {
+                data.activeScenarioID = ScenarioManager.Instance.GetCurrentScenario().scenarioID;
+                data.activeScenarioStep = ScenarioManager.Instance.GetCurrentStepIndex();
+            }
+        }
+
         File.WriteAllText(Path, JsonUtility.ToJson(data, true));
     }
 
@@ -144,6 +169,22 @@ public static class SaveSystem
                     EquipmentManager.Instance.Equip(equipment);
                 }
             }
+        }
+
+        if (CurrencyManager.Instance != null)
+        {
+            for (int i = 0; i < data.currencyTypes.Count; i++)
+            {
+                CurrencyManager.Instance.Set(data.currencyTypes[i], data.currencyAmounts[i]);
+            }
+        }
+
+        if (ScenarioManager.Instance != null)
+        {
+            ScenarioManager.Instance.SetCompletedScenarios(new HashSet<string>(data.completedScenarios));
+
+            // Note: Restoring active scenarios requires additional logic
+            // to find and resume the correct scenario
         }
 
         if (!string.IsNullOrEmpty(data.currentScene))
