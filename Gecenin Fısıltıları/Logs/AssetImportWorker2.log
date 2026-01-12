@@ -1,9 +1,9 @@
 [Licensing::Module] Trying to connect to existing licensing client channel...
-[Licensing::IpcConnector] Successfully connected to: "LicenseClient-johnt" at "2026-01-11T13:37:43.7717722Z"
 Built from '6000.2/respin/6000.2.6f2-cc51a95c03' branch; Version is '6000.2.6f2 (4a4dcaec6541) revision 4869578'; Using compiler version '194234433'; Build Type 'Release'
 OS: 'Windows 11  (10.0.26200) 64bit Core' Language: 'tr' Physical Memory: 15713 MB
+[Licensing::IpcConnector] Successfully connected to: "LicenseClient-johnt" at "2026-01-12T08:27:41.7180465Z"
 BatchMode: 1, IsHumanControllingUs: 0, StartBugReporterOnCrash: 0, Is64bit: 1
-Date: 2026-01-11T13:37:43Z
+Date: 2026-01-12T08:27:41Z
 
 COMMAND LINE ARGUMENTS:
 C:\Program Files\Unity\Hub\Editor\6000.2.6f2\Editor\Unity.exe
@@ -17,7 +17,7 @@ C:/Users/johnt/Desktop/Programming/Project/C# - .NET Framework/Unity/Whispers-of
 -logFile
 Logs/AssetImportWorker2.log
 -srvPort
-52508
+53477
 -licensingIpc
 LicenseClient-johnt
 -job-worker-count
@@ -65,33 +65,33 @@ C:/Users/johnt/Desktop/Programming/Project/C# - .NET Framework/Unity/Whispers-of
     "memorysetup-temp-allocator-size-gi-baking-worker=262144"
     "memorysetup-temp-allocator-size-gi-baking-worker=262144"
     "memorysetup-temp-allocator-size-gfx=262144"
-Player connection [24416]  Target information:
+Player connection [31080]  Target information:
 
-Player connection [24416]  * "[IP] 192.168.56.1 [Port] 0 [Flags] 2 [Guid] 2818085236 [EditorId] 2818085236 [Version] 1048832 [Id] WindowsEditor(7,EREN) [Debug] 1 [PackageName] WindowsEditor [ProjectName] Editor" 
+Player connection [31080]  * "[IP] 192.168.56.1 [Port] 0 [Flags] 2 [Guid] 2918210397 [EditorId] 2918210397 [Version] 1048832 [Id] WindowsEditor(7,EREN) [Debug] 1 [PackageName] WindowsEditor [ProjectName] Editor" 
 
-Player connection [24416]  * "[IP] 172.24.64.1 [Port] 0 [Flags] 2 [Guid] 2818085236 [EditorId] 2818085236 [Version] 1048832 [Id] WindowsEditor(7,EREN) [Debug] 1 [PackageName] WindowsEditor [ProjectName] Editor" 
+Player connection [31080]  * "[IP] 172.24.64.1 [Port] 0 [Flags] 2 [Guid] 2918210397 [EditorId] 2918210397 [Version] 1048832 [Id] WindowsEditor(7,EREN) [Debug] 1 [PackageName] WindowsEditor [ProjectName] Editor" 
 
-Player connection [24416]  * "[IP] 172.16.0.2 [Port] 0 [Flags] 2 [Guid] 2818085236 [EditorId] 2818085236 [Version] 1048832 [Id] WindowsEditor(7,EREN) [Debug] 1 [PackageName] WindowsEditor [ProjectName] Editor" 
+Player connection [31080]  * "[IP] 172.16.0.2 [Port] 0 [Flags] 2 [Guid] 2918210397 [EditorId] 2918210397 [Version] 1048832 [Id] WindowsEditor(7,EREN) [Debug] 1 [PackageName] WindowsEditor [ProjectName] Editor" 
 
-Player connection [24416]  * "[IP] 192.168.1.106 [Port] 0 [Flags] 2 [Guid] 2818085236 [EditorId] 2818085236 [Version] 1048832 [Id] WindowsEditor(7,EREN) [Debug] 1 [PackageName] WindowsEditor [ProjectName] Editor" 
+Player connection [31080]  * "[IP] 192.168.1.100 [Port] 0 [Flags] 2 [Guid] 2918210397 [EditorId] 2918210397 [Version] 1048832 [Id] WindowsEditor(7,EREN) [Debug] 1 [PackageName] WindowsEditor [ProjectName] Editor" 
 
-Player connection [24416] Host joined multi-casting on [225.0.0.222:54997]...
-Player connection [24416] Host joined alternative multi-casting on [225.0.0.222:34997]...
+Player connection [31080] Host joined multi-casting on [225.0.0.222:54997]...
+Player connection [31080] Host joined alternative multi-casting on [225.0.0.222:34997]...
 JobSystem: Creating JobQueue using job-worker-count value 5
 Input System module state changed to: Initialized.
 [Physics::Module] Initialized fallback backend.
 [Physics::Module] Id: 0xdecafbad
-[Licensing::Client] Code 10 while verifying Licensing Client signature (process Id: 17996, path: "C:/Program Files/Unity Hub/UnityLicensingClient_V1/Unity.Licensing.Client.exe")
+[Licensing::Client] Code 10 while verifying Licensing Client signature (process Id: 15492, path: "C:/Program Files/Unity Hub/UnityLicensingClient_V1/Unity.Licensing.Client.exe")
 [Licensing::Module] LicensingClient has failed validation; ignoring
 [Licensing::Client] Handshaking with LicensingClient:
   Version:                 1.17.4+4293ba1
-  Session Id:              1d21da6b604547c495a6fcb5cefad040
-  Correlation Id:          19021ac7ecbc45fff028bfa4e9949792
-  External correlation Id: 3822916057135533258
+  Session Id:              f3ae2e4153a84c1087c911208cda31ad
+  Correlation Id:          69b0ec591b5430d934bbc3bf80f63166
+  External correlation Id: 470280408192352393
   Machine Id:              9mTSOqlXAJDPIXAfLuYz5g7U+Qo=
-[Licensing::Module] Successfully connected to LicensingClient on channel: "LicenseClient-johnt" (connect: 0.00s, validation: 0.00s, handshake: 0.26s)
-[Licensing::IpcConnector] Successfully connected to: "LicenseClient-johnt-notifications" at "2026-01-11T13:37:44.0356971Z"
-[Licensing::Module] Licensing Background thread has ended after 0.26s
+[Licensing::Module] Successfully connected to LicensingClient on channel: "LicenseClient-johnt" (connect: 0.00s, validation: 0.00s, handshake: 0.09s)
+[Licensing::IpcConnector] Successfully connected to: "LicenseClient-johnt-notifications" at "2026-01-12T08:27:41.8114412Z"
+[Licensing::Module] Licensing Background thread has ended after 0.09s
 Library Redirect Path: Library/
 [Physics::Module] Selected backend.
 [Physics::Module] Name: PhysX
@@ -99,7 +99,7 @@ Library Redirect Path: Library/
 [Physics::Module] SDK Version: 4.1.2
 [Physics::Module] Integration Version: 1.0.0
 [Physics::Module] Threading Mode: Multi-Threaded
-Refreshing native plugins compatible for Editor in 27.36 ms, found 4 plugins.
+Refreshing native plugins compatible for Editor in 33.20 ms, found 4 plugins.
 Preloading 0 native plugins for Editor in 0.00 ms.
 Initialize engine version: 6000.2.6f2 (4a4dcaec6541)
 [Subsystems] Discovering subsystems at path C:/Program Files/Unity/Hub/Editor/6000.2.6f2/Editor/Data/Resources/UnitySubsystems
@@ -117,7 +117,7 @@ Initialize mono
 Mono path[0] = 'C:/Program Files/Unity/Hub/Editor/6000.2.6f2/Editor/Data/Managed'
 Mono path[1] = 'C:/Program Files/Unity/Hub/Editor/6000.2.6f2/Editor/Data/MonoBleedingEdge/lib/mono/unityjit-win32'
 Mono config path = 'C:/Program Files/Unity/Hub/Editor/6000.2.6f2/Editor/Data/MonoBleedingEdge/etc'
-Using monoOptions --debugger-agent=transport=dt_socket,embedding=1,server=y,suspend=n,address=127.0.0.1:56500
+Using monoOptions --debugger-agent=transport=dt_socket,embedding=1,server=y,suspend=n,address=127.0.0.1:56272
 Begin MonoManager ReloadAssembly
 Registering precompiled unity dll's ...
 Register platform support module: C:/Program Files/Unity/Hub/Editor/6000.2.6f2/Editor/Data/PlaybackEngines/WindowsStandaloneSupport/UnityEditor.WindowsStandalone.Extensions.dll
@@ -128,40 +128,40 @@ Register platform support module: C:/Program Files/Unity/Hub/Editor/6000.2.6f2/E
   Type: Assigned
   Expiration: Unlimited
 Register platform support module: C:/Program Files/Unity/Hub/Editor/6000.2.6f2/Editor/Data/PlaybackEngines/MetroSupport/UnityEditor.UWP.Extensions.dll
-Registered in 0.015602 seconds.
-- Loaded All Assemblies, in  1.628 seconds
+Registered in 0.011818 seconds.
+- Loaded All Assemblies, in  0.894 seconds
 Native extension for UWP target not found
 Native extension for WindowsStandalone target not found
 Mono: successfully reloaded assembly
-- Finished resetting the current domain, in  1.195 seconds
-Domain Reload Profiling: 2817ms
-	BeginReloadAssembly (443ms)
+- Finished resetting the current domain, in  0.721 seconds
+Domain Reload Profiling: 1608ms
+	BeginReloadAssembly (325ms)
 		ExecutionOrderSort (0ms)
 		DisableScriptedObjects (0ms)
 		BackupInstance (0ms)
 		ReleaseScriptingObjects (0ms)
-		CreateAndSetChildDomain (2ms)
-	RebuildCommonClasses (206ms)
-	RebuildNativeTypeToScriptingClass (73ms)
-	initialDomainReloadingComplete (210ms)
-	LoadAllAssembliesAndSetupDomain (688ms)
-		LoadAssemblies (434ms)
+		CreateAndSetChildDomain (1ms)
+	RebuildCommonClasses (86ms)
+	RebuildNativeTypeToScriptingClass (22ms)
+	initialDomainReloadingComplete (131ms)
+	LoadAllAssembliesAndSetupDomain (322ms)
+		LoadAssemblies (322ms)
 		RebuildTransferFunctionScriptingTraits (0ms)
-		AnalyzeDomain (677ms)
-			TypeCache.Refresh (665ms)
-				TypeCache.ScanAssembly (620ms)
-			BuildScriptInfoCaches (1ms)
-			ResolveRequiredComponents (2ms)
-	FinalizeReload (1196ms)
+		AnalyzeDomain (315ms)
+			TypeCache.Refresh (312ms)
+				TypeCache.ScanAssembly (290ms)
+			BuildScriptInfoCaches (0ms)
+			ResolveRequiredComponents (1ms)
+	FinalizeReload (722ms)
 		ReleaseScriptCaches (0ms)
 		RebuildScriptCaches (0ms)
-		SetupLoadedEditorAssemblies (1050ms)
+		SetupLoadedEditorAssemblies (633ms)
 			LogAssemblyErrors (0ms)
-			InitializePlatformSupportModulesInManaged (189ms)
-			SetLoadedEditorAssemblies (13ms)
-			BeforeProcessingInitializeOnLoad (245ms)
-			ProcessInitializeOnLoadAttributes (425ms)
-			ProcessInitializeOnLoadMethodAttributes (178ms)
+			InitializePlatformSupportModulesInManaged (118ms)
+			SetLoadedEditorAssemblies (8ms)
+			BeforeProcessingInitializeOnLoad (152ms)
+			ProcessInitializeOnLoadAttributes (253ms)
+			ProcessInitializeOnLoadMethodAttributes (101ms)
 			AfterProcessingInitializeOnLoad (0ms)
 			EditorAssembliesLoaded (0ms)
 		ExecutionOrderSort2 (0ms)
@@ -181,8 +181,8 @@ DirectoryNotFoundException: Could not find a part of the path "C:\Users\johnt\De
   at UnityEditor.AssemblyValidation.LoadAssemblyDefinitions (System.String[] assemblyPaths, System.String[] searchPaths) [0x00048] in <8081513dc2364383b8289d30d2169b2e>:0 
   at UnityEditor.AssemblyValidation.ValidateAssemblies (System.String[] assemblyPaths, System.Boolean enableLogging) [0x00007] in <8081513dc2364383b8289d30d2169b2e>:0 
 
-- Loaded All Assemblies, in  2.417 seconds
-Refreshing native plugins compatible for Editor in 5.49 ms, found 4 plugins.
+- Loaded All Assemblies, in  1.273 seconds
+Refreshing native plugins compatible for Editor in 3.31 ms, found 4 plugins.
 Native extension for UWP target not found
 Native extension for WindowsStandalone target not found
 Package Manager log level set to [2]
@@ -190,216 +190,492 @@ Package Manager log level set to [2]
 [Package Manager] Unable to send message (not connected to server process).
 [Package Manager] Cannot connect to Unity Package Manager local server
 Mono: successfully reloaded assembly
-- Finished resetting the current domain, in  3.197 seconds
-Domain Reload Profiling: 5595ms
-	BeginReloadAssembly (609ms)
+- Finished resetting the current domain, in  1.728 seconds
+Domain Reload Profiling: 2992ms
+	BeginReloadAssembly (333ms)
 		ExecutionOrderSort (0ms)
-		DisableScriptedObjects (35ms)
+		DisableScriptedObjects (14ms)
 		BackupInstance (0ms)
 		ReleaseScriptingObjects (0ms)
-		CreateAndSetChildDomain (70ms)
-	RebuildCommonClasses (178ms)
-	RebuildNativeTypeToScriptingClass (45ms)
-	initialDomainReloadingComplete (138ms)
-	LoadAllAssembliesAndSetupDomain (1426ms)
-		LoadAssemblies (874ms)
+		CreateAndSetChildDomain (50ms)
+	RebuildCommonClasses (69ms)
+	RebuildNativeTypeToScriptingClass (22ms)
+	initialDomainReloadingComplete (77ms)
+	LoadAllAssembliesAndSetupDomain (764ms)
+		LoadAssemblies (437ms)
 		RebuildTransferFunctionScriptingTraits (0ms)
-		AnalyzeDomain (928ms)
-			TypeCache.Refresh (648ms)
-				TypeCache.ScanAssembly (594ms)
-			BuildScriptInfoCaches (245ms)
-			ResolveRequiredComponents (28ms)
-	FinalizeReload (3198ms)
+		AnalyzeDomain (503ms)
+			TypeCache.Refresh (347ms)
+				TypeCache.ScanAssembly (324ms)
+			BuildScriptInfoCaches (130ms)
+			ResolveRequiredComponents (22ms)
+	FinalizeReload (1728ms)
 		ReleaseScriptCaches (0ms)
 		RebuildScriptCaches (0ms)
-		SetupLoadedEditorAssemblies (2695ms)
+		SetupLoadedEditorAssemblies (1472ms)
 			LogAssemblyErrors (0ms)
-			InitializePlatformSupportModulesInManaged (5ms)
-			SetLoadedEditorAssemblies (17ms)
-			BeforeProcessingInitializeOnLoad (644ms)
-			ProcessInitializeOnLoadAttributes (1587ms)
-			ProcessInitializeOnLoadMethodAttributes (423ms)
-			AfterProcessingInitializeOnLoad (17ms)
+			InitializePlatformSupportModulesInManaged (3ms)
+			SetLoadedEditorAssemblies (9ms)
+			BeforeProcessingInitializeOnLoad (257ms)
+			ProcessInitializeOnLoadAttributes (989ms)
+			ProcessInitializeOnLoadMethodAttributes (203ms)
+			AfterProcessingInitializeOnLoad (10ms)
 			EditorAssembliesLoaded (0ms)
 		ExecutionOrderSort2 (0ms)
-		AwakeInstancesAfterBackupRestoration (20ms)
-Launched and connected shader compiler UnityShaderCompiler.exe after 0.03 seconds
-Refreshing native plugins compatible for Editor in 5.13 ms, found 4 plugins.
+		AwakeInstancesAfterBackupRestoration (11ms)
+Launched and connected shader compiler UnityShaderCompiler.exe after 0.02 seconds
+Refreshing native plugins compatible for Editor in 3.35 ms, found 4 plugins.
 Preloading 0 native plugins for Editor in 0.00 ms.
 Unloading 35 Unused Serialized files (Serialized files now loaded: 0)
-Unloading 6897 unused Assets / (7.3 MB). Loaded Objects now: 7585.
-Memory consumption went from 145.7 MB to 138.5 MB.
-Total: 26.976900 ms (FindLiveObjects: 1.598000 ms CreateObjectMapping: 2.027000 ms MarkObjects: 14.283000 ms  DeleteObjects: 9.065500 ms)
+Unloading 6897 unused Assets / (7.2 MB). Loaded Objects now: 7585.
+Memory consumption went from 145.4 MB to 138.3 MB.
+Total: 15.222500 ms (FindLiveObjects: 0.944500 ms CreateObjectMapping: 0.653400 ms MarkObjects: 9.169900 ms  DeleteObjects: 4.453000 ms)
 
 ========================================================================
 Received Import Request.
-  Time since last request: 33432.566091 seconds.
-  path: Assets/Sprites/ComfyUI_01206_.png
-  artifactKey: Guid(59659d2641c4bd247a17aed123be6df9) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
-Start importing Assets/Sprites/ComfyUI_01206_.png using Guid(59659d2641c4bd247a17aed123be6df9) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: 'b28a6bcaa160a87405452f671914c81b') in 0.2765751 seconds
-Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
-
-========================================================================
-Received Import Request.
-  Time since last request: 0.000061 seconds.
-  path: Assets/Sprites/ComfyUI_01231_.png
-  artifactKey: Guid(4e47f46661cd936448c7e455d8c325aa) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
-Start importing Assets/Sprites/ComfyUI_01231_.png using Guid(4e47f46661cd936448c7e455d8c325aa) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '226d50af85190c398c43787c161e9a29') in 0.0579297 seconds
-Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
-
-========================================================================
-Received Import Request.
-  Time since last request: 0.000057 seconds.
-  path: Assets/Sprites/ComfyUI_01209_.png
-  artifactKey: Guid(ba1818d38c5a9164da312103829817df) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
-Start importing Assets/Sprites/ComfyUI_01209_.png using Guid(ba1818d38c5a9164da312103829817df) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: 'a4a0f0d073af024418b854cb967e4308') in 0.0514052 seconds
-Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
-
-========================================================================
-Received Import Request.
-  Time since last request: 0.000035 seconds.
-  path: Assets/Sprites/ComfyUI_01207_.png
-  artifactKey: Guid(2839bbb16d4ff744f82763d445c75754) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
-Start importing Assets/Sprites/ComfyUI_01207_.png using Guid(2839bbb16d4ff744f82763d445c75754) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '881a37c00716387bcb74a1dab503ef00') in 0.0489749 seconds
-Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
-
-========================================================================
-Received Import Request.
-  Time since last request: 0.000041 seconds.
-  path: Assets/Sprites/ComfyUI_00240_.png
-  artifactKey: Guid(1d924f8ede2442b4fa00a8de1dd6884a) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
-Start importing Assets/Sprites/ComfyUI_00240_.png using Guid(1d924f8ede2442b4fa00a8de1dd6884a) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '11c7e810c8133e6ecdfee4f6c6ffbddb') in 0.0531971 seconds
-Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
-
-========================================================================
-Received Import Request.
-  Time since last request: 0.000053 seconds.
-  path: Assets/Sprites/ComfyUI_01238_.png
-  artifactKey: Guid(4f5a60b10896d354aa2e25d524347e93) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
-Start importing Assets/Sprites/ComfyUI_01238_.png using Guid(4f5a60b10896d354aa2e25d524347e93) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '5a32eea434a7a1fe4d16b8663f92f8a4') in 0.0688775 seconds
-Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
-
-========================================================================
-Received Import Request.
-  Time since last request: 0.000042 seconds.
-  path: Assets/Sprites/ComfyUI_01246_.png
-  artifactKey: Guid(0b5e274fcaf1316488c96e5e44c30d99) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
-Start importing Assets/Sprites/ComfyUI_01246_.png using Guid(0b5e274fcaf1316488c96e5e44c30d99) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: 'd09e15037c9fc1dd7b62f3aaa7ea62a7') in 0.0526114 seconds
-Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
-
-========================================================================
-Received Import Request.
-  Time since last request: 0.000132 seconds.
-  path: Assets/Sprites/ComfyUI_01245_.png
-  artifactKey: Guid(30145c96c1d5b1b4b9cfb998f76f6f04) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
-Start importing Assets/Sprites/ComfyUI_01245_.png using Guid(30145c96c1d5b1b4b9cfb998f76f6f04) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '5083104ff8ef43401133e2d22a90d171') in 0.0686142 seconds
-Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
-
-========================================================================
-Received Import Request.
-  Time since last request: 0.000045 seconds.
-  path: Assets/Sprites/ComfyUI_01218_.png
-  artifactKey: Guid(fe3ba31ce35adc14c85f2a1672988248) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
-Start importing Assets/Sprites/ComfyUI_01218_.png using Guid(fe3ba31ce35adc14c85f2a1672988248) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: 'da0ca370c4be1dd91bebaa1dd05ae957') in 0.0595064 seconds
-Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
-
-========================================================================
-Received Import Request.
-  Time since last request: 0.000060 seconds.
-  path: Assets/Sprites/ComfyUI_01205_.png
-  artifactKey: Guid(8c50f0c37e801594f8d813eeaf212551) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
-Start importing Assets/Sprites/ComfyUI_01205_.png using Guid(8c50f0c37e801594f8d813eeaf212551) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '5587e05ca55ce83a296f7ced79ffc36d') in 0.0462765 seconds
-Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
-
-========================================================================
-Received Import Request.
-  Time since last request: 0.000039 seconds.
-  path: Assets/Sprites/ComfyUI_01233_.png
-  artifactKey: Guid(a4128ea17e68c8744b34b6b9b0956e64) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
-Start importing Assets/Sprites/ComfyUI_01233_.png using Guid(a4128ea17e68c8744b34b6b9b0956e64) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '271477b6bcff4fb66de9643301141182') in 0.0421963 seconds
-Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
-
-========================================================================
-Received Import Request.
-  Time since last request: 0.000047 seconds.
-  path: Assets/Sprites/ComfyUI_01216_.png
-  artifactKey: Guid(3860571555b443b4abc134f02f60dca5) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
-Start importing Assets/Sprites/ComfyUI_01216_.png using Guid(3860571555b443b4abc134f02f60dca5) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '1dd149de4693b073f84849e56910e436') in 0.0486588 seconds
-Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
-
-========================================================================
-Received Import Request.
-  Time since last request: 0.000050 seconds.
-  path: Assets/Sprites/ComfyUI_01239_.png
-  artifactKey: Guid(aafe7073336d29040bdfc4b607bd3e93) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
-Start importing Assets/Sprites/ComfyUI_01239_.png using Guid(aafe7073336d29040bdfc4b607bd3e93) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '183510b5e4f07af3fdc2db6173000653') in 0.0358648 seconds
-Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
-
-========================================================================
-Received Import Request.
-  Time since last request: 102.139026 seconds.
-  path: Assets/Sprites/ComfyUI_00004_.png
-  artifactKey: Guid(998a2d7fdd9e642429e9e590d8cfee5b) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
-Start importing Assets/Sprites/ComfyUI_00004_.png using Guid(998a2d7fdd9e642429e9e590d8cfee5b) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '97592d9902f559a6ae2ddf92ebfba9a8') in 0.0504401 seconds
+  Time since last request: 37232.670102 seconds.
+  path: Assets/Sprites/ComfyUI_01253_.png
+  artifactKey: Guid(6e7b18a63a5808548ba6024e22a22c4d) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Sprites/ComfyUI_01253_.png using Guid(6e7b18a63a5808548ba6024e22a22c4d) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '58237e2951bc7094b3e4c5d44988072a') in 0.5117112 seconds
 Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
 
 ========================================================================
 Received Import Request.
   Time since last request: 0.000037 seconds.
-  path: Assets/Sprites/ComfyUI_00020_.png
-  artifactKey: Guid(9962a4e5fee54f241991593d9ed373a9) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
-Start importing Assets/Sprites/ComfyUI_00020_.png using Guid(9962a4e5fee54f241991593d9ed373a9) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '7d07e2849f4f5770a97dcba593dbd899') in 0.047401 seconds
+  path: Assets/Sprites/ComfyUI_00034_.png
+  artifactKey: Guid(8ff082014652a1747979f63bd50370fc) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Sprites/ComfyUI_00034_.png using Guid(8ff082014652a1747979f63bd50370fc) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '578edbb7962144638a3679133e0ca2ea') in 0.0536775 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000042 seconds.
+  path: Assets/Sprites/ComfyUI_00021_.png
+  artifactKey: Guid(fd0d8d3cb34b27849a16db12f0ec7429) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Sprites/ComfyUI_00021_.png using Guid(fd0d8d3cb34b27849a16db12f0ec7429) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '5a0884fd6effdd56c36638ee457b23cc') in 0.0497428 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000026 seconds.
+  path: Assets/Sprites/ComfyUI_01244_.png
+  artifactKey: Guid(2b186fe1ef535244e96297e64bc4ff8a) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Sprites/ComfyUI_01244_.png using Guid(2b186fe1ef535244e96297e64bc4ff8a) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '1902d8ccd5246ba9a5d4867c631d558c') in 0.0491407 seconds
 Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
 
 ========================================================================
 Received Import Request.
   Time since last request: 0.000033 seconds.
-  path: Assets/Sprites/ComfyUI_00009_.png
-  artifactKey: Guid(c6b7ef068b21f434f99f6ede57acf362) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
-Start importing Assets/Sprites/ComfyUI_00009_.png using Guid(c6b7ef068b21f434f99f6ede57acf362) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: 'fc8ef34eba9f143ebb6098aa67191572') in 0.0502267 seconds
+  path: Assets/Sprites/ComfyUI_00020_.png
+  artifactKey: Guid(9962a4e5fee54f241991593d9ed373a9) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Sprites/ComfyUI_00020_.png using Guid(9962a4e5fee54f241991593d9ed373a9) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '27f5485f971792c9cb111b52df30ff9a') in 0.0478972 seconds
 Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
 
 ========================================================================
 Received Import Request.
-  Time since last request: 0.000047 seconds.
-  path: Assets/Sprites/ComfyUI_00012_.png
-  artifactKey: Guid(50f53995f7240e34399997080a6b1f63) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
-Start importing Assets/Sprites/ComfyUI_00012_.png using Guid(50f53995f7240e34399997080a6b1f63) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: 'c8074b5cc8ea140a59a750462b3aa5a4') in 0.0522719 seconds
+  Time since last request: 0.000054 seconds.
+  path: Assets/Sprites/ComfyUI_01248_.png
+  artifactKey: Guid(4b632e573cc9be741ba0216511806522) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Sprites/ComfyUI_01248_.png using Guid(4b632e573cc9be741ba0216511806522) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '1ab7c8bd9c2acc987eb5ff082c5c0a87') in 0.062626 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000027 seconds.
+  path: Assets/Sprites/ComfyUI_01208_.png
+  artifactKey: Guid(ab34a710d7f68cc4ea43593f5794c01e) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Sprites/ComfyUI_01208_.png using Guid(ab34a710d7f68cc4ea43593f5794c01e) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '12b20954d2dbdb631aaca4227d23bd9e') in 0.0585429 seconds
 Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
 
 ========================================================================
 Received Import Request.
   Time since last request: 0.000031 seconds.
-  path: Assets/Sprites/ComfyUI_00008_.png
-  artifactKey: Guid(be111a01218f2254782e1bf5bc23f977) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
-Start importing Assets/Sprites/ComfyUI_00008_.png using Guid(be111a01218f2254782e1bf5bc23f977) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '998ec8c11ea37e7808a759f7d3440dce') in 0.0439704 seconds
+  path: Assets/Sprites/ComfyUI_01204_.png
+  artifactKey: Guid(15c71cb2509bf664fa4999a442c465a1) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Sprites/ComfyUI_01204_.png using Guid(15c71cb2509bf664fa4999a442c465a1) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: 'f02c2a6e2fa0d19688b2a42a10845e60') in 0.0509838 seconds
 Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
 
 ========================================================================
 Received Import Request.
-  Time since last request: 0.000031 seconds.
+  Time since last request: 0.000052 seconds.
+  path: Assets/Sprites/ComfyUI_01238_.png
+  artifactKey: Guid(4f5a60b10896d354aa2e25d524347e93) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Sprites/ComfyUI_01238_.png using Guid(4f5a60b10896d354aa2e25d524347e93) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '5f637cbaef7e6366cdbe71e411bd11cf') in 0.0464927 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000033 seconds.
   path: Assets/Sprites/ComfyUI_00023_.png
-  artifactKey: Guid(d8e1d646fd9b44a439c41fbedf490d55) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
-Start importing Assets/Sprites/ComfyUI_00023_.png using Guid(d8e1d646fd9b44a439c41fbedf490d55) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '6085405018c9a101b814e8ad1fe8a83c') in 0.0451966 seconds
+  artifactKey: Guid(d8e1d646fd9b44a439c41fbedf490d55) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Sprites/ComfyUI_00023_.png using Guid(d8e1d646fd9b44a439c41fbedf490d55) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '8fe24ad13cadfdad8519c4c870e60e47') in 0.0525881 seconds
 Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
 
 ========================================================================
 Received Import Request.
-  Time since last request: 0.000041 seconds.
-  path: Assets/Sprites/ComfyUI_00026_.png
-  artifactKey: Guid(e1ff310ca72337141b566877d24c4b16) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
-Start importing Assets/Sprites/ComfyUI_00026_.png using Guid(e1ff310ca72337141b566877d24c4b16) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: 'ca4b523b48fd550fb24f6d64ac80ed37') in 0.0471974 seconds
+  Time since last request: 1.166835 seconds.
+  path: Assets/Scenes/Main.unity
+  artifactKey: Guid(c13b1ec1085194844867c4e6150ccb2d) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Scenes/Main.unity using Guid(c13b1ec1085194844867c4e6150ccb2d) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '2e2adac599b71ee82905129e97e4a78d') in 0.0229146 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 92.880085 seconds.
+  path: Assets/Scenes/Main.unity
+  artifactKey: Guid(c13b1ec1085194844867c4e6150ccb2d) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Scenes/Main.unity using Guid(c13b1ec1085194844867c4e6150ccb2d) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '4b23b285164689020dfdef8ce5882e18') in 0.0431637 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 35.409771 seconds.
+  path: Assets/Scenes/Main.unity
+  artifactKey: Guid(c13b1ec1085194844867c4e6150ccb2d) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Scenes/Main.unity using Guid(c13b1ec1085194844867c4e6150ccb2d) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '1ce6f4e915a056350606210f1110995f') in 0.0258875 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 8.419123 seconds.
+  path: Assets/Scenes/Main.unity
+  artifactKey: Guid(c13b1ec1085194844867c4e6150ccb2d) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Scenes/Main.unity using Guid(c13b1ec1085194844867c4e6150ccb2d) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: 'b8c84f3d492b81b15a63a14155a644df') in 0.0296722 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 4806.141422 seconds.
+  path: Assets/Sprites/Logo
+  artifactKey: Guid(6a3bb0f39d0494541b984296112e683c) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Sprites/Logo using Guid(6a3bb0f39d0494541b984296112e683c) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '2043e658f6dc5fb022cd85af67a63633') in 0.0010879 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 0
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.600198 seconds.
+  path: Assets/Sprites/Logo
+  artifactKey: Guid(6a3bb0f39d0494541b984296112e683c) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Sprites/Logo using Guid(6a3bb0f39d0494541b984296112e683c) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '34afd3bfa131b7da6973fbfdfd40b428') in 0.0246863 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 31.434953 seconds.
+  path: Assets/Sprites/Scenes
+  artifactKey: Guid(3f23b796f95576a44b1b0de7f0915216) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Sprites/Scenes using Guid(3f23b796f95576a44b1b0de7f0915216) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '0f0aaeac74c7376d14ed39930f954b2b') in 0.0010012 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 0
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.773833 seconds.
+  path: Assets/Sprites/Scenes
+  artifactKey: Guid(3f23b796f95576a44b1b0de7f0915216) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Sprites/Scenes using Guid(3f23b796f95576a44b1b0de7f0915216) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: 'a5e566218614cfaf8a611c5d127b8a42') in 0.0324345 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 19.076559 seconds.
+  path: Assets/Sprites/Scenes/ComfyUI_01208_.png
+  artifactKey: Guid(ab34a710d7f68cc4ea43593f5794c01e) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Sprites/Scenes/ComfyUI_01208_.png using Guid(ab34a710d7f68cc4ea43593f5794c01e) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '2da1fc68728988490923d6c2ba4b6c40') in 0.1272799 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000046 seconds.
+  path: Assets/Sprites/Scenes/ComfyUI_01235_.png
+  artifactKey: Guid(def29d4a98c47244988aaf72b04b4bb1) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Sprites/Scenes/ComfyUI_01235_.png using Guid(def29d4a98c47244988aaf72b04b4bb1) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '292e208611be33aeb037be307c10a7d5') in 0.0398236 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000059 seconds.
+  path: Assets/Sprites/Scenes/ComfyUI_01250_.png
+  artifactKey: Guid(a6e84fcc62a448d4e9b65b5fc1214c5a) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Sprites/Scenes/ComfyUI_01250_.png using Guid(a6e84fcc62a448d4e9b65b5fc1214c5a) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: 'bae939f11d00d16de0c8cf10ae32065b') in 0.0498008 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000044 seconds.
+  path: Assets/Sprites/Scenes/ComfyUI_00037_.png
+  artifactKey: Guid(5b6718d8b9e94144cb99e5e17ab1bd3c) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Sprites/Scenes/ComfyUI_00037_.png using Guid(5b6718d8b9e94144cb99e5e17ab1bd3c) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '26145e603fb83707e9658175508fcbcd') in 0.0432064 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000035 seconds.
+  path: Assets/Sprites/Scenes/ComfyUI_01211_.png
+  artifactKey: Guid(c840a7637ff1ec7448bdce9324fad1df) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Sprites/Scenes/ComfyUI_01211_.png using Guid(c840a7637ff1ec7448bdce9324fad1df) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: 'c364604bfee8fdf20721f372ba03969a') in 0.04299 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000053 seconds.
+  path: Assets/Sprites/Scenes/ComfyUI_01223_.png
+  artifactKey: Guid(3c1e514134bed5a4fae863494acd8eb8) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Sprites/Scenes/ComfyUI_01223_.png using Guid(3c1e514134bed5a4fae863494acd8eb8) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '44a8990b296551837f265668c45d7e81') in 0.0425042 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000042 seconds.
+  path: Assets/Sprites/Scenes/ComfyUI_01213_.png
+  artifactKey: Guid(ea385d619bf46ed4eaf5515c47cb97fb) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Sprites/Scenes/ComfyUI_01213_.png using Guid(ea385d619bf46ed4eaf5515c47cb97fb) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '04035b69daea1546612bdb08a6b3b675') in 0.0490385 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000049 seconds.
+  path: Assets/Sprites/Scenes/ComfyUI_01241_.png
+  artifactKey: Guid(7396ec4c58c49f74c9fb3446573ac33d) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Sprites/Scenes/ComfyUI_01241_.png using Guid(7396ec4c58c49f74c9fb3446573ac33d) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: 'd721f6d5ccfe1883f4b9693b009693b4') in 0.0677929 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000057 seconds.
+  path: Assets/Sprites/Scenes/ComfyUI_01219_.png
+  artifactKey: Guid(25f3560ffd8d0fc42a2eba72091f2a9c) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Sprites/Scenes/ComfyUI_01219_.png using Guid(25f3560ffd8d0fc42a2eba72091f2a9c) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: 'ffade82e55816eea647e9faaaea1f849') in 0.0477591 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000027 seconds.
+  path: Assets/Sprites/Scenes/ComfyUI_01207_.png
+  artifactKey: Guid(2839bbb16d4ff744f82763d445c75754) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Sprites/Scenes/ComfyUI_01207_.png using Guid(2839bbb16d4ff744f82763d445c75754) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '8baa13d54d5ab3eb66e355a246a66160') in 0.0396397 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000052 seconds.
+  path: Assets/Sprites/Scenes/ComfyUI_00010_.png
+  artifactKey: Guid(0a396b15d5b813e438718cb3c08ec3d2) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Sprites/Scenes/ComfyUI_00010_.png using Guid(0a396b15d5b813e438718cb3c08ec3d2) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: 'ce69afab6a19bfc1309dbd522441f2a0') in 0.0463833 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000056 seconds.
+  path: Assets/Sprites/Scenes/ComfyUI_01206_.png
+  artifactKey: Guid(59659d2641c4bd247a17aed123be6df9) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Sprites/Scenes/ComfyUI_01206_.png using Guid(59659d2641c4bd247a17aed123be6df9) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '88eb794a2318d374b9f9275ac3efb351') in 0.0559021 seconds
 Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
 
 ========================================================================
 Received Import Request.
   Time since last request: 0.000038 seconds.
-  path: Assets/Sprites/ComfyUI_00030_.png
-  artifactKey: Guid(66a8612b1a285e34e807fb745c6497c0) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
-Start importing Assets/Sprites/ComfyUI_00030_.png using Guid(66a8612b1a285e34e807fb745c6497c0) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: 'd863814874d70cb82b1b68692486ee6d') in 0.0536478 seconds
+  path: Assets/Sprites/Scenes/ComfyUI_01245_.png
+  artifactKey: Guid(30145c96c1d5b1b4b9cfb998f76f6f04) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Sprites/Scenes/ComfyUI_01245_.png using Guid(30145c96c1d5b1b4b9cfb998f76f6f04) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '4b41000a2b16645d263e9625064bab9a') in 0.0448802 seconds
 Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
 
-Editor requested this worker to shutdown with reason: Scaling down because of idle timeout
-AssetImportWorker is now disconnected from the server
-Process exiting
-Exiting without the bug reporter. Application will terminate with return code 0
+========================================================================
+Received Import Request.
+  Time since last request: 0.000048 seconds.
+  path: Assets/Sprites/Scenes/ComfyUI_00008_.png
+  artifactKey: Guid(be111a01218f2254782e1bf5bc23f977) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Sprites/Scenes/ComfyUI_00008_.png using Guid(be111a01218f2254782e1bf5bc23f977) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '67aab4a2f41ff1587b950a720fb0e669') in 0.0416067 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000027 seconds.
+  path: Assets/Sprites/Scenes/ComfyUI_01242_.png
+  artifactKey: Guid(ad25d336ac628044ab758b7716129132) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Sprites/Scenes/ComfyUI_01242_.png using Guid(ad25d336ac628044ab758b7716129132) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '6f358fd12fcc6672a403aa04c029b52a') in 0.045665 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000047 seconds.
+  path: Assets/Sprites/Scenes/ComfyUI_01247_.png
+  artifactKey: Guid(4b002a46e9f3de047880f7bbaa07f616) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Sprites/Scenes/ComfyUI_01247_.png using Guid(4b002a46e9f3de047880f7bbaa07f616) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: 'e2cc31803e0e4ace331b30c7cd780c60') in 0.0591796 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000039 seconds.
+  path: Assets/Sprites/Scenes/magicstudio-art (2).jpg
+  artifactKey: Guid(5c13a5dbfb5d87d49b7c893e3d3a775c) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Sprites/Scenes/magicstudio-art (2).jpg using Guid(5c13a5dbfb5d87d49b7c893e3d3a775c) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '17d1dd6b8e03988f839467377cd877fb') in 0.0599819 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000039 seconds.
+  path: Assets/Sprites/Scenes/ComfyUI_00019_.png
+  artifactKey: Guid(c8bfb8c6eb04087498d690304d77cfa5) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Sprites/Scenes/ComfyUI_00019_.png using Guid(c8bfb8c6eb04087498d690304d77cfa5) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '82b573647472bffc4987ed18282a15c6') in 0.0484005 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000041 seconds.
+  path: Assets/Sprites/Scenes/ComfyUI_01249_.png
+  artifactKey: Guid(41250f1b946df074d9219044be5b532c) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Sprites/Scenes/ComfyUI_01249_.png using Guid(41250f1b946df074d9219044be5b532c) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '8743f2ac2a1ee71515f724e55c07ff2b') in 0.0536554 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000051 seconds.
+  path: Assets/Sprites/Scenes/ComfyUI_01243_.png
+  artifactKey: Guid(1cb522ba25ef2b44e82d20a73a3f94e0) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Sprites/Scenes/ComfyUI_01243_.png using Guid(1cb522ba25ef2b44e82d20a73a3f94e0) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '1c812689c23e06d78f0179479ea30912') in 0.0448951 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000036 seconds.
+  path: Assets/Sprites/Scenes/ComfyUI_01218_.png
+  artifactKey: Guid(fe3ba31ce35adc14c85f2a1672988248) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Sprites/Scenes/ComfyUI_01218_.png using Guid(fe3ba31ce35adc14c85f2a1672988248) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: 'a26bf2d3a926bdb3b509440488c86afd') in 0.0443216 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000037 seconds.
+  path: Assets/Sprites/Scenes/ComfyUI_00039_.png
+  artifactKey: Guid(cbee73d742556774b807b53b66d484a8) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Sprites/Scenes/ComfyUI_00039_.png using Guid(cbee73d742556774b807b53b66d484a8) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: 'fd35117a16685f03bf7e2fbc72ad5275') in 0.0446504 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000052 seconds.
+  path: Assets/Sprites/Scenes/ComfyUI_01233_.png
+  artifactKey: Guid(a4128ea17e68c8744b34b6b9b0956e64) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Sprites/Scenes/ComfyUI_01233_.png using Guid(a4128ea17e68c8744b34b6b9b0956e64) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: 'fd8122457f738d3451834b4317a7c5af') in 0.0474095 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000037 seconds.
+  path: Assets/Sprites/Scenes/ComfyUI_01253_.png
+  artifactKey: Guid(6e7b18a63a5808548ba6024e22a22c4d) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Sprites/Scenes/ComfyUI_01253_.png using Guid(6e7b18a63a5808548ba6024e22a22c4d) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '2d18a25770af3b3708467d80e5694db6') in 0.0349829 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000035 seconds.
+  path: Assets/Sprites/Scenes/ComfyUI_01231_.png
+  artifactKey: Guid(4e47f46661cd936448c7e455d8c325aa) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Sprites/Scenes/ComfyUI_01231_.png using Guid(4e47f46661cd936448c7e455d8c325aa) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: 'dbc7c99b492e21f62928e2f01f630113') in 0.0410518 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000055 seconds.
+  path: Assets/Sprites/Scenes/ComfyUI_01246_.png
+  artifactKey: Guid(0b5e274fcaf1316488c96e5e44c30d99) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Sprites/Scenes/ComfyUI_01246_.png using Guid(0b5e274fcaf1316488c96e5e44c30d99) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '91e5bbeb6a2914fa328f070fb5dbb049') in 0.0451414 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000030 seconds.
+  path: Assets/Sprites/Scenes/ComfyUI_00038_.png
+  artifactKey: Guid(b4ff2527f5c92f744aa37986973d7faf) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Sprites/Scenes/ComfyUI_00038_.png using Guid(b4ff2527f5c92f744aa37986973d7faf) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '6d5196f3f2301e17af116b7f611b9d27') in 0.0404933 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000042 seconds.
+  path: Assets/Sprites/Scenes/ComfyUI_00004_.png
+  artifactKey: Guid(998a2d7fdd9e642429e9e590d8cfee5b) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Sprites/Scenes/ComfyUI_00004_.png using Guid(998a2d7fdd9e642429e9e590d8cfee5b) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: 'eb7148a805c83b20d511642353c6227a') in 0.0419653 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000048 seconds.
+  path: Assets/Sprites/Scenes/ComfyUI_00240_.png
+  artifactKey: Guid(1d924f8ede2442b4fa00a8de1dd6884a) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Sprites/Scenes/ComfyUI_00240_.png using Guid(1d924f8ede2442b4fa00a8de1dd6884a) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: 'f1db39273f84a6b66ff3e8e338ea2851') in 0.0471626 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000036 seconds.
+  path: Assets/Sprites/Scenes/magicstudio-art.jpg
+  artifactKey: Guid(be73d705cb465db47a3aaab6f2c278a0) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Sprites/Scenes/magicstudio-art.jpg using Guid(be73d705cb465db47a3aaab6f2c278a0) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '74f27b0ed87a4fc0c6c6d120998039cf') in 0.0411516 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000056 seconds.
+  path: Assets/Sprites/Scenes/ComfyUI_01248_.png
+  artifactKey: Guid(4b632e573cc9be741ba0216511806522) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Sprites/Scenes/ComfyUI_01248_.png using Guid(4b632e573cc9be741ba0216511806522) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: 'c27461e5cec5438a3a59a2d8f8f9aee9') in 0.0432118 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000038 seconds.
+  path: Assets/Sprites/Scenes/ComfyUI_01220_.png
+  artifactKey: Guid(2f2a1bed7e495a94d9bd55f29e03ca78) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Sprites/Scenes/ComfyUI_01220_.png using Guid(2f2a1bed7e495a94d9bd55f29e03ca78) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: 'f5cc63423c5658d72a25756e4ca95cd7') in 0.0447376 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000031 seconds.
+  path: Assets/Sprites/Scenes/ComfyUI_01204_.png
+  artifactKey: Guid(15c71cb2509bf664fa4999a442c465a1) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Sprites/Scenes/ComfyUI_01204_.png using Guid(15c71cb2509bf664fa4999a442c465a1) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '30302ec955fd54385ca532f075c35c65') in 0.0435842 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000054 seconds.
+  path: Assets/Sprites/Scenes/ComfyUI_01251_.png
+  artifactKey: Guid(6b90172fcb37adc43b1507b04f1654a8) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Sprites/Scenes/ComfyUI_01251_.png using Guid(6b90172fcb37adc43b1507b04f1654a8) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: 'a58411a6eb03670980b1049c0fe3c45c') in 0.0412867 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000043 seconds.
+  path: Assets/Sprites/Scenes/ComfyUI_01238_.png
+  artifactKey: Guid(4f5a60b10896d354aa2e25d524347e93) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Sprites/Scenes/ComfyUI_01238_.png using Guid(4f5a60b10896d354aa2e25d524347e93) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: 'b88f48c41f3b8b87c87b5eb4898b3098') in 0.0354933 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000037 seconds.
+  path: Assets/Sprites/Scenes/ComfyUI_00027_.png
+  artifactKey: Guid(8ecf27eb90d6ef449a67960d53db0be7) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Sprites/Scenes/ComfyUI_00027_.png using Guid(8ecf27eb90d6ef449a67960d53db0be7) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '1e7a61fa0db68aa09e9b073e02c1be62') in 0.0491342 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 40.045477 seconds.
+  path: Assets/Sprites/Logo/Whispers-of-the-Night.png
+  artifactKey: Guid(369892ce8da99134f94b2b8199a3e612) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Sprites/Logo/Whispers-of-the-Night.png using Guid(369892ce8da99134f94b2b8199a3e612) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '3d83cde03c833cb5b881c507aee15b7c') in 0.2401244 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 8
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.509690 seconds.
+  path: Assets/Sprites/Logo/Whispers-of-the-Night.png
+  artifactKey: Guid(369892ce8da99134f94b2b8199a3e612) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Sprites/Logo/Whispers-of-the-Night.png using Guid(369892ce8da99134f94b2b8199a3e612) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '6a2de4bd1e57937f5240952602be1510') in 0.057775 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 8
+
