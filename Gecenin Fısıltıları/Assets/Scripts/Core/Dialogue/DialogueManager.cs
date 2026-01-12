@@ -51,6 +51,7 @@ public class DialogueManager : MonoBehaviour
     void Start()
     {
         dialoguePanel.SetActive(false);
+        StartDialogue(startNodeForButton);
 
         if (speakerPortrait != null)
         {

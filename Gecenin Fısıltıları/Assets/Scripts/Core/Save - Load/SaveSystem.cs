@@ -8,6 +8,20 @@ public static class SaveSystem
 {
     static string Path => Application.persistentDataPath + "/save.json";
 
+    public static bool HasSaveFile()
+    {
+        return System.IO.File.Exists(Path);
+    }
+
+    public static void DeleteSave()
+    {
+        if (System.IO.File.Exists(Path))
+        {
+            System.IO.File.Delete(Path);
+            Debug.Log("Save file deleted");
+        }
+    }
+
     public static void SaveGame()
     {
         SaveData data = new();
