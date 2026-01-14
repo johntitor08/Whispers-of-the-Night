@@ -12,7 +12,6 @@ public class UIHoverRegion : MonoBehaviour,
     public SpriteShapeRenderer hoverShape;
     public LineRenderer outline;
     public Camera uiCamera;
-    public SceneEvent sceneEvent;
 
     [Header("Hover Effect")]
     public float maxAlpha = 0.2f;
@@ -71,7 +70,7 @@ public class UIHoverRegion : MonoBehaviour,
 
     public void OnPointerClick(PointerEventData eventData)
     {
-        sceneEvent.Trigger();
+        SceneEvent.Instance.Trigger();
     }
 
     void SetAlpha(float a)
