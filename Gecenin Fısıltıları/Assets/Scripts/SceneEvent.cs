@@ -1,12 +1,36 @@
 using UnityEngine;
+using UnityEngine.UI;
 
 public class SceneEvent : MonoBehaviour
 {
     public static SceneEvent Instance { get; private set; }
 
+    [Header("Backgrounds")]
     public GameObject bg1;
     public GameObject bg2;
+
+    [Header("Characters")]
     public GameObject char1;
+
+    [Header("Icon Buttons")]
+    public Button profileIcon;
+    public Button inventoryIcon;
+    public Button shopIcon;
+    public Button mapIcon;
+    public Button equipmentIcon;
+    public Button statsIcon;
+
+    [Header("UI Panels (Auto-detect)")]
+    public GameObject profilePanel;
+    public GameObject inventoryPanel;
+    public GameObject shopPanel;
+    public GameObject mapPanel;
+    public GameObject equipmentPanel;
+    public GameObject statsPanel;
+
+    [Header("Icon Settings")]
+    public bool closeOtherPanelsOnOpen = true;
+    public bool allowMultiplePanels = false;
 
     private void Awake()
     {
@@ -16,29 +40,133 @@ public class SceneEvent : MonoBehaviour
             Destroy(gameObject);
             return;
         }
-
         Instance = this;
-        DontDestroyOnLoad(gameObject); // remove this if you want it per-scene only
+        DontDestroyOnLoad(gameObject);
     }
 
     private void Start()
     {
-        bg1.SetActive(true);
-        bg2.SetActive(false);
-        char1.SetActive(true);
+        // Setup backgrounds
+        if (bg1 != null)
+            bg1.SetActive(true);
+        if (bg2 != null)
+            bg2.SetActive(false);
+        if (char1 != null)
+            char1.SetActive(true);
+
+        // Setup icon buttons
+        SetupIconButtons();
+
+        // Initially hide all panels
+        HideAllPanels();
     }
 
     private void Update()
     {
-        if (bg2.activeInHierarchy)
+        if (bg2 != null && bg2.activeInHierarchy && char1 != null)
         {
             char1.SetActive(false);
         }
     }
 
+    void SetupIconButtons()
+    {
+        if (profileIcon != null)
+            profileIcon.onClick.AddListener(() => TogglePanel(profilePanel, "Profile"));
+
+        if (inventoryIcon != null)
+            inventoryIcon.onClick.AddListener(() => TogglePanel(inventoryPanel, "Inventory"));
+
+        if (shopIcon != null)
+            shopIcon.onClick.AddListener(() => TogglePanel(shopPanel, "Shop"));
+
+        if (mapIcon != null)
+            mapIcon.onClick.AddListener(() => TogglePanel(mapPanel, "Map"));
+
+        if (equipmentIcon != null)
+            equipmentIcon.onClick.AddListener(() => TogglePanel(equipmentPanel, "Equipment"));
+
+        if (statsIcon != null)
+            statsIcon.onClick.AddListener(() => TogglePanel(statsPanel, "Stats"));
+    }
+
+    void TogglePanel(GameObject panel, string panelName)
+    {
+        if (panel == null)
+        {
+            Debug.LogWarning($"{panelName} panel not found!");
+            return;
+        }
+
+        bool isActive = panel.activeSelf;
+
+        // Close other panels if setting is enabled
+        if (closeOtherPanelsOnOpen && !allowMultiplePanels && !isActive)
+        {
+            HideAllPanels();
+        }
+
+        // Toggle the panel
+        panel.SetActive(!isActive);
+
+        Debug.Log($"{panelName} panel: {(panel.activeSelf ? "Opened" : "Closed")}");
+    }
+
+    void HideAllPanels()
+    {
+        if (profilePanel != null)
+            profilePanel.SetActive(false);
+
+        if (inventoryPanel != null)
+            inventoryPanel.SetActive(false);
+
+        if (shopPanel != null)
+            shopPanel.SetActive(false);
+
+        if (mapPanel != null)
+            mapPanel.SetActive(false);
+
+        if (equipmentPanel != null)
+            equipmentPanel.SetActive(false);
+
+        if (statsPanel != null)
+            statsPanel.SetActive(false);
+    }
+
+    public void CloseAllPanels()
+    {
+        HideAllPanels();
+    }
+
     public void Trigger()
     {
-        bg1.SetActive(false);
-        bg2.SetActive(true);
+        if (bg1 != null)
+            bg1.SetActive(false);
+        if (bg2 != null)
+            bg2.SetActive(true);
+    }
+
+    // Public methods to programmatically control panels
+    public void OpenProfile() => OpenPanel(profilePanel, "Profile");
+    public void OpenInventory() => OpenPanel(inventoryPanel, "Inventory");
+    public void OpenShop() => OpenPanel(shopPanel, "Shop");
+    public void OpenMap() => OpenPanel(mapPanel, "Map");
+    public void OpenEquipment() => OpenPanel(equipmentPanel, "Equipment");
+    public void OpenStats() => OpenPanel(statsPanel, "Stats");
+
+    void OpenPanel(GameObject panel, string panelName)
+    {
+        if (panel == null)
+        {
+            Debug.LogWarning($"{panelName} panel not found!");
+            return;
+        }
+
+        if (closeOtherPanelsOnOpen && !allowMultiplePanels)
+        {
+            HideAllPanels();
+        }
+
+        panel.SetActive(true);
     }
 }

@@ -70,6 +70,9 @@ public class UIHoverRegion : MonoBehaviour,
 
     public void OnPointerClick(PointerEventData eventData)
     {
+        if (DialogueManager.Instance.IsInDialogue())
+            return;
+
         SceneEvent.Instance.Trigger();
     }
 

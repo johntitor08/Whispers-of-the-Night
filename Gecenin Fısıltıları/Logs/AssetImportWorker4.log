@@ -1,0 +1,2027 @@
+[Licensing::Module] Trying to connect to existing licensing client channel...
+Built from '6000.2/respin/6000.2.6f2-cc51a95c03' branch; Version is '6000.2.6f2 (4a4dcaec6541) revision 4869578'; Using compiler version '194234433'; Build Type 'Release'
+[Licensing::IpcConnector] Successfully connected to: "LicenseClient-johnt" at "2026-01-18T07:53:55.4138213Z"
+OS: 'Windows 11  (10.0.26200) 64bit Core' Language: 'tr' Physical Memory: 15713 MB
+BatchMode: 1, IsHumanControllingUs: 0, StartBugReporterOnCrash: 0, Is64bit: 1
+Date: 2026-01-18T07:53:55Z
+
+COMMAND LINE ARGUMENTS:
+C:\Program Files\Unity\Hub\Editor\6000.2.6f2\Editor\Unity.exe
+-adb2
+-batchMode
+-noUpm
+-name
+AssetImportWorker4
+-projectPath
+C:/Users/johnt/Desktop/Programming/Project/C# - .NET Framework/Unity/Whispers-of-the-Night/Gecenin Fısıltıları
+-logFile
+Logs/AssetImportWorker4.log
+-srvPort
+63971
+-licensingIpc
+LicenseClient-johnt
+-job-worker-count
+5
+-background-job-worker-count
+8
+-gc-helper-count
+1
+-name
+AssetImport
+Successfully changed project path to: C:/Users/johnt/Desktop/Programming/Project/C# - .NET Framework/Unity/Whispers-of-the-Night/Gecenin Fısıltıları
+C:/Users/johnt/Desktop/Programming/Project/C# - .NET Framework/Unity/Whispers-of-the-Night/Gecenin Fısıltıları
+[UnityMemory] Configuration Parameters - Can be set up in boot.config
+    "memorysetup-allocator-temp-initial-block-size-main=262144"
+    "memorysetup-allocator-temp-initial-block-size-worker=262144"
+    "memorysetup-bucket-allocator-granularity=16"
+    "memorysetup-bucket-allocator-bucket-count=8"
+    "memorysetup-bucket-allocator-block-size=33554432"
+    "memorysetup-bucket-allocator-block-count=8"
+    "memorysetup-main-allocator-block-size=16777216"
+    "memorysetup-thread-allocator-block-size=16777216"
+    "memorysetup-gfx-main-allocator-block-size=16777216"
+    "memorysetup-gfx-thread-allocator-block-size=16777216"
+    "memorysetup-cache-allocator-block-size=4194304"
+    "memorysetup-typetree-allocator-block-size=2097152"
+    "memorysetup-profiler-bucket-allocator-granularity=16"
+    "memorysetup-profiler-bucket-allocator-bucket-count=8"
+    "memorysetup-profiler-bucket-allocator-block-size=33554432"
+    "memorysetup-profiler-bucket-allocator-block-count=8"
+    "memorysetup-profiler-allocator-block-size=16777216"
+    "memorysetup-profiler-editor-allocator-block-size=1048576"
+    "memorysetup-temp-allocator-size-main=16777216"
+    "memorysetup-job-temp-allocator-block-size=2097152"
+    "memorysetup-job-temp-allocator-block-size-background=1048576"
+    "memorysetup-job-temp-allocator-reduction-small-platforms=262144"
+    "memorysetup-temp-allocator-size-background-worker=32768"
+    "memorysetup-temp-allocator-size-job-worker=262144"
+    "memorysetup-temp-allocator-size-preload-manager=33554432"
+    "memorysetup-temp-allocator-size-nav-mesh-worker=65536"
+    "memorysetup-temp-allocator-size-audio-worker=65536"
+    "memorysetup-temp-allocator-size-cloud-worker=32768"
+    "memorysetup-temp-allocator-size-gi-baking-worker=262144"
+    "memorysetup-temp-allocator-size-gi-baking-worker=262144"
+    "memorysetup-temp-allocator-size-gi-baking-worker=262144"
+    "memorysetup-temp-allocator-size-gi-baking-worker=262144"
+    "memorysetup-temp-allocator-size-gi-baking-worker=262144"
+    "memorysetup-temp-allocator-size-gfx=262144"
+Player connection [15300]  Target information:
+
+Player connection [15300]  * "[IP] 192.168.56.1 [Port] 0 [Flags] 2 [Guid] 81507745 [EditorId] 81507745 [Version] 1048832 [Id] WindowsEditor(7,EREN) [Debug] 1 [PackageName] WindowsEditor [ProjectName] Editor" 
+
+Player connection [15300]  * "[IP] 172.24.64.1 [Port] 0 [Flags] 2 [Guid] 81507745 [EditorId] 81507745 [Version] 1048832 [Id] WindowsEditor(7,EREN) [Debug] 1 [PackageName] WindowsEditor [ProjectName] Editor" 
+
+Player connection [15300]  * "[IP] 172.16.0.2 [Port] 0 [Flags] 2 [Guid] 81507745 [EditorId] 81507745 [Version] 1048832 [Id] WindowsEditor(7,EREN) [Debug] 1 [PackageName] WindowsEditor [ProjectName] Editor" 
+
+Player connection [15300]  * "[IP] 192.168.1.100 [Port] 0 [Flags] 2 [Guid] 81507745 [EditorId] 81507745 [Version] 1048832 [Id] WindowsEditor(7,EREN) [Debug] 1 [PackageName] WindowsEditor [ProjectName] Editor" 
+
+Player connection [15300] Host joined multi-casting on [225.0.0.222:54997]...
+Player connection [15300] Host joined alternative multi-casting on [225.0.0.222:34997]...
+JobSystem: Creating JobQueue using job-worker-count value 5
+Input System module state changed to: Initialized.
+[Physics::Module] Initialized fallback backend.
+[Physics::Module] Id: 0xdecafbad
+[Licensing::Client] Code 10 while verifying Licensing Client signature (process Id: 15408, path: "C:/Program Files/Unity Hub/UnityLicensingClient_V1/Unity.Licensing.Client.exe")
+[Licensing::Module] LicensingClient has failed validation; ignoring
+[Licensing::Client] Handshaking with LicensingClient:
+  Version:                 1.17.4+4293ba1
+  Session Id:              be8736661fe941219664ac4d6c642b55
+  Correlation Id:          ce9fe28e1a93824fa4d6e12aa8ec6c29
+  External correlation Id: 9068411843540760502
+  Machine Id:              9mTSOqlXAJDPIXAfLuYz5g7U+Qo=
+[Licensing::Module] Successfully connected to LicensingClient on channel: "LicenseClient-johnt" (connect: 0.00s, validation: 0.00s, handshake: 0.11s)
+[Licensing::IpcConnector] Successfully connected to: "LicenseClient-johnt-notifications" at "2026-01-18T07:53:55.5233725Z"
+[Licensing::Module] Licensing Background thread has ended after 0.11s
+Library Redirect Path: Library/
+[Physics::Module] Selected backend.
+[Physics::Module] Name: PhysX
+[Physics::Module] Id: 0xf2b8ea05
+[Physics::Module] SDK Version: 4.1.2
+[Physics::Module] Integration Version: 1.0.0
+[Physics::Module] Threading Mode: Multi-Threaded
+Refreshing native plugins compatible for Editor in 52.85 ms, found 4 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Initialize engine version: 6000.2.6f2 (4a4dcaec6541)
+[Subsystems] Discovering subsystems at path C:/Program Files/Unity/Hub/Editor/6000.2.6f2/Editor/Data/Resources/UnitySubsystems
+[Subsystems] Discovering subsystems at path C:/Users/johnt/Desktop/Programming/Project/C# - .NET Framework/Unity/Whispers-of-the-Night/Gecenin Fısıltıları/Assets
+GfxDevice: creating device client; kGfxThreadingModeNonThreaded
+d3d12: failed to query info queue interface (0x80004002).
+Direct3D:
+    Version:         Direct3D 12 [level 12.1]
+    Renderer:        NVIDIA GeForce RTX 3050 Laptop GPU (ID=0x25a5)
+    Vendor:          NVIDIA
+    VRAM:            3962 MB
+    App VRAM Budget: 3367 MB
+    Driver:          32.0.15.9159
+Initialize mono
+Mono path[0] = 'C:/Program Files/Unity/Hub/Editor/6000.2.6f2/Editor/Data/Managed'
+Mono path[1] = 'C:/Program Files/Unity/Hub/Editor/6000.2.6f2/Editor/Data/MonoBleedingEdge/lib/mono/unityjit-win32'
+Mono config path = 'C:/Program Files/Unity/Hub/Editor/6000.2.6f2/Editor/Data/MonoBleedingEdge/etc'
+Using monoOptions --debugger-agent=transport=dt_socket,embedding=1,server=y,suspend=n,address=127.0.0.1:56516
+Begin MonoManager ReloadAssembly
+Registering precompiled unity dll's ...
+Register platform support module: C:/Program Files/Unity/Hub/Editor/6000.2.6f2/Editor/Data/PlaybackEngines/WindowsStandaloneSupport/UnityEditor.WindowsStandalone.Extensions.dll
+[Licensing::Client] Successfully resolved entitlement details
+[Licensing::Module] License group:
+  Id: 18967082796948-UnityPersXXXX
+  Product: Unity Personal
+  Type: Assigned
+  Expiration: Unlimited
+Register platform support module: C:/Program Files/Unity/Hub/Editor/6000.2.6f2/Editor/Data/PlaybackEngines/MetroSupport/UnityEditor.UWP.Extensions.dll
+Registered in 0.013786 seconds.
+- Loaded All Assemblies, in  1.180 seconds
+Native extension for UWP target not found
+Native extension for WindowsStandalone target not found
+Mono: successfully reloaded assembly
+- Finished resetting the current domain, in  0.762 seconds
+Domain Reload Profiling: 1938ms
+	BeginReloadAssembly (577ms)
+		ExecutionOrderSort (0ms)
+		DisableScriptedObjects (0ms)
+		BackupInstance (0ms)
+		ReleaseScriptingObjects (0ms)
+		CreateAndSetChildDomain (4ms)
+	RebuildCommonClasses (97ms)
+	RebuildNativeTypeToScriptingClass (32ms)
+	initialDomainReloadingComplete (129ms)
+	LoadAllAssembliesAndSetupDomain (340ms)
+		LoadAssemblies (566ms)
+		RebuildTransferFunctionScriptingTraits (0ms)
+		AnalyzeDomain (331ms)
+			TypeCache.Refresh (329ms)
+				TypeCache.ScanAssembly (305ms)
+			BuildScriptInfoCaches (0ms)
+			ResolveRequiredComponents (1ms)
+	FinalizeReload (763ms)
+		ReleaseScriptCaches (0ms)
+		RebuildScriptCaches (0ms)
+		SetupLoadedEditorAssemblies (660ms)
+			LogAssemblyErrors (0ms)
+			InitializePlatformSupportModulesInManaged (105ms)
+			SetLoadedEditorAssemblies (8ms)
+			BeforeProcessingInitializeOnLoad (155ms)
+			ProcessInitializeOnLoadAttributes (277ms)
+			ProcessInitializeOnLoadMethodAttributes (114ms)
+			AfterProcessingInitializeOnLoad (0ms)
+			EditorAssembliesLoaded (0ms)
+		ExecutionOrderSort2 (0ms)
+		AwakeInstancesAfterBackupRestoration (0ms)
+========================================================================
+Worker process is ready to serve import requests
+Import Worker Mode flag is 0x00
+Begin MonoManager ReloadAssembly
+[Licensing::Client] Successfully resolved entitlement details
+DirectoryNotFoundException: Could not find a part of the path "C:\Users\johnt\Desktop\Programming\Project\C# - .NET Framework\Unity\Whispers-of-the-Night\Gecenin Fısıltıları\Library\PackageCache\com.unity.collections@d49facba0036\Unity.Collections.Tests\System.Runtime.CompilerServices.Unsafe\System.Runtime.CompilerServices.Unsafe.dll"
+  at System.IO.FileStream..ctor (System.String path, System.IO.FileMode mode, System.IO.FileAccess access, System.IO.FileShare share, System.Int32 bufferSize, System.Boolean anonymous, System.IO.FileOptions options) [0x0019e] in <59bd7c40c082431db25e1e728ab62789>:0 
+  at System.IO.FileStream..ctor (System.String path, System.IO.FileMode mode, System.IO.FileAccess access, System.IO.FileShare share) [0x00000] in <59bd7c40c082431db25e1e728ab62789>:0 
+  at (wrapper remoting-invoke-with-check) System.IO.FileStream..ctor(string,System.IO.FileMode,System.IO.FileAccess,System.IO.FileShare)
+  at Mono.Cecil.ModuleDefinition.GetFileStream (System.String fileName, System.IO.FileMode mode, System.IO.FileAccess access, System.IO.FileShare share) [0x00006] in <4e339395f8074c75847e518298d9c5fd>:0 
+  at Mono.Cecil.ModuleDefinition.ReadModule (System.String fileName, Mono.Cecil.ReaderParameters parameters) [0x00008] in <4e339395f8074c75847e518298d9c5fd>:0 
+  at Mono.Cecil.AssemblyDefinition.ReadAssembly (System.String fileName, Mono.Cecil.ReaderParameters parameters) [0x00000] in <4e339395f8074c75847e518298d9c5fd>:0 
+  at UnityEditor.AssemblyValidation.LoadAssemblyDefinitions (System.String[] assemblyPaths, System.String[] searchPaths) [0x00048] in <8081513dc2364383b8289d30d2169b2e>:0 
+  at UnityEditor.AssemblyValidation.ValidateAssemblies (System.String[] assemblyPaths, System.Boolean enableLogging) [0x00007] in <8081513dc2364383b8289d30d2169b2e>:0 
+
+- Loaded All Assemblies, in  1.508 seconds
+Refreshing native plugins compatible for Editor in 3.32 ms, found 4 plugins.
+Native extension for UWP target not found
+Native extension for WindowsStandalone target not found
+Package Manager log level set to [2]
+[Package Manager] Failed to launch server process. Reason: Unity was launched with the -noUpm command-line argument
+[Package Manager] Unable to send message (not connected to server process).
+[Package Manager] Cannot connect to Unity Package Manager local server
+Mono: successfully reloaded assembly
+- Finished resetting the current domain, in  1.873 seconds
+Domain Reload Profiling: 3372ms
+	BeginReloadAssembly (326ms)
+		ExecutionOrderSort (0ms)
+		DisableScriptedObjects (13ms)
+		BackupInstance (0ms)
+		ReleaseScriptingObjects (0ms)
+		CreateAndSetChildDomain (49ms)
+	RebuildCommonClasses (65ms)
+	RebuildNativeTypeToScriptingClass (22ms)
+	initialDomainReloadingComplete (76ms)
+	LoadAllAssembliesAndSetupDomain (1008ms)
+		LoadAssemblies (686ms)
+		RebuildTransferFunctionScriptingTraits (0ms)
+		AnalyzeDomain (503ms)
+			TypeCache.Refresh (346ms)
+				TypeCache.ScanAssembly (323ms)
+			BuildScriptInfoCaches (130ms)
+			ResolveRequiredComponents (21ms)
+	FinalizeReload (1874ms)
+		ReleaseScriptCaches (0ms)
+		RebuildScriptCaches (0ms)
+		SetupLoadedEditorAssemblies (1572ms)
+			LogAssemblyErrors (0ms)
+			InitializePlatformSupportModulesInManaged (3ms)
+			SetLoadedEditorAssemblies (9ms)
+			BeforeProcessingInitializeOnLoad (278ms)
+			ProcessInitializeOnLoadAttributes (1027ms)
+			ProcessInitializeOnLoadMethodAttributes (238ms)
+			AfterProcessingInitializeOnLoad (15ms)
+			EditorAssembliesLoaded (1ms)
+		ExecutionOrderSort2 (0ms)
+		AwakeInstancesAfterBackupRestoration (18ms)
+Launched and connected shader compiler UnityShaderCompiler.exe after 0.03 seconds
+Refreshing native plugins compatible for Editor in 4.25 ms, found 4 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Unloading 13 Unused Serialized files (Serialized files now loaded: 0)
+Unloading 6889 unused Assets / (4.5 MB). Loaded Objects now: 7618.
+Memory consumption went from 141.4 MB to 136.9 MB.
+Total: 15.822700 ms (FindLiveObjects: 0.965900 ms CreateObjectMapping: 0.783500 ms MarkObjects: 9.631700 ms  DeleteObjects: 4.439800 ms)
+
+========================================================================
+Received Import Request.
+  Time since last request: 162857.330051 seconds.
+  path: Assets/Prefabs/ShopCanvas.prefab
+  artifactKey: Guid(da04960a4b70f1440a69ad331b3daea8) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Prefabs/ShopCanvas.prefab using Guid(da04960a4b70f1440a69ad331b3daea8) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '78b4aabf8a6ea0b11b9060bc7752092f') in 0.1672795 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 179
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.679805 seconds.
+  path: Assets/Prefabs/ShopCanvas.prefab
+  artifactKey: Guid(da04960a4b70f1440a69ad331b3daea8) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Prefabs/ShopCanvas.prefab using Guid(da04960a4b70f1440a69ad331b3daea8) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '8cc8ef0fa4a92b3a30df0d06c70b349b') in 0.5195293 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 179
+
+========================================================================
+Received Import Request.
+  Time since last request: 1.700954 seconds.
+  path: Assets/Prefabs/ShopCanvas.prefab
+  artifactKey: Guid(da04960a4b70f1440a69ad331b3daea8) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Prefabs/ShopCanvas.prefab using Guid(da04960a4b70f1440a69ad331b3daea8) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '70f55dd8496ac41d220611ca73a59d45') in 0.0397835 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 179
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.835235 seconds.
+  path: Assets/Prefabs/ShopCanvas.prefab
+  artifactKey: Guid(da04960a4b70f1440a69ad331b3daea8) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Prefabs/ShopCanvas.prefab using Guid(da04960a4b70f1440a69ad331b3daea8) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '7e76bb053cf887fc1d4c8fa5579def80') in 0.0869264 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 179
+
+========================================================================
+Received Import Request.
+  Time since last request: 2.723766 seconds.
+  path: Assets/Prefabs/ShopCanvas.prefab
+  artifactKey: Guid(da04960a4b70f1440a69ad331b3daea8) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Prefabs/ShopCanvas.prefab using Guid(da04960a4b70f1440a69ad331b3daea8) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '694ff7478e06c6209172575272b38b87') in 0.0413242 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 179
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.822853 seconds.
+  path: Assets/Prefabs/ShopCanvas.prefab
+  artifactKey: Guid(da04960a4b70f1440a69ad331b3daea8) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Prefabs/ShopCanvas.prefab using Guid(da04960a4b70f1440a69ad331b3daea8) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: 'f73252692235d0d6a3c05c783c562897') in 0.0845957 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 179
+
+========================================================================
+Received Import Request.
+  Time since last request: 19.088891 seconds.
+  path: Assets/Prefabs/ShopCanvas.prefab
+  artifactKey: Guid(da04960a4b70f1440a69ad331b3daea8) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Prefabs/ShopCanvas.prefab using Guid(da04960a4b70f1440a69ad331b3daea8) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: 'ae40ebc9597549b57303556c58568204') in 0.030236 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 179
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.832614 seconds.
+  path: Assets/Prefabs/ShopCanvas.prefab
+  artifactKey: Guid(da04960a4b70f1440a69ad331b3daea8) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Prefabs/ShopCanvas.prefab using Guid(da04960a4b70f1440a69ad331b3daea8) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: 'c65d3192ac3a40c24f5a4111d779e91d') in 0.0766986 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 179
+
+========================================================================
+Received Import Request.
+  Time since last request: 8.525277 seconds.
+  path: Assets/Prefabs/ShopCanvas.prefab
+  artifactKey: Guid(da04960a4b70f1440a69ad331b3daea8) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Prefabs/ShopCanvas.prefab using Guid(da04960a4b70f1440a69ad331b3daea8) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '298afcd13b656b91176f1ddfc9e9ca62') in 0.0346186 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 179
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.829505 seconds.
+  path: Assets/Prefabs/ShopCanvas.prefab
+  artifactKey: Guid(da04960a4b70f1440a69ad331b3daea8) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Prefabs/ShopCanvas.prefab using Guid(da04960a4b70f1440a69ad331b3daea8) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '0edacca86734c190ef8be20e880abc94') in 0.0664137 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 179
+
+========================================================================
+Received Import Request.
+  Time since last request: 20.046267 seconds.
+  path: Assets/Prefabs/ShopCanvas.prefab
+  artifactKey: Guid(da04960a4b70f1440a69ad331b3daea8) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Prefabs/ShopCanvas.prefab using Guid(da04960a4b70f1440a69ad331b3daea8) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '5c2720f8113bb7685d3d8ac5c6702aea') in 0.0301779 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 179
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.928288 seconds.
+  path: Assets/Prefabs/ShopCanvas.prefab
+  artifactKey: Guid(da04960a4b70f1440a69ad331b3daea8) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Prefabs/ShopCanvas.prefab using Guid(da04960a4b70f1440a69ad331b3daea8) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '658d6668e106953f13e3b2a7414c7278') in 0.031719 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 179
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.822843 seconds.
+  path: Assets/Prefabs/ShopCanvas.prefab
+  artifactKey: Guid(da04960a4b70f1440a69ad331b3daea8) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Prefabs/ShopCanvas.prefab using Guid(da04960a4b70f1440a69ad331b3daea8) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '6b71d0f0696d5f0366831d3dfd085141') in 0.0698558 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 179
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.540948 seconds.
+  path: Assets/Prefabs/ShopCanvas.prefab
+  artifactKey: Guid(da04960a4b70f1440a69ad331b3daea8) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Prefabs/ShopCanvas.prefab using Guid(da04960a4b70f1440a69ad331b3daea8) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '94b5ee52c198da2a33db358f528026e8') in 0.0359008 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 179
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.911663 seconds.
+  path: Assets/Prefabs/ShopCanvas.prefab
+  artifactKey: Guid(da04960a4b70f1440a69ad331b3daea8) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Prefabs/ShopCanvas.prefab using Guid(da04960a4b70f1440a69ad331b3daea8) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: 'e9c725e16c9800d8370153193926bc92') in 0.0691228 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 179
+
+========================================================================
+Received Import Request.
+  Time since last request: 1.759209 seconds.
+  path: Assets/Prefabs/ShopCanvas.prefab
+  artifactKey: Guid(da04960a4b70f1440a69ad331b3daea8) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Prefabs/ShopCanvas.prefab using Guid(da04960a4b70f1440a69ad331b3daea8) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '6dd7e0ac724ef50f9bc4006d0bad0678') in 0.0317925 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 179
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.823751 seconds.
+  path: Assets/Prefabs/ShopCanvas.prefab
+  artifactKey: Guid(da04960a4b70f1440a69ad331b3daea8) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Prefabs/ShopCanvas.prefab using Guid(da04960a4b70f1440a69ad331b3daea8) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: 'd92d2183955bd5e3774ee0357d31891b') in 0.0658462 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 179
+
+========================================================================
+Received Import Request.
+  Time since last request: 7.349335 seconds.
+  path: Assets/Prefabs/ShopCanvas.prefab
+  artifactKey: Guid(da04960a4b70f1440a69ad331b3daea8) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Prefabs/ShopCanvas.prefab using Guid(da04960a4b70f1440a69ad331b3daea8) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '7e57622dd21e2f1d71260378bd98918b') in 0.0361409 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 179
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.822858 seconds.
+  path: Assets/Prefabs/ShopCanvas.prefab
+  artifactKey: Guid(da04960a4b70f1440a69ad331b3daea8) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Prefabs/ShopCanvas.prefab using Guid(da04960a4b70f1440a69ad331b3daea8) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: 'ade2aacb2c59315f9eca489a5de7ae47') in 0.0669673 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 179
+
+========================================================================
+Received Import Request.
+  Time since last request: 16.717559 seconds.
+  path: Assets/Prefabs/ShopCanvas.prefab
+  artifactKey: Guid(da04960a4b70f1440a69ad331b3daea8) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Prefabs/ShopCanvas.prefab using Guid(da04960a4b70f1440a69ad331b3daea8) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '2993d3b3791e62a6cb41b3a5b13ac6da') in 0.0321258 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 179
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.837424 seconds.
+  path: Assets/Prefabs/ShopCanvas.prefab
+  artifactKey: Guid(da04960a4b70f1440a69ad331b3daea8) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Prefabs/ShopCanvas.prefab using Guid(da04960a4b70f1440a69ad331b3daea8) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '6839fb891c2f22b68a27fca1bff112e7') in 0.0735632 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 179
+
+========================================================================
+Received Import Request.
+  Time since last request: 265.265348 seconds.
+  path: Assets/Prefabs/CombatCanvas.prefab
+  artifactKey: Guid(e0fb2df507f1b6f4cb3691baa627ac8a) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Prefabs/CombatCanvas.prefab using Guid(e0fb2df507f1b6f4cb3691baa627ac8a) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '86cde96792f01ada38dbdb287f4010ad') in 0.0690084 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 153
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.789789 seconds.
+  path: Assets/Prefabs/CombatCanvas.prefab
+  artifactKey: Guid(e0fb2df507f1b6f4cb3691baa627ac8a) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Prefabs/CombatCanvas.prefab using Guid(e0fb2df507f1b6f4cb3691baa627ac8a) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: 'af331d0766dbfe99589c96b9a67e6dc1') in 0.0926427 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 153
+
+========================================================================
+Received Import Request.
+  Time since last request: 4.173689 seconds.
+  path: Assets/Prefabs/CombatCanvas.prefab
+  artifactKey: Guid(e0fb2df507f1b6f4cb3691baa627ac8a) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Prefabs/CombatCanvas.prefab using Guid(e0fb2df507f1b6f4cb3691baa627ac8a) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: 'ddfd4b675dfe42ad56fb04ba46fb105f') in 0.0643839 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 153
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.796030 seconds.
+  path: Assets/Prefabs/CombatCanvas.prefab
+  artifactKey: Guid(e0fb2df507f1b6f4cb3691baa627ac8a) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Prefabs/CombatCanvas.prefab using Guid(e0fb2df507f1b6f4cb3691baa627ac8a) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: 'd4c2fa3e6a486075c61a13f1b50cfe86') in 0.0849242 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 153
+
+========================================================================
+Received Import Request.
+  Time since last request: 1.207975 seconds.
+  path: Assets/Prefabs/CombatCanvas.prefab
+  artifactKey: Guid(e0fb2df507f1b6f4cb3691baa627ac8a) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Prefabs/CombatCanvas.prefab using Guid(e0fb2df507f1b6f4cb3691baa627ac8a) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: 'b5a66d8edb6d16be88600f72356e5352') in 0.0543855 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 153
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.809427 seconds.
+  path: Assets/Prefabs/CombatCanvas.prefab
+  artifactKey: Guid(e0fb2df507f1b6f4cb3691baa627ac8a) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Prefabs/CombatCanvas.prefab using Guid(e0fb2df507f1b6f4cb3691baa627ac8a) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: 'aa90fc8869090555ca03c65e7b47b098') in 0.0933799 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 153
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.952715 seconds.
+  path: Assets/Prefabs/CombatCanvas.prefab
+  artifactKey: Guid(e0fb2df507f1b6f4cb3691baa627ac8a) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Prefabs/CombatCanvas.prefab using Guid(e0fb2df507f1b6f4cb3691baa627ac8a) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '47824bec11ef07d8944b8a22aa9f03ff') in 0.0520802 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 153
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.801236 seconds.
+  path: Assets/Prefabs/CombatCanvas.prefab
+  artifactKey: Guid(e0fb2df507f1b6f4cb3691baa627ac8a) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Prefabs/CombatCanvas.prefab using Guid(e0fb2df507f1b6f4cb3691baa627ac8a) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '9792c701d3a40c1eecde2028bfc47f94') in 0.0864712 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 153
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.595292 seconds.
+  path: Assets/Prefabs/CombatCanvas.prefab
+  artifactKey: Guid(e0fb2df507f1b6f4cb3691baa627ac8a) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Prefabs/CombatCanvas.prefab using Guid(e0fb2df507f1b6f4cb3691baa627ac8a) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: 'f22bb8185ddfc66c126bf43dba135679') in 0.0520297 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 153
+
+========================================================================
+Received Import Request.
+  Time since last request: 1.038268 seconds.
+  path: Assets/Prefabs/CombatCanvas.prefab
+  artifactKey: Guid(e0fb2df507f1b6f4cb3691baa627ac8a) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Prefabs/CombatCanvas.prefab using Guid(e0fb2df507f1b6f4cb3691baa627ac8a) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: 'ba37820d8c41517c7257db2dd3b12a7d') in 0.0951641 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 153
+
+========================================================================
+Received Import Request.
+  Time since last request: 2.237796 seconds.
+  path: Assets/Prefabs/CombatCanvas.prefab
+  artifactKey: Guid(e0fb2df507f1b6f4cb3691baa627ac8a) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Prefabs/CombatCanvas.prefab using Guid(e0fb2df507f1b6f4cb3691baa627ac8a) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: 'f2bd64aab749eb1031aa332913f63442') in 0.0487686 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 153
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.824348 seconds.
+  path: Assets/Prefabs/CombatCanvas.prefab
+  artifactKey: Guid(e0fb2df507f1b6f4cb3691baa627ac8a) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Prefabs/CombatCanvas.prefab using Guid(e0fb2df507f1b6f4cb3691baa627ac8a) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '420b222793e9d0af6b21c2a623f36e08') in 0.1055228 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 153
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.274846 seconds.
+  path: Assets/Prefabs/CombatCanvas.prefab
+  artifactKey: Guid(e0fb2df507f1b6f4cb3691baa627ac8a) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Prefabs/CombatCanvas.prefab using Guid(e0fb2df507f1b6f4cb3691baa627ac8a) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '1b34c54da391ea7f7d3a8de92a72648c') in 0.051002 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 153
+
+========================================================================
+Received Import Request.
+  Time since last request: 2.265550 seconds.
+  path: Assets/Prefabs/CombatCanvas.prefab
+  artifactKey: Guid(e0fb2df507f1b6f4cb3691baa627ac8a) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Prefabs/CombatCanvas.prefab using Guid(e0fb2df507f1b6f4cb3691baa627ac8a) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '0b8c2c82d766bf85471b8caec9670ad6') in 0.0483443 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 153
+
+========================================================================
+Received Import Request.
+  Time since last request: 7.067553 seconds.
+  path: Assets/Prefabs/CombatCanvas.prefab
+  artifactKey: Guid(e0fb2df507f1b6f4cb3691baa627ac8a) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Prefabs/CombatCanvas.prefab using Guid(e0fb2df507f1b6f4cb3691baa627ac8a) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '8d62f06c009fa237762584dd296de809') in 0.0870472 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 153
+
+========================================================================
+Received Prepare
+Begin MonoManager ReloadAssembly
+[Licensing::Client] Successfully resolved entitlement details
+DirectoryNotFoundException: Could not find a part of the path "C:\Users\johnt\Desktop\Programming\Project\C# - .NET Framework\Unity\Whispers-of-the-Night\Gecenin Fısıltıları\Library\PackageCache\com.unity.collections@d49facba0036\Unity.Collections.Tests\System.Runtime.CompilerServices.Unsafe\System.Runtime.CompilerServices.Unsafe.dll"
+  at System.IO.FileStream..ctor (System.String path, System.IO.FileMode mode, System.IO.FileAccess access, System.IO.FileShare share, System.Int32 bufferSize, System.Boolean anonymous, System.IO.FileOptions options) [0x0019e] in <59bd7c40c082431db25e1e728ab62789>:0 
+  at System.IO.FileStream..ctor (System.String path, System.IO.FileMode mode, System.IO.FileAccess access, System.IO.FileShare share) [0x00000] in <59bd7c40c082431db25e1e728ab62789>:0 
+  at (wrapper remoting-invoke-with-check) System.IO.FileStream..ctor(string,System.IO.FileMode,System.IO.FileAccess,System.IO.FileShare)
+  at Mono.Cecil.ModuleDefinition.GetFileStream (System.String fileName, System.IO.FileMode mode, System.IO.FileAccess access, System.IO.FileShare share) [0x00006] in <4e339395f8074c75847e518298d9c5fd>:0 
+  at Mono.Cecil.ModuleDefinition.ReadModule (System.String fileName, Mono.Cecil.ReaderParameters parameters) [0x00008] in <4e339395f8074c75847e518298d9c5fd>:0 
+  at Mono.Cecil.AssemblyDefinition.ReadAssembly (System.String fileName, Mono.Cecil.ReaderParameters parameters) [0x00000] in <4e339395f8074c75847e518298d9c5fd>:0 
+  at UnityEditor.AssemblyValidation.LoadAssemblyDefinitions (System.String[] assemblyPaths, System.String[] searchPaths) [0x00048] in <8081513dc2364383b8289d30d2169b2e>:0 
+  at UnityEditor.AssemblyValidation.ValidateAssemblies (System.String[] assemblyPaths, System.Boolean enableLogging) [0x00007] in <8081513dc2364383b8289d30d2169b2e>:0 
+
+- Loaded All Assemblies, in  1.615 seconds
+Refreshing native plugins compatible for Editor in 5.05 ms, found 4 plugins.
+Native extension for UWP target not found
+Native extension for WindowsStandalone target not found
+[Package Manager] Failed to launch server process. Reason: Unity was launched with the -noUpm command-line argument
+[Package Manager] Unable to send message (not connected to server process).
+[Package Manager] Cannot connect to Unity Package Manager local server
+Mono: successfully reloaded assembly
+- Finished resetting the current domain, in  2.412 seconds
+Domain Reload Profiling: 4019ms
+	BeginReloadAssembly (578ms)
+		ExecutionOrderSort (0ms)
+		DisableScriptedObjects (49ms)
+		BackupInstance (0ms)
+		ReleaseScriptingObjects (0ms)
+		CreateAndSetChildDomain (158ms)
+	RebuildCommonClasses (80ms)
+	RebuildNativeTypeToScriptingClass (41ms)
+	initialDomainReloadingComplete (68ms)
+	LoadAllAssembliesAndSetupDomain (839ms)
+		LoadAssemblies (585ms)
+		RebuildTransferFunctionScriptingTraits (0ms)
+		AnalyzeDomain (485ms)
+			TypeCache.Refresh (15ms)
+				TypeCache.ScanAssembly (0ms)
+			BuildScriptInfoCaches (437ms)
+			ResolveRequiredComponents (24ms)
+	FinalizeReload (2413ms)
+		ReleaseScriptCaches (0ms)
+		RebuildScriptCaches (0ms)
+		SetupLoadedEditorAssemblies (2001ms)
+			LogAssemblyErrors (0ms)
+			InitializePlatformSupportModulesInManaged (5ms)
+			SetLoadedEditorAssemblies (16ms)
+			BeforeProcessingInitializeOnLoad (406ms)
+			ProcessInitializeOnLoadAttributes (1377ms)
+			ProcessInitializeOnLoadMethodAttributes (176ms)
+			AfterProcessingInitializeOnLoad (21ms)
+			EditorAssembliesLoaded (1ms)
+		ExecutionOrderSort2 (0ms)
+		AwakeInstancesAfterBackupRestoration (44ms)
+Refreshing native plugins compatible for Editor in 5.16 ms, found 4 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Unloading 13 Unused Serialized files (Serialized files now loaded: 0)
+Unloading 6890 unused Assets / (5.1 MB). Loaded Objects now: 7625.
+Memory consumption went from 145.3 MB to 140.2 MB.
+Total: 22.231800 ms (FindLiveObjects: 1.588300 ms CreateObjectMapping: 1.417700 ms MarkObjects: 13.555900 ms  DeleteObjects: 5.667700 ms)
+
+Prepare: number of updated asset objects reloaded= 0
+========================================================================
+Received Import Request.
+  Time since last request: 162.678449 seconds.
+  path: Assets/Prefabs/StatCanvas.prefab
+  artifactKey: Guid(918f9cf5f8d481a47b8aee8804d45290) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Prefabs/StatCanvas.prefab using Guid(918f9cf5f8d481a47b8aee8804d45290) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '2b53bbaced88cd1751ea3ce3f4fe6648') in 0.1107988 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 77
+
+========================================================================
+Received Import Request.
+  Time since last request: 3.983534 seconds.
+  path: Assets/Prefabs/StatCanvas.prefab
+  artifactKey: Guid(918f9cf5f8d481a47b8aee8804d45290) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Prefabs/StatCanvas.prefab using Guid(918f9cf5f8d481a47b8aee8804d45290) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: 'c411f571bcddb4a0be6231aacb520a77') in 0.0212597 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 77
+
+========================================================================
+Received Import Request.
+  Time since last request: 8.996690 seconds.
+  path: Assets/Prefabs/StatCanvas.prefab
+  artifactKey: Guid(918f9cf5f8d481a47b8aee8804d45290) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Prefabs/StatCanvas.prefab using Guid(918f9cf5f8d481a47b8aee8804d45290) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '2980ef01c80ef82acc45e6d027bf0aae') in 0.025062 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 77
+
+========================================================================
+Received Import Request.
+  Time since last request: 24.707116 seconds.
+  path: Assets/Prefabs/StatCanvas.prefab
+  artifactKey: Guid(918f9cf5f8d481a47b8aee8804d45290) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Prefabs/StatCanvas.prefab using Guid(918f9cf5f8d481a47b8aee8804d45290) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '6537ff5d50ad82ef314454bedb8dd9b2') in 0.0212741 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 77
+
+========================================================================
+Received Import Request.
+  Time since last request: 5.220518 seconds.
+  path: Assets/Prefabs/StatCanvas.prefab
+  artifactKey: Guid(918f9cf5f8d481a47b8aee8804d45290) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Prefabs/StatCanvas.prefab using Guid(918f9cf5f8d481a47b8aee8804d45290) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '0ff938f43c7c4c69044273e9d29b06dd') in 0.0227403 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 77
+
+========================================================================
+Received Import Request.
+  Time since last request: 26.057844 seconds.
+  path: Assets/Prefabs/StatCanvas.prefab
+  artifactKey: Guid(918f9cf5f8d481a47b8aee8804d45290) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Prefabs/StatCanvas.prefab using Guid(918f9cf5f8d481a47b8aee8804d45290) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: 'd81c2fedb862b3014ae6691dbd52c378') in 0.0231444 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 77
+
+========================================================================
+Received Import Request.
+  Time since last request: 2.493659 seconds.
+  path: Assets/Prefabs/StatCanvas.prefab
+  artifactKey: Guid(918f9cf5f8d481a47b8aee8804d45290) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Prefabs/StatCanvas.prefab using Guid(918f9cf5f8d481a47b8aee8804d45290) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '6a4d3c747805aefc71c48138eb3882c6') in 0.0210464 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 77
+
+========================================================================
+Received Import Request.
+  Time since last request: 2.028539 seconds.
+  path: Assets/Prefabs/StatCanvas.prefab
+  artifactKey: Guid(918f9cf5f8d481a47b8aee8804d45290) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Prefabs/StatCanvas.prefab using Guid(918f9cf5f8d481a47b8aee8804d45290) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '5818fd7a516f78bf5f8aa64d3c09d178') in 0.0274538 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 77
+
+========================================================================
+Received Import Request.
+  Time since last request: 2.733410 seconds.
+  path: Assets/Prefabs/StatCanvas.prefab
+  artifactKey: Guid(918f9cf5f8d481a47b8aee8804d45290) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Prefabs/StatCanvas.prefab using Guid(918f9cf5f8d481a47b8aee8804d45290) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: 'f1d307423322ddd4f6c04d2ff50ab1ba') in 0.0230501 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 77
+
+========================================================================
+Received Import Request.
+  Time since last request: 3.009928 seconds.
+  path: Assets/Prefabs/StatCanvas.prefab
+  artifactKey: Guid(918f9cf5f8d481a47b8aee8804d45290) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Prefabs/StatCanvas.prefab using Guid(918f9cf5f8d481a47b8aee8804d45290) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '9bef3eacc49f021e8199085ec63a712c') in 0.0214702 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 77
+
+========================================================================
+Received Import Request.
+  Time since last request: 4.631615 seconds.
+  path: Assets/Prefabs/StatCanvas.prefab
+  artifactKey: Guid(918f9cf5f8d481a47b8aee8804d45290) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Prefabs/StatCanvas.prefab using Guid(918f9cf5f8d481a47b8aee8804d45290) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '999db513fea2b8c7bf878eb8106e4f96') in 0.0220904 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 77
+
+========================================================================
+Received Import Request.
+  Time since last request: 5.410736 seconds.
+  path: Assets/Prefabs/StatCanvas.prefab
+  artifactKey: Guid(918f9cf5f8d481a47b8aee8804d45290) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Prefabs/StatCanvas.prefab using Guid(918f9cf5f8d481a47b8aee8804d45290) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '5f3265f90d030551f48a4c52bb93205e') in 0.0207934 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 77
+
+========================================================================
+Received Import Request.
+  Time since last request: 29.410281 seconds.
+  path: Assets/Prefabs/ShopCanvas.prefab
+  artifactKey: Guid(da04960a4b70f1440a69ad331b3daea8) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Prefabs/ShopCanvas.prefab using Guid(da04960a4b70f1440a69ad331b3daea8) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '4a9387b7d1abdd8c6b2a838ad755262b') in 0.0409864 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 179
+
+========================================================================
+Received Import Request.
+  Time since last request: 4.520209 seconds.
+  path: Assets/Prefabs/ShopCanvas.prefab
+  artifactKey: Guid(da04960a4b70f1440a69ad331b3daea8) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Prefabs/ShopCanvas.prefab using Guid(da04960a4b70f1440a69ad331b3daea8) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: 'e0feb175ef03b1eb19dd82c3a2e00ec6') in 0.0330069 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 179
+
+========================================================================
+Received Import Request.
+  Time since last request: 21.852078 seconds.
+  path: Assets/Prefabs/EquipmentCanvas.prefab
+  artifactKey: Guid(be07e9fecdf2ddd4f99696545e327e21) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Prefabs/EquipmentCanvas.prefab using Guid(be07e9fecdf2ddd4f99696545e327e21) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: 'f7e0e2caf3961855421a20dc66772367') in 0.0520488 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 296
+
+========================================================================
+Received Import Request.
+  Time since last request: 1.910625 seconds.
+  path: Assets/Prefabs/EquipmentCanvas.prefab
+  artifactKey: Guid(be07e9fecdf2ddd4f99696545e327e21) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Prefabs/EquipmentCanvas.prefab using Guid(be07e9fecdf2ddd4f99696545e327e21) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '7b235dcdad3f4f1166be1f32d648a0e4') in 0.0539836 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 296
+
+========================================================================
+Received Import Request.
+  Time since last request: 6.301974 seconds.
+  path: Assets/Prefabs/EquipmentCanvas.prefab
+  artifactKey: Guid(be07e9fecdf2ddd4f99696545e327e21) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Prefabs/EquipmentCanvas.prefab using Guid(be07e9fecdf2ddd4f99696545e327e21) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '2220492b30b253333ce9afb93b35e0f1') in 0.0495524 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 296
+
+========================================================================
+Received Import Request.
+  Time since last request: 1.751403 seconds.
+  path: Assets/Prefabs/EquipmentCanvas.prefab
+  artifactKey: Guid(be07e9fecdf2ddd4f99696545e327e21) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Prefabs/EquipmentCanvas.prefab using Guid(be07e9fecdf2ddd4f99696545e327e21) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '97bb72f4ec211077e95716cf32c56bb6') in 0.0507716 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 296
+
+========================================================================
+Received Prepare
+Begin MonoManager ReloadAssembly
+[Licensing::Client] Successfully resolved entitlement details
+DirectoryNotFoundException: Could not find a part of the path "C:\Users\johnt\Desktop\Programming\Project\C# - .NET Framework\Unity\Whispers-of-the-Night\Gecenin Fısıltıları\Library\PackageCache\com.unity.collections@d49facba0036\Unity.Collections.Tests\System.Runtime.CompilerServices.Unsafe\System.Runtime.CompilerServices.Unsafe.dll"
+  at System.IO.FileStream..ctor (System.String path, System.IO.FileMode mode, System.IO.FileAccess access, System.IO.FileShare share, System.Int32 bufferSize, System.Boolean anonymous, System.IO.FileOptions options) [0x0019e] in <59bd7c40c082431db25e1e728ab62789>:0 
+  at System.IO.FileStream..ctor (System.String path, System.IO.FileMode mode, System.IO.FileAccess access, System.IO.FileShare share) [0x00000] in <59bd7c40c082431db25e1e728ab62789>:0 
+  at (wrapper remoting-invoke-with-check) System.IO.FileStream..ctor(string,System.IO.FileMode,System.IO.FileAccess,System.IO.FileShare)
+  at Mono.Cecil.ModuleDefinition.GetFileStream (System.String fileName, System.IO.FileMode mode, System.IO.FileAccess access, System.IO.FileShare share) [0x00006] in <4e339395f8074c75847e518298d9c5fd>:0 
+  at Mono.Cecil.ModuleDefinition.ReadModule (System.String fileName, Mono.Cecil.ReaderParameters parameters) [0x00008] in <4e339395f8074c75847e518298d9c5fd>:0 
+  at Mono.Cecil.AssemblyDefinition.ReadAssembly (System.String fileName, Mono.Cecil.ReaderParameters parameters) [0x00000] in <4e339395f8074c75847e518298d9c5fd>:0 
+  at UnityEditor.AssemblyValidation.LoadAssemblyDefinitions (System.String[] assemblyPaths, System.String[] searchPaths) [0x00048] in <8081513dc2364383b8289d30d2169b2e>:0 
+  at UnityEditor.AssemblyValidation.ValidateAssemblies (System.String[] assemblyPaths, System.Boolean enableLogging) [0x00007] in <8081513dc2364383b8289d30d2169b2e>:0 
+
+- Loaded All Assemblies, in  1.219 seconds
+Refreshing native plugins compatible for Editor in 4.67 ms, found 4 plugins.
+Native extension for UWP target not found
+Native extension for WindowsStandalone target not found
+[Package Manager] Failed to launch server process. Reason: Unity was launched with the -noUpm command-line argument
+[Package Manager] Unable to send message (not connected to server process).
+[Package Manager] Cannot connect to Unity Package Manager local server
+Mono: successfully reloaded assembly
+- Finished resetting the current domain, in  1.723 seconds
+Domain Reload Profiling: 2939ms
+	BeginReloadAssembly (392ms)
+		ExecutionOrderSort (0ms)
+		DisableScriptedObjects (30ms)
+		BackupInstance (0ms)
+		ReleaseScriptingObjects (0ms)
+		CreateAndSetChildDomain (89ms)
+	RebuildCommonClasses (65ms)
+	RebuildNativeTypeToScriptingClass (23ms)
+	initialDomainReloadingComplete (58ms)
+	LoadAllAssembliesAndSetupDomain (676ms)
+		LoadAssemblies (454ms)
+		RebuildTransferFunctionScriptingTraits (0ms)
+		AnalyzeDomain (393ms)
+			TypeCache.Refresh (15ms)
+				TypeCache.ScanAssembly (0ms)
+			BuildScriptInfoCaches (347ms)
+			ResolveRequiredComponents (21ms)
+	FinalizeReload (1724ms)
+		ReleaseScriptCaches (0ms)
+		RebuildScriptCaches (0ms)
+		SetupLoadedEditorAssemblies (1411ms)
+			LogAssemblyErrors (0ms)
+			InitializePlatformSupportModulesInManaged (4ms)
+			SetLoadedEditorAssemblies (10ms)
+			BeforeProcessingInitializeOnLoad (271ms)
+			ProcessInitializeOnLoadAttributes (978ms)
+			ProcessInitializeOnLoadMethodAttributes (135ms)
+			AfterProcessingInitializeOnLoad (12ms)
+			EditorAssembliesLoaded (1ms)
+		ExecutionOrderSort2 (0ms)
+		AwakeInstancesAfterBackupRestoration (36ms)
+Refreshing native plugins compatible for Editor in 3.54 ms, found 4 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Unloading 13 Unused Serialized files (Serialized files now loaded: 0)
+Unloading 6890 unused Assets / (4.6 MB). Loaded Objects now: 7628.
+Memory consumption went from 145.4 MB to 140.8 MB.
+Total: 17.051200 ms (FindLiveObjects: 1.255200 ms CreateObjectMapping: 1.188000 ms MarkObjects: 10.405700 ms  DeleteObjects: 4.200400 ms)
+
+Prepare: number of updated asset objects reloaded= 0
+========================================================================
+Received Import Request.
+  Time since last request: 127.705335 seconds.
+  path: Assets/Prefabs/ShopCanvas.prefab
+  artifactKey: Guid(da04960a4b70f1440a69ad331b3daea8) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Prefabs/ShopCanvas.prefab using Guid(da04960a4b70f1440a69ad331b3daea8) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: 'a4f31a172c70b0ab0aedb85c8072f106') in 0.1403997 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 179
+
+========================================================================
+Received Import Request.
+  Time since last request: 3.181907 seconds.
+  path: Assets/Prefabs/ShopCanvas.prefab
+  artifactKey: Guid(da04960a4b70f1440a69ad331b3daea8) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Prefabs/ShopCanvas.prefab using Guid(da04960a4b70f1440a69ad331b3daea8) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '63c529c575de606b2429ca72bcc5c806') in 0.0370733 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 179
+
+========================================================================
+Received Import Request.
+  Time since last request: 2.932168 seconds.
+  path: Assets/Prefabs/ShopCanvas.prefab
+  artifactKey: Guid(da04960a4b70f1440a69ad331b3daea8) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Prefabs/ShopCanvas.prefab using Guid(da04960a4b70f1440a69ad331b3daea8) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '186ff328f273d6cd0ed3f6107bf96406') in 0.031221 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 179
+
+========================================================================
+Received Import Request.
+  Time since last request: 23.668989 seconds.
+  path: Assets/Prefabs/StatCanvas.prefab
+  artifactKey: Guid(918f9cf5f8d481a47b8aee8804d45290) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Prefabs/StatCanvas.prefab using Guid(918f9cf5f8d481a47b8aee8804d45290) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '5e8c767f1b70f71a64cc92aa036aa6ae') in 0.0365691 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 77
+
+========================================================================
+Received Import Request.
+  Time since last request: 2.654453 seconds.
+  path: Assets/Prefabs/StatCanvas.prefab
+  artifactKey: Guid(918f9cf5f8d481a47b8aee8804d45290) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Prefabs/StatCanvas.prefab using Guid(918f9cf5f8d481a47b8aee8804d45290) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '2e0b6cfb3fdd146cd0fd3fe4231ddaa1') in 0.0249992 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 77
+
+========================================================================
+Received Import Request.
+  Time since last request: 4.189112 seconds.
+  path: Assets/Prefabs/StatCanvas.prefab
+  artifactKey: Guid(918f9cf5f8d481a47b8aee8804d45290) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Prefabs/StatCanvas.prefab using Guid(918f9cf5f8d481a47b8aee8804d45290) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '21d2a03f631db2c802a83b1274aa4835') in 0.0226734 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 77
+
+========================================================================
+Received Import Request.
+  Time since last request: 6.226132 seconds.
+  path: Assets/Prefabs/StatCanvas.prefab
+  artifactKey: Guid(918f9cf5f8d481a47b8aee8804d45290) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Prefabs/StatCanvas.prefab using Guid(918f9cf5f8d481a47b8aee8804d45290) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '4382e7777127748b42627b2ef3cc92f1') in 0.0208541 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 77
+
+========================================================================
+Received Import Request.
+  Time since last request: 6.231169 seconds.
+  path: Assets/Prefabs/StatCanvas.prefab
+  artifactKey: Guid(918f9cf5f8d481a47b8aee8804d45290) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Prefabs/StatCanvas.prefab using Guid(918f9cf5f8d481a47b8aee8804d45290) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '3dc184ba61922db300266b2d60b8612c') in 0.0209569 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 77
+
+========================================================================
+Received Import Request.
+  Time since last request: 3.716996 seconds.
+  path: Assets/Prefabs/StatCanvas.prefab
+  artifactKey: Guid(918f9cf5f8d481a47b8aee8804d45290) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Prefabs/StatCanvas.prefab using Guid(918f9cf5f8d481a47b8aee8804d45290) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '6f5a3f58438c535ec8effd18e16ccb75') in 0.0216732 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 77
+
+========================================================================
+Received Import Request.
+  Time since last request: 3.701690 seconds.
+  path: Assets/Prefabs/StatCanvas.prefab
+  artifactKey: Guid(918f9cf5f8d481a47b8aee8804d45290) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Prefabs/StatCanvas.prefab using Guid(918f9cf5f8d481a47b8aee8804d45290) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '4ca209ed8492ea2fde0da7999003f729') in 0.021535 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 77
+
+========================================================================
+Received Import Request.
+  Time since last request: 3.205073 seconds.
+  path: Assets/Prefabs/StatCanvas.prefab
+  artifactKey: Guid(918f9cf5f8d481a47b8aee8804d45290) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Prefabs/StatCanvas.prefab using Guid(918f9cf5f8d481a47b8aee8804d45290) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: 'd3c264d5d909bdd24919a7e07450e764') in 0.0213343 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 77
+
+========================================================================
+Received Import Request.
+  Time since last request: 5.953091 seconds.
+  path: Assets/Prefabs/StatCanvas.prefab
+  artifactKey: Guid(918f9cf5f8d481a47b8aee8804d45290) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Prefabs/StatCanvas.prefab using Guid(918f9cf5f8d481a47b8aee8804d45290) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '4adaaec643a9a34b1aaeb34b09aebd3d') in 0.0209408 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 77
+
+========================================================================
+Received Import Request.
+  Time since last request: 3.817256 seconds.
+  path: Assets/Prefabs/StatCanvas.prefab
+  artifactKey: Guid(918f9cf5f8d481a47b8aee8804d45290) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Prefabs/StatCanvas.prefab using Guid(918f9cf5f8d481a47b8aee8804d45290) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '481dadb348b606b4b3451826ec9f9db9') in 0.0235049 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 77
+
+========================================================================
+Received Import Request.
+  Time since last request: 4.875396 seconds.
+  path: Assets/Prefabs/StatCanvas.prefab
+  artifactKey: Guid(918f9cf5f8d481a47b8aee8804d45290) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Prefabs/StatCanvas.prefab using Guid(918f9cf5f8d481a47b8aee8804d45290) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '9b18ebcb551f38d30a3a2389d5dd4c3a') in 0.020996 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 77
+
+========================================================================
+Received Import Request.
+  Time since last request: 5.363559 seconds.
+  path: Assets/Prefabs/StatCanvas.prefab
+  artifactKey: Guid(918f9cf5f8d481a47b8aee8804d45290) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Prefabs/StatCanvas.prefab using Guid(918f9cf5f8d481a47b8aee8804d45290) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: 'a4bebac38d77f875bf54dd5f1c8f9fef') in 0.0215673 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 77
+
+========================================================================
+Received Import Request.
+  Time since last request: 2.974170 seconds.
+  path: Assets/Prefabs/StatCanvas.prefab
+  artifactKey: Guid(918f9cf5f8d481a47b8aee8804d45290) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Prefabs/StatCanvas.prefab using Guid(918f9cf5f8d481a47b8aee8804d45290) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: 'a3844df0f480a2c45ec8560e7530cad8') in 0.021312 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 77
+
+========================================================================
+Received Import Request.
+  Time since last request: 5.592822 seconds.
+  path: Assets/Prefabs/StatCanvas.prefab
+  artifactKey: Guid(918f9cf5f8d481a47b8aee8804d45290) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Prefabs/StatCanvas.prefab using Guid(918f9cf5f8d481a47b8aee8804d45290) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: 'b5e4e1fa7093efbeed47f3679bad7d24') in 0.0241403 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 77
+
+========================================================================
+Received Prepare
+Begin MonoManager ReloadAssembly
+[Licensing::Client] Successfully resolved entitlement details
+DirectoryNotFoundException: Could not find a part of the path "C:\Users\johnt\Desktop\Programming\Project\C# - .NET Framework\Unity\Whispers-of-the-Night\Gecenin Fısıltıları\Library\PackageCache\com.unity.collections@d49facba0036\Unity.Collections.Tests\System.Runtime.CompilerServices.Unsafe\System.Runtime.CompilerServices.Unsafe.dll"
+  at System.IO.FileStream..ctor (System.String path, System.IO.FileMode mode, System.IO.FileAccess access, System.IO.FileShare share, System.Int32 bufferSize, System.Boolean anonymous, System.IO.FileOptions options) [0x0019e] in <59bd7c40c082431db25e1e728ab62789>:0 
+  at System.IO.FileStream..ctor (System.String path, System.IO.FileMode mode, System.IO.FileAccess access, System.IO.FileShare share) [0x00000] in <59bd7c40c082431db25e1e728ab62789>:0 
+  at (wrapper remoting-invoke-with-check) System.IO.FileStream..ctor(string,System.IO.FileMode,System.IO.FileAccess,System.IO.FileShare)
+  at Mono.Cecil.ModuleDefinition.GetFileStream (System.String fileName, System.IO.FileMode mode, System.IO.FileAccess access, System.IO.FileShare share) [0x00006] in <4e339395f8074c75847e518298d9c5fd>:0 
+  at Mono.Cecil.ModuleDefinition.ReadModule (System.String fileName, Mono.Cecil.ReaderParameters parameters) [0x00008] in <4e339395f8074c75847e518298d9c5fd>:0 
+  at Mono.Cecil.AssemblyDefinition.ReadAssembly (System.String fileName, Mono.Cecil.ReaderParameters parameters) [0x00000] in <4e339395f8074c75847e518298d9c5fd>:0 
+  at UnityEditor.AssemblyValidation.LoadAssemblyDefinitions (System.String[] assemblyPaths, System.String[] searchPaths) [0x00048] in <8081513dc2364383b8289d30d2169b2e>:0 
+  at UnityEditor.AssemblyValidation.ValidateAssemblies (System.String[] assemblyPaths, System.Boolean enableLogging) [0x00007] in <8081513dc2364383b8289d30d2169b2e>:0 
+
+- Loaded All Assemblies, in  1.256 seconds
+Refreshing native plugins compatible for Editor in 3.35 ms, found 4 plugins.
+Native extension for UWP target not found
+Native extension for WindowsStandalone target not found
+[Package Manager] Failed to launch server process. Reason: Unity was launched with the -noUpm command-line argument
+[Package Manager] Unable to send message (not connected to server process).
+[Package Manager] Cannot connect to Unity Package Manager local server
+Mono: successfully reloaded assembly
+- Finished resetting the current domain, in  1.823 seconds
+Domain Reload Profiling: 3077ms
+	BeginReloadAssembly (409ms)
+		ExecutionOrderSort (0ms)
+		DisableScriptedObjects (36ms)
+		BackupInstance (0ms)
+		ReleaseScriptingObjects (0ms)
+		CreateAndSetChildDomain (84ms)
+	RebuildCommonClasses (67ms)
+	RebuildNativeTypeToScriptingClass (24ms)
+	initialDomainReloadingComplete (68ms)
+	LoadAllAssembliesAndSetupDomain (684ms)
+		LoadAssemblies (467ms)
+		RebuildTransferFunctionScriptingTraits (0ms)
+		AnalyzeDomain (400ms)
+			TypeCache.Refresh (10ms)
+				TypeCache.ScanAssembly (0ms)
+			BuildScriptInfoCaches (363ms)
+			ResolveRequiredComponents (20ms)
+	FinalizeReload (1824ms)
+		ReleaseScriptCaches (0ms)
+		RebuildScriptCaches (0ms)
+		SetupLoadedEditorAssemblies (1521ms)
+			LogAssemblyErrors (0ms)
+			InitializePlatformSupportModulesInManaged (3ms)
+			SetLoadedEditorAssemblies (11ms)
+			BeforeProcessingInitializeOnLoad (282ms)
+			ProcessInitializeOnLoadAttributes (1072ms)
+			ProcessInitializeOnLoadMethodAttributes (140ms)
+			AfterProcessingInitializeOnLoad (13ms)
+			EditorAssembliesLoaded (1ms)
+		ExecutionOrderSort2 (0ms)
+		AwakeInstancesAfterBackupRestoration (32ms)
+Refreshing native plugins compatible for Editor in 4.40 ms, found 4 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Unloading 13 Unused Serialized files (Serialized files now loaded: 0)
+Unloading 6890 unused Assets / (5.4 MB). Loaded Objects now: 7631.
+Memory consumption went from 145.4 MB to 140.0 MB.
+Total: 19.460100 ms (FindLiveObjects: 1.052400 ms CreateObjectMapping: 1.909600 ms MarkObjects: 10.341500 ms  DeleteObjects: 6.154700 ms)
+
+Prepare: number of updated asset objects reloaded= 0
+========================================================================
+Received Prepare
+Begin MonoManager ReloadAssembly
+[Licensing::Client] Successfully resolved entitlement details
+DirectoryNotFoundException: Could not find a part of the path "C:\Users\johnt\Desktop\Programming\Project\C# - .NET Framework\Unity\Whispers-of-the-Night\Gecenin Fısıltıları\Library\PackageCache\com.unity.collections@d49facba0036\Unity.Collections.Tests\System.Runtime.CompilerServices.Unsafe\System.Runtime.CompilerServices.Unsafe.dll"
+  at System.IO.FileStream..ctor (System.String path, System.IO.FileMode mode, System.IO.FileAccess access, System.IO.FileShare share, System.Int32 bufferSize, System.Boolean anonymous, System.IO.FileOptions options) [0x0019e] in <59bd7c40c082431db25e1e728ab62789>:0 
+  at System.IO.FileStream..ctor (System.String path, System.IO.FileMode mode, System.IO.FileAccess access, System.IO.FileShare share) [0x00000] in <59bd7c40c082431db25e1e728ab62789>:0 
+  at (wrapper remoting-invoke-with-check) System.IO.FileStream..ctor(string,System.IO.FileMode,System.IO.FileAccess,System.IO.FileShare)
+  at Mono.Cecil.ModuleDefinition.GetFileStream (System.String fileName, System.IO.FileMode mode, System.IO.FileAccess access, System.IO.FileShare share) [0x00006] in <4e339395f8074c75847e518298d9c5fd>:0 
+  at Mono.Cecil.ModuleDefinition.ReadModule (System.String fileName, Mono.Cecil.ReaderParameters parameters) [0x00008] in <4e339395f8074c75847e518298d9c5fd>:0 
+  at Mono.Cecil.AssemblyDefinition.ReadAssembly (System.String fileName, Mono.Cecil.ReaderParameters parameters) [0x00000] in <4e339395f8074c75847e518298d9c5fd>:0 
+  at UnityEditor.AssemblyValidation.LoadAssemblyDefinitions (System.String[] assemblyPaths, System.String[] searchPaths) [0x00048] in <8081513dc2364383b8289d30d2169b2e>:0 
+  at UnityEditor.AssemblyValidation.ValidateAssemblies (System.String[] assemblyPaths, System.Boolean enableLogging) [0x00007] in <8081513dc2364383b8289d30d2169b2e>:0 
+
+- Loaded All Assemblies, in  1.218 seconds
+Refreshing native plugins compatible for Editor in 3.72 ms, found 4 plugins.
+Native extension for UWP target not found
+Native extension for WindowsStandalone target not found
+[Package Manager] Failed to launch server process. Reason: Unity was launched with the -noUpm command-line argument
+[Package Manager] Unable to send message (not connected to server process).
+[Package Manager] Cannot connect to Unity Package Manager local server
+Mono: successfully reloaded assembly
+- Finished resetting the current domain, in  1.730 seconds
+Domain Reload Profiling: 2946ms
+	BeginReloadAssembly (382ms)
+		ExecutionOrderSort (0ms)
+		DisableScriptedObjects (30ms)
+		BackupInstance (0ms)
+		ReleaseScriptingObjects (0ms)
+		CreateAndSetChildDomain (84ms)
+	RebuildCommonClasses (64ms)
+	RebuildNativeTypeToScriptingClass (28ms)
+	initialDomainReloadingComplete (54ms)
+	LoadAllAssembliesAndSetupDomain (686ms)
+		LoadAssemblies (447ms)
+		RebuildTransferFunctionScriptingTraits (0ms)
+		AnalyzeDomain (413ms)
+			TypeCache.Refresh (12ms)
+				TypeCache.ScanAssembly (0ms)
+			BuildScriptInfoCaches (372ms)
+			ResolveRequiredComponents (22ms)
+	FinalizeReload (1731ms)
+		ReleaseScriptCaches (0ms)
+		RebuildScriptCaches (0ms)
+		SetupLoadedEditorAssemblies (1433ms)
+			LogAssemblyErrors (0ms)
+			InitializePlatformSupportModulesInManaged (3ms)
+			SetLoadedEditorAssemblies (10ms)
+			BeforeProcessingInitializeOnLoad (282ms)
+			ProcessInitializeOnLoadAttributes (998ms)
+			ProcessInitializeOnLoadMethodAttributes (128ms)
+			AfterProcessingInitializeOnLoad (12ms)
+			EditorAssembliesLoaded (1ms)
+		ExecutionOrderSort2 (0ms)
+		AwakeInstancesAfterBackupRestoration (32ms)
+Refreshing native plugins compatible for Editor in 3.60 ms, found 4 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Unloading 13 Unused Serialized files (Serialized files now loaded: 0)
+Unloading 6887 unused Assets / (5.8 MB). Loaded Objects now: 7634.
+Memory consumption went from 147.7 MB to 141.9 MB.
+Total: 18.601300 ms (FindLiveObjects: 1.114700 ms CreateObjectMapping: 1.445100 ms MarkObjects: 10.275400 ms  DeleteObjects: 5.764100 ms)
+
+Prepare: number of updated asset objects reloaded= 0
+========================================================================
+Received Import Request.
+  Time since last request: 179.507586 seconds.
+  path: Assets/Prefabs/EquipmentCanvas.prefab
+  artifactKey: Guid(be07e9fecdf2ddd4f99696545e327e21) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Prefabs/EquipmentCanvas.prefab using Guid(be07e9fecdf2ddd4f99696545e327e21) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '87e1302646d1e24de1bac6943f3dc96c') in 0.1307528 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 296
+
+========================================================================
+Received Prepare
+Begin MonoManager ReloadAssembly
+[Licensing::Client] Successfully resolved entitlement details
+DirectoryNotFoundException: Could not find a part of the path "C:\Users\johnt\Desktop\Programming\Project\C# - .NET Framework\Unity\Whispers-of-the-Night\Gecenin Fısıltıları\Library\PackageCache\com.unity.collections@d49facba0036\Unity.Collections.Tests\System.Runtime.CompilerServices.Unsafe\System.Runtime.CompilerServices.Unsafe.dll"
+  at System.IO.FileStream..ctor (System.String path, System.IO.FileMode mode, System.IO.FileAccess access, System.IO.FileShare share, System.Int32 bufferSize, System.Boolean anonymous, System.IO.FileOptions options) [0x0019e] in <59bd7c40c082431db25e1e728ab62789>:0 
+  at System.IO.FileStream..ctor (System.String path, System.IO.FileMode mode, System.IO.FileAccess access, System.IO.FileShare share) [0x00000] in <59bd7c40c082431db25e1e728ab62789>:0 
+  at (wrapper remoting-invoke-with-check) System.IO.FileStream..ctor(string,System.IO.FileMode,System.IO.FileAccess,System.IO.FileShare)
+  at Mono.Cecil.ModuleDefinition.GetFileStream (System.String fileName, System.IO.FileMode mode, System.IO.FileAccess access, System.IO.FileShare share) [0x00006] in <4e339395f8074c75847e518298d9c5fd>:0 
+  at Mono.Cecil.ModuleDefinition.ReadModule (System.String fileName, Mono.Cecil.ReaderParameters parameters) [0x00008] in <4e339395f8074c75847e518298d9c5fd>:0 
+  at Mono.Cecil.AssemblyDefinition.ReadAssembly (System.String fileName, Mono.Cecil.ReaderParameters parameters) [0x00000] in <4e339395f8074c75847e518298d9c5fd>:0 
+  at UnityEditor.AssemblyValidation.LoadAssemblyDefinitions (System.String[] assemblyPaths, System.String[] searchPaths) [0x00048] in <8081513dc2364383b8289d30d2169b2e>:0 
+  at UnityEditor.AssemblyValidation.ValidateAssemblies (System.String[] assemblyPaths, System.Boolean enableLogging) [0x00007] in <8081513dc2364383b8289d30d2169b2e>:0 
+
+- Loaded All Assemblies, in  1.242 seconds
+Refreshing native plugins compatible for Editor in 3.23 ms, found 4 plugins.
+Native extension for UWP target not found
+Native extension for WindowsStandalone target not found
+[Package Manager] Failed to launch server process. Reason: Unity was launched with the -noUpm command-line argument
+[Package Manager] Unable to send message (not connected to server process).
+[Package Manager] Cannot connect to Unity Package Manager local server
+Mono: successfully reloaded assembly
+- Finished resetting the current domain, in  1.750 seconds
+Domain Reload Profiling: 2991ms
+	BeginReloadAssembly (424ms)
+		ExecutionOrderSort (0ms)
+		DisableScriptedObjects (31ms)
+		BackupInstance (0ms)
+		ReleaseScriptingObjects (0ms)
+		CreateAndSetChildDomain (88ms)
+	RebuildCommonClasses (66ms)
+	RebuildNativeTypeToScriptingClass (24ms)
+	initialDomainReloadingComplete (55ms)
+	LoadAllAssembliesAndSetupDomain (670ms)
+		LoadAssemblies (472ms)
+		RebuildTransferFunctionScriptingTraits (0ms)
+		AnalyzeDomain (401ms)
+			TypeCache.Refresh (11ms)
+				TypeCache.ScanAssembly (0ms)
+			BuildScriptInfoCaches (361ms)
+			ResolveRequiredComponents (22ms)
+	FinalizeReload (1751ms)
+		ReleaseScriptCaches (0ms)
+		RebuildScriptCaches (0ms)
+		SetupLoadedEditorAssemblies (1431ms)
+			LogAssemblyErrors (0ms)
+			InitializePlatformSupportModulesInManaged (3ms)
+			SetLoadedEditorAssemblies (10ms)
+			BeforeProcessingInitializeOnLoad (273ms)
+			ProcessInitializeOnLoadAttributes (991ms)
+			ProcessInitializeOnLoadMethodAttributes (139ms)
+			AfterProcessingInitializeOnLoad (13ms)
+			EditorAssembliesLoaded (1ms)
+		ExecutionOrderSort2 (0ms)
+		AwakeInstancesAfterBackupRestoration (36ms)
+Refreshing native plugins compatible for Editor in 3.72 ms, found 4 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Unloading 13 Unused Serialized files (Serialized files now loaded: 0)
+Unloading 6889 unused Assets / (5.6 MB). Loaded Objects now: 7637.
+Memory consumption went from 145.5 MB to 139.9 MB.
+Total: 17.997500 ms (FindLiveObjects: 1.113400 ms CreateObjectMapping: 1.366200 ms MarkObjects: 10.061700 ms  DeleteObjects: 5.454400 ms)
+
+Prepare: number of updated asset objects reloaded= 0
+========================================================================
+Received Import Request.
+  Time since last request: 92.096938 seconds.
+  path: Assets/Scripts/Core/Equipment/EquipmentUI.cs
+  artifactKey: Guid(f86b915baef7c534599fdfa5e197d440) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Scripts/Core/Equipment/EquipmentUI.cs using Guid(f86b915baef7c534599fdfa5e197d440) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '102cd5cdfafb4ad0086c54746123fd17') in 0.0033537 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 0
+
+========================================================================
+Received Import Request.
+  Time since last request: 47.401555 seconds.
+  path: Assets/Sprites/Icons/coin.png
+  artifactKey: Guid(b20fdafd96129964aa4ec1292df60727) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Sprites/Icons/coin.png using Guid(b20fdafd96129964aa4ec1292df60727) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter)[Licensing::Client] Successfully resolved entitlement details
+ -> (artifact id: '740a655260dcdf3a0dad1098ccb8972e') in 0.2199641 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 5.304799 seconds.
+  path: Assets/Sprites/Icons/gem.png
+  artifactKey: Guid(dfb782c6ff25e8247a9aa5e052f750cb) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Sprites/Icons/gem.png using Guid(dfb782c6ff25e8247a9aa5e052f750cb) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '4cde08e6b89b82757797f360a530ebbe') in 0.0332681 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 59.639515 seconds.
+  path: Assets/Sprites/Icons/gem (1).png
+  artifactKey: Guid(349973138733a5648b1014f1a6d0a464) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Sprites/Icons/gem (1).png using Guid(349973138733a5648b1014f1a6d0a464) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '0a75fc15cd3380d5ac981fdae5a4f991') in 0.0398616 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 25.691443 seconds.
+  path: Assets/Prefabs/EquipmentCanvas.prefab
+  artifactKey: Guid(be07e9fecdf2ddd4f99696545e327e21) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Prefabs/EquipmentCanvas.prefab using Guid(be07e9fecdf2ddd4f99696545e327e21) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: 'd82bf227c39221824fa2e6177b99f954') in 0.0902239 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 297
+
+========================================================================
+Received Prepare
+Begin MonoManager ReloadAssembly
+[Licensing::Client] Successfully resolved entitlement details
+DirectoryNotFoundException: Could not find a part of the path "C:\Users\johnt\Desktop\Programming\Project\C# - .NET Framework\Unity\Whispers-of-the-Night\Gecenin Fısıltıları\Library\PackageCache\com.unity.collections@d49facba0036\Unity.Collections.Tests\System.Runtime.CompilerServices.Unsafe\System.Runtime.CompilerServices.Unsafe.dll"
+  at System.IO.FileStream..ctor (System.String path, System.IO.FileMode mode, System.IO.FileAccess access, System.IO.FileShare share, System.Int32 bufferSize, System.Boolean anonymous, System.IO.FileOptions options) [0x0019e] in <59bd7c40c082431db25e1e728ab62789>:0 
+  at System.IO.FileStream..ctor (System.String path, System.IO.FileMode mode, System.IO.FileAccess access, System.IO.FileShare share) [0x00000] in <59bd7c40c082431db25e1e728ab62789>:0 
+  at (wrapper remoting-invoke-with-check) System.IO.FileStream..ctor(string,System.IO.FileMode,System.IO.FileAccess,System.IO.FileShare)
+  at Mono.Cecil.ModuleDefinition.GetFileStream (System.String fileName, System.IO.FileMode mode, System.IO.FileAccess access, System.IO.FileShare share) [0x00006] in <4e339395f8074c75847e518298d9c5fd>:0 
+  at Mono.Cecil.ModuleDefinition.ReadModule (System.String fileName, Mono.Cecil.ReaderParameters parameters) [0x00008] in <4e339395f8074c75847e518298d9c5fd>:0 
+  at Mono.Cecil.AssemblyDefinition.ReadAssembly (System.String fileName, Mono.Cecil.ReaderParameters parameters) [0x00000] in <4e339395f8074c75847e518298d9c5fd>:0 
+  at UnityEditor.AssemblyValidation.LoadAssemblyDefinitions (System.String[] assemblyPaths, System.String[] searchPaths) [0x00048] in <8081513dc2364383b8289d30d2169b2e>:0 
+  at UnityEditor.AssemblyValidation.ValidateAssemblies (System.String[] assemblyPaths, System.Boolean enableLogging) [0x00007] in <8081513dc2364383b8289d30d2169b2e>:0 
+
+- Loaded All Assemblies, in  1.251 seconds
+Refreshing native plugins compatible for Editor in 3.38 ms, found 4 plugins.
+Native extension for UWP target not found
+Native extension for WindowsStandalone target not found
+[Package Manager] Failed to launch server process. Reason: Unity was launched with the -noUpm command-line argument
+[Package Manager] Unable to send message (not connected to server process).
+[Package Manager] Cannot connect to Unity Package Manager local server
+Mono: successfully reloaded assembly
+- Finished resetting the current domain, in  1.723 seconds
+Domain Reload Profiling: 2972ms
+	BeginReloadAssembly (405ms)
+		ExecutionOrderSort (0ms)
+		DisableScriptedObjects (39ms)
+		BackupInstance (0ms)
+		ReleaseScriptingObjects (0ms)
+		CreateAndSetChildDomain (90ms)
+	RebuildCommonClasses (72ms)
+	RebuildNativeTypeToScriptingClass (23ms)
+	initialDomainReloadingComplete (57ms)
+	LoadAllAssembliesAndSetupDomain (691ms)
+		LoadAssemblies (466ms)
+		RebuildTransferFunctionScriptingTraits (0ms)
+		AnalyzeDomain (404ms)
+			TypeCache.Refresh (11ms)
+				TypeCache.ScanAssembly (0ms)
+			BuildScriptInfoCaches (359ms)
+			ResolveRequiredComponents (28ms)
+	FinalizeReload (1724ms)
+		ReleaseScriptCaches (0ms)
+		RebuildScriptCaches (0ms)
+		SetupLoadedEditorAssemblies (1419ms)
+			LogAssemblyErrors (0ms)
+			InitializePlatformSupportModulesInManaged (3ms)
+			SetLoadedEditorAssemblies (9ms)
+			BeforeProcessingInitializeOnLoad (282ms)
+			ProcessInitializeOnLoadAttributes (978ms)
+			ProcessInitializeOnLoadMethodAttributes (131ms)
+			AfterProcessingInitializeOnLoad (15ms)
+			EditorAssembliesLoaded (1ms)
+		ExecutionOrderSort2 (0ms)
+		AwakeInstancesAfterBackupRestoration (32ms)
+Refreshing native plugins compatible for Editor in 3.69 ms, found 4 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Unloading 13 Unused Serialized files (Serialized files now loaded: 0)
+Unloading 6889 unused Assets / (6.0 MB). Loaded Objects now: 7650.
+Memory consumption went from 150.5 MB to 144.6 MB.
+Total: 20.535800 ms (FindLiveObjects: 1.636900 ms CreateObjectMapping: 1.256100 ms MarkObjects: 11.835300 ms  DeleteObjects: 5.805700 ms)
+
+Prepare: number of updated asset objects reloaded= 0
+========================================================================
+Received Import Request.
+  Time since last request: 88.375709 seconds.
+  path: Assets/Prefabs/ShopCanvas.prefab
+  artifactKey: Guid(da04960a4b70f1440a69ad331b3daea8) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Prefabs/ShopCanvas.prefab using Guid(da04960a4b70f1440a69ad331b3daea8) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: 'ce2f1377d1c78f415c745fb954135b74') in 0.1170077 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 179
+
+========================================================================
+Received Import Request.
+  Time since last request: 151.962690 seconds.
+  path: Assets/Prefabs/EquipmentCanvas.prefab
+  artifactKey: Guid(be07e9fecdf2ddd4f99696545e327e21) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Prefabs/EquipmentCanvas.prefab using Guid(be07e9fecdf2ddd4f99696545e327e21) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '9eb810797efa1051c14fbd1558b48500') in 0.0552675 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 297
+
+========================================================================
+Received Import Request.
+  Time since last request: 20.912945 seconds.
+  path: Assets/Prefabs/EquipmentCanvas.prefab
+  artifactKey: Guid(be07e9fecdf2ddd4f99696545e327e21) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Prefabs/EquipmentCanvas.prefab using Guid(be07e9fecdf2ddd4f99696545e327e21) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '381f935d6922b012a57d204228d2d7df') in 0.0559668 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 297
+
+========================================================================
+Received Import Request.
+  Time since last request: 2.699201 seconds.
+  path: Assets/Prefabs/EquipmentCanvas.prefab
+  artifactKey: Guid(be07e9fecdf2ddd4f99696545e327e21) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Prefabs/EquipmentCanvas.prefab using Guid(be07e9fecdf2ddd4f99696545e327e21) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '797af148b1d02d830259f9ff2205fc6e') in 0.053241 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 297
+
+========================================================================
+Received Import Request.
+  Time since last request: 15.272578 seconds.
+  path: Assets/Prefabs/EquipmentCanvas.prefab
+  artifactKey: Guid(be07e9fecdf2ddd4f99696545e327e21) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Prefabs/EquipmentCanvas.prefab using Guid(be07e9fecdf2ddd4f99696545e327e21) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '71ccfb6e17a1a4fb3f2c50ec70aa0392') in 0.0494871 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 297
+
+========================================================================
+Received Import Request.
+  Time since last request: 11.889638 seconds.
+  path: Assets/Prefabs/EquipmentCanvas.prefab
+  artifactKey: Guid(be07e9fecdf2ddd4f99696545e327e21) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Prefabs/EquipmentCanvas.prefab using Guid(be07e9fecdf2ddd4f99696545e327e21) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '10fdf6421449256c113ece03aa11bb0d') in 0.0519724 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 297
+
+========================================================================
+Received Import Request.
+  Time since last request: 5.573456 seconds.
+  path: Assets/Prefabs/EquipmentCanvas.prefab
+  artifactKey: Guid(be07e9fecdf2ddd4f99696545e327e21) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Prefabs/EquipmentCanvas.prefab using Guid(be07e9fecdf2ddd4f99696545e327e21) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '35d52da26bd5e0ce355b3469b04783e4') in 0.0610255 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 297
+
+========================================================================
+Received Import Request.
+  Time since last request: 6.603539 seconds.
+  path: Assets/Prefabs/EquipmentCanvas.prefab
+  artifactKey: Guid(be07e9fecdf2ddd4f99696545e327e21) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Prefabs/EquipmentCanvas.prefab using Guid(be07e9fecdf2ddd4f99696545e327e21) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '7daab5e6501189d9658db3101bdfa253') in 0.0520408 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 297
+
+========================================================================
+Received Import Request.
+  Time since last request: 6.080630 seconds.
+  path: Assets/Prefabs/EquipmentCanvas.prefab
+  artifactKey: Guid(be07e9fecdf2ddd4f99696545e327e21) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Prefabs/EquipmentCanvas.prefab using Guid(be07e9fecdf2ddd4f99696545e327e21) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: 'ea1f7be3fa838d1cc81d475d478c178e') in 0.0567162 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 297
+
+========================================================================
+Received Import Request.
+  Time since last request: 44.895575 seconds.
+  path: Assets/Prefabs/EquipmentCanvas.prefab
+  artifactKey: Guid(be07e9fecdf2ddd4f99696545e327e21) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Prefabs/EquipmentCanvas.prefab using Guid(be07e9fecdf2ddd4f99696545e327e21) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '75f1e78a6a905ad33bc3f77cdb4f790d') in 0.0499917 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 297
+
+========================================================================
+Received Import Request.
+  Time since last request: 10.179310 seconds.
+  path: Assets/Prefabs/EquipmentCanvas.prefab
+  artifactKey: Guid(be07e9fecdf2ddd4f99696545e327e21) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Prefabs/EquipmentCanvas.prefab using Guid(be07e9fecdf2ddd4f99696545e327e21) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: 'd2b9aa44b99964e19f46793956a9d223') in 0.0522888 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 297
+
+========================================================================
+Received Import Request.
+  Time since last request: 6.853788 seconds.
+  path: Assets/Prefabs/EquipmentCanvas.prefab
+  artifactKey: Guid(be07e9fecdf2ddd4f99696545e327e21) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Prefabs/EquipmentCanvas.prefab using Guid(be07e9fecdf2ddd4f99696545e327e21) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '48f3ed43d78758c9ed0e02a5021341d6') in 0.0496168 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 297
+
+========================================================================
+Received Import Request.
+  Time since last request: 30.639660 seconds.
+  path: Assets/Prefabs/EquipmentCanvas.prefab
+  artifactKey: Guid(be07e9fecdf2ddd4f99696545e327e21) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Prefabs/EquipmentCanvas.prefab using Guid(be07e9fecdf2ddd4f99696545e327e21) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '4adcf3bb4eb31bb4d5189c4e9014b90c') in 0.0568234 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 297
+
+========================================================================
+Received Import Request.
+  Time since last request: 5.458803 seconds.
+  path: Assets/Prefabs/EquipmentCanvas.prefab
+  artifactKey: Guid(be07e9fecdf2ddd4f99696545e327e21) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Prefabs/EquipmentCanvas.prefab using Guid(be07e9fecdf2ddd4f99696545e327e21) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '3eabbb47047b5a20ab213dcea19160ad') in 0.0574516 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 297
+
+========================================================================
+Received Import Request.
+  Time since last request: 40.306841 seconds.
+  path: Assets/Prefabs/EquipmentCanvas.prefab
+  artifactKey: Guid(be07e9fecdf2ddd4f99696545e327e21) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Prefabs/EquipmentCanvas.prefab using Guid(be07e9fecdf2ddd4f99696545e327e21) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '8bac05a8b05860ce707c2db175ef1658') in 0.0540893 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 297
+
+========================================================================
+Received Import Request.
+  Time since last request: 42.606208 seconds.
+  path: Assets/Prefabs/EquipmentCanvas.prefab
+  artifactKey: Guid(be07e9fecdf2ddd4f99696545e327e21) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Prefabs/EquipmentCanvas.prefab using Guid(be07e9fecdf2ddd4f99696545e327e21) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '93f035c073a2bf035d0950a2e2499740') in 0.0562885 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 297
+
+========================================================================
+Received Import Request.
+  Time since last request: 9.930425 seconds.
+  path: Assets/Prefabs/EquipmentCanvas.prefab
+  artifactKey: Guid(be07e9fecdf2ddd4f99696545e327e21) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Prefabs/EquipmentCanvas.prefab using Guid(be07e9fecdf2ddd4f99696545e327e21) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '565bc8d0ef8cecb853dbfb65bb35a848') in 0.0629455 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 297
+
+========================================================================
+Received Import Request.
+  Time since last request: 5.110359 seconds.
+  path: Assets/Prefabs/EquipmentCanvas.prefab
+  artifactKey: Guid(be07e9fecdf2ddd4f99696545e327e21) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Prefabs/EquipmentCanvas.prefab using Guid(be07e9fecdf2ddd4f99696545e327e21) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '7e4d8380d3b8dc095ae6ab5e12f0c15b') in 0.0604249 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 297
+
+========================================================================
+Received Import Request.
+  Time since last request: 2.521603 seconds.
+  path: Assets/Prefabs/EquipmentCanvas.prefab
+  artifactKey: Guid(be07e9fecdf2ddd4f99696545e327e21) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Prefabs/EquipmentCanvas.prefab using Guid(be07e9fecdf2ddd4f99696545e327e21) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '1c76d35fcc2e8bc42f95a65d9b2c3615') in 0.0555521 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 297
+
+========================================================================
+Received Import Request.
+  Time since last request: 7.116199 seconds.
+  path: Assets/Prefabs/EquipmentCanvas.prefab
+  artifactKey: Guid(be07e9fecdf2ddd4f99696545e327e21) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Prefabs/EquipmentCanvas.prefab using Guid(be07e9fecdf2ddd4f99696545e327e21) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: 'e8474eb77b19053b74c54a92b9dc3bf8') in 0.0591986 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 297
+
+========================================================================
+Received Import Request.
+  Time since last request: 6.542653 seconds.
+  path: Assets/Prefabs/EquipmentCanvas.prefab
+  artifactKey: Guid(be07e9fecdf2ddd4f99696545e327e21) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Prefabs/EquipmentCanvas.prefab using Guid(be07e9fecdf2ddd4f99696545e327e21) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: 'c711e31daab571c5b33a4083b719af21') in 0.0579105 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 297
+
+========================================================================
+Received Import Request.
+  Time since last request: 4.724455 seconds.
+  path: Assets/Prefabs/EquipmentCanvas.prefab
+  artifactKey: Guid(be07e9fecdf2ddd4f99696545e327e21) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Prefabs/EquipmentCanvas.prefab using Guid(be07e9fecdf2ddd4f99696545e327e21) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: 'f3ce3798e24a101710d8119bd378ee56') in 0.0509943 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 297
+
+========================================================================
+Received Import Request.
+  Time since last request: 2.934705 seconds.
+  path: Assets/Prefabs/EquipmentCanvas.prefab
+  artifactKey: Guid(be07e9fecdf2ddd4f99696545e327e21) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Prefabs/EquipmentCanvas.prefab using Guid(be07e9fecdf2ddd4f99696545e327e21) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: 'fa3b37e78239430fe6e11f970b33b7b6') in 0.0795608 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 297
+
+========================================================================
+Received Import Request.
+  Time since last request: 5.510757 seconds.
+  path: Assets/Prefabs/EquipmentCanvas.prefab
+  artifactKey: Guid(be07e9fecdf2ddd4f99696545e327e21) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Prefabs/EquipmentCanvas.prefab using Guid(be07e9fecdf2ddd4f99696545e327e21) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '4398cf797aee1a21b9f56b1800e4626e') in 0.0559643 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 297
+
+========================================================================
+Received Import Request.
+  Time since last request: 4.520826 seconds.
+  path: Assets/Prefabs/EquipmentCanvas.prefab
+  artifactKey: Guid(be07e9fecdf2ddd4f99696545e327e21) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Prefabs/EquipmentCanvas.prefab using Guid(be07e9fecdf2ddd4f99696545e327e21) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: 'a3544175d3f8d8b2ec899db93cf3857b') in 0.0532457 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 297
+
+========================================================================
+Received Import Request.
+  Time since last request: 21.094164 seconds.
+  path: Assets/Prefabs/EquipmentCanvas.prefab
+  artifactKey: Guid(be07e9fecdf2ddd4f99696545e327e21) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Prefabs/EquipmentCanvas.prefab using Guid(be07e9fecdf2ddd4f99696545e327e21) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '7b4899c54ccce421d962dbba080e9c16') in 0.0530501 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 297
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.476897 seconds.
+  path: Assets/Prefabs/EquipmentCanvas.prefab
+  artifactKey: Guid(be07e9fecdf2ddd4f99696545e327e21) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Prefabs/EquipmentCanvas.prefab using Guid(be07e9fecdf2ddd4f99696545e327e21) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: 'e2c2ddb247a224bafe7ce6264f238d07') in 0.0550331 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 297
+
+========================================================================
+Received Import Request.
+  Time since last request: 18.328578 seconds.
+  path: Assets/Prefabs/EquipmentCanvas.prefab
+  artifactKey: Guid(be07e9fecdf2ddd4f99696545e327e21) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Prefabs/EquipmentCanvas.prefab using Guid(be07e9fecdf2ddd4f99696545e327e21) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: 'af60bf225bb8ebce678424790b6a699f') in 0.0546888 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 297
+
+========================================================================
+Received Import Request.
+  Time since last request: 7.188161 seconds.
+  path: Assets/Prefabs/EquipmentCanvas.prefab
+  artifactKey: Guid(be07e9fecdf2ddd4f99696545e327e21) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Prefabs/EquipmentCanvas.prefab using Guid(be07e9fecdf2ddd4f99696545e327e21) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '952f9fd6db9657792ed60ab4b5eb0b04') in 0.0652503 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 297
+
+========================================================================
+Received Import Request.
+  Time since last request: 1.943664 seconds.
+  path: Assets/Prefabs/EquipmentCanvas.prefab
+  artifactKey: Guid(be07e9fecdf2ddd4f99696545e327e21) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Prefabs/EquipmentCanvas.prefab using Guid(be07e9fecdf2ddd4f99696545e327e21) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '4418d68b925b349345faf747a2384090') in 0.0807801 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 297
+
+========================================================================
+Received Import Request.
+  Time since last request: 3.450383 seconds.
+  path: Assets/Prefabs/EquipmentCanvas.prefab
+  artifactKey: Guid(be07e9fecdf2ddd4f99696545e327e21) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Prefabs/EquipmentCanvas.prefab using Guid(be07e9fecdf2ddd4f99696545e327e21) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '1d681fbc3e45e19e305e2c029e91ef03') in 0.0577274 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 297
+
+========================================================================
+Received Import Request.
+  Time since last request: 3.495034 seconds.
+  path: Assets/Prefabs/EquipmentCanvas.prefab
+  artifactKey: Guid(be07e9fecdf2ddd4f99696545e327e21) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Prefabs/EquipmentCanvas.prefab using Guid(be07e9fecdf2ddd4f99696545e327e21) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '92e863bd10c297ddcc48fdf4f44d0625') in 0.0620111 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 297
+
+========================================================================
+Received Import Request.
+  Time since last request: 3.354880 seconds.
+  path: Assets/Prefabs/EquipmentCanvas.prefab
+  artifactKey: Guid(be07e9fecdf2ddd4f99696545e327e21) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Prefabs/EquipmentCanvas.prefab using Guid(be07e9fecdf2ddd4f99696545e327e21) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '1f84f53dd79217f464cd04c4e14e8ffc') in 0.0524731 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 297
+
+========================================================================
+Received Import Request.
+  Time since last request: 2.802530 seconds.
+  path: Assets/Prefabs/EquipmentCanvas.prefab
+  artifactKey: Guid(be07e9fecdf2ddd4f99696545e327e21) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Prefabs/EquipmentCanvas.prefab using Guid(be07e9fecdf2ddd4f99696545e327e21) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: 'ee058dc5346925d3f5bf7febfa9bc38c') in 0.0545854 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 297
+
+========================================================================
+Received Import Request.
+  Time since last request: 8.487448 seconds.
+  path: Assets/Prefabs/EquipmentCanvas.prefab
+  artifactKey: Guid(be07e9fecdf2ddd4f99696545e327e21) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Prefabs/EquipmentCanvas.prefab using Guid(be07e9fecdf2ddd4f99696545e327e21) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '6ff33972516ce01f385557f4d4336387') in 0.055474 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 297
+
+========================================================================
+Received Import Request.
+  Time since last request: 6.260771 seconds.
+  path: Assets/Prefabs/EquipmentCanvas.prefab
+  artifactKey: Guid(be07e9fecdf2ddd4f99696545e327e21) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Prefabs/EquipmentCanvas.prefab using Guid(be07e9fecdf2ddd4f99696545e327e21) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '7c4f86d0e37a05786347ef4baa3d552d') in 0.0691462 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 297
+
+========================================================================
+Received Import Request.
+  Time since last request: 4.507892 seconds.
+  path: Assets/Prefabs/EquipmentCanvas.prefab
+  artifactKey: Guid(be07e9fecdf2ddd4f99696545e327e21) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Prefabs/EquipmentCanvas.prefab using Guid(be07e9fecdf2ddd4f99696545e327e21) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '33aa958a1b001cca096634ab84f85c87') in 0.0551088 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 297
+
+========================================================================
+Received Import Request.
+  Time since last request: 9.896297 seconds.
+  path: Assets/Prefabs/EquipmentCanvas.prefab
+  artifactKey: Guid(be07e9fecdf2ddd4f99696545e327e21) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Prefabs/EquipmentCanvas.prefab using Guid(be07e9fecdf2ddd4f99696545e327e21) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '1a8989cb1c80de7a16878dd4e632957b') in 0.0501964 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 297
+
+========================================================================
+Received Import Request.
+  Time since last request: 10.389327 seconds.
+  path: Assets/Prefabs/EquipmentCanvas.prefab
+  artifactKey: Guid(be07e9fecdf2ddd4f99696545e327e21) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Prefabs/EquipmentCanvas.prefab using Guid(be07e9fecdf2ddd4f99696545e327e21) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: 'cd83b4e6f998f0d2c6725e6486549c89') in 0.0506881 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 297
+
+========================================================================
+Received Import Request.
+  Time since last request: 10.403905 seconds.
+  path: Assets/Prefabs/EquipmentCanvas.prefab
+  artifactKey: Guid(be07e9fecdf2ddd4f99696545e327e21) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Prefabs/EquipmentCanvas.prefab using Guid(be07e9fecdf2ddd4f99696545e327e21) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '8132c1783bbe5929dcac2c47bc205595') in 0.0529871 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 297
+
+========================================================================
+Received Import Request.
+  Time since last request: 1.679660 seconds.
+  path: Assets/Prefabs/EquipmentCanvas.prefab
+  artifactKey: Guid(be07e9fecdf2ddd4f99696545e327e21) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Prefabs/EquipmentCanvas.prefab using Guid(be07e9fecdf2ddd4f99696545e327e21) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '08c26dd735c7077f10e01ceaf0f0cb3f') in 0.0527841 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 297
+
+========================================================================
+Received Import Request.
+  Time since last request: 1.334889 seconds.
+  path: Assets/Prefabs/EquipmentCanvas.prefab
+  artifactKey: Guid(be07e9fecdf2ddd4f99696545e327e21) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Prefabs/EquipmentCanvas.prefab using Guid(be07e9fecdf2ddd4f99696545e327e21) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '6941a2b35ecf79c02a1bcec863b51179') in 0.0570111 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 297
+
+========================================================================
+Received Import Request.
+  Time since last request: 13.031488 seconds.
+  path: Assets/Prefabs/EquipmentCanvas.prefab
+  artifactKey: Guid(be07e9fecdf2ddd4f99696545e327e21) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Prefabs/EquipmentCanvas.prefab using Guid(be07e9fecdf2ddd4f99696545e327e21) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: 'b1bb741d3b3b372b763d177cb4aa7de7') in 0.0596145 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 297
+
+========================================================================
+Received Import Request.
+  Time since last request: 2.342778 seconds.
+  path: Assets/Prefabs/EquipmentCanvas.prefab
+  artifactKey: Guid(be07e9fecdf2ddd4f99696545e327e21) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Prefabs/EquipmentCanvas.prefab using Guid(be07e9fecdf2ddd4f99696545e327e21) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '36d8f3e84c2764793e7e10094a3f6ea7') in 0.0580072 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 297
+
+========================================================================
+Received Import Request.
+  Time since last request: 6.617571 seconds.
+  path: Assets/Prefabs/EquipmentCanvas.prefab
+  artifactKey: Guid(be07e9fecdf2ddd4f99696545e327e21) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Prefabs/EquipmentCanvas.prefab using Guid(be07e9fecdf2ddd4f99696545e327e21) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: 'd03c0fba084df7d334b98934f669c3fc') in 0.056498 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 297
+
+========================================================================
+Received Import Request.
+  Time since last request: 4.608749 seconds.
+  path: Assets/Prefabs/EquipmentCanvas.prefab
+  artifactKey: Guid(be07e9fecdf2ddd4f99696545e327e21) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Prefabs/EquipmentCanvas.prefab using Guid(be07e9fecdf2ddd4f99696545e327e21) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '4c0da82c411a0f686d22ddfd49945dc1') in 0.054139 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 297
+
+========================================================================
+Received Import Request.
+  Time since last request: 7.570991 seconds.
+  path: Assets/Prefabs/EquipmentCanvas.prefab
+  artifactKey: Guid(be07e9fecdf2ddd4f99696545e327e21) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Prefabs/EquipmentCanvas.prefab using Guid(be07e9fecdf2ddd4f99696545e327e21) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '06f42c1397ff5ac814e1951f73005d66') in 0.0612461 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 297
+
+========================================================================
+Received Import Request.
+  Time since last request: 4.718356 seconds.
+  path: Assets/Prefabs/EquipmentCanvas.prefab
+  artifactKey: Guid(be07e9fecdf2ddd4f99696545e327e21) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Prefabs/EquipmentCanvas.prefab using Guid(be07e9fecdf2ddd4f99696545e327e21) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '30f560fda3ab1537950fdf8ce1ae6303') in 0.0501443 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 297
+
+========================================================================
+Received Import Request.
+  Time since last request: 5.204894 seconds.
+  path: Assets/Prefabs/EquipmentCanvas.prefab
+  artifactKey: Guid(be07e9fecdf2ddd4f99696545e327e21) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Prefabs/EquipmentCanvas.prefab using Guid(be07e9fecdf2ddd4f99696545e327e21) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: 'a18dfe6a971a6569afc1625c656eef36') in 0.0622966 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 297
+
+========================================================================
+Received Import Request.
+  Time since last request: 11.858915 seconds.
+  path: Assets/Prefabs/EquipmentCanvas.prefab
+  artifactKey: Guid(be07e9fecdf2ddd4f99696545e327e21) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Prefabs/EquipmentCanvas.prefab using Guid(be07e9fecdf2ddd4f99696545e327e21) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '031ab0de1f0295af3dd90d23f8d8b53a') in 0.0556245 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 297
+
+========================================================================
+Received Import Request.
+  Time since last request: 3.809483 seconds.
+  path: Assets/Prefabs/EquipmentCanvas.prefab
+  artifactKey: Guid(be07e9fecdf2ddd4f99696545e327e21) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Prefabs/EquipmentCanvas.prefab using Guid(be07e9fecdf2ddd4f99696545e327e21) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '319ca94435609214c441e2e6ab31dfaf') in 0.0530848 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 297
+
+========================================================================
+Received Import Request.
+  Time since last request: 6.599856 seconds.
+  path: Assets/Prefabs/EquipmentCanvas.prefab
+  artifactKey: Guid(be07e9fecdf2ddd4f99696545e327e21) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Prefabs/EquipmentCanvas.prefab using Guid(be07e9fecdf2ddd4f99696545e327e21) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '3a17da0ffdf2eb29b26a68592bd4e813') in 0.0538393 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 297
+
+========================================================================
+Received Import Request.
+  Time since last request: 9.995488 seconds.
+  path: Assets/Prefabs/EquipmentCanvas.prefab
+  artifactKey: Guid(be07e9fecdf2ddd4f99696545e327e21) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Prefabs/EquipmentCanvas.prefab using Guid(be07e9fecdf2ddd4f99696545e327e21) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '0aa897f4b3861a0f380e7162847f9ccd') in 0.0495789 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 297
+
+========================================================================
+Received Import Request.
+  Time since last request: 20.255797 seconds.
+  path: Assets/Prefabs/EquipmentCanvas.prefab
+  artifactKey: Guid(be07e9fecdf2ddd4f99696545e327e21) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Prefabs/EquipmentCanvas.prefab using Guid(be07e9fecdf2ddd4f99696545e327e21) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '32550ec1b906be584cf1efdf5e774ad1') in 0.0513563 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 297
+
+========================================================================
+Received Import Request.
+  Time since last request: 4.019345 seconds.
+  path: Assets/Prefabs/EquipmentCanvas.prefab
+  artifactKey: Guid(be07e9fecdf2ddd4f99696545e327e21) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Prefabs/EquipmentCanvas.prefab using Guid(be07e9fecdf2ddd4f99696545e327e21) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '9dbed71947e6e896e0f1a8336e9b82f0') in 0.0524715 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 297
+
+========================================================================
+Received Import Request.
+  Time since last request: 9.042320 seconds.
+  path: Assets/Prefabs/EquipmentCanvas.prefab
+  artifactKey: Guid(be07e9fecdf2ddd4f99696545e327e21) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Prefabs/EquipmentCanvas.prefab using Guid(be07e9fecdf2ddd4f99696545e327e21) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: 'f4dfc8d8236505dd2dc1d32766aa0e58') in 0.0506892 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 297
+
+========================================================================
+Received Import Request.
+  Time since last request: 7.068779 seconds.
+  path: Assets/Prefabs/EquipmentCanvas.prefab
+  artifactKey: Guid(be07e9fecdf2ddd4f99696545e327e21) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Prefabs/EquipmentCanvas.prefab using Guid(be07e9fecdf2ddd4f99696545e327e21) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '1ed4f9f09484ef436e502fff41870168') in 0.0600804 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 297
+
+========================================================================
+Received Import Request.
+  Time since last request: 7.348373 seconds.
+  path: Assets/Prefabs/EquipmentCanvas.prefab
+  artifactKey: Guid(be07e9fecdf2ddd4f99696545e327e21) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Prefabs/EquipmentCanvas.prefab using Guid(be07e9fecdf2ddd4f99696545e327e21) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: 'f720c75ed9921c16a0de672a85755dc7') in 0.0574269 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 297
+
+========================================================================
+Received Import Request.
+  Time since last request: 6.801184 seconds.
+  path: Assets/Prefabs/EquipmentCanvas.prefab
+  artifactKey: Guid(be07e9fecdf2ddd4f99696545e327e21) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Prefabs/EquipmentCanvas.prefab using Guid(be07e9fecdf2ddd4f99696545e327e21) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '0a30f1601cdb801c81b1daa161baabab') in 0.0518395 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 297
+
+========================================================================
+Received Import Request.
+  Time since last request: 12.579698 seconds.
+  path: Assets/Prefabs/EquipmentCanvas.prefab
+  artifactKey: Guid(be07e9fecdf2ddd4f99696545e327e21) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Prefabs/EquipmentCanvas.prefab using Guid(be07e9fecdf2ddd4f99696545e327e21) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '50df21086c1182a1fe5130f90d306e7a') in 0.0525797 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 297
+
+========================================================================
+Received Import Request.
+  Time since last request: 5.624989 seconds.
+  path: Assets/Prefabs/EquipmentCanvas.prefab
+  artifactKey: Guid(be07e9fecdf2ddd4f99696545e327e21) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Prefabs/EquipmentCanvas.prefab using Guid(be07e9fecdf2ddd4f99696545e327e21) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '3363f15bad33cba229b3aa5196b1a30b') in 0.0518326 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 297
+
+========================================================================
+Received Import Request.
+  Time since last request: 9.019336 seconds.
+  path: Assets/Prefabs/EquipmentCanvas.prefab
+  artifactKey: Guid(be07e9fecdf2ddd4f99696545e327e21) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Prefabs/EquipmentCanvas.prefab using Guid(be07e9fecdf2ddd4f99696545e327e21) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: 'f5af81897627c90ba2a980a0afa67b0d') in 0.067576 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 297
+
+========================================================================
+Received Import Request.
+  Time since last request: 4.894763 seconds.
+  path: Assets/Prefabs/EquipmentCanvas.prefab
+  artifactKey: Guid(be07e9fecdf2ddd4f99696545e327e21) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Prefabs/EquipmentCanvas.prefab using Guid(be07e9fecdf2ddd4f99696545e327e21) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '7d8670cc30c7d2fd40564aea7b4b870b') in 0.0545759 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 297
+
+========================================================================
+Received Import Request.
+  Time since last request: 30.667415 seconds.
+  path: Assets/Prefabs/EquipmentCanvas.prefab
+  artifactKey: Guid(be07e9fecdf2ddd4f99696545e327e21) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Prefabs/EquipmentCanvas.prefab using Guid(be07e9fecdf2ddd4f99696545e327e21) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '4ac239deb97c3e6b4af2e5d2b7384567') in 0.0502021 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 297
+
+========================================================================
+Received Import Request.
+  Time since last request: 13.674077 seconds.
+  path: Assets/Prefabs/EquipmentCanvas.prefab
+  artifactKey: Guid(be07e9fecdf2ddd4f99696545e327e21) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Prefabs/EquipmentCanvas.prefab using Guid(be07e9fecdf2ddd4f99696545e327e21) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: 'f1b69d7316dcf45f81f334118ba58507') in 0.0537816 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 297
+
+========================================================================
+Received Import Request.
+  Time since last request: 3.815096 seconds.
+  path: Assets/Prefabs/EquipmentCanvas.prefab
+  artifactKey: Guid(be07e9fecdf2ddd4f99696545e327e21) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Prefabs/EquipmentCanvas.prefab using Guid(be07e9fecdf2ddd4f99696545e327e21) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '237fee2aa226e15f19a0b49fa0c22ce2') in 0.0555518 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 297
+
+========================================================================
+Received Import Request.
+  Time since last request: 4.316140 seconds.
+  path: Assets/Prefabs/EquipmentCanvas.prefab
+  artifactKey: Guid(be07e9fecdf2ddd4f99696545e327e21) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Prefabs/EquipmentCanvas.prefab using Guid(be07e9fecdf2ddd4f99696545e327e21) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: 'c758f618142354f81e114e825f3dc4f8') in 0.0544649 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 297
+
+========================================================================
+Received Import Request.
+  Time since last request: 6.531094 seconds.
+  path: Assets/Prefabs/EquipmentCanvas.prefab
+  artifactKey: Guid(be07e9fecdf2ddd4f99696545e327e21) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Prefabs/EquipmentCanvas.prefab using Guid(be07e9fecdf2ddd4f99696545e327e21) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '8425b2b7a55d3980701b383bcfd9462f') in 0.0549215 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 297
+
+========================================================================
+Received Import Request.
+  Time since last request: 10.238179 seconds.
+  path: Assets/Prefabs/EquipmentCanvas.prefab
+  artifactKey: Guid(be07e9fecdf2ddd4f99696545e327e21) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Prefabs/EquipmentCanvas.prefab using Guid(be07e9fecdf2ddd4f99696545e327e21) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '46465d5c5bc0e2e6ba99c3cc9d4efdb8') in 0.0507749 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 297
+
+========================================================================
+Received Import Request.
+  Time since last request: 38.544978 seconds.
+  path: Assets/Prefabs/EquipmentCanvas.prefab
+  artifactKey: Guid(be07e9fecdf2ddd4f99696545e327e21) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Prefabs/EquipmentCanvas.prefab using Guid(be07e9fecdf2ddd4f99696545e327e21) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '7989f69ec4e43d8188e10a734ddc2add') in 0.0559338 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 297
+
+========================================================================
+Received Import Request.
+  Time since last request: 2.129514 seconds.
+  path: Assets/Prefabs/EquipmentCanvas.prefab
+  artifactKey: Guid(be07e9fecdf2ddd4f99696545e327e21) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Prefabs/EquipmentCanvas.prefab using Guid(be07e9fecdf2ddd4f99696545e327e21) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '6345716dfa30afeadb303d88ed49fdd4') in 0.075929 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 297
+
+========================================================================
+Received Import Request.
+  Time since last request: 4.309812 seconds.
+  path: Assets/Prefabs/EquipmentCanvas.prefab
+  artifactKey: Guid(be07e9fecdf2ddd4f99696545e327e21) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Prefabs/EquipmentCanvas.prefab using Guid(be07e9fecdf2ddd4f99696545e327e21) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: 'e170ecc6a8a0d21be63afaf76614b4d3') in 0.0509142 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 297
+
+========================================================================
+Received Import Request.
+  Time since last request: 4.371790 seconds.
+  path: Assets/Prefabs/EquipmentCanvas.prefab
+  artifactKey: Guid(be07e9fecdf2ddd4f99696545e327e21) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Prefabs/EquipmentCanvas.prefab using Guid(be07e9fecdf2ddd4f99696545e327e21) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: 'c4935ff020304d5c0b4a92175bcfd507') in 0.0572143 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 297
+
+========================================================================
+Received Import Request.
+  Time since last request: 3.112289 seconds.
+  path: Assets/Prefabs/EquipmentCanvas.prefab
+  artifactKey: Guid(be07e9fecdf2ddd4f99696545e327e21) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Prefabs/EquipmentCanvas.prefab using Guid(be07e9fecdf2ddd4f99696545e327e21) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '51c5ac51873e5ab5461fe3f43a6852e1') in 0.0569509 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 297
+
+========================================================================
+Received Import Request.
+  Time since last request: 4.518449 seconds.
+  path: Assets/Prefabs/EquipmentCanvas.prefab
+  artifactKey: Guid(be07e9fecdf2ddd4f99696545e327e21) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Prefabs/EquipmentCanvas.prefab using Guid(be07e9fecdf2ddd4f99696545e327e21) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '1a8577edac18d1bbb01a948c92b26b76') in 0.05618 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 297
+
+========================================================================
+Received Import Request.
+  Time since last request: 2.975126 seconds.
+  path: Assets/Prefabs/EquipmentCanvas.prefab
+  artifactKey: Guid(be07e9fecdf2ddd4f99696545e327e21) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Prefabs/EquipmentCanvas.prefab using Guid(be07e9fecdf2ddd4f99696545e327e21) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '549711d79b91f855fb48a4997f6a532a') in 0.058085 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 297
+
+========================================================================
+Received Import Request.
+  Time since last request: 4.940383 seconds.
+  path: Assets/Prefabs/EquipmentCanvas.prefab
+  artifactKey: Guid(be07e9fecdf2ddd4f99696545e327e21) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Prefabs/EquipmentCanvas.prefab using Guid(be07e9fecdf2ddd4f99696545e327e21) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: 'ba32f5132a7324ea27b301dd5185ed51') in 0.0559183 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 297
+
+========================================================================
+Received Import Request.
+  Time since last request: 3.768645 seconds.
+  path: Assets/Prefabs/EquipmentCanvas.prefab
+  artifactKey: Guid(be07e9fecdf2ddd4f99696545e327e21) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Prefabs/EquipmentCanvas.prefab using Guid(be07e9fecdf2ddd4f99696545e327e21) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '0b932990d33af04ec3ab726ba9acfe95') in 0.0559723 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 297
+
+========================================================================
+Received Import Request.
+  Time since last request: 3.690042 seconds.
+  path: Assets/Prefabs/EquipmentCanvas.prefab
+  artifactKey: Guid(be07e9fecdf2ddd4f99696545e327e21) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Prefabs/EquipmentCanvas.prefab using Guid(be07e9fecdf2ddd4f99696545e327e21) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: 'ea33d3b9844c1055c6876e4010538757') in 0.0540619 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 297
+
+========================================================================
+Received Import Request.
+  Time since last request: 1.914851 seconds.
+  path: Assets/Prefabs/EquipmentCanvas.prefab
+  artifactKey: Guid(be07e9fecdf2ddd4f99696545e327e21) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Prefabs/EquipmentCanvas.prefab using Guid(be07e9fecdf2ddd4f99696545e327e21) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: 'ec3363121dac4512947b05180a8f2ff8') in 0.0548095 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 297
+
+========================================================================
+Received Import Request.
+  Time since last request: 5.570779 seconds.
+  path: Assets/Prefabs/EquipmentCanvas.prefab
+  artifactKey: Guid(be07e9fecdf2ddd4f99696545e327e21) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Prefabs/EquipmentCanvas.prefab using Guid(be07e9fecdf2ddd4f99696545e327e21) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: 'e9ed4ab6612deec529563a395b03597c') in 0.0563484 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 297
+
+========================================================================
+Received Import Request.
+  Time since last request: 2.538056 seconds.
+  path: Assets/Prefabs/EquipmentCanvas.prefab
+  artifactKey: Guid(be07e9fecdf2ddd4f99696545e327e21) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Prefabs/EquipmentCanvas.prefab using Guid(be07e9fecdf2ddd4f99696545e327e21) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '7ec3dee7609c28c16596bb6e29bb624b') in 0.0572899 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 297
+
+========================================================================
+Received Import Request.
+  Time since last request: 7.541917 seconds.
+  path: Assets/Prefabs/EquipmentCanvas.prefab
+  artifactKey: Guid(be07e9fecdf2ddd4f99696545e327e21) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Prefabs/EquipmentCanvas.prefab using Guid(be07e9fecdf2ddd4f99696545e327e21) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: 'c4346fc1647763e4586a1db39938a478') in 0.0537052 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 297
+
+========================================================================
+Received Import Request.
+  Time since last request: 2.699266 seconds.
+  path: Assets/Prefabs/EquipmentCanvas.prefab
+  artifactKey: Guid(be07e9fecdf2ddd4f99696545e327e21) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Prefabs/EquipmentCanvas.prefab using Guid(be07e9fecdf2ddd4f99696545e327e21) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: 'd300c3467014bf23a9eaf94af8db58f9') in 0.0549692 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 297
+
+========================================================================
+Received Import Request.
+  Time since last request: 5.163834 seconds.
+  path: Assets/Prefabs/EquipmentCanvas.prefab
+  artifactKey: Guid(be07e9fecdf2ddd4f99696545e327e21) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Prefabs/EquipmentCanvas.prefab using Guid(be07e9fecdf2ddd4f99696545e327e21) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '1c657e7b8bcb1b41ab53b348feb02927') in 0.0588283 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 297
+
+========================================================================
+Received Import Request.
+  Time since last request: 2.292409 seconds.
+  path: Assets/Prefabs/EquipmentCanvas.prefab
+  artifactKey: Guid(be07e9fecdf2ddd4f99696545e327e21) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Prefabs/EquipmentCanvas.prefab using Guid(be07e9fecdf2ddd4f99696545e327e21) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: 'e15d6654871a184878bccbfd8ab4b598') in 0.0512134 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 297
+
+========================================================================
+Received Import Request.
+  Time since last request: 16.117328 seconds.
+  path: Assets/Prefabs/EquipmentCanvas.prefab
+  artifactKey: Guid(be07e9fecdf2ddd4f99696545e327e21) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Prefabs/EquipmentCanvas.prefab using Guid(be07e9fecdf2ddd4f99696545e327e21) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: 'be964d67097ae050570ca4664ca4f73c') in 0.0505126 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 297
+
+========================================================================
+Received Import Request.
+  Time since last request: 3.721846 seconds.
+  path: Assets/Prefabs/EquipmentCanvas.prefab
+  artifactKey: Guid(be07e9fecdf2ddd4f99696545e327e21) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Prefabs/EquipmentCanvas.prefab using Guid(be07e9fecdf2ddd4f99696545e327e21) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: 'b8db319ed4e3f5ebe095dff983486144') in 0.0503247 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 297
+
+========================================================================
+Received Import Request.
+  Time since last request: 8.798708 seconds.
+  path: Assets/Prefabs/EquipmentCanvas.prefab
+  artifactKey: Guid(be07e9fecdf2ddd4f99696545e327e21) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Prefabs/EquipmentCanvas.prefab using Guid(be07e9fecdf2ddd4f99696545e327e21) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '02170cb3371bbb8bc7fb5011995b9c52') in 0.0505376 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 297
+
+========================================================================
+Received Import Request.
+  Time since last request: 5.804214 seconds.
+  path: Assets/Prefabs/EquipmentCanvas.prefab
+  artifactKey: Guid(be07e9fecdf2ddd4f99696545e327e21) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Prefabs/EquipmentCanvas.prefab using Guid(be07e9fecdf2ddd4f99696545e327e21) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '3d3348c2d93fefeb6a8c92de4a410b2e') in 0.0574628 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 297
+
+========================================================================
+Received Import Request.
+  Time since last request: 6.655865 seconds.
+  path: Assets/Prefabs/EquipmentCanvas.prefab
+  artifactKey: Guid(be07e9fecdf2ddd4f99696545e327e21) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Prefabs/EquipmentCanvas.prefab using Guid(be07e9fecdf2ddd4f99696545e327e21) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '652d40c418d709386e639a9e65713324') in 0.049644 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 297
+
+========================================================================
+Received Import Request.
+  Time since last request: 7.811845 seconds.
+  path: Assets/Prefabs/EquipmentCanvas.prefab
+  artifactKey: Guid(be07e9fecdf2ddd4f99696545e327e21) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Prefabs/EquipmentCanvas.prefab using Guid(be07e9fecdf2ddd4f99696545e327e21) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '9cfcfe38cbe75871d460d52f5fb76dbc') in 0.0503173 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 297
+
+========================================================================
+Received Prepare
+Begin MonoManager ReloadAssembly
+[Licensing::Client] Successfully resolved entitlement details
+DirectoryNotFoundException: Could not find a part of the path "C:\Users\johnt\Desktop\Programming\Project\C# - .NET Framework\Unity\Whispers-of-the-Night\Gecenin Fısıltıları\Library\PackageCache\com.unity.collections@d49facba0036\Unity.Collections.Tests\System.Runtime.CompilerServices.Unsafe\System.Runtime.CompilerServices.Unsafe.dll"
+  at System.IO.FileStream..ctor (System.String path, System.IO.FileMode mode, System.IO.FileAccess access, System.IO.FileShare share, System.Int32 bufferSize, System.Boolean anonymous, System.IO.FileOptions options) [0x0019e] in <59bd7c40c082431db25e1e728ab62789>:0 
+  at System.IO.FileStream..ctor (System.String path, System.IO.FileMode mode, System.IO.FileAccess access, System.IO.FileShare share) [0x00000] in <59bd7c40c082431db25e1e728ab62789>:0 
+  at (wrapper remoting-invoke-with-check) System.IO.FileStream..ctor(string,System.IO.FileMode,System.IO.FileAccess,System.IO.FileShare)
+  at Mono.Cecil.ModuleDefinition.GetFileStream (System.String fileName, System.IO.FileMode mode, System.IO.FileAccess access, System.IO.FileShare share) [0x00006] in <4e339395f8074c75847e518298d9c5fd>:0 
+  at Mono.Cecil.ModuleDefinition.ReadModule (System.String fileName, Mono.Cecil.ReaderParameters parameters) [0x00008] in <4e339395f8074c75847e518298d9c5fd>:0 
+  at Mono.Cecil.AssemblyDefinition.ReadAssembly (System.String fileName, Mono.Cecil.ReaderParameters parameters) [0x00000] in <4e339395f8074c75847e518298d9c5fd>:0 
+  at UnityEditor.AssemblyValidation.LoadAssemblyDefinitions (System.String[] assemblyPaths, System.String[] searchPaths) [0x00048] in <8081513dc2364383b8289d30d2169b2e>:0 
+  at UnityEditor.AssemblyValidation.ValidateAssemblies (System.String[] assemblyPaths, System.Boolean enableLogging) [0x00007] in <8081513dc2364383b8289d30d2169b2e>:0 
+
+- Loaded All Assemblies, in  1.321 seconds
+Refreshing native plugins compatible for Editor in 4.15 ms, found 4 plugins.
+Native extension for UWP target not found
+Native extension for WindowsStandalone target not found
+[Package Manager] Failed to launch server process. Reason: Unity was launched with the -noUpm command-line argument
+[Package Manager] Unable to send message (not connected to server process).
+[Package Manager] Cannot connect to Unity Package Manager local server
+Mono: successfully reloaded assembly
+- Finished resetting the current domain, in  1.841 seconds
+Domain Reload Profiling: 3160ms
+	BeginReloadAssembly (439ms)
+		ExecutionOrderSort (0ms)
+		DisableScriptedObjects (32ms)
+		BackupInstance (0ms)
+		ReleaseScriptingObjects (0ms)
+		CreateAndSetChildDomain (113ms)
+	RebuildCommonClasses (68ms)
+	RebuildNativeTypeToScriptingClass (30ms)
+	initialDomainReloadingComplete (56ms)
+	LoadAllAssembliesAndSetupDomain (725ms)
+		LoadAssemblies (470ms)
+		RebuildTransferFunctionScriptingTraits (0ms)
+		AnalyzeDomain (429ms)
+			TypeCache.Refresh (12ms)
+				TypeCache.ScanAssembly (0ms)
+			BuildScriptInfoCaches (390ms)
+			ResolveRequiredComponents (20ms)
+	FinalizeReload (1842ms)
+		ReleaseScriptCaches (0ms)
+		RebuildScriptCaches (0ms)
+		SetupLoadedEditorAssemblies (1516ms)
+			LogAssemblyErrors (0ms)
+			InitializePlatformSupportModulesInManaged (3ms)
+			SetLoadedEditorAssemblies (10ms)
+			BeforeProcessingInitializeOnLoad (295ms)
+			ProcessInitializeOnLoadAttributes (1063ms)
+			ProcessInitializeOnLoadMethodAttributes (132ms)
+			AfterProcessingInitializeOnLoad (12ms)
+			EditorAssembliesLoaded (1ms)
+		ExecutionOrderSort2 (0ms)
+		AwakeInstancesAfterBackupRestoration (32ms)
+Refreshing native plugins compatible for Editor in 3.98 ms, found 4 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Unloading 13 Unused Serialized files (Serialized files now loaded: 0)
+Unloading 6890 unused Assets / (5.0 MB). Loaded Objects now: 7653.
+Memory consumption went from 152.5 MB to 147.5 MB.
+Total: 19.483200 ms (FindLiveObjects: 1.251400 ms CreateObjectMapping: 1.362200 ms MarkObjects: 12.026800 ms  DeleteObjects: 4.840500 ms)
+
+Prepare: number of updated asset objects reloaded= 0
