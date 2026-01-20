@@ -1,0 +1,1465 @@
+[Licensing::Module] Trying to connect to existing licensing client channel...
+Built from '6000.2/respin/6000.2.6f2-cc51a95c03' branch; Version is '6000.2.6f2 (4a4dcaec6541) revision 4869578'; Using compiler version '194234433'; Build Type 'Release'
+OS: 'Windows 11  (10.0.26200) 64bit Core' Language: 'tr' Physical Memory: 15713 MB
+[Licensing::IpcConnector] Successfully connected to: "LicenseClient-johnt" at "2026-01-20T22:50:24.702713Z"
+BatchMode: 1, IsHumanControllingUs: 0, StartBugReporterOnCrash: 0, Is64bit: 1
+Date: 2026-01-20T22:50:24Z
+
+COMMAND LINE ARGUMENTS:
+C:\Program Files\Unity\Hub\Editor\6000.2.6f2\Editor\Unity.exe
+-adb2
+-batchMode
+-noUpm
+-name
+AssetImportWorker6
+-projectPath
+C:/Users/johnt/Desktop/Programming/Project/C# - .NET Framework/Unity/Whispers-of-the-Night/Gecenin Fısıltıları
+-logFile
+Logs/AssetImportWorker6.log
+-srvPort
+52492
+-licensingIpc
+LicenseClient-johnt
+-job-worker-count
+5
+-background-job-worker-count
+8
+-gc-helper-count
+1
+-name
+AssetImport
+Successfully changed project path to: C:/Users/johnt/Desktop/Programming/Project/C# - .NET Framework/Unity/Whispers-of-the-Night/Gecenin Fısıltıları
+C:/Users/johnt/Desktop/Programming/Project/C# - .NET Framework/Unity/Whispers-of-the-Night/Gecenin Fısıltıları
+[UnityMemory] Configuration Parameters - Can be set up in boot.config
+    "memorysetup-allocator-temp-initial-block-size-main=262144"
+    "memorysetup-allocator-temp-initial-block-size-worker=262144"
+    "memorysetup-bucket-allocator-granularity=16"
+    "memorysetup-bucket-allocator-bucket-count=8"
+    "memorysetup-bucket-allocator-block-size=33554432"
+    "memorysetup-bucket-allocator-block-count=8"
+    "memorysetup-main-allocator-block-size=16777216"
+    "memorysetup-thread-allocator-block-size=16777216"
+    "memorysetup-gfx-main-allocator-block-size=16777216"
+    "memorysetup-gfx-thread-allocator-block-size=16777216"
+    "memorysetup-cache-allocator-block-size=4194304"
+    "memorysetup-typetree-allocator-block-size=2097152"
+    "memorysetup-profiler-bucket-allocator-granularity=16"
+    "memorysetup-profiler-bucket-allocator-bucket-count=8"
+    "memorysetup-profiler-bucket-allocator-block-size=33554432"
+    "memorysetup-profiler-bucket-allocator-block-count=8"
+    "memorysetup-profiler-allocator-block-size=16777216"
+    "memorysetup-profiler-editor-allocator-block-size=1048576"
+    "memorysetup-temp-allocator-size-main=16777216"
+    "memorysetup-job-temp-allocator-block-size=2097152"
+    "memorysetup-job-temp-allocator-block-size-background=1048576"
+    "memorysetup-job-temp-allocator-reduction-small-platforms=262144"
+    "memorysetup-temp-allocator-size-background-worker=32768"
+    "memorysetup-temp-allocator-size-job-worker=262144"
+    "memorysetup-temp-allocator-size-preload-manager=33554432"
+    "memorysetup-temp-allocator-size-nav-mesh-worker=65536"
+    "memorysetup-temp-allocator-size-audio-worker=65536"
+    "memorysetup-temp-allocator-size-cloud-worker=32768"
+    "memorysetup-temp-allocator-size-gi-baking-worker=262144"
+    "memorysetup-temp-allocator-size-gi-baking-worker=262144"
+    "memorysetup-temp-allocator-size-gi-baking-worker=262144"
+    "memorysetup-temp-allocator-size-gi-baking-worker=262144"
+    "memorysetup-temp-allocator-size-gi-baking-worker=262144"
+    "memorysetup-temp-allocator-size-gfx=262144"
+Player connection [31680]  Target information:
+
+Player connection [31680]  * "[IP] 192.168.56.1 [Port] 0 [Flags] 2 [Guid] 3151235434 [EditorId] 3151235434 [Version] 1048832 [Id] WindowsEditor(7,EREN) [Debug] 1 [PackageName] WindowsEditor [ProjectName] Editor" 
+
+Player connection [31680]  * "[IP] 172.24.64.1 [Port] 0 [Flags] 2 [Guid] 3151235434 [EditorId] 3151235434 [Version] 1048832 [Id] WindowsEditor(7,EREN) [Debug] 1 [PackageName] WindowsEditor [ProjectName] Editor" 
+
+Player connection [31680]  * "[IP] 172.16.0.2 [Port] 0 [Flags] 2 [Guid] 3151235434 [EditorId] 3151235434 [Version] 1048832 [Id] WindowsEditor(7,EREN) [Debug] 1 [PackageName] WindowsEditor [ProjectName] Editor" 
+
+Player connection [31680]  * "[IP] 192.168.1.107 [Port] 0 [Flags] 2 [Guid] 3151235434 [EditorId] 3151235434 [Version] 1048832 [Id] WindowsEditor(7,EREN) [Debug] 1 [PackageName] WindowsEditor [ProjectName] Editor" 
+
+Player connection [31680] Host joined multi-casting on [225.0.0.222:54997]...
+Player connection [31680] Host joined alternative multi-casting on [225.0.0.222:34997]...
+JobSystem: Creating JobQueue using job-worker-count value 5
+Input System module state changed to: Initialized.
+[Physics::Module] Initialized fallback backend.
+[Physics::Module] Id: 0xdecafbad
+[Licensing::Client] Code 10 while verifying Licensing Client signature (process Id: 15444, path: "C:/Program Files/Unity Hub/UnityLicensingClient_V1/Unity.Licensing.Client.exe")
+[Licensing::Module] LicensingClient has failed validation; ignoring
+[Licensing::Client] Handshaking with LicensingClient:
+  Version:                 1.17.4+4293ba1
+  Session Id:              91726448ac654eb6a8b007d6a621cea3
+  Correlation Id:          354a5c7a648e8fe7d0327d629ad57792
+  External correlation Id: 5871994827147359503
+  Machine Id:              9mTSOqlXAJDPIXAfLuYz5g7U+Qo=
+[Licensing::Module] Successfully connected to LicensingClient on channel: "LicenseClient-johnt" (connect: 0.00s, validation: 0.00s, handshake: 0.26s)
+[Licensing::IpcConnector] Successfully connected to: "LicenseClient-johnt-notifications" at "2026-01-20T22:50:24.9672925Z"
+[Licensing::Module] Licensing Background thread has ended after 0.27s
+Library Redirect Path: Library/
+[Physics::Module] Selected backend.
+[Physics::Module] Name: PhysX
+[Physics::Module] Id: 0xf2b8ea05
+[Physics::Module] SDK Version: 4.1.2
+[Physics::Module] Integration Version: 1.0.0
+[Physics::Module] Threading Mode: Multi-Threaded
+Refreshing native plugins compatible for Editor in 42.91 ms, found 4 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Initialize engine version: 6000.2.6f2 (4a4dcaec6541)
+[Subsystems] Discovering subsystems at path C:/Program Files/Unity/Hub/Editor/6000.2.6f2/Editor/Data/Resources/UnitySubsystems
+[Subsystems] Discovering subsystems at path C:/Users/johnt/Desktop/Programming/Project/C# - .NET Framework/Unity/Whispers-of-the-Night/Gecenin Fısıltıları/Assets
+GfxDevice: creating device client; kGfxThreadingModeNonThreaded
+d3d12: failed to query info queue interface (0x80004002).
+Direct3D:
+    Version:         Direct3D 12 [level 12.1]
+    Renderer:        NVIDIA GeForce RTX 3050 Laptop GPU (ID=0x25a5)
+    Vendor:          NVIDIA
+    VRAM:            3962 MB
+    App VRAM Budget: 3367 MB
+    Driver:          32.0.15.9174
+Initialize mono
+Mono path[0] = 'C:/Program Files/Unity/Hub/Editor/6000.2.6f2/Editor/Data/Managed'
+Mono path[1] = 'C:/Program Files/Unity/Hub/Editor/6000.2.6f2/Editor/Data/MonoBleedingEdge/lib/mono/unityjit-win32'
+Mono config path = 'C:/Program Files/Unity/Hub/Editor/6000.2.6f2/Editor/Data/MonoBleedingEdge/etc'
+Using monoOptions --debugger-agent=transport=dt_socket,embedding=1,server=y,suspend=n,address=127.0.0.1:56424
+Begin MonoManager ReloadAssembly
+Registering precompiled unity dll's ...
+Register platform support module: C:/Program Files/Unity/Hub/Editor/6000.2.6f2/Editor/Data/PlaybackEngines/WindowsStandaloneSupport/UnityEditor.WindowsStandalone.Extensions.dll
+[Licensing::Client] Successfully resolved entitlement details
+[Licensing::Module] License group:
+  Id: 18967082796948-UnityPersXXXX
+  Product: Unity Personal
+  Type: Assigned
+  Expiration: Unlimited
+Register platform support module: C:/Program Files/Unity/Hub/Editor/6000.2.6f2/Editor/Data/PlaybackEngines/MetroSupport/UnityEditor.UWP.Extensions.dll
+Registered in 0.012443 seconds.
+- Loaded All Assemblies, in  1.142 seconds
+Native extension for UWP target not found
+Native extension for WindowsStandalone target not found
+Mono: successfully reloaded assembly
+- Finished resetting the current domain, in  0.957 seconds
+Domain Reload Profiling: 2095ms
+	BeginReloadAssembly (516ms)
+		ExecutionOrderSort (0ms)
+		DisableScriptedObjects (0ms)
+		BackupInstance (0ms)
+		ReleaseScriptingObjects (0ms)
+		CreateAndSetChildDomain (1ms)
+	RebuildCommonClasses (81ms)
+	RebuildNativeTypeToScriptingClass (23ms)
+	initialDomainReloadingComplete (120ms)
+	LoadAllAssembliesAndSetupDomain (397ms)
+		LoadAssemblies (506ms)
+		RebuildTransferFunctionScriptingTraits (0ms)
+		AnalyzeDomain (389ms)
+			TypeCache.Refresh (386ms)
+				TypeCache.ScanAssembly (360ms)
+			BuildScriptInfoCaches (0ms)
+			ResolveRequiredComponents (1ms)
+	FinalizeReload (958ms)
+		ReleaseScriptCaches (0ms)
+		RebuildScriptCaches (0ms)
+		SetupLoadedEditorAssemblies (825ms)
+			LogAssemblyErrors (0ms)
+			InitializePlatformSupportModulesInManaged (139ms)
+			SetLoadedEditorAssemblies (11ms)
+			BeforeProcessingInitializeOnLoad (189ms)
+			ProcessInitializeOnLoadAttributes (350ms)
+			ProcessInitializeOnLoadMethodAttributes (136ms)
+			AfterProcessingInitializeOnLoad (0ms)
+			EditorAssembliesLoaded (0ms)
+		ExecutionOrderSort2 (0ms)
+		AwakeInstancesAfterBackupRestoration (0ms)
+========================================================================
+Worker process is ready to serve import requests
+Import Worker Mode flag is 0x00
+Begin MonoManager ReloadAssembly
+[Licensing::Client] Successfully resolved entitlement details
+DirectoryNotFoundException: Could not find a part of the path "C:\Users\johnt\Desktop\Programming\Project\C# - .NET Framework\Unity\Whispers-of-the-Night\Gecenin Fısıltıları\Library\PackageCache\com.unity.collections@d49facba0036\Unity.Collections.Tests\System.Runtime.CompilerServices.Unsafe\System.Runtime.CompilerServices.Unsafe.dll"
+  at System.IO.FileStream..ctor (System.String path, System.IO.FileMode mode, System.IO.FileAccess access, System.IO.FileShare share, System.Int32 bufferSize, System.Boolean anonymous, System.IO.FileOptions options) [0x0019e] in <59bd7c40c082431db25e1e728ab62789>:0 
+  at System.IO.FileStream..ctor (System.String path, System.IO.FileMode mode, System.IO.FileAccess access, System.IO.FileShare share) [0x00000] in <59bd7c40c082431db25e1e728ab62789>:0 
+  at (wrapper remoting-invoke-with-check) System.IO.FileStream..ctor(string,System.IO.FileMode,System.IO.FileAccess,System.IO.FileShare)
+  at Mono.Cecil.ModuleDefinition.GetFileStream (System.String fileName, System.IO.FileMode mode, System.IO.FileAccess access, System.IO.FileShare share) [0x00006] in <4e339395f8074c75847e518298d9c5fd>:0 
+  at Mono.Cecil.ModuleDefinition.ReadModule (System.String fileName, Mono.Cecil.ReaderParameters parameters) [0x00008] in <4e339395f8074c75847e518298d9c5fd>:0 
+  at Mono.Cecil.AssemblyDefinition.ReadAssembly (System.String fileName, Mono.Cecil.ReaderParameters parameters) [0x00000] in <4e339395f8074c75847e518298d9c5fd>:0 
+  at UnityEditor.AssemblyValidation.LoadAssemblyDefinitions (System.String[] assemblyPaths, System.String[] searchPaths) [0x00048] in <8081513dc2364383b8289d30d2169b2e>:0 
+  at UnityEditor.AssemblyValidation.ValidateAssemblies (System.String[] assemblyPaths, System.Boolean enableLogging) [0x00007] in <8081513dc2364383b8289d30d2169b2e>:0 
+
+- Loaded All Assemblies, in  1.975 seconds
+Refreshing native plugins compatible for Editor in 4.39 ms, found 4 plugins.
+Native extension for UWP target not found
+Native extension for WindowsStandalone target not found
+Package Manager log level set to [2]
+[Package Manager] Failed to launch server process. Reason: Unity was launched with the -noUpm command-line argument
+[Package Manager] Unable to send message (not connected to server process).
+[Package Manager] Cannot connect to Unity Package Manager local server
+Mono: successfully reloaded assembly
+- Finished resetting the current domain, in  2.535 seconds
+Domain Reload Profiling: 4495ms
+	BeginReloadAssembly (441ms)
+		ExecutionOrderSort (0ms)
+		DisableScriptedObjects (15ms)
+		BackupInstance (0ms)
+		ReleaseScriptingObjects (0ms)
+		CreateAndSetChildDomain (51ms)
+	RebuildCommonClasses (117ms)
+	RebuildNativeTypeToScriptingClass (38ms)
+	initialDomainReloadingComplete (114ms)
+	LoadAllAssembliesAndSetupDomain (1250ms)
+		LoadAssemblies (902ms)
+		RebuildTransferFunctionScriptingTraits (0ms)
+		AnalyzeDomain (622ms)
+			TypeCache.Refresh (430ms)
+				TypeCache.ScanAssembly (406ms)
+			BuildScriptInfoCaches (164ms)
+			ResolveRequiredComponents (21ms)
+	FinalizeReload (2536ms)
+		ReleaseScriptCaches (0ms)
+		RebuildScriptCaches (0ms)
+		SetupLoadedEditorAssemblies (1905ms)
+			LogAssemblyErrors (0ms)
+			InitializePlatformSupportModulesInManaged (5ms)
+			SetLoadedEditorAssemblies (15ms)
+			BeforeProcessingInitializeOnLoad (515ms)
+			ProcessInitializeOnLoadAttributes (1124ms)
+			ProcessInitializeOnLoadMethodAttributes (233ms)
+			AfterProcessingInitializeOnLoad (11ms)
+			EditorAssembliesLoaded (0ms)
+		ExecutionOrderSort2 (0ms)
+		AwakeInstancesAfterBackupRestoration (12ms)
+Launched and connected shader compiler UnityShaderCompiler.exe after 0.03 seconds
+Refreshing native plugins compatible for Editor in 7.63 ms, found 4 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Unloading 13 Unused Serialized files (Serialized files now loaded: 0)
+Unloading 6891 unused Assets / (5.3 MB). Loaded Objects now: 7620.
+Memory consumption went from 140.6 MB to 135.3 MB.
+Total: 36.100300 ms (FindLiveObjects: 2.233400 ms CreateObjectMapping: 2.093000 ms MarkObjects: 24.531500 ms  DeleteObjects: 7.239400 ms)
+
+========================================================================
+Received Import Request.
+  Time since last request: 17238.079354 seconds.
+  path: Assets/RavenmoreIconPack2023/128/SwordT2.png
+  artifactKey: Guid(99d71bba112400c4385137949a7dea53) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/RavenmoreIconPack2023/128/SwordT2.png using Guid(99d71bba112400c4385137949a7dea53) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: 'cc024f975910f7c125e9f26a93383f51') in 0.7794454 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000055 seconds.
+  path: Assets/RavenmoreIconPack2023/64/ShieldLargeT1.png
+  artifactKey: Guid(0a3162a5476aa604eab33b6538dfbc27) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/RavenmoreIconPack2023/64/ShieldLargeT1.png using Guid(0a3162a5476aa604eab33b6538dfbc27) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '834a190a8e8234e986887863d6cf9dda') in 0.0595055 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000057 seconds.
+  path: Assets/RavenmoreIconPack_2019_Beta/Export_256/BackpackOpen.png
+  artifactKey: Guid(2bc79df47fe339842b08910ed01b01f4) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/RavenmoreIconPack_2019_Beta/Export_256/BackpackOpen.png using Guid(2bc79df47fe339842b08910ed01b01f4) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '658c71fb5366217a65ac48cbbe1d6aa8') in 0.058669 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000036 seconds.
+  path: Assets/RavenmoreIconPack_2019_Beta/Export_256/Hammer.png
+  artifactKey: Guid(c55ccaae73e82f545b5a25f55aec5256) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/RavenmoreIconPack_2019_Beta/Export_256/Hammer.png using Guid(c55ccaae73e82f545b5a25f55aec5256) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '420c893f7a825eb6ed1b8e3cf5ff8fba') in 0.057864 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000045 seconds.
+  path: Assets/RavenmoreIconPack2023/64/FrameRound.png
+  artifactKey: Guid(ca3f94fd96976e748af41fd40a76cc10) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/RavenmoreIconPack2023/64/FrameRound.png using Guid(ca3f94fd96976e748af41fd40a76cc10) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '0b9bc192842a503f6b67a36a3bddd762') in 0.0606823 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000055 seconds.
+  path: Assets/RavenmoreIconPack_2019_Beta/Export_256/Backpack1.png
+  artifactKey: Guid(dbbaf85e594da054596a81c6d66b1409) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/RavenmoreIconPack_2019_Beta/Export_256/Backpack1.png using Guid(dbbaf85e594da054596a81c6d66b1409) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: 'dc725fda1faface04cfb994ebc717ee0') in 0.1056816 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 6
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000047 seconds.
+  path: Assets/RavenmoreIconPack_2019_Beta/Export_64/TomeGold.png
+  artifactKey: Guid(aeb6c25d1a0d72f4fb7694583fe60926) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/RavenmoreIconPack_2019_Beta/Export_64/TomeGold.png using Guid(aeb6c25d1a0d72f4fb7694583fe60926) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: 'd08a81723f55cece680977feaf87f203') in 0.0782494 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000105 seconds.
+  path: Assets/RavenmoreIconPack2023/256/AxeT1.png
+  artifactKey: Guid(155984049fe46e84f8e9c572a7570a94) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/RavenmoreIconPack2023/256/AxeT1.png using Guid(155984049fe46e84f8e9c572a7570a94) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '92cfdb898f3a5865aea5be1fe8177a6a') in 0.1084465 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000038 seconds.
+  path: Assets/RavenmoreIconPack_2019_Beta/Export_256/TomeGreen.png
+  artifactKey: Guid(cd39ed6565ed84942a99eb69eb624dba) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/RavenmoreIconPack_2019_Beta/Export_256/TomeGreen.png using Guid(cd39ed6565ed84942a99eb69eb624dba) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '59702ab4bec27468a9d0499220f2bc56') in 0.0632907 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000045 seconds.
+  path: Assets/ravenmore_fantasy_icon_pack_2017/Icon Pack/128x128/leather2.png
+  artifactKey: Guid(c11cd42945889ed4fa5e601058e0df2b) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/ravenmore_fantasy_icon_pack_2017/Icon Pack/128x128/leather2.png using Guid(c11cd42945889ed4fa5e601058e0df2b) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '7c48c09f112c5a2795be4e913c5c3abe') in 0.0590303 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000027 seconds.
+  path: Assets/RavenmoreIconPack2023/128/Coin.png
+  artifactKey: Guid(a75cfa578b1cfc1458c7cbc89b4bc53a) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/RavenmoreIconPack2023/128/Coin.png using Guid(a75cfa578b1cfc1458c7cbc89b4bc53a) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '610069888a898c74aaa0107131585d4e') in 0.0567884 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000040 seconds.
+  path: Assets/RavenmoreIconPack2023/64/BowT1.png
+  artifactKey: Guid(073d7fd59b708c14c90ed1ce4fe3d6ea) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/RavenmoreIconPack2023/64/BowT1.png using Guid(073d7fd59b708c14c90ed1ce4fe3d6ea) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '3db612420423238159cb47ae75d2dab4') in 0.052865 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000056 seconds.
+  path: Assets/ravenmore_fantasy_icon_pack_2017/Icon Pack/128x128/shieldSmall.png
+  artifactKey: Guid(3b0e4b6213a9b7a41bfe9d7f1e4dd40c) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/ravenmore_fantasy_icon_pack_2017/Icon Pack/128x128/shieldSmall.png using Guid(3b0e4b6213a9b7a41bfe9d7f1e4dd40c) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '1b4f602cbb2a2133ef2df1c19d04d8aa') in 0.0531878 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000033 seconds.
+  path: Assets/Card RPG Monsters/goblin_10.png
+  artifactKey: Guid(747b271363ac4dc4ba31c5d893c75e94) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Card RPG Monsters/goblin_10.png using Guid(747b271363ac4dc4ba31c5d893c75e94) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: 'd782d5da7bb8667180bbd318ee5034d2') in 0.0820303 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000089 seconds.
+  path: Assets/RavenmoreIconPack_2019_Beta/Export_64/BackpackOpen.png
+  artifactKey: Guid(23984b60a6fb5fa4b8ce109ea1dba9ef) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/RavenmoreIconPack_2019_Beta/Export_64/BackpackOpen.png using Guid(23984b60a6fb5fa4b8ce109ea1dba9ef) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '6087bd6de9d349bf969859cccfdc73a2') in 0.0570589 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000058 seconds.
+  path: Assets/RavenmoreIconPack2023/128/TomeRed.png
+  artifactKey: Guid(ac4c407bb687fc44b95bf691eb7d6ec8) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/RavenmoreIconPack2023/128/TomeRed.png using Guid(ac4c407bb687fc44b95bf691eb7d6ec8) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '4eace31d87cea7faa7fbba46957055cc') in 0.0455621 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000032 seconds.
+  path: Assets/RavenmoreIconPack2023/512/FrameSquare.png
+  artifactKey: Guid(d46048e5699097b45895c0b6ffe99bb4) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/RavenmoreIconPack2023/512/FrameSquare.png using Guid(d46048e5699097b45895c0b6ffe99bb4) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '159aca8ae79364118a14ab32d7fa558e') in 0.0541351 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000041 seconds.
+  path: Assets/Card RPG Monsters/troll_3.png
+  artifactKey: Guid(a73253a0b3777c941a7146c6936e8f93) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Card RPG Monsters/troll_3.png using Guid(a73253a0b3777c941a7146c6936e8f93) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '6630f1c84ae9c06cba86270b1f0b974d') in 0.0527751 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000056 seconds.
+  path: Assets/RavenmoreIconPack_2019_Beta/Export_256/Helmet.png
+  artifactKey: Guid(cf59076b22f172c40a0942a2877681cc) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/RavenmoreIconPack_2019_Beta/Export_256/Helmet.png using Guid(cf59076b22f172c40a0942a2877681cc) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: 'fcd2458cc4f3853ec7e11304a9f6f1bd') in 0.0918358 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 4
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000306 seconds.
+  path: Assets/ravenmore_fantasy_icon_pack_2017/Icon Pack/128x128/necklace.png
+  artifactKey: Guid(67f120bd9c41bec409710a4ebadd7f22) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/ravenmore_fantasy_icon_pack_2017/Icon Pack/128x128/necklace.png using Guid(67f120bd9c41bec409710a4ebadd7f22) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '26cd721f2f492068d9fb16ba640420f5') in 0.058425 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000046 seconds.
+  path: Assets/Card RPG items/potion_4.png
+  artifactKey: Guid(fbd933f224c2bf346ab281e15cda232c) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Card RPG items/potion_4.png using Guid(fbd933f224c2bf346ab281e15cda232c) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '6993b991da6b60b019ba918869f237eb') in 0.0587916 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000039 seconds.
+  path: Assets/RavenmoreIconPack2023/64/PotionYellow.png
+  artifactKey: Guid(89060609990349042a94941819c66a8d) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/RavenmoreIconPack2023/64/PotionYellow.png using Guid(89060609990349042a94941819c66a8d) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '39ae565dee03c5c141ff56e66ef499ef') in 0.0586836 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000055 seconds.
+  path: Assets/Card RPG items/armor_leather4.png
+  artifactKey: Guid(7b3d55372508c2c4db20a98d98fbcd8d) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Card RPG items/armor_leather4.png using Guid(7b3d55372508c2c4db20a98d98fbcd8d) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '8e2281f48ae82d43058658b5d1674d74') in 0.0625973 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000043 seconds.
+  path: Assets/Card RPG Monsters/goblin_9.png
+  artifactKey: Guid(ec32d93ea91d5bf47b149fac079a7c22) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Card RPG Monsters/goblin_9.png using Guid(ec32d93ea91d5bf47b149fac079a7c22) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: 'f8581fb94706014d5e5120e30b0693ae') in 0.0618492 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000050 seconds.
+  path: Assets/RavenmoreIconPack2023/512/SwordT1.png
+  artifactKey: Guid(80665312b03857549abc590006789103) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/RavenmoreIconPack2023/512/SwordT1.png using Guid(80665312b03857549abc590006789103) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '2e0dca331b272f417e404b9ef7316a81') in 0.0694578 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 4
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000041 seconds.
+  path: Assets/Card RPG items/armor_plate3.png
+  artifactKey: Guid(8612bb30f58a8a14296258c1ace18b9e) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Card RPG items/armor_plate3.png using Guid(8612bb30f58a8a14296258c1ace18b9e) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '6540c95420ce6024b2f403909ed684c4') in 0.0619926 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000051 seconds.
+  path: Assets/Card RPG items/armor_plate2.png
+  artifactKey: Guid(ef0ca8668fdf9a74ca1b78e2c7f0fe05) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Card RPG items/armor_plate2.png using Guid(ef0ca8668fdf9a74ca1b78e2c7f0fe05) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '2bb76281dd5e2f337e35bb4d7b171e47') in 0.0605452 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000038 seconds.
+  path: Assets/ravenmore_fantasy_icon_pack_2017/Icon Pack/Thumbs.db
+  artifactKey: Guid(d1bf3d8cebcea1b4889e640fa43c7044) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/ravenmore_fantasy_icon_pack_2017/Icon Pack/Thumbs.db using Guid(d1bf3d8cebcea1b4889e640fa43c7044) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: 'edc946e8497ef821b18b1e2b79ecb864') in 0.0302982 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000032 seconds.
+  path: Assets/RavenmoreIconPack2023/512/ArmorT2.png
+  artifactKey: Guid(7ef74b310d094244ba449be4eb086ccb) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/RavenmoreIconPack2023/512/ArmorT2.png using Guid(7ef74b310d094244ba449be4eb086ccb) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: 'e01e36eddabf3e0fc63e00a87ec6396b') in 0.058199 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000056 seconds.
+  path: Assets/RavenmoreIconPack2023/512/HeartHalf.png
+  artifactKey: Guid(6fef44cb8ef509a418e6131a8bb1192d) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/RavenmoreIconPack2023/512/HeartHalf.png using Guid(6fef44cb8ef509a418e6131a8bb1192d) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: 'd7ef85a5870f3be851f665739df52709') in 0.0524626 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000043 seconds.
+  path: Assets/RavenmoreIconPack_2019_Beta/Export_256/Wand.png
+  artifactKey: Guid(c1f63e52b52a8da42be10f031c96bb32) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/RavenmoreIconPack_2019_Beta/Export_256/Wand.png using Guid(c1f63e52b52a8da42be10f031c96bb32) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '2e400356c2509b6df2c6fb5dfcc60e56') in 0.0517684 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000039 seconds.
+  path: Assets/RavenmoreIconPack_2019_Beta/Export_256/Tome.png
+  artifactKey: Guid(c07c0591fd932dc43a4d4d9728e023cc) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/RavenmoreIconPack_2019_Beta/Export_256/Tome.png using Guid(c07c0591fd932dc43a4d4d9728e023cc) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '28c001137849275f11c52a4db44b63f9') in 0.063284 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000044 seconds.
+  path: Assets/ravenmore_fantasy_icon_pack_2017/Icon Pack/64x64/sword.png
+  artifactKey: Guid(808dc7c56a4418d49ae04721dd2c2075) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/ravenmore_fantasy_icon_pack_2017/Icon Pack/64x64/sword.png using Guid(808dc7c56a4418d49ae04721dd2c2075) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '39e62c5910bb4da5573dc4e8075f6248') in 0.0581249 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000026 seconds.
+  path: Assets/RavenmoreIconPack_2019_Beta/Export_256/TomeGold.png
+  artifactKey: Guid(fd76ca0a4d084154da086939d50f6f68) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/RavenmoreIconPack_2019_Beta/Export_256/TomeGold.png using Guid(fd76ca0a4d084154da086939d50f6f68) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: 'a4b980e10c77b9fc786a8cb7416c77b7') in 0.0819775 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000039 seconds.
+  path: Assets/ravenmore_fantasy_icon_pack_2017/Icon Pack/64x64/armor 2.png
+  artifactKey: Guid(a6c794322f439904abcdb8239d452080) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/ravenmore_fantasy_icon_pack_2017/Icon Pack/64x64/armor 2.png using Guid(a6c794322f439904abcdb8239d452080) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '3b04487125ca998490006ffa5629211b') in 0.0568751 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000053 seconds.
+  path: Assets/ravenmore_fantasy_icon_pack_2017/Icon Pack/128x128/shield.png
+  artifactKey: Guid(696751a3c3fc38d488a6169929aa328e) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/ravenmore_fantasy_icon_pack_2017/Icon Pack/128x128/shield.png using Guid(696751a3c3fc38d488a6169929aa328e) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '1c9c336e4d80b6404a31fec944f851f8') in 0.0707485 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000046 seconds.
+  path: Assets/Card RPG items/weapon_axe1.png
+  artifactKey: Guid(161184321f86ebb40ade3fe633f2ab53) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Card RPG items/weapon_axe1.png using Guid(161184321f86ebb40ade3fe633f2ab53) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: 'edf594f6feb5186942d5ac55abd1ddc4') in 0.0591671 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000058 seconds.
+  path: Assets/RavenmoreIconPack2023/256/BowT2.png
+  artifactKey: Guid(356a032eafd1f864da2e0a3251e74de2) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/RavenmoreIconPack2023/256/BowT2.png using Guid(356a032eafd1f864da2e0a3251e74de2) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '2b241b661646116ab0f9500c9338971f') in 0.0540395 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000032 seconds.
+  path: Assets/RavenmoreIconPack_2019_Beta/Export_256/Coin.png
+  artifactKey: Guid(fec1313a2f1c89e47978ba4d3c09bc39) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/RavenmoreIconPack_2019_Beta/Export_256/Coin.png using Guid(fec1313a2f1c89e47978ba4d3c09bc39) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '8ffb5d6eb85f048c9e8b52483ef8024f') in 0.0600651 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 4
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000035 seconds.
+  path: Assets/RavenmoreIconPack2023/512/X.png
+  artifactKey: Guid(238798ce41943034b837ac4165a34f7d) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/RavenmoreIconPack2023/512/X.png using Guid(238798ce41943034b837ac4165a34f7d) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: 'dfb6e884f0365483c1b8ab7c9d121ed6') in 0.0678132 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000048 seconds.
+  path: Assets/RavenmoreIconPack2023/64/SpearT2.png
+  artifactKey: Guid(a02e86db8b6d02c4d9d1c641c3a70695) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/RavenmoreIconPack2023/64/SpearT2.png using Guid(a02e86db8b6d02c4d9d1c641c3a70695) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: 'ca5124af0748af6ace49d93ba7d1fa93') in 0.0595506 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000023 seconds.
+  path: Assets/RavenmoreIconPack_2019_Beta/Export_64/HammerTool.png
+  artifactKey: Guid(a10daa47074364c44b1622a427495bbb) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/RavenmoreIconPack_2019_Beta/Export_64/HammerTool.png using Guid(a10daa47074364c44b1622a427495bbb) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: 'e66b8964f8212085649a43a6044d7050') in 0.0518859 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000039 seconds.
+  path: Assets/RavenmoreIconPack2023/64/WandT1.png
+  artifactKey: Guid(99db4d7334ddf3d458d7d229f9927b30) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/RavenmoreIconPack2023/64/WandT1.png using Guid(99db4d7334ddf3d458d7d229f9927b30) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: 'b9138d2a9a78c954ed56c6af1ee2395d') in 0.0487255 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000042 seconds.
+  path: Assets/ravenmore_fantasy_icon_pack_2017/Icon Pack/64x64/armor.png
+  artifactKey: Guid(2b88a1172c477f446b6d5047ed96aae7) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/ravenmore_fantasy_icon_pack_2017/Icon Pack/64x64/armor.png using Guid(2b88a1172c477f446b6d5047ed96aae7) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: 'c238fdb45d52d05b011c02cbd71cfe49') in 0.0512992 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000032 seconds.
+  path: Assets/Card RPG Monsters/goblin_4.png
+  artifactKey: Guid(53d7a098269d69641814e683ba1f98a0) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Card RPG Monsters/goblin_4.png using Guid(53d7a098269d69641814e683ba1f98a0) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: 'df6dd8d7b6ff651e599314db3310e56d') in 0.0588393 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000037 seconds.
+  path: Assets/RavenmoreIconPack2023/128/Map.png
+  artifactKey: Guid(e3ee12e0cf4ad8640900ce06437f64f2) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/RavenmoreIconPack2023/128/Map.png using Guid(e3ee12e0cf4ad8640900ce06437f64f2) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '17cfb3bc23c224d3571e8a6f350de8e4') in 0.0483243 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000052 seconds.
+  path: Assets/Card RPG items/armor_plate4.png
+  artifactKey: Guid(f47112f1e7c7d084391905cba853268e) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Card RPG items/armor_plate4.png using Guid(f47112f1e7c7d084391905cba853268e) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '47df6344ffc93cebd635ef4bd64aeda0') in 0.0558259 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000035 seconds.
+  path: Assets/RavenmoreIconPack2023/256/GemYellow.png
+  artifactKey: Guid(112204e861d68f94599630b2b7c11ab8) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/RavenmoreIconPack2023/256/GemYellow.png using Guid(112204e861d68f94599630b2b7c11ab8) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: 'fae7b0ca9a825be152a4f04c6386c3bb') in 0.0575795 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000046 seconds.
+  path: Assets/ravenmore_fantasy_icon_pack_2017/Icon Pack/128x128/potion3.png
+  artifactKey: Guid(94265761a50210f4c84c5ff2ef04a69b) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/ravenmore_fantasy_icon_pack_2017/Icon Pack/128x128/potion3.png using Guid(94265761a50210f4c84c5ff2ef04a69b) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '07bbb4cb6d77aee533be8666f5610f8e') in 0.0627836 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000049 seconds.
+  path: Assets/RavenmoreIconPack2023/64/FrameSquare.png
+  artifactKey: Guid(ae2f4622cfc5ce74ea66940f8665109c) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/RavenmoreIconPack2023/64/FrameSquare.png using Guid(ae2f4622cfc5ce74ea66940f8665109c) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: 'f08134046b2dc65c572fc10e60ba2f8d') in 0.0466913 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000028 seconds.
+  path: Assets/ravenmore_fantasy_icon_pack_2017/Icon Pack/64x64/star.png
+  artifactKey: Guid(80a49231dbe27734b90399ab4cda2b0e) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/ravenmore_fantasy_icon_pack_2017/Icon Pack/64x64/star.png using Guid(80a49231dbe27734b90399ab4cda2b0e) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '58910cf28c31a16e499fb47934687b3c') in 0.0451515 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000038 seconds.
+  path: Assets/ravenmore_fantasy_icon_pack_2017/Icon Pack/64x64/scroll.png
+  artifactKey: Guid(a7dc3c3d5423a7c44bb157354d8d51d7) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/ravenmore_fantasy_icon_pack_2017/Icon Pack/64x64/scroll.png using Guid(a7dc3c3d5423a7c44bb157354d8d51d7) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '2557fd112ec12d89b70eb20e2c7f1b70') in 0.0476986 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000054 seconds.
+  path: Assets/RavenmoreIconPack2023/512/HeartFull.png
+  artifactKey: Guid(c8b4d9cf6455b624ab13ee10d5689d54) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/RavenmoreIconPack2023/512/HeartFull.png using Guid(c8b4d9cf6455b624ab13ee10d5689d54) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '3dc6f02cbae7cc69dcf1d81e92400156') in 0.0546074 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000047 seconds.
+  path: Assets/RavenmoreIconPack2023/64/AxeDoubleT1.png
+  artifactKey: Guid(5c9b3bbd3b12b174d80d6907a7126728) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/RavenmoreIconPack2023/64/AxeDoubleT1.png using Guid(5c9b3bbd3b12b174d80d6907a7126728) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: 'afae20d8607bcb8bcf69503d900b3589') in 0.0676507 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000043 seconds.
+  path: Assets/Card RPG items/weapon_spear2.png
+  artifactKey: Guid(662ed3a98c56a224fb60c3aaf504cbe8) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Card RPG items/weapon_spear2.png using Guid(662ed3a98c56a224fb60c3aaf504cbe8) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: 'b5f6188c456b60a7f68346d25a3efa2e') in 0.1170584 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000068 seconds.
+  path: Assets/RavenmoreIconPack2023/128/TomeGreen.png
+  artifactKey: Guid(2c2d46f1a4f02b446a836b6a3ad3f42d) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/RavenmoreIconPack2023/128/TomeGreen.png using Guid(2c2d46f1a4f02b446a836b6a3ad3f42d) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '9a2dc4b93bc03275f88d5e4428ea35c8') in 0.0538753 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000038 seconds.
+  path: Assets/RavenmoreIconPack2023/512/AxeT2.png
+  artifactKey: Guid(61a58745f9bf2124780207ba05df96eb) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/RavenmoreIconPack2023/512/AxeT2.png using Guid(61a58745f9bf2124780207ba05df96eb) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '891f19353f2c0ab756004f03492423c5') in 0.0583295 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000050 seconds.
+  path: Assets/RavenmoreIconPack_2019_Beta/Export_64/ShieldWood.png
+  artifactKey: Guid(dfb8f77060bbeb242b6ac008996765a1) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/RavenmoreIconPack_2019_Beta/Export_64/ShieldWood.png using Guid(dfb8f77060bbeb242b6ac008996765a1) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: 'd8239f62105d38e78a76105528ff0993') in 0.0857574 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 4
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000045 seconds.
+  path: Assets/RavenmoreIconPack_2019_Beta/Export_64/Dagger.png
+  artifactKey: Guid(c5d9dcfbe2fd5b24abb270b565eb4a1d) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/RavenmoreIconPack_2019_Beta/Export_64/Dagger.png using Guid(c5d9dcfbe2fd5b24abb270b565eb4a1d) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '22b2093d671bed884cf98aedc2afffaf') in 0.0890978 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 4
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000044 seconds.
+  path: Assets/RavenmoreIconPack2023/512/PotionBlue.png
+  artifactKey: Guid(35b2934a645aaf145a141452c6710d65) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/RavenmoreIconPack2023/512/PotionBlue.png using Guid(35b2934a645aaf145a141452c6710d65) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '4f80eb5f95a46a7216d5bf815a042d14') in 0.0478914 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000059 seconds.
+  path: Assets/RavenmoreIconPack2023/512/ShieldSmallT2.png
+  artifactKey: Guid(9d6517924f264a34bb91b4406bfccf2c) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/RavenmoreIconPack2023/512/ShieldSmallT2.png using Guid(9d6517924f264a34bb91b4406bfccf2c) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '45ab7d26d8e9a047328e22753059e472') in 0.0539685 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000049 seconds.
+  path: Assets/RavenmoreIconPack2023/256/WandT1.png
+  artifactKey: Guid(70bc2f2913b9eef4ba380ac23034049b) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/RavenmoreIconPack2023/256/WandT1.png using Guid(70bc2f2913b9eef4ba380ac23034049b) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: 'cd71110dc2b4d2dc6eed049d14d438a5') in 0.0521121 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000046 seconds.
+  path: Assets/RavenmoreIconPack2023/64/ArmorT2.png
+  artifactKey: Guid(81129073e76c76e4b8e04ae070879eec) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/RavenmoreIconPack2023/64/ArmorT2.png using Guid(81129073e76c76e4b8e04ae070879eec) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '2b06b058a5a03cac97e1460eab566351') in 0.0613398 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000062 seconds.
+  path: Assets/RavenmoreIconPack2023/64/Coin.png
+  artifactKey: Guid(f06de0cfa479da748b45a2cd6a838573) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/RavenmoreIconPack2023/64/Coin.png using Guid(f06de0cfa479da748b45a2cd6a838573) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '0aba9a7a7bce9fbc78d234577b939db8') in 0.0525832 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000029 seconds.
+  path: Assets/RavenmoreIconPack2023/128/HammerT2.png
+  artifactKey: Guid(004a8bfd8d80d33458b1841669770ee0) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/RavenmoreIconPack2023/128/HammerT2.png using Guid(004a8bfd8d80d33458b1841669770ee0) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '33d1954217a4e02b478c7f60b0bb672b') in 0.0531196 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000038 seconds.
+  path: Assets/RavenmoreIconPack2023/64/ShieldSmallT2.png
+  artifactKey: Guid(3ba9ecf6ac244794fa2d747fa26ec180) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/RavenmoreIconPack2023/64/ShieldSmallT2.png using Guid(3ba9ecf6ac244794fa2d747fa26ec180) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '755497fef902094b0d4a3e4ecaa42b24') in 0.0509964 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000111 seconds.
+  path: Assets/RavenmoreIconPack2023/512/DaggerT1.png
+  artifactKey: Guid(62401cc1129c4b6448bb071df0fd4a19) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/RavenmoreIconPack2023/512/DaggerT1.png using Guid(62401cc1129c4b6448bb071df0fd4a19) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '20617f822a4291e43370ec0d2e65c4fb') in 0.0525607 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000033 seconds.
+  path: Assets/RavenmoreIconPack2023/256/HelmetT1.png
+  artifactKey: Guid(2873f7af916af5a4daf1f521fe51edf2) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/RavenmoreIconPack2023/256/HelmetT1.png using Guid(2873f7af916af5a4daf1f521fe51edf2) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '34052f8ed3dfd2155ae62c1b533175e9') in 0.0525042 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000037 seconds.
+  path: Assets/RavenmoreIconPack2023/512/HammerT1.png
+  artifactKey: Guid(fe582f9c41209ec469fecab12801edcf) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/RavenmoreIconPack2023/512/HammerT1.png using Guid(fe582f9c41209ec469fecab12801edcf) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: 'd3ffc43b7e08f827f77664b5082692f4') in 0.0521952 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000050 seconds.
+  path: Assets/RavenmoreIconPack_2019_Beta/Export_64/HeatFull.png
+  artifactKey: Guid(ce153b84bf4b4b54789e912b46b14f57) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/RavenmoreIconPack_2019_Beta/Export_64/HeatFull.png using Guid(ce153b84bf4b4b54789e912b46b14f57) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: 'eb1f062b0c6a44330d35e897b24b0de9') in 0.0509184 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000033 seconds.
+  path: Assets/RavenmoreIconPack2023/256/SpearT1.png
+  artifactKey: Guid(d77215e06e2cb0445b45adf6ac665956) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/RavenmoreIconPack2023/256/SpearT1.png using Guid(d77215e06e2cb0445b45adf6ac665956) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: 'f1d73746e992cf5371a889e367fb6c92') in 0.0418931 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000032 seconds.
+  path: Assets/RavenmoreIconPack2023/128/SwordWood.png
+  artifactKey: Guid(b71d373e8239a3542909525bbad6656f) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/RavenmoreIconPack2023/128/SwordWood.png using Guid(b71d373e8239a3542909525bbad6656f) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: 'a5c2c73e382121ccc094ec7dc34c0d81') in 0.0630405 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000044 seconds.
+  path: Assets/RavenmoreIconPack2023/256/BowT1.png
+  artifactKey: Guid(1b58d32eb47a0c74c92c83ef0bbf6f6b) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/RavenmoreIconPack2023/256/BowT1.png using Guid(1b58d32eb47a0c74c92c83ef0bbf6f6b) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '9f006e753d1c8eeece00a5ef7640f0ee') in 0.0674809 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000037 seconds.
+  path: Assets/ravenmore_fantasy_icon_pack_2017/Icon Pack/128x128/heart.png
+  artifactKey: Guid(12bce3c83bd4f7d43a0cfdd8b5ef38d1) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/ravenmore_fantasy_icon_pack_2017/Icon Pack/128x128/heart.png using Guid(12bce3c83bd4f7d43a0cfdd8b5ef38d1) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '0c1a24598487cbdb05fe875c9b3dd898') in 0.0545394 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000050 seconds.
+  path: Assets/Card RPG Monsters/orc_2.png
+  artifactKey: Guid(fac2aeb7b00ff9740854fbc64743c836) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Card RPG Monsters/orc_2.png using Guid(fac2aeb7b00ff9740854fbc64743c836) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: 'dd00a21fc5468976ab4531ce884d3037') in 0.0622584 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000053 seconds.
+  path: Assets/RavenmoreIconPack2023/64/PotionBlue.png
+  artifactKey: Guid(98d636e4219dbe441be7ca0d1023e260) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/RavenmoreIconPack2023/64/PotionBlue.png using Guid(98d636e4219dbe441be7ca0d1023e260) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: 'de3aca2ab292eee63c4720f9c598dda1') in 0.0686392 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000060 seconds.
+  path: Assets/Card RPG Monsters/skeleton_4.png
+  artifactKey: Guid(7580e9d2f748a944ba9675a1a1ea479f) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Card RPG Monsters/skeleton_4.png using Guid(7580e9d2f748a944ba9675a1a1ea479f) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: 'c5709a11eaa19d08f19959fdf00d7011') in 0.0509522 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000035 seconds.
+  path: Assets/RavenmoreIconPack2023/RavenmoreIconPackPreview.png
+  artifactKey: Guid(42a78560735a17e489725271890e6643) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/RavenmoreIconPack2023/RavenmoreIconPackPreview.png using Guid(42a78560735a17e489725271890e6643) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: 'b6bcaee6482b9ac04b201ce2714a25b3') in 0.06022 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000053 seconds.
+  path: Assets/ravenmore_fantasy_icon_pack_2017/Icon Pack/128x128/backpack.png
+  artifactKey: Guid(07e47557b984e994dabfd59580ca7f00) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/ravenmore_fantasy_icon_pack_2017/Icon Pack/128x128/backpack.png using Guid(07e47557b984e994dabfd59580ca7f00) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: 'd3d54c947c1189e9d56e01df026470e4') in 0.0678349 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000046 seconds.
+  path: Assets/RavenmoreIconPack2023/128/HammerT1.png
+  artifactKey: Guid(3e181e3ee74dd154abb21bd8c950e05c) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/RavenmoreIconPack2023/128/HammerT1.png using Guid(3e181e3ee74dd154abb21bd8c950e05c) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '6acdde116cb8430908c06a83a89d4098') in 0.0769796 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000041 seconds.
+  path: Assets/RavenmoreIconPack2023/512/ArmorT1.png
+  artifactKey: Guid(f9a20dc26482e1745a07340440048d8f) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/RavenmoreIconPack2023/512/ArmorT1.png using Guid(f9a20dc26482e1745a07340440048d8f) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: 'e46cfc1035fe1f1ec03950f354684ef2') in 0.0778716 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000064 seconds.
+  path: Assets/RavenmoreIconPack_2019_Beta/Export_256/HeartWithContainer.png
+  artifactKey: Guid(905e320ac2ee8cc46ad16d3286446797) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/RavenmoreIconPack_2019_Beta/Export_256/HeartWithContainer.png using Guid(905e320ac2ee8cc46ad16d3286446797) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: 'b6e9f901b763f56e6c2d64355d12bf80') in 0.0599253 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000048 seconds.
+  path: Assets/RavenmoreIconPack2023/256/AxeDoubleT1.png
+  artifactKey: Guid(c7b67605899eaac4c85f193b22305860) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/RavenmoreIconPack2023/256/AxeDoubleT1.png using Guid(c7b67605899eaac4c85f193b22305860) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '4b643c59ad2ac56cb184c7611f78444c') in 0.0477173 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000069 seconds.
+  path: Assets/RavenmoreIconPack2023/256/AxeT2.png
+  artifactKey: Guid(c986200148e7dd54799efdc8221a260f) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/RavenmoreIconPack2023/256/AxeT2.png using Guid(c986200148e7dd54799efdc8221a260f) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '6024ef245f72dc0ef7cef441c5f0f76a') in 0.0562264 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000031 seconds.
+  path: Assets/Card RPG items/Accessory_ring1.png
+  artifactKey: Guid(4e2cf820b5ba5774489b994cf9297767) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Card RPG items/Accessory_ring1.png using Guid(4e2cf820b5ba5774489b994cf9297767) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '41e8e9c2615deff8e89455c2678478f4') in 0.0551292 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000036 seconds.
+  path: Assets/ravenmore_fantasy_icon_pack_2017/Icon Pack/128x128/gemRed.png
+  artifactKey: Guid(f9b309a217842bb4d984c7fbe6dcc95a) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/ravenmore_fantasy_icon_pack_2017/Icon Pack/128x128/gemRed.png using Guid(f9b309a217842bb4d984c7fbe6dcc95a) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: 'f6a2d4e6661d954bfe0c57f7bf0d6d77') in 0.0525963 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000049 seconds.
+  path: Assets/Card RPG items/Accessory_ring3.png
+  artifactKey: Guid(6386a967e9e0a3441b546aeaf2aab587) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Card RPG items/Accessory_ring3.png using Guid(6386a967e9e0a3441b546aeaf2aab587) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: 'c79d5e29539fee18d16cb649e7e76f27') in 0.0526346 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000026 seconds.
+  path: Assets/RavenmoreIconPack2023/128/DaggerT2.png
+  artifactKey: Guid(8ad6bf1746dbb7e489aedd271a30b718) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/RavenmoreIconPack2023/128/DaggerT2.png using Guid(8ad6bf1746dbb7e489aedd271a30b718) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: 'a1764d6d91f4b6169f34157bd1b90a84') in 0.048525 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000037 seconds.
+  path: Assets/Card RPG items/Accessory_earring2.png
+  artifactKey: Guid(3f2402d8714a2d943b63faa3fa79fb1c) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Card RPG items/Accessory_earring2.png using Guid(3f2402d8714a2d943b63faa3fa79fb1c) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: 'b0cc47a21a5b9eb9d3fa75c314efae73') in 0.0651592 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 4
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000055 seconds.
+  path: Assets/Card RPG Monsters/skull_2.png
+  artifactKey: Guid(7d67c46e38835f14ead399223d352a2a) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Card RPG Monsters/skull_2.png using Guid(7d67c46e38835f14ead399223d352a2a) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '7519451c34136eea6706c4d4bc13837e') in 0.0582122 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000044 seconds.
+  path: Assets/ravenmore_fantasy_icon_pack_2017/Icon Pack/64x64/axeDouble.png
+  artifactKey: Guid(72fff139330301b42a1ed0d91439e69c) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/ravenmore_fantasy_icon_pack_2017/Icon Pack/64x64/axeDouble.png using Guid(72fff139330301b42a1ed0d91439e69c) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '9e8a78984a0631d30881eb6c526a85df') in 0.0528709 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000034 seconds.
+  path: Assets/RavenmoreIconPack2023/512/PotionRed.png
+  artifactKey: Guid(51bc4066cbfd6be439670c78bec6b96d) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/RavenmoreIconPack2023/512/PotionRed.png using Guid(51bc4066cbfd6be439670c78bec6b96d) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '8b14031056efa8e21e3ca10641c54eb3') in 0.0581411 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000054 seconds.
+  path: Assets/Card RPG Monsters/skeleton_5.png
+  artifactKey: Guid(f2ff67963d12e3b43aa6afae3bd6ac92) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Card RPG Monsters/skeleton_5.png using Guid(f2ff67963d12e3b43aa6afae3bd6ac92) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: 'fa7f5ec1b2eaa2423c0ff1d0f34306f7') in 0.0783031 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000035 seconds.
+  path: Assets/Card RPG items/weapon_axe2.png
+  artifactKey: Guid(ae498fc193c8f6e4287ca6315a14b400) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Card RPG items/weapon_axe2.png using Guid(ae498fc193c8f6e4287ca6315a14b400) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '9610b53354bf5ee23d8d187e20fc58ca') in 0.0957798 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000043 seconds.
+  path: Assets/ravenmore_fantasy_icon_pack_2017/Icon Pack/128x128/axe2.png
+  artifactKey: Guid(56f99cb7019f8fd46beafecaf4f23771) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/ravenmore_fantasy_icon_pack_2017/Icon Pack/128x128/axe2.png using Guid(56f99cb7019f8fd46beafecaf4f23771) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: 'fb7973144538bedc80daa595e15fb291') in 0.0638491 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000031 seconds.
+  path: Assets/RavenmoreIconPack_2019_Beta/Export_256/PlateArmor.png
+  artifactKey: Guid(1d400bc42f7f9334298aad0510c9f212) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/RavenmoreIconPack_2019_Beta/Export_256/PlateArmor.png using Guid(1d400bc42f7f9334298aad0510c9f212) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '4570d55dcb1577e93c2ac98b93ca7d12') in 0.0595459 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 5
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000038 seconds.
+  path: Assets/ravenmore_fantasy_icon_pack_2017/Icon Pack/64x64/sword2.png
+  artifactKey: Guid(cd4051d4344cd714e9f8ab2920937f60) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/ravenmore_fantasy_icon_pack_2017/Icon Pack/64x64/sword2.png using Guid(cd4051d4344cd714e9f8ab2920937f60) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: 'c1ef523c99d2a390abeac2077f609e9f') in 0.0646958 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000098 seconds.
+  path: Assets/RavenmoreIconPack_2019_Beta/Export_64/AxeSingle.png
+  artifactKey: Guid(0626c32b5fade6244b658900932eaba9) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/RavenmoreIconPack_2019_Beta/Export_64/AxeSingle.png using Guid(0626c32b5fade6244b658900932eaba9) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: 'ffbb6b5b5eedf63c6b8dae6b124c4fa4') in 0.0759133 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 8
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000036 seconds.
+  path: Assets/RavenmoreIconPack2023/256/GemGreen.png
+  artifactKey: Guid(6d19b8500e90110429eb401fbea2b688) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/RavenmoreIconPack2023/256/GemGreen.png using Guid(6d19b8500e90110429eb401fbea2b688) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: 'c7f222740147c1bcab60fb49e93b061e') in 0.0695807 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000048 seconds.
+  path: Assets/RavenmoreIconPack_2019_Beta/Export_256/SwordT2.png
+  artifactKey: Guid(46c74fac90b5e5648b6ca24b53b9d9ca) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/RavenmoreIconPack_2019_Beta/Export_256/SwordT2.png using Guid(46c74fac90b5e5648b6ca24b53b9d9ca) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '733f3b80699f8ae925f45036e3b5ebc8') in 0.0736559 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 6
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000035 seconds.
+  path: Assets/RavenmoreIconPack2023/64/HelmetT2.png
+  artifactKey: Guid(dc5d193d0c53d9b46bb002119be77638) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/RavenmoreIconPack2023/64/HelmetT2.png using Guid(dc5d193d0c53d9b46bb002119be77638) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '7aebba597582dbfaed1894b35c4f763d') in 0.0620883 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000038 seconds.
+  path: Assets/ravenmore_fantasy_icon_pack_2017/Icon Pack/128x128/bow.png
+  artifactKey: Guid(6d46a2ff38bd9984f85c24c2892b1da1) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/ravenmore_fantasy_icon_pack_2017/Icon Pack/128x128/bow.png using Guid(6d46a2ff38bd9984f85c24c2892b1da1) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: 'ca8a8083bd34dd246b456d857673a8ac') in 0.0544435 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000050 seconds.
+  path: Assets/RavenmoreIconPack2023/256/TomeGreen.png
+  artifactKey: Guid(63ba0cf4ab4696b49b67e71e5459cf5f) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/RavenmoreIconPack2023/256/TomeGreen.png using Guid(63ba0cf4ab4696b49b67e71e5459cf5f) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '73f9466117cca8e0736c44d5d1c5d549') in 0.0508954 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000032 seconds.
+  path: Assets/RavenmoreIconPack2023
+  artifactKey: Guid(2fbcec307ea032b48914f016b03356fc) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/RavenmoreIconPack2023 using Guid(2fbcec307ea032b48914f016b03356fc) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '56b880a25a3d08112260654b9f16e58c') in 0.02907 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000033 seconds.
+  path: Assets/RavenmoreIconPack2023/64/TomeBlue.png
+  artifactKey: Guid(ce4023098f257764b9fd9c341e770be0) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/RavenmoreIconPack2023/64/TomeBlue.png using Guid(ce4023098f257764b9fd9c341e770be0) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '76180bbb0473fb8506839e91f1fcfbab') in 0.0504037 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000051 seconds.
+  path: Assets/RavenmoreIconPack_2019_Beta/Export_256/HammerTool.png
+  artifactKey: Guid(63596ca225d9f7f409592f8fd79b047d) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/RavenmoreIconPack_2019_Beta/Export_256/HammerTool.png using Guid(63596ca225d9f7f409592f8fd79b047d) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: 'b6c0ac15e8aa3ffc0f0b3ce8313333cf') in 0.0676582 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000037 seconds.
+  path: Assets/RavenmoreIconPack2023/256/FrameSquare.png
+  artifactKey: Guid(abe236200402a58479b1a225687a5fb1) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/RavenmoreIconPack2023/256/FrameSquare.png using Guid(abe236200402a58479b1a225687a5fb1) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: 'f3437a13761f35ce35e0eada51477e92') in 0.0756018 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000038 seconds.
+  path: Assets/ravenmore_fantasy_icon_pack_2017/Icon Pack/128x128/tools.png
+  artifactKey: Guid(eb279892e3a664747aa117b61c4403e9) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/ravenmore_fantasy_icon_pack_2017/Icon Pack/128x128/tools.png using Guid(eb279892e3a664747aa117b61c4403e9) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '0fa1fab0b3fa583a0c67969530935856') in 0.0556306 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000046 seconds.
+  path: Assets/RavenmoreIconPack2023/64/GemYellow.png
+  artifactKey: Guid(0fd02a90afade0f4c879b050567767c9) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/RavenmoreIconPack2023/64/GemYellow.png using Guid(0fd02a90afade0f4c879b050567767c9) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: 'c3edab47305aef395158930f069bb51a') in 0.0487857 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000035 seconds.
+  path: Assets/Card RPG items/weapon_wand1.png
+  artifactKey: Guid(10edfa386168531449b8ab54f492814a) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Card RPG items/weapon_wand1.png using Guid(10edfa386168531449b8ab54f492814a) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '167fd8a5b426c2009bdf63b5554318a0') in 0.0553561 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000045 seconds.
+  path: Assets/RavenmoreIconPack2023/256/PotionYellow.png
+  artifactKey: Guid(c8bd76fa6595aa140b99dcc964842bb2) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/RavenmoreIconPack2023/256/PotionYellow.png using Guid(c8bd76fa6595aa140b99dcc964842bb2) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '256db5fe8875e3920435a68f0306372d') in 0.0658852 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000046 seconds.
+  path: Assets/ravenmore_fantasy_icon_pack_2017/Icon Pack/128x128/wand.png
+  artifactKey: Guid(d6eebc73efc7c9547b573df75a31b7bc) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/ravenmore_fantasy_icon_pack_2017/Icon Pack/128x128/wand.png using Guid(d6eebc73efc7c9547b573df75a31b7bc) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '8c43d56045e7f72392044203a02997dc') in 0.0723355 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000052 seconds.
+  path: Assets/Card RPG items/weapon_club5.png
+  artifactKey: Guid(b39444354b1e3e144a4c8b559bf36d16) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Card RPG items/weapon_club5.png using Guid(b39444354b1e3e144a4c8b559bf36d16) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: 'c49336f88bbb56bc4aad111b97fd7cd1') in 0.0579547 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000049 seconds.
+  path: Assets/RavenmoreIconPack2023/256/Letter.png
+  artifactKey: Guid(e455464bb7a58b24480776013fb59287) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/RavenmoreIconPack2023/256/Letter.png using Guid(e455464bb7a58b24480776013fb59287) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '0edf25d875ee9623658fe91acbf98464') in 0.0544615 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000056 seconds.
+  path: Assets/ravenmore_fantasy_icon_pack_2017/Icon Pack/128x128/armor.png
+  artifactKey: Guid(02b3c8dbb8b0ce44fb892358dbdfd794) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/ravenmore_fantasy_icon_pack_2017/Icon Pack/128x128/armor.png using Guid(02b3c8dbb8b0ce44fb892358dbdfd794) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: 'd423d712b8b03558a0d7172d505ec1c5') in 0.0958276 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000035 seconds.
+  path: Assets/RavenmoreIconPack_2019_Beta/Export_256/TomeBlue.png
+  artifactKey: Guid(080c597d7bdc5d9478454159f7e030f9) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/RavenmoreIconPack_2019_Beta/Export_256/TomeBlue.png using Guid(080c597d7bdc5d9478454159f7e030f9) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: 'c55de9c29e5185f727e24ac641ac9a9d') in 0.0780336 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000061 seconds.
+  path: Assets/ravenmore_fantasy_icon_pack_2017/Icon Pack/128x128/Boots.png
+  artifactKey: Guid(cd63af75fab4bf742936c35f4b139bd6) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/ravenmore_fantasy_icon_pack_2017/Icon Pack/128x128/Boots.png using Guid(cd63af75fab4bf742936c35f4b139bd6) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '6e5cb427291d65358af7a87c0264a5d8') in 0.0624817 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000041 seconds.
+  path: Assets/RavenmoreIconPack2023/512/Letter.png
+  artifactKey: Guid(8137a1e54381e0b41981458cb4c1fc88) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/RavenmoreIconPack2023/512/Letter.png using Guid(8137a1e54381e0b41981458cb4c1fc88) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: 'e868d1b031bb4739e11500d79d929cbd') in 0.0614551 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000059 seconds.
+  path: Assets/RavenmoreIconPack_2019_Beta/Export_256/Map.png
+  artifactKey: Guid(b38243a216393e14c854e69ad63b20d9) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/RavenmoreIconPack_2019_Beta/Export_256/Map.png using Guid(b38243a216393e14c854e69ad63b20d9) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: 'cfe256f26bed1bb4ca7d61fc580a557a') in 0.0593011 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 4
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000048 seconds.
+  path: Assets/RavenmoreIconPack2023/64/Scroll.png
+  artifactKey: Guid(afb02bc688e8b734ea9fbdd8abe18a20) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/RavenmoreIconPack2023/64/Scroll.png using Guid(afb02bc688e8b734ea9fbdd8abe18a20) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: 'b89ae8cbe25f8f75387cda78cd617a88') in 0.0587983 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000050 seconds.
+  path: Assets/ravenmore_fantasy_icon_pack_2017/Icon Pack/64x64/tools.png
+  artifactKey: Guid(4fac0b1919b815c41aeee9ba5b98411f) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/ravenmore_fantasy_icon_pack_2017/Icon Pack/64x64/tools.png using Guid(4fac0b1919b815c41aeee9ba5b98411f) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '31ac7bdf1e82a5e27f642a5289d83d38') in 0.055948 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000048 seconds.
+  path: Assets/ravenmore_fantasy_icon_pack_2017/Icon Pack/64x64/leather2.png
+  artifactKey: Guid(1826de8aba79a794e89e50f01622e5f4) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/ravenmore_fantasy_icon_pack_2017/Icon Pack/64x64/leather2.png using Guid(1826de8aba79a794e89e50f01622e5f4) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '4ef2d980e7ec43c4aa63ba27e7ca7b49') in 0.055269 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000029 seconds.
+  path: Assets/RavenmoreIconPack2023/128/GemYellow.png
+  artifactKey: Guid(ae98c31496e6fc54cb20403f907c2e7f) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/RavenmoreIconPack2023/128/GemYellow.png using Guid(ae98c31496e6fc54cb20403f907c2e7f) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '29ec33d7c4cf83c5092c841d8f1de3b8') in 0.0579065 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000051 seconds.
+  path: Assets/ravenmore_fantasy_icon_pack_2017/Icon Pack/128x128/leather.png
+  artifactKey: Guid(196944d6bbd4d00418085228e94c922a) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/ravenmore_fantasy_icon_pack_2017/Icon Pack/128x128/leather.png using Guid(196944d6bbd4d00418085228e94c922a) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: 'a96a5ae914bb8de9bca85b1a83e81851') in 0.0499765 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000057 seconds.
+  path: Assets/RavenmoreIconPack2023/256
+  artifactKey: Guid(fb0bbf2268df5e94592ed0a8b475b9ad) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/RavenmoreIconPack2023/256 using Guid(fb0bbf2268df5e94592ed0a8b475b9ad) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '1318557e93a8c553edc7de3e01c50cae') in 0.0245816 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000040 seconds.
+  path: Assets/RavenmoreIconPack_2019_Beta/Export_256/Scroll.png
+  artifactKey: Guid(28075e93bc8046f4d8e2635f9f7d6a76) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/RavenmoreIconPack_2019_Beta/Export_256/Scroll.png using Guid(28075e93bc8046f4d8e2635f9f7d6a76) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '5ca4d6b9c6d9e839f59991eff9e9dc27') in 0.0678236 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 4
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000031 seconds.
+  path: Assets/RavenmoreIconPack_2019_Beta/Export_64/Wand.png
+  artifactKey: Guid(7d88462f7d89f7e4195e2ec72eb6f015) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/RavenmoreIconPack_2019_Beta/Export_64/Wand.png using Guid(7d88462f7d89f7e4195e2ec72eb6f015) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '6a00e8dab7674d2efe7bdd6649482741') in 0.0558446 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000052 seconds.
+  path: Assets/Card RPG Monsters/orc_3.png
+  artifactKey: Guid(db019c818b3cb6148a14691194ed5d67) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Card RPG Monsters/orc_3.png using Guid(db019c818b3cb6148a14691194ed5d67) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '5679c31205fa85e7a7227b21bcf4f8cf') in 0.0617089 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000028 seconds.
+  path: Assets/ravenmore_fantasy_icon_pack_2017/Icon Pack/64x64/shield.png
+  artifactKey: Guid(50e595f0075e6f84fb671286c8238b50) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/ravenmore_fantasy_icon_pack_2017/Icon Pack/64x64/shield.png using Guid(50e595f0075e6f84fb671286c8238b50) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '2c0cffb2d496a6ad24f5521690839dbe') in 0.0525281 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000045 seconds.
+  path: Assets/RavenmoreIconPack_2019_Beta/Export_64/AxeDouble.png
+  artifactKey: Guid(16e1a449ba9175347b48e9bfc0ca4531) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/RavenmoreIconPack_2019_Beta/Export_64/AxeDouble.png using Guid(16e1a449ba9175347b48e9bfc0ca4531) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: 'a0e61220215c5382d2c49d3172e9603f') in 0.0594563 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000061 seconds.
+  path: Assets/RavenmoreIconPack2023/128/ArmorT1.png
+  artifactKey: Guid(cbe591b40f7dfa64dae60c72f9801e02) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/RavenmoreIconPack2023/128/ArmorT1.png using Guid(cbe591b40f7dfa64dae60c72f9801e02) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: 'dfaa641aeef8a6966f1926c9f5cb6c10') in 0.0595392 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000034 seconds.
+  path: Assets/ravenmore_fantasy_icon_pack_2017/Icon Pack/128x128/axeDouble.png
+  artifactKey: Guid(242e42472dfab5a448683b8c0b8a6b4b) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/ravenmore_fantasy_icon_pack_2017/Icon Pack/128x128/axeDouble.png using Guid(242e42472dfab5a448683b8c0b8a6b4b) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: 'c0fc3e7a0c6e75fd52bae5518594fc2b') in 0.0649275 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 4
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000040 seconds.
+  path: Assets/RavenmoreIconPack2023/128/ShieldLargeT1.png
+  artifactKey: Guid(7c26a3a3e4ef6bd4ab9f31632f7fa46e) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/RavenmoreIconPack2023/128/ShieldLargeT1.png using Guid(7c26a3a3e4ef6bd4ab9f31632f7fa46e) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '0e3eedb500ccd6fd4c48204695bbd0c4') in 0.0564481 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000067 seconds.
+  path: Assets/RavenmoreIconPack_2019_Beta/Export_256/SpearT2.png
+  artifactKey: Guid(4f1a1b4d039b43547a84e6952857c23f) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/RavenmoreIconPack_2019_Beta/Export_256/SpearT2.png using Guid(4f1a1b4d039b43547a84e6952857c23f) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '2d02b513230d92e50b2df3c3e234cf28') in 0.0718845 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 5
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000037 seconds.
+  path: Assets/RavenmoreIconPack_2019_Beta/Export_64/SpearT2.png
+  artifactKey: Guid(b635f88b4c408c5418539ae7ff297e7f) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/RavenmoreIconPack_2019_Beta/Export_64/SpearT2.png using Guid(b635f88b4c408c5418539ae7ff297e7f) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: 'a0e329093379f1213c44e1e62b0d2208') in 0.0698601 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 4
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000065 seconds.
+  path: Assets/RavenmoreIconPack2023/512/Coin.png
+  artifactKey: Guid(9cfcede8355206048ae5acfa2573f729) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/RavenmoreIconPack2023/512/Coin.png using Guid(9cfcede8355206048ae5acfa2573f729) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '91cbcfe48b328064179624f446908ac6') in 0.0465268 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000047 seconds.
+  path: Assets/RavenmoreIconPack2023/256/PotionBlue.png
+  artifactKey: Guid(a506f63b086ed024bad40ee4276c81c9) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/RavenmoreIconPack2023/256/PotionBlue.png using Guid(a506f63b086ed024bad40ee4276c81c9) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '8d2b151649a654a1324a403bb47572ae') in 0.0406871 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000035 seconds.
+  path: Assets/RavenmoreIconPack2023/64/TomeGreen.png
+  artifactKey: Guid(d98a22239cade8948a971656584c3cfb) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/RavenmoreIconPack2023/64/TomeGreen.png using Guid(d98a22239cade8948a971656584c3cfb) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '418b6725bb0985a0c5992a16c7fe2ea8') in 0.0453743 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000038 seconds.
+  path: Assets/RavenmoreIconPack2023/128/HelmetT1.png
+  artifactKey: Guid(0c6d97c4f67f3674aa9c3237f3e3fd6f) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/RavenmoreIconPack2023/128/HelmetT1.png using Guid(0c6d97c4f67f3674aa9c3237f3e3fd6f) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: 'eec6985f8004e60a1c4a1986d809f400') in 0.0611014 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000065 seconds.
+  path: Assets/RavenmoreIconPack2023/512/SwordT2.png
+  artifactKey: Guid(95e9a5708c0d81840a49ad27d28bff77) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/RavenmoreIconPack2023/512/SwordT2.png using Guid(95e9a5708c0d81840a49ad27d28bff77) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '101ff42a7d43e48f7eff46620da75c5d') in 0.0462521 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000028 seconds.
+  path: Assets/RavenmoreIconPack2023/64/Map.png
+  artifactKey: Guid(e051f4b9a1522484fa07de00ce84029c) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/RavenmoreIconPack2023/64/Map.png using Guid(e051f4b9a1522484fa07de00ce84029c) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '1dabf9af47bc3bb11ef857131d058858') in 0.0478666 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000038 seconds.
+  path: Assets/RavenmoreIconPack_2019_Beta/Export_64/Helmet.png
+  artifactKey: Guid(1c1f4e407891d3d47addd1558879afe3) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/RavenmoreIconPack_2019_Beta/Export_64/Helmet.png using Guid(1c1f4e407891d3d47addd1558879afe3) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '85f3377b312a73c0a5bc35ebc6d2e153') in 0.0450492 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000063 seconds.
+  path: Assets/ravenmore_fantasy_icon_pack_2017/Icon Pack/128x128/star.png
+  artifactKey: Guid(1ef93ca0e4485cf48939c313f887f516) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/ravenmore_fantasy_icon_pack_2017/Icon Pack/128x128/star.png using Guid(1ef93ca0e4485cf48939c313f887f516) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '26eb8638e94c9cdaa9e09798f25f246c') in 0.0644169 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000030 seconds.
+  path: Assets/RavenmoreIconPack2023/64/SpearT1.png
+  artifactKey: Guid(1434b77a042972444bed5de32b00e690) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/RavenmoreIconPack2023/64/SpearT1.png using Guid(1434b77a042972444bed5de32b00e690) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: 'bd67c7a85ba5b0bbb799705437016133') in 0.063202 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000032 seconds.
+  path: Assets/Card RPG Monsters/skull_1.png
+  artifactKey: Guid(9c784574112d3e04eb1737d98d465bc9) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Card RPG Monsters/skull_1.png using Guid(9c784574112d3e04eb1737d98d465bc9) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '328fa01823bf03694254abc95f775bb2') in 0.0667453 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000053 seconds.
+  path: Assets/Card RPG items/armor_cloth1.png
+  artifactKey: Guid(5803766123468ab4d9c440d97c756096) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Card RPG items/armor_cloth1.png using Guid(5803766123468ab4d9c440d97c756096) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: 'feb5faa528681519927e71b7f29b387a') in 0.0642395 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000025 seconds.
+  path: Assets/RavenmoreIconPack_2019_Beta/Export_256/HeartHalf.png
+  artifactKey: Guid(4f40f790953bf2c4aba365e1ff025a44) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/RavenmoreIconPack_2019_Beta/Export_256/HeartHalf.png using Guid(4f40f790953bf2c4aba365e1ff025a44) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '43d59f0b85eb3c25fc99e8df744fd4ba') in 0.0588256 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 4
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000037 seconds.
+  path: Assets/ravenmore_fantasy_icon_pack_2017/Icon Pack/64x64/shield_wood.png
+  artifactKey: Guid(48b6f78efd1629a479a20b4f0399b0f1) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/ravenmore_fantasy_icon_pack_2017/Icon Pack/64x64/shield_wood.png using Guid(48b6f78efd1629a479a20b4f0399b0f1) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: 'b165bfae1f31c11e2d1af604bb7bc8fd') in 0.0627723 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000050 seconds.
+  path: Assets/Card RPG items/weapon_axe3.png
+  artifactKey: Guid(af81a39f55cefcb4980c76512c6ffa6a) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Card RPG items/weapon_axe3.png using Guid(af81a39f55cefcb4980c76512c6ffa6a) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: 'd9273cb8d0a06cef95096720811e1297') in 0.0668458 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000032 seconds.
+  path: Assets/RavenmoreIconPack2023/256/HeartFull.png
+  artifactKey: Guid(e8378a8d87b07fb42a56c36b36791d82) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/RavenmoreIconPack2023/256/HeartFull.png using Guid(e8378a8d87b07fb42a56c36b36791d82) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: 'df9f8d3bdff1d23d38e6359c92f4f393') in 0.061789 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000052 seconds.
+  path: Assets/RavenmoreIconPack2023/256/HeartHalf.png
+  artifactKey: Guid(16475413be7970040b717d1a7939a612) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/RavenmoreIconPack2023/256/HeartHalf.png using Guid(16475413be7970040b717d1a7939a612) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '5747b350fa1e9cfd93096306b9f79851') in 0.0528351 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000045 seconds.
+  path: Assets/ravenmore_fantasy_icon_pack_2017/Icon Pack/64x64/backpack.png
+  artifactKey: Guid(168ba853d11dcae45a1134ad3254ed31) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/ravenmore_fantasy_icon_pack_2017/Icon Pack/64x64/backpack.png using Guid(168ba853d11dcae45a1134ad3254ed31) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '2b7c03815c1bb339b8947c6b987b65e4') in 0.0589959 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000035 seconds.
+  path: Assets/RavenmoreIconPack2023/64/TomeRed.png
+  artifactKey: Guid(fbd1f602b8160c7459cdf501e9885c36) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/RavenmoreIconPack2023/64/TomeRed.png using Guid(fbd1f602b8160c7459cdf501e9885c36) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '892ab05aaede5d8e642f0343df563ceb') in 0.0445357 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000035 seconds.
+  path: Assets/ravenmore_fantasy_icon_pack_2017/Icon Pack/64x64/shieldSmall.png
+  artifactKey: Guid(22eb01ed939fdc047a56a88f2e8c239b) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/ravenmore_fantasy_icon_pack_2017/Icon Pack/64x64/shieldSmall.png using Guid(22eb01ed939fdc047a56a88f2e8c239b) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '15f24ff8298e8dfba62df509c17d7a5f') in 0.0530779 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
