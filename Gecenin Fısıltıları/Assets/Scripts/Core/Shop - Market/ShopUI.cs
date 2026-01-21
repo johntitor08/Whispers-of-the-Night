@@ -26,7 +26,7 @@ public class ShopUI : MonoBehaviour
     [Header("Scroll Settings")]
     public ScrollRect scrollRect;
 
-    private System.Collections.Generic.List<ShopSlot> slots = new();
+    private readonly System.Collections.Generic.List<ShopSlot> slots = new();
 
     void Awake()
     {
@@ -53,10 +53,14 @@ public class ShopUI : MonoBehaviour
             refreshButton.onClick.AddListener(RefreshShop);
 
         // Initial setup
-        shopPanel?.SetActive(false);
+        if (shopPanel != null)
+            shopPanel.SetActive(false);
         RefreshShop();
         UpdateCurrency();
-        UpdateMarketStatus(TimePhaseManager.Instance?.currentPhase ?? TimePhase.Morning);
+        if (TimePhaseManager.Instance != null)
+            UpdateMarketStatus(TimePhaseManager.Instance.currentPhase);
+        else
+            UpdateMarketStatus(TimePhase.Morning);
     }
 
     public void OpenShop()
@@ -69,15 +73,20 @@ public class ShopUI : MonoBehaviour
             return;
         }
 
-        shopPanel?.SetActive(true);
+        if (shopPanel != null)
+            shopPanel.SetActive(true);
+
         RefreshShop();
         UpdateCurrency();
     }
 
     public void CloseShop()
     {
-        shopPanel?.SetActive(false);
-        marketClosedPanel?.SetActive(false);
+        if (shopPanel != null)
+            shopPanel.SetActive(false);
+
+        if (marketClosedPanel != null)
+            marketClosedPanel.SetActive(false);
     }
 
     bool IsMarketClosed()

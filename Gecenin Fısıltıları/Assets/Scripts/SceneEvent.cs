@@ -20,6 +20,9 @@ public class SceneEvent : MonoBehaviour
     public Button equipmentIcon;
     public Button statsIcon;
 
+    [Header("Close Buttons")]
+    public Button closeMapButton;
+
     [Header("UI Panels (Auto-detect)")]
     public GameObject profilePanel;
     public GameObject inventoryPanel;
@@ -40,6 +43,7 @@ public class SceneEvent : MonoBehaviour
             Destroy(gameObject);
             return;
         }
+
         Instance = this;
         DontDestroyOnLoad(gameObject);
     }
@@ -49,8 +53,11 @@ public class SceneEvent : MonoBehaviour
         // Setup backgrounds
         if (bg1 != null)
             bg1.SetActive(true);
+
         if (bg2 != null)
             bg2.SetActive(false);
+
+        // Setup character
         if (char1 != null)
             char1.SetActive(true);
 
@@ -88,6 +95,9 @@ public class SceneEvent : MonoBehaviour
 
         if (statsIcon != null)
             statsIcon.onClick.AddListener(() => TogglePanel(statsPanel, "Stats"));
+
+        if (closeMapButton != null)
+            closeMapButton.onClick.AddListener(() => HideAllPanels());
     }
 
     void TogglePanel(GameObject panel, string panelName)
@@ -142,6 +152,7 @@ public class SceneEvent : MonoBehaviour
     {
         if (bg1 != null)
             bg1.SetActive(false);
+
         if (bg2 != null)
             bg2.SetActive(true);
     }

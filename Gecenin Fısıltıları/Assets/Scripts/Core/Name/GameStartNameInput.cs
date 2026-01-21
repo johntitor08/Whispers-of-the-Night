@@ -397,6 +397,11 @@ public class GameStartNameInput : MonoBehaviour
             // Already has starting currency from profile
         }
 
+        if (DialogueManager.Instance != null)
+        {
+            DialogueManager.Instance.StartDialogue(DialogueManager.Instance.startNodeForButton);
+        }
+
         // Show tutorial or first scene
         Debug.Log("Game started!");
     }

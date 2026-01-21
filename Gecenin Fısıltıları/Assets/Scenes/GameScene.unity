@@ -918,7 +918,7 @@ Transform:
   m_GameObject: {fileID: 1268302799}
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: 447.5, y: 158.41321, z: 0}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
@@ -1127,7 +1127,7 @@ Transform:
   m_GameObject: {fileID: 1961050456}
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: 657.3099, y: 251.625, z: 0}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
@@ -1171,6 +1171,7 @@ MonoBehaviour:
   mapIcon: {fileID: 2120820877064393195}
   equipmentIcon: {fileID: 2120820877064393194}
   statsIcon: {fileID: 2120820877064393193}
+  closeMapButton: {fileID: 2594944352528843050}
   profilePanel: {fileID: 2388009510677104835}
   inventoryPanel: {fileID: 6951560192318252924}
   shopPanel: {fileID: 2406450613633862526}
@@ -2828,6 +2829,10 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 7467461412577206680, guid: 674437139791b754f84b888a2f7ee82a, type: 3}
+      propertyPath: m_IsActive
+      value: 0
+      objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -2838,6 +2843,17 @@ GameObject:
   m_CorrespondingSourceObject: {fileID: 7467461412577206680, guid: 674437139791b754f84b888a2f7ee82a, type: 3}
   m_PrefabInstance: {fileID: 2594944352528843048}
   m_PrefabAsset: {fileID: 0}
+--- !u!114 &2594944352528843050 stripped
+MonoBehaviour:
+  m_CorrespondingSourceObject: {fileID: 3135999356595691808, guid: 674437139791b754f84b888a2f7ee82a, type: 3}
+  m_PrefabInstance: {fileID: 2594944352528843048}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 4e29b1a8efbd4b44bb3f3716e73f07ff, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: UnityEngine.UI::UnityEngine.UI.Button
 --- !u!1001 &3118180884494587116
 PrefabInstance:
   m_ObjectHideFlags: 0
