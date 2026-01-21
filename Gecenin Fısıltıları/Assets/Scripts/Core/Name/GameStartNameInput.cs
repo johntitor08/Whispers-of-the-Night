@@ -5,6 +5,7 @@ using System.Collections;
 
 public class GameStartNameInput : MonoBehaviour
 {
+    private static WaitForSeconds _waitForSeconds0_5 = new WaitForSeconds(0.5f);
     public static GameStartNameInput Instance;
 
     [Header("Panels")]
@@ -145,7 +146,8 @@ public class GameStartNameInput : MonoBehaviour
 
     IEnumerator FocusInputField()
     {
-        yield return new WaitForSeconds(0.5f);
+        yield return _waitForSeconds0_5;
+
         if (nameInputField != null)
         {
             nameInputField.ActivateInputField();
@@ -277,6 +279,7 @@ public class GameStartNameInput : MonoBehaviour
             if (lowerText.Contains(badWord.ToLower()))
                 return true;
         }
+
         return false;
     }
 
