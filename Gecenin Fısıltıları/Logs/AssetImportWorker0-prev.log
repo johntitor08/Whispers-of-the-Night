@@ -1,9 +1,9 @@
 [Licensing::Module] Trying to connect to existing licensing client channel...
 Built from '6000.2/respin/6000.2.6f2-cc51a95c03' branch; Version is '6000.2.6f2 (4a4dcaec6541) revision 4869578'; Using compiler version '194234433'; Build Type 'Release'
-[Licensing::IpcConnector] Successfully connected to: "LicenseClient-johnt" at "2026-01-21T09:14:08.0228012Z"
 OS: 'Windows 11  (10.0.26200) 64bit Core' Language: 'tr' Physical Memory: 15713 MB
+[Licensing::IpcConnector] Successfully connected to: "LicenseClient-johnt" at "2026-01-21T17:08:25.8022199Z"
 BatchMode: 1, IsHumanControllingUs: 0, StartBugReporterOnCrash: 0, Is64bit: 1
-Date: 2026-01-21T09:14:08Z
+Date: 2026-01-21T17:08:25Z
 
 COMMAND LINE ARGUMENTS:
 C:\Program Files\Unity\Hub\Editor\6000.2.6f2\Editor\Unity.exe
@@ -17,7 +17,7 @@ C:/Users/johnt/Desktop/Programming/Project/C# - .NET Framework/Unity/Whispers-of
 -logFile
 Logs/AssetImportWorker0.log
 -srvPort
-51917
+57181
 -licensingIpc
 LicenseClient-johnt
 -job-worker-count
@@ -65,18 +65,18 @@ C:/Users/johnt/Desktop/Programming/Project/C# - .NET Framework/Unity/Whispers-of
     "memorysetup-temp-allocator-size-gi-baking-worker=262144"
     "memorysetup-temp-allocator-size-gi-baking-worker=262144"
     "memorysetup-temp-allocator-size-gfx=262144"
-Player connection [34164]  Target information:
+Player connection [28000]  Target information:
 
-Player connection [34164]  * "[IP] 192.168.56.1 [Port] 0 [Flags] 2 [Guid] 3671091622 [EditorId] 3671091622 [Version] 1048832 [Id] WindowsEditor(7,EREN) [Debug] 1 [PackageName] WindowsEditor [ProjectName] Editor" 
+Player connection [28000]  * "[IP] 192.168.56.1 [Port] 0 [Flags] 2 [Guid] 2997993149 [EditorId] 2997993149 [Version] 1048832 [Id] WindowsEditor(7,EREN) [Debug] 1 [PackageName] WindowsEditor [ProjectName] Editor" 
 
-Player connection [34164]  * "[IP] 172.24.64.1 [Port] 0 [Flags] 2 [Guid] 3671091622 [EditorId] 3671091622 [Version] 1048832 [Id] WindowsEditor(7,EREN) [Debug] 1 [PackageName] WindowsEditor [ProjectName] Editor" 
+Player connection [28000]  * "[IP] 172.24.64.1 [Port] 0 [Flags] 2 [Guid] 2997993149 [EditorId] 2997993149 [Version] 1048832 [Id] WindowsEditor(7,EREN) [Debug] 1 [PackageName] WindowsEditor [ProjectName] Editor" 
 
-Player connection [34164]  * "[IP] 172.16.0.2 [Port] 0 [Flags] 2 [Guid] 3671091622 [EditorId] 3671091622 [Version] 1048832 [Id] WindowsEditor(7,EREN) [Debug] 1 [PackageName] WindowsEditor [ProjectName] Editor" 
+Player connection [28000]  * "[IP] 172.16.0.2 [Port] 0 [Flags] 2 [Guid] 2997993149 [EditorId] 2997993149 [Version] 1048832 [Id] WindowsEditor(7,EREN) [Debug] 1 [PackageName] WindowsEditor [ProjectName] Editor" 
 
-Player connection [34164]  * "[IP] 192.168.1.100 [Port] 0 [Flags] 2 [Guid] 3671091622 [EditorId] 3671091622 [Version] 1048832 [Id] WindowsEditor(7,EREN) [Debug] 1 [PackageName] WindowsEditor [ProjectName] Editor" 
+Player connection [28000]  * "[IP] 192.168.1.100 [Port] 0 [Flags] 2 [Guid] 2997993149 [EditorId] 2997993149 [Version] 1048832 [Id] WindowsEditor(7,EREN) [Debug] 1 [PackageName] WindowsEditor [ProjectName] Editor" 
 
-Player connection [34164] Host joined multi-casting on [225.0.0.222:54997]...
-Player connection [34164] Host joined alternative multi-casting on [225.0.0.222:34997]...
+Player connection [28000] Host joined multi-casting on [225.0.0.222:54997]...
+Player connection [28000] Host joined alternative multi-casting on [225.0.0.222:34997]...
 JobSystem: Creating JobQueue using job-worker-count value 5
 Input System module state changed to: Initialized.
 [Physics::Module] Initialized fallback backend.
@@ -85,13 +85,13 @@ Input System module state changed to: Initialized.
 [Licensing::Module] LicensingClient has failed validation; ignoring
 [Licensing::Client] Handshaking with LicensingClient:
   Version:                 1.17.4+4293ba1
-  Session Id:              6639b213a95b484b90c2723518157c5d
+  Session Id:              1cf1ac685d1e44428a5b77933f7128c9
   Correlation Id:          354a5c7a648e8fe7d0327d629ad57792
-  External correlation Id: 7609969804210256063
+  External correlation Id: 3734802137698833707
   Machine Id:              9mTSOqlXAJDPIXAfLuYz5g7U+Qo=
-[Licensing::Module] Successfully connected to LicensingClient on channel: "LicenseClient-johnt" (connect: 0.00s, validation: 0.00s, handshake: 0.09s)
-[Licensing::IpcConnector] Successfully connected to: "LicenseClient-johnt-notifications" at "2026-01-21T09:14:08.1141474Z"
-[Licensing::Module] Licensing Background thread has ended after 0.09s
+[Licensing::Module] Successfully connected to LicensingClient on channel: "LicenseClient-johnt" (connect: 0.00s, validation: 0.00s, handshake: 0.11s)
+[Licensing::IpcConnector] Successfully connected to: "LicenseClient-johnt-notifications" at "2026-01-21T17:08:25.9165427Z"
+[Licensing::Module] Licensing Background thread has ended after 0.12s
 Library Redirect Path: Library/
 [Physics::Module] Selected backend.
 [Physics::Module] Name: PhysX
@@ -99,7 +99,7 @@ Library Redirect Path: Library/
 [Physics::Module] SDK Version: 4.1.2
 [Physics::Module] Integration Version: 1.0.0
 [Physics::Module] Threading Mode: Multi-Threaded
-Refreshing native plugins compatible for Editor in 6.29 ms, found 4 plugins.
+Refreshing native plugins compatible for Editor in 7.17 ms, found 4 plugins.
 Preloading 0 native plugins for Editor in 0.00 ms.
 Initialize engine version: 6000.2.6f2 (4a4dcaec6541)
 [Subsystems] Discovering subsystems at path C:/Program Files/Unity/Hub/Editor/6000.2.6f2/Editor/Data/Resources/UnitySubsystems
@@ -117,7 +117,7 @@ Initialize mono
 Mono path[0] = 'C:/Program Files/Unity/Hub/Editor/6000.2.6f2/Editor/Data/Managed'
 Mono path[1] = 'C:/Program Files/Unity/Hub/Editor/6000.2.6f2/Editor/Data/MonoBleedingEdge/lib/mono/unityjit-win32'
 Mono config path = 'C:/Program Files/Unity/Hub/Editor/6000.2.6f2/Editor/Data/MonoBleedingEdge/etc'
-Using monoOptions --debugger-agent=transport=dt_socket,embedding=1,server=y,suspend=n,address=127.0.0.1:56364
+Using monoOptions --debugger-agent=transport=dt_socket,embedding=1,server=y,suspend=n,address=127.0.0.1:56456
 Begin MonoManager ReloadAssembly
 Registering precompiled unity dll's ...
 Register platform support module: C:/Program Files/Unity/Hub/Editor/6000.2.6f2/Editor/Data/PlaybackEngines/WindowsStandaloneSupport/UnityEditor.WindowsStandalone.Extensions.dll
@@ -128,40 +128,40 @@ Register platform support module: C:/Program Files/Unity/Hub/Editor/6000.2.6f2/E
   Type: Assigned
   Expiration: Unlimited
 Register platform support module: C:/Program Files/Unity/Hub/Editor/6000.2.6f2/Editor/Data/PlaybackEngines/MetroSupport/UnityEditor.UWP.Extensions.dll
-Registered in 0.007172 seconds.
-- Loaded All Assemblies, in  0.866 seconds
+Registered in 0.012494 seconds.
+- Loaded All Assemblies, in  1.084 seconds
 Native extension for UWP target not found
 Native extension for WindowsStandalone target not found
 Mono: successfully reloaded assembly
-- Finished resetting the current domain, in  0.804 seconds
-Domain Reload Profiling: 1666ms
-	BeginReloadAssembly (278ms)
+- Finished resetting the current domain, in  0.975 seconds
+Domain Reload Profiling: 2053ms
+	BeginReloadAssembly (352ms)
 		ExecutionOrderSort (0ms)
 		DisableScriptedObjects (0ms)
 		BackupInstance (0ms)
 		ReleaseScriptingObjects (0ms)
 		CreateAndSetChildDomain (1ms)
-	RebuildCommonClasses (79ms)
-	RebuildNativeTypeToScriptingClass (27ms)
-	initialDomainReloadingComplete (115ms)
-	LoadAllAssembliesAndSetupDomain (364ms)
-		LoadAssemblies (273ms)
+	RebuildCommonClasses (110ms)
+	RebuildNativeTypeToScriptingClass (30ms)
+	initialDomainReloadingComplete (145ms)
+	LoadAllAssembliesAndSetupDomain (440ms)
+		LoadAssemblies (347ms)
 		RebuildTransferFunctionScriptingTraits (0ms)
-		AnalyzeDomain (358ms)
-			TypeCache.Refresh (355ms)
-				TypeCache.ScanAssembly (332ms)
+		AnalyzeDomain (431ms)
+			TypeCache.Refresh (429ms)
+				TypeCache.ScanAssembly (397ms)
 			BuildScriptInfoCaches (0ms)
 			ResolveRequiredComponents (1ms)
-	FinalizeReload (804ms)
+	FinalizeReload (976ms)
 		ReleaseScriptCaches (0ms)
 		RebuildScriptCaches (0ms)
-		SetupLoadedEditorAssemblies (731ms)
+		SetupLoadedEditorAssemblies (864ms)
 			LogAssemblyErrors (0ms)
-			InitializePlatformSupportModulesInManaged (134ms)
+			InitializePlatformSupportModulesInManaged (126ms)
 			SetLoadedEditorAssemblies (10ms)
-			BeforeProcessingInitializeOnLoad (161ms)
-			ProcessInitializeOnLoadAttributes (302ms)
-			ProcessInitializeOnLoadMethodAttributes (124ms)
+			BeforeProcessingInitializeOnLoad (203ms)
+			ProcessInitializeOnLoadAttributes (387ms)
+			ProcessInitializeOnLoadMethodAttributes (138ms)
 			AfterProcessingInitializeOnLoad (0ms)
 			EditorAssembliesLoaded (0ms)
 		ExecutionOrderSort2 (0ms)
@@ -181,8 +181,8 @@ DirectoryNotFoundException: Could not find a part of the path "C:\Users\johnt\De
   at UnityEditor.AssemblyValidation.LoadAssemblyDefinitions (System.String[] assemblyPaths, System.String[] searchPaths) [0x00048] in <8081513dc2364383b8289d30d2169b2e>:0 
   at UnityEditor.AssemblyValidation.ValidateAssemblies (System.String[] assemblyPaths, System.Boolean enableLogging) [0x00007] in <8081513dc2364383b8289d30d2169b2e>:0 
 
-- Loaded All Assemblies, in  1.570 seconds
-Refreshing native plugins compatible for Editor in 4.70 ms, found 4 plugins.
+- Loaded All Assemblies, in  1.656 seconds
+Refreshing native plugins compatible for Editor in 4.55 ms, found 4 plugins.
 Native extension for UWP target not found
 Native extension for WindowsStandalone target not found
 Package Manager log level set to [2]
@@ -190,372 +190,80 @@ Package Manager log level set to [2]
 [Package Manager] Unable to send message (not connected to server process).
 [Package Manager] Cannot connect to Unity Package Manager local server
 Mono: successfully reloaded assembly
-- Finished resetting the current domain, in  2.288 seconds
-Domain Reload Profiling: 3850ms
-	BeginReloadAssembly (411ms)
+- Finished resetting the current domain, in  2.131 seconds
+Domain Reload Profiling: 3778ms
+	BeginReloadAssembly (393ms)
 		ExecutionOrderSort (0ms)
-		DisableScriptedObjects (14ms)
+		DisableScriptedObjects (17ms)
 		BackupInstance (0ms)
 		ReleaseScriptingObjects (0ms)
-		CreateAndSetChildDomain (67ms)
-	RebuildCommonClasses (70ms)
-	RebuildNativeTypeToScriptingClass (23ms)
-	initialDomainReloadingComplete (87ms)
-	LoadAllAssembliesAndSetupDomain (970ms)
-		LoadAssemblies (560ms)
+		CreateAndSetChildDomain (63ms)
+	RebuildCommonClasses (82ms)
+	RebuildNativeTypeToScriptingClass (32ms)
+	initialDomainReloadingComplete (98ms)
+	LoadAllAssembliesAndSetupDomain (1041ms)
+		LoadAssemblies (603ms)
 		RebuildTransferFunctionScriptingTraits (0ms)
-		AnalyzeDomain (647ms)
-			TypeCache.Refresh (424ms)
-				TypeCache.ScanAssembly (392ms)
-			BuildScriptInfoCaches (187ms)
-			ResolveRequiredComponents (28ms)
-	FinalizeReload (2289ms)
+		AnalyzeDomain (662ms)
+			TypeCache.Refresh (460ms)
+				TypeCache.ScanAssembly (434ms)
+			BuildScriptInfoCaches (164ms)
+			ResolveRequiredComponents (30ms)
+	FinalizeReload (2132ms)
 		ReleaseScriptCaches (0ms)
 		RebuildScriptCaches (0ms)
-		SetupLoadedEditorAssemblies (1970ms)
+		SetupLoadedEditorAssemblies (1825ms)
 			LogAssemblyErrors (0ms)
-			InitializePlatformSupportModulesInManaged (5ms)
+			InitializePlatformSupportModulesInManaged (4ms)
 			SetLoadedEditorAssemblies (10ms)
-			BeforeProcessingInitializeOnLoad (417ms)
-			ProcessInitializeOnLoadAttributes (1280ms)
-			ProcessInitializeOnLoadMethodAttributes (249ms)
-			AfterProcessingInitializeOnLoad (8ms)
-			EditorAssembliesLoaded (1ms)
+			BeforeProcessingInitializeOnLoad (361ms)
+			ProcessInitializeOnLoadAttributes (1197ms)
+			ProcessInitializeOnLoadMethodAttributes (243ms)
+			AfterProcessingInitializeOnLoad (9ms)
+			EditorAssembliesLoaded (0ms)
 		ExecutionOrderSort2 (0ms)
 		AwakeInstancesAfterBackupRestoration (14ms)
 Launched and connected shader compiler UnityShaderCompiler.exe after 0.03 seconds
-Refreshing native plugins compatible for Editor in 3.88 ms, found 4 plugins.
+Refreshing native plugins compatible for Editor in 4.27 ms, found 4 plugins.
 Preloading 0 native plugins for Editor in 0.00 ms.
 Unloading 13 Unused Serialized files (Serialized files now loaded: 0)
-Unloading 6891 unused Assets / (5.2 MB). Loaded Objects now: 7620.
-Memory consumption went from 143.5 MB to 138.3 MB.
-Total: 19.512800 ms (FindLiveObjects: 1.146400 ms CreateObjectMapping: 1.184000 ms MarkObjects: 12.599200 ms  DeleteObjects: 4.579700 ms)
+Unloading 6891 unused Assets / (6.6 MB). Loaded Objects now: 7620.
+Memory consumption went from 143.6 MB to 137.0 MB.
+Total: 20.425300 ms (FindLiveObjects: 1.130300 ms CreateObjectMapping: 1.468700 ms MarkObjects: 11.398300 ms  DeleteObjects: 6.425600 ms)
 
 ========================================================================
 Received Import Request.
-  Time since last request: 54617.991298 seconds.
-  path: Assets/RavenmoreIconPack2023/512/Map.png
-  artifactKey: Guid(505e5cdd99e321e42a23ec2f996f4ccd) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
-Start importing Assets/RavenmoreIconPack2023/512/Map.png using Guid(505e5cdd99e321e42a23ec2f996f4ccd) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: 'b3ecf22b0aaa8786f6381a760ca6a295') in 0.2403205 seconds
+  Time since last request: 83076.494938 seconds.
+  path: Assets/Sprites/Scenes/Backgrounds/ComfyUI_01344_.png
+  artifactKey: Guid(5187fbcae6f589f43b09eee8fc86ed9e) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Sprites/Scenes/Backgrounds/ComfyUI_01344_.png using Guid(5187fbcae6f589f43b09eee8fc86ed9e) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '5083f8d677b5e26593361bd5a75e3aed') in 0.2591663 seconds
 Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
 
 ========================================================================
 Received Import Request.
-  Time since last request: 0.000064 seconds.
-  path: Assets/RavenmoreIconPack2023/512/BowT1.png
-  artifactKey: Guid(e6f6aac864edda54e8d5de38ff3cd8e2) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
-Start importing Assets/RavenmoreIconPack2023/512/BowT1.png using Guid(e6f6aac864edda54e8d5de38ff3cd8e2) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '71369f35fb16fec97e1bd1b4e2f51706') in 0.0478701 seconds
+  Time since last request: 0.000062 seconds.
+  path: Assets/Sprites/Scenes/Backgrounds/ComfyUI_01345_.png
+  artifactKey: Guid(240a8bf65e0b8c44881c0e2e2aaca9ed) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Sprites/Scenes/Backgrounds/ComfyUI_01345_.png using Guid(240a8bf65e0b8c44881c0e2e2aaca9ed) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '641044cd9653e82f7680671800897d4c') in 0.0547528 seconds
 Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
 
 ========================================================================
 Received Import Request.
-  Time since last request: 0.000046 seconds.
-  path: Assets/RavenmoreIconPack2023/512/AxeT1.png
-  artifactKey: Guid(ec845e4bfe366bf4ab38ed3b31e6590c) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
-Start importing Assets/RavenmoreIconPack2023/512/AxeT1.png using Guid(ec845e4bfe366bf4ab38ed3b31e6590c) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: 'c0b906d720dbc9d11d915a35ba6fc29b') in 0.0475236 seconds
-Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
-
-========================================================================
-Received Import Request.
-  Time since last request: 0.000034 seconds.
-  path: Assets/RavenmoreIconPack2023/512/HeartEmpty.png
-  artifactKey: Guid(dc4d48755e9a2d1429b3c20ee8711a81) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
-Start importing Assets/RavenmoreIconPack2023/512/HeartEmpty.png using Guid(dc4d48755e9a2d1429b3c20ee8711a81) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: 'd9d4384fea58bef7d04ac37dbde2db1a') in 0.0471621 seconds
-Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
-
-========================================================================
-Received Import Request.
-  Time since last request: 0.000040 seconds.
-  path: Assets/RavenmoreIconPack2023/256/DaggerT2.png
-  artifactKey: Guid(95bfe29b1aed0e545a9bbac22330102f) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
-Start importing Assets/RavenmoreIconPack2023/256/DaggerT2.png using Guid(95bfe29b1aed0e545a9bbac22330102f) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '462f12f735b48f29a4e19beefd84fb4d') in 0.0457629 seconds
-Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
-
-========================================================================
-Received Import Request.
-  Time since last request: 0.000048 seconds.
-  path: Assets/RavenmoreIconPack2023/256/BowT1.png
-  artifactKey: Guid(1b58d32eb47a0c74c92c83ef0bbf6f6b) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
-Start importing Assets/RavenmoreIconPack2023/256/BowT1.png using Guid(1b58d32eb47a0c74c92c83ef0bbf6f6b) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: 'f84d29b4ba6b4d9778d629d2a848f038') in 0.0481393 seconds
-Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
-
-========================================================================
-Received Import Request.
-  Time since last request: 0.000033 seconds.
-  path: Assets/RavenmoreIconPack2023/512/HammerT2.png
-  artifactKey: Guid(ecf8fee23c6805e43962177eb5747fd6) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
-Start importing Assets/RavenmoreIconPack2023/512/HammerT2.png using Guid(ecf8fee23c6805e43962177eb5747fd6) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: 'cfc5fffcc7f94dc9e1012774a97693be') in 0.0434062 seconds
-Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
-
-========================================================================
-Received Import Request.
-  Time since last request: 0.000032 seconds.
-  path: Assets/RavenmoreIconPack2023/512/SpearT2.png
-  artifactKey: Guid(875af6648748e0d4dbde888581d20458) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
-Start importing Assets/RavenmoreIconPack2023/512/SpearT2.png using Guid(875af6648748e0d4dbde888581d20458) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '5728dfa1073e844978f54fd9a881e94c') in 0.0457193 seconds
-Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
-
-========================================================================
-Received Import Request.
-  Time since last request: 0.000041 seconds.
-  path: Assets/RavenmoreIconPack2023/512/PotionBlue.png
-  artifactKey: Guid(35b2934a645aaf145a141452c6710d65) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
-Start importing Assets/RavenmoreIconPack2023/512/PotionBlue.png using Guid(35b2934a645aaf145a141452c6710d65) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: 'bf389c3d7be75f3b7264179fbc0af635') in 0.0608193 seconds
+  Time since last request: 0.000039 seconds.
+  path: Assets/Sprites/Scenes/Backgrounds/ComfyUI_01341_.png
+  artifactKey: Guid(345558ee29743ce4984880ad4f092051) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Sprites/Scenes/Backgrounds/ComfyUI_01341_.png using Guid(345558ee29743ce4984880ad4f092051) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: 'ab339fc8934590fd15afcd92c052a07e') in 0.0527525 seconds
 Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
 
 ========================================================================
 Received Import Request.
   Time since last request: 0.000029 seconds.
-  path: Assets/RavenmoreIconPack2023/256/AxeT2.png
-  artifactKey: Guid(c986200148e7dd54799efdc8221a260f) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
-Start importing Assets/RavenmoreIconPack2023/256/AxeT2.png using Guid(c986200148e7dd54799efdc8221a260f) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: 'a6eeb9c6faf322318e43491f0968fe7d') in 0.0546646 seconds
+  path: Assets/Sprites/Scenes/Backgrounds/ComfyUI_01370_.png
+  artifactKey: Guid(c74d067945d651f4395973bdbdd25834) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Sprites/Scenes/Backgrounds/ComfyUI_01370_.png using Guid(c74d067945d651f4395973bdbdd25834) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: 'e58a7c204f8307f28d9c7bb5ded21c2f') in 0.0467944 seconds
 Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
 
-========================================================================
-Received Import Request.
-  Time since last request: 0.000035 seconds.
-  path: Assets/RavenmoreIconPack2023/512/BowT2.png
-  artifactKey: Guid(d4e809892d8164c459dc045fe88953c1) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
-Start importing Assets/RavenmoreIconPack2023/512/BowT2.png using Guid(d4e809892d8164c459dc045fe88953c1) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: 'a88f7a68650844b1266da2d0fde4f2f9') in 0.0494398 seconds
-Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
-
-========================================================================
-Received Import Request.
-  Time since last request: 0.000052 seconds.
-  path: Assets/RavenmoreIconPack2023/512/GemRed.png
-  artifactKey: Guid(345815c0b3095474c89d69ea3b88108c) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
-Start importing Assets/RavenmoreIconPack2023/512/GemRed.png using Guid(345815c0b3095474c89d69ea3b88108c) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '45af287f2bd5b94e44de708166712be5') in 0.0430884 seconds
-Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
-
-========================================================================
-Received Import Request.
-  Time since last request: 0.000029 seconds.
-  path: Assets/RavenmoreIconPack2023/512/Letter.png
-  artifactKey: Guid(8137a1e54381e0b41981458cb4c1fc88) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
-Start importing Assets/RavenmoreIconPack2023/512/Letter.png using Guid(8137a1e54381e0b41981458cb4c1fc88) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: 'c92d0696c47efbc04e0e01b6a85c7211') in 0.0407942 seconds
-Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
-
-========================================================================
-Received Import Request.
-  Time since last request: 0.000034 seconds.
-  path: Assets/RavenmoreIconPack2023/256/FrameRound.png
-  artifactKey: Guid(14b3fe92596e44449a5d82a429829c02) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
-Start importing Assets/RavenmoreIconPack2023/256/FrameRound.png using Guid(14b3fe92596e44449a5d82a429829c02) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '3cc584867e0892b31db5b9a1bd6d4bb7') in 0.0402257 seconds
-Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
-
-========================================================================
-Received Import Request.
-  Time since last request: 0.000044 seconds.
-  path: Assets/RavenmoreIconPack2023/512/PotionYellow.png
-  artifactKey: Guid(e4831659cad14944fa989c1d77dd93ec) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
-Start importing Assets/RavenmoreIconPack2023/512/PotionYellow.png using Guid(e4831659cad14944fa989c1d77dd93ec) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '03998a38bd5449ffbbac61f6edc4141f') in 0.0408057 seconds
-Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
-
-========================================================================
-Received Import Request.
-  Time since last request: 0.000029 seconds.
-  path: Assets/RavenmoreIconPack2023/256/ArmorT2.png
-  artifactKey: Guid(ea93eae034c14bf42a003dad059aa55b) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
-Start importing Assets/RavenmoreIconPack2023/256/ArmorT2.png using Guid(ea93eae034c14bf42a003dad059aa55b) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: 'dac3a43c60cc7c38c429523b4ec634ed') in 0.04244 seconds
-Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
-
-========================================================================
-Received Import Request.
-  Time since last request: 0.000036 seconds.
-  path: Assets/RavenmoreIconPack2023/512/ArmorT2.png
-  artifactKey: Guid(7ef74b310d094244ba449be4eb086ccb) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
-Start importing Assets/RavenmoreIconPack2023/512/ArmorT2.png using Guid(7ef74b310d094244ba449be4eb086ccb) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: 'e001c398d7aecbe5cbe42d3686c663a8') in 0.0433924 seconds
-Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
-
-========================================================================
-Received Import Request.
-  Time since last request: 0.000031 seconds.
-  path: Assets/RavenmoreIconPack2023/512/HeartHalf.png
-  artifactKey: Guid(6fef44cb8ef509a418e6131a8bb1192d) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
-Start importing Assets/RavenmoreIconPack2023/512/HeartHalf.png using Guid(6fef44cb8ef509a418e6131a8bb1192d) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '0feea9e422f606ff12d4a0cb8399f74c') in 0.0446636 seconds
-Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
-
-========================================================================
-Received Import Request.
-  Time since last request: 0.000035 seconds.
-  path: Assets/RavenmoreIconPack2023/512/HammerT1.png
-  artifactKey: Guid(fe582f9c41209ec469fecab12801edcf) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
-Start importing Assets/RavenmoreIconPack2023/512/HammerT1.png using Guid(fe582f9c41209ec469fecab12801edcf) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '93173e0da35148fb4d636736dc51cc6b') in 0.0509462 seconds
-Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
-
-========================================================================
-Received Import Request.
-  Time since last request: 93.243372 seconds.
-  path: Assets/Prefabs/NameInputCanvas.prefab
-  artifactKey: Guid(327106174cabcd240b98d6f05c1f5d8c) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
-Start importing Assets/Prefabs/NameInputCanvas.prefab using Guid(327106174cabcd240b98d6f05c1f5d8c) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '8e48332d86b24293e1f499755c353f78') in 0.0766418 seconds
-Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 99
-
-========================================================================
-Received Import Request.
-  Time since last request: 69.093376 seconds.
-  path: Assets/Sprites/Scenes/Backgrounds/ComfyUI_01223_.png
-  artifactKey: Guid(3c1e514134bed5a4fae863494acd8eb8) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
-Start importing Assets/Sprites/Scenes/Backgrounds/ComfyUI_01223_.png using Guid(3c1e514134bed5a4fae863494acd8eb8) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: 'aa0879822aa74492187b4178a0e80696') in 0.0475924 seconds
-Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
-
-========================================================================
-Received Import Request.
-  Time since last request: 0.000034 seconds.
-  path: Assets/Sprites/Scenes/Backgrounds/ComfyUI_01234_.png
-  artifactKey: Guid(f1be5772423da4041b26e502fcd40317) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
-Start importing Assets/Sprites/Scenes/Backgrounds/ComfyUI_01234_.png using Guid(f1be5772423da4041b26e502fcd40317) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: 'e4c92e828dcf7f9a578f989f73e78321') in 0.0478428 seconds
-Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
-
-========================================================================
-Received Import Request.
-  Time since last request: 0.000051 seconds.
-  path: Assets/Sprites/Scenes/Backgrounds/ComfyUI_01238_.png
-  artifactKey: Guid(4f5a60b10896d354aa2e25d524347e93) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
-Start importing Assets/Sprites/Scenes/Backgrounds/ComfyUI_01238_.png using Guid(4f5a60b10896d354aa2e25d524347e93) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '177b9362d6f9b8152b473a3cfba5659f') in 0.0464002 seconds
-Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
-
-========================================================================
-Received Import Request.
-  Time since last request: 0.000028 seconds.
-  path: Assets/Sprites/Scenes/Backgrounds/ComfyUI_01250_.png
-  artifactKey: Guid(a6e84fcc62a448d4e9b65b5fc1214c5a) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
-Start importing Assets/Sprites/Scenes/Backgrounds/ComfyUI_01250_.png using Guid(a6e84fcc62a448d4e9b65b5fc1214c5a) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: 'c7a3cc1d0e6b490c861f10bdbaeae3cd') in 0.0453758 seconds
-Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
-
-========================================================================
-Received Import Request.
-  Time since last request: 0.000034 seconds.
-  path: Assets/Sprites/Scenes/Backgrounds/ComfyUI_01244_.png
-  artifactKey: Guid(2b186fe1ef535244e96297e64bc4ff8a) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
-Start importing Assets/Sprites/Scenes/Backgrounds/ComfyUI_01244_.png using Guid(2b186fe1ef535244e96297e64bc4ff8a) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: 'ae5f02de2a7da48e92adb61e2a32c03f') in 0.0464213 seconds
-Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
-
-========================================================================
-Received Import Request.
-  Time since last request: 0.000051 seconds.
-  path: Assets/Sprites/Scenes/Backgrounds/ComfyUI_01310_.png
-  artifactKey: Guid(87e936f164ac27340b90d4d197484db3) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
-Start importing Assets/Sprites/Scenes/Backgrounds/ComfyUI_01310_.png using Guid(87e936f164ac27340b90d4d197484db3) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '686d6b06ad68dae4d3413f265a89d1b6') in 0.0458084 seconds
-Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
-
-========================================================================
-Received Import Request.
-  Time since last request: 0.000028 seconds.
-  path: Assets/Sprites/Scenes/Backgrounds/ComfyUI_01247_.png
-  artifactKey: Guid(4b002a46e9f3de047880f7bbaa07f616) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
-Start importing Assets/Sprites/Scenes/Backgrounds/ComfyUI_01247_.png using Guid(4b002a46e9f3de047880f7bbaa07f616) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '9bb1952afb9acbbf95e12193e19286cb') in 0.0453448 seconds
-Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
-
-========================================================================
-Received Import Request.
-  Time since last request: 0.000035 seconds.
-  path: Assets/Sprites/Scenes/Backgrounds/ComfyUI_01249_.png
-  artifactKey: Guid(41250f1b946df074d9219044be5b532c) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
-Start importing Assets/Sprites/Scenes/Backgrounds/ComfyUI_01249_.png using Guid(41250f1b946df074d9219044be5b532c) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '44088584510c2c9d7582d04d5a5224f3') in 0.0429109 seconds
-Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
-
-========================================================================
-Received Import Request.
-  Time since last request: 0.000049 seconds.
-  path: Assets/Sprites/Scenes/Backgrounds/ComfyUI_01255_.png
-  artifactKey: Guid(e23f4d9633596e347b19dcd8b49f2f05) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
-Start importing Assets/Sprites/Scenes/Backgrounds/ComfyUI_01255_.png using Guid(e23f4d9633596e347b19dcd8b49f2f05) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: 'd0a3964c65eeb96b70d19b3dbd235725') in 0.0552283 seconds
-Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
-
-========================================================================
-Received Import Request.
-  Time since last request: 0.000036 seconds.
-  path: Assets/Sprites/Scenes/Backgrounds/ComfyUI_01240_.png
-  artifactKey: Guid(d424658b0c43af04fa421493821b1f19) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
-Start importing Assets/Sprites/Scenes/Backgrounds/ComfyUI_01240_.png using Guid(d424658b0c43af04fa421493821b1f19) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '381045857e4d43dcc5f57ea9fe5fa48e') in 0.0445178 seconds
-Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
-
-========================================================================
-Received Import Request.
-  Time since last request: 0.000032 seconds.
-  path: Assets/Sprites/Scenes/Backgrounds/ComfyUI_01254_.png
-  artifactKey: Guid(25b9516fbe35df6489379e8d3e409c3b) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
-Start importing Assets/Sprites/Scenes/Backgrounds/ComfyUI_01254_.png using Guid(25b9516fbe35df6489379e8d3e409c3b) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: 'fc5426cf3b4647a779bc787ca3643f80') in 0.0392902 seconds
-Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
-
-========================================================================
-Received Import Request.
-  Time since last request: 0.000069 seconds.
-  path: Assets/Sprites/Scenes/Backgrounds/ComfyUI_01309_.png
-  artifactKey: Guid(f047ebfe520854a40b8b9a899412f289) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
-Start importing Assets/Sprites/Scenes/Backgrounds/ComfyUI_01309_.png using Guid(f047ebfe520854a40b8b9a899412f289) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '94d6da4e1049745a1bc2e90981f3ed7a') in 0.0399277 seconds
-Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
-
-========================================================================
-Received Import Request.
-  Time since last request: 0.000035 seconds.
-  path: Assets/Sprites/Scenes/Backgrounds/ComfyUI_01236_.png
-  artifactKey: Guid(f0355bf9b2462094d877b236d105cf5b) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
-Start importing Assets/Sprites/Scenes/Backgrounds/ComfyUI_01236_.png using Guid(f0355bf9b2462094d877b236d105cf5b) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: 'a9627d34a87ed4bd992e96f10d2fa557') in 0.0516748 seconds
-Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
-
-========================================================================
-Received Import Request.
-  Time since last request: 0.000042 seconds.
-  path: Assets/Sprites/Scenes/Backgrounds/ComfyUI_01246_.png
-  artifactKey: Guid(0b5e274fcaf1316488c96e5e44c30d99) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
-Start importing Assets/Sprites/Scenes/Backgrounds/ComfyUI_01246_.png using Guid(0b5e274fcaf1316488c96e5e44c30d99) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: 'fc99f570356ac682b3df9c3b486d1622') in 0.045414 seconds
-Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
-
-========================================================================
-Received Import Request.
-  Time since last request: 0.000061 seconds.
-  path: Assets/Sprites/Scenes/Backgrounds/ComfyUI_01336_.png
-  artifactKey: Guid(423143603e2ce5d48b06a69fdaab4a36) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
-Start importing Assets/Sprites/Scenes/Backgrounds/ComfyUI_01336_.png using Guid(423143603e2ce5d48b06a69fdaab4a36) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: 'be491f9e4597b1734e4229a72545745c') in 0.0483445 seconds
-Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
-
-========================================================================
-Received Import Request.
-  Time since last request: 0.000028 seconds.
-  path: Assets/Sprites/Scenes/Backgrounds/ComfyUI_01248_.png
-  artifactKey: Guid(4b632e573cc9be741ba0216511806522) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
-Start importing Assets/Sprites/Scenes/Backgrounds/ComfyUI_01248_.png using Guid(4b632e573cc9be741ba0216511806522) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '679c49c5f87ae58fcf67169ee480f67f') in 0.0419455 seconds
-Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
-
-========================================================================
-Received Import Request.
-  Time since last request: 0.000033 seconds.
-  path: Assets/Sprites/Scenes/Backgrounds/ComfyUI_01256_.png
-  artifactKey: Guid(0d9bae85dfd61d7499aa17a25d279d8b) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
-Start importing Assets/Sprites/Scenes/Backgrounds/ComfyUI_01256_.png using Guid(0d9bae85dfd61d7499aa17a25d279d8b) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: 'bd1f8d9771cb6683ae3a63daac8bd130') in 0.0379804 seconds
-Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
-
-========================================================================
-Received Import Request.
-  Time since last request: 0.000052 seconds.
-  path: Assets/Sprites/Scenes/Backgrounds/ComfyUI_01335_.png
-  artifactKey: Guid(a38a70bae66a07d43b1fab8e876d84b7) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
-Start importing Assets/Sprites/Scenes/Backgrounds/ComfyUI_01335_.png using Guid(a38a70bae66a07d43b1fab8e876d84b7) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '57db61bb2f4887f1b1dd64ec4382f711') in 0.0412593 seconds
-Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
-
-========================================================================
-Received Import Request.
-  Time since last request: 0.000037 seconds.
-  path: Assets/Sprites/Scenes/Backgrounds/ComfyUI_01339_.png
-  artifactKey: Guid(25259f965a6a8ef44b6ddfe6f4634149) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
-Start importing Assets/Sprites/Scenes/Backgrounds/ComfyUI_01339_.png using Guid(25259f965a6a8ef44b6ddfe6f4634149) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '301393fb3f4da6a7c30b14e12368f45a') in 0.0435433 seconds
-Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
-
-========================================================================
-Received Import Request.
-  Time since last request: 0.000058 seconds.
-  path: Assets/Sprites/Scenes/Backgrounds/ComfyUI_01232_.png
-  artifactKey: Guid(c196a281c4c3a094e989108ab0f8ac51) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
-Start importing Assets/Sprites/Scenes/Backgrounds/ComfyUI_01232_.png using Guid(c196a281c4c3a094e989108ab0f8ac51) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '84269383020287577001a5f806bf58c5') in 0.045521 seconds
-Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
-
-========================================================================
-Received Import Request.
-  Time since last request: 0.000051 seconds.
-  path: Assets/Sprites/Scenes/Backgrounds/ComfyUI_01239_.png
-  artifactKey: Guid(aafe7073336d29040bdfc4b607bd3e93) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
-Start importing Assets/Sprites/Scenes/Backgrounds/ComfyUI_01239_.png using Guid(aafe7073336d29040bdfc4b607bd3e93) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: 'e6c946d607c12e6551cc55f041f4870a') in 0.0503363 seconds
-Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
-
+Editor requested this worker to shutdown with reason: Scaling down because of idle timeout
+AssetImportWorker is now disconnected from the server
+Process exiting
+Exiting without the bug reporter. Application will terminate with return code 0

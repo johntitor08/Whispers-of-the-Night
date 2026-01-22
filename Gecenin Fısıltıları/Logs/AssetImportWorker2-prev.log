@@ -1,9 +1,9 @@
 [Licensing::Module] Trying to connect to existing licensing client channel...
 Built from '6000.2/respin/6000.2.6f2-cc51a95c03' branch; Version is '6000.2.6f2 (4a4dcaec6541) revision 4869578'; Using compiler version '194234433'; Build Type 'Release'
-[Licensing::IpcConnector] Successfully connected to: "LicenseClient-johnt" at "2026-01-21T09:14:08.302544Z"
+[Licensing::IpcConnector] Successfully connected to: "LicenseClient-johnt" at "2026-01-21T17:08:25.8765945Z"
 OS: 'Windows 11  (10.0.26200) 64bit Core' Language: 'tr' Physical Memory: 15713 MB
 BatchMode: 1, IsHumanControllingUs: 0, StartBugReporterOnCrash: 0, Is64bit: 1
-Date: 2026-01-21T09:14:08Z
+Date: 2026-01-21T17:08:25Z
 
 COMMAND LINE ARGUMENTS:
 C:\Program Files\Unity\Hub\Editor\6000.2.6f2\Editor\Unity.exe
@@ -17,7 +17,7 @@ C:/Users/johnt/Desktop/Programming/Project/C# - .NET Framework/Unity/Whispers-of
 -logFile
 Logs/AssetImportWorker2.log
 -srvPort
-51917
+57181
 -licensingIpc
 LicenseClient-johnt
 -job-worker-count
@@ -65,18 +65,18 @@ C:/Users/johnt/Desktop/Programming/Project/C# - .NET Framework/Unity/Whispers-of
     "memorysetup-temp-allocator-size-gi-baking-worker=262144"
     "memorysetup-temp-allocator-size-gi-baking-worker=262144"
     "memorysetup-temp-allocator-size-gfx=262144"
-Player connection [30008]  Target information:
+Player connection [20360]  Target information:
 
-Player connection [30008]  * "[IP] 192.168.56.1 [Port] 0 [Flags] 2 [Guid] 472048506 [EditorId] 472048506 [Version] 1048832 [Id] WindowsEditor(7,EREN) [Debug] 1 [PackageName] WindowsEditor [ProjectName] Editor" 
+Player connection [20360]  * "[IP] 192.168.56.1 [Port] 0 [Flags] 2 [Guid] 2560076177 [EditorId] 2560076177 [Version] 1048832 [Id] WindowsEditor(7,EREN) [Debug] 1 [PackageName] WindowsEditor [ProjectName] Editor" 
 
-Player connection [30008]  * "[IP] 172.24.64.1 [Port] 0 [Flags] 2 [Guid] 472048506 [EditorId] 472048506 [Version] 1048832 [Id] WindowsEditor(7,EREN) [Debug] 1 [PackageName] WindowsEditor [ProjectName] Editor" 
+Player connection [20360]  * "[IP] 172.24.64.1 [Port] 0 [Flags] 2 [Guid] 2560076177 [EditorId] 2560076177 [Version] 1048832 [Id] WindowsEditor(7,EREN) [Debug] 1 [PackageName] WindowsEditor [ProjectName] Editor" 
 
-Player connection [30008]  * "[IP] 172.16.0.2 [Port] 0 [Flags] 2 [Guid] 472048506 [EditorId] 472048506 [Version] 1048832 [Id] WindowsEditor(7,EREN) [Debug] 1 [PackageName] WindowsEditor [ProjectName] Editor" 
+Player connection [20360]  * "[IP] 172.16.0.2 [Port] 0 [Flags] 2 [Guid] 2560076177 [EditorId] 2560076177 [Version] 1048832 [Id] WindowsEditor(7,EREN) [Debug] 1 [PackageName] WindowsEditor [ProjectName] Editor" 
 
-Player connection [30008]  * "[IP] 192.168.1.100 [Port] 0 [Flags] 2 [Guid] 472048506 [EditorId] 472048506 [Version] 1048832 [Id] WindowsEditor(7,EREN) [Debug] 1 [PackageName] WindowsEditor [ProjectName] Editor" 
+Player connection [20360]  * "[IP] 192.168.1.100 [Port] 0 [Flags] 2 [Guid] 2560076177 [EditorId] 2560076177 [Version] 1048832 [Id] WindowsEditor(7,EREN) [Debug] 1 [PackageName] WindowsEditor [ProjectName] Editor" 
 
-Player connection [30008] Host joined multi-casting on [225.0.0.222:54997]...
-Player connection [30008] Host joined alternative multi-casting on [225.0.0.222:34997]...
+Player connection [20360] Host joined multi-casting on [225.0.0.222:54997]...
+Player connection [20360] Host joined alternative multi-casting on [225.0.0.222:34997]...
 JobSystem: Creating JobQueue using job-worker-count value 5
 Input System module state changed to: Initialized.
 [Physics::Module] Initialized fallback backend.
@@ -85,13 +85,13 @@ Input System module state changed to: Initialized.
 [Licensing::Module] LicensingClient has failed validation; ignoring
 [Licensing::Client] Handshaking with LicensingClient:
   Version:                 1.17.4+4293ba1
-  Session Id:              cae4b66a7a21421ca37e2600cd9b8d78
+  Session Id:              a5cf1707a02c4ae495836dbd4e991587
   Correlation Id:          354a5c7a648e8fe7d0327d629ad57792
-  External correlation Id: 5923343884418805477
+  External correlation Id: 5679803845836451567
   Machine Id:              9mTSOqlXAJDPIXAfLuYz5g7U+Qo=
-[Licensing::Module] Successfully connected to LicensingClient on channel: "LicenseClient-johnt" (connect: 0.00s, validation: 0.00s, handshake: 0.09s)
-[Licensing::IpcConnector] Successfully connected to: "LicenseClient-johnt-notifications" at "2026-01-21T09:14:08.392599Z"
-[Licensing::Module] Licensing Background thread has ended after 0.09s
+[Licensing::Module] Successfully connected to LicensingClient on channel: "LicenseClient-johnt" (connect: 0.00s, validation: 0.00s, handshake: 0.10s)
+[Licensing::IpcConnector] Successfully connected to: "LicenseClient-johnt-notifications" at "2026-01-21T17:08:25.9777646Z"
+[Licensing::Module] Licensing Background thread has ended after 0.10s
 Library Redirect Path: Library/
 [Physics::Module] Selected backend.
 [Physics::Module] Name: PhysX
@@ -99,7 +99,7 @@ Library Redirect Path: Library/
 [Physics::Module] SDK Version: 4.1.2
 [Physics::Module] Integration Version: 1.0.0
 [Physics::Module] Threading Mode: Multi-Threaded
-Refreshing native plugins compatible for Editor in 6.58 ms, found 4 plugins.
+Refreshing native plugins compatible for Editor in 7.74 ms, found 4 plugins.
 Preloading 0 native plugins for Editor in 0.00 ms.
 Initialize engine version: 6000.2.6f2 (4a4dcaec6541)
 [Subsystems] Discovering subsystems at path C:/Program Files/Unity/Hub/Editor/6000.2.6f2/Editor/Data/Resources/UnitySubsystems
@@ -117,7 +117,7 @@ Initialize mono
 Mono path[0] = 'C:/Program Files/Unity/Hub/Editor/6000.2.6f2/Editor/Data/Managed'
 Mono path[1] = 'C:/Program Files/Unity/Hub/Editor/6000.2.6f2/Editor/Data/MonoBleedingEdge/lib/mono/unityjit-win32'
 Mono config path = 'C:/Program Files/Unity/Hub/Editor/6000.2.6f2/Editor/Data/MonoBleedingEdge/etc'
-Using monoOptions --debugger-agent=transport=dt_socket,embedding=1,server=y,suspend=n,address=127.0.0.1:56988
+Using monoOptions --debugger-agent=transport=dt_socket,embedding=1,server=y,suspend=n,address=127.0.0.1:56636
 Begin MonoManager ReloadAssembly
 Registering precompiled unity dll's ...
 Register platform support module: C:/Program Files/Unity/Hub/Editor/6000.2.6f2/Editor/Data/PlaybackEngines/WindowsStandaloneSupport/UnityEditor.WindowsStandalone.Extensions.dll
@@ -128,40 +128,40 @@ Register platform support module: C:/Program Files/Unity/Hub/Editor/6000.2.6f2/E
   Type: Assigned
   Expiration: Unlimited
 Register platform support module: C:/Program Files/Unity/Hub/Editor/6000.2.6f2/Editor/Data/PlaybackEngines/MetroSupport/UnityEditor.UWP.Extensions.dll
-Registered in 0.008907 seconds.
-- Loaded All Assemblies, in  0.850 seconds
+Registered in 0.012228 seconds.
+- Loaded All Assemblies, in  1.068 seconds
 Native extension for UWP target not found
 Native extension for WindowsStandalone target not found
 Mono: successfully reloaded assembly
-- Finished resetting the current domain, in  0.806 seconds
-Domain Reload Profiling: 1652ms
-	BeginReloadAssembly (267ms)
+- Finished resetting the current domain, in  0.969 seconds
+Domain Reload Profiling: 2030ms
+	BeginReloadAssembly (333ms)
 		ExecutionOrderSort (0ms)
 		DisableScriptedObjects (0ms)
 		BackupInstance (0ms)
 		ReleaseScriptingObjects (0ms)
 		CreateAndSetChildDomain (2ms)
-	RebuildCommonClasses (79ms)
-	RebuildNativeTypeToScriptingClass (24ms)
-	initialDomainReloadingComplete (112ms)
-	LoadAllAssembliesAndSetupDomain (362ms)
-		LoadAssemblies (263ms)
+	RebuildCommonClasses (116ms)
+	RebuildNativeTypeToScriptingClass (26ms)
+	initialDomainReloadingComplete (141ms)
+	LoadAllAssembliesAndSetupDomain (443ms)
+		LoadAssemblies (325ms)
 		RebuildTransferFunctionScriptingTraits (0ms)
-		AnalyzeDomain (356ms)
-			TypeCache.Refresh (353ms)
-				TypeCache.ScanAssembly (331ms)
+		AnalyzeDomain (435ms)
+			TypeCache.Refresh (431ms)
+				TypeCache.ScanAssembly (396ms)
 			BuildScriptInfoCaches (0ms)
 			ResolveRequiredComponents (1ms)
-	FinalizeReload (807ms)
+	FinalizeReload (970ms)
 		ReleaseScriptCaches (0ms)
 		RebuildScriptCaches (0ms)
-		SetupLoadedEditorAssemblies (726ms)
+		SetupLoadedEditorAssemblies (855ms)
 			LogAssemblyErrors (0ms)
-			InitializePlatformSupportModulesInManaged (141ms)
-			SetLoadedEditorAssemblies (10ms)
-			BeforeProcessingInitializeOnLoad (158ms)
-			ProcessInitializeOnLoadAttributes (307ms)
-			ProcessInitializeOnLoadMethodAttributes (110ms)
+			InitializePlatformSupportModulesInManaged (123ms)
+			SetLoadedEditorAssemblies (9ms)
+			BeforeProcessingInitializeOnLoad (199ms)
+			ProcessInitializeOnLoadAttributes (385ms)
+			ProcessInitializeOnLoadMethodAttributes (139ms)
 			AfterProcessingInitializeOnLoad (0ms)
 			EditorAssembliesLoaded (0ms)
 		ExecutionOrderSort2 (0ms)
@@ -181,8 +181,8 @@ DirectoryNotFoundException: Could not find a part of the path "C:\Users\johnt\De
   at UnityEditor.AssemblyValidation.LoadAssemblyDefinitions (System.String[] assemblyPaths, System.String[] searchPaths) [0x00048] in <8081513dc2364383b8289d30d2169b2e>:0 
   at UnityEditor.AssemblyValidation.ValidateAssemblies (System.String[] assemblyPaths, System.Boolean enableLogging) [0x00007] in <8081513dc2364383b8289d30d2169b2e>:0 
 
-- Loaded All Assemblies, in  1.570 seconds
-Refreshing native plugins compatible for Editor in 4.56 ms, found 4 plugins.
+- Loaded All Assemblies, in  1.672 seconds
+Refreshing native plugins compatible for Editor in 3.19 ms, found 4 plugins.
 Native extension for UWP target not found
 Native extension for WindowsStandalone target not found
 Package Manager log level set to [2]
@@ -190,350 +190,1818 @@ Package Manager log level set to [2]
 [Package Manager] Unable to send message (not connected to server process).
 [Package Manager] Cannot connect to Unity Package Manager local server
 Mono: successfully reloaded assembly
-- Finished resetting the current domain, in  2.377 seconds
-Domain Reload Profiling: 3938ms
-	BeginReloadAssembly (408ms)
+- Finished resetting the current domain, in  2.105 seconds
+Domain Reload Profiling: 3765ms
+	BeginReloadAssembly (417ms)
 		ExecutionOrderSort (0ms)
-		DisableScriptedObjects (21ms)
+		DisableScriptedObjects (14ms)
 		BackupInstance (0ms)
 		ReleaseScriptingObjects (0ms)
 		CreateAndSetChildDomain (59ms)
-	RebuildCommonClasses (79ms)
-	RebuildNativeTypeToScriptingClass (23ms)
-	initialDomainReloadingComplete (88ms)
-	LoadAllAssembliesAndSetupDomain (962ms)
-		LoadAssemblies (526ms)
+	RebuildCommonClasses (88ms)
+	RebuildNativeTypeToScriptingClass (35ms)
+	initialDomainReloadingComplete (96ms)
+	LoadAllAssembliesAndSetupDomain (1023ms)
+		LoadAssemblies (619ms)
 		RebuildTransferFunctionScriptingTraits (0ms)
 		AnalyzeDomain (647ms)
-			TypeCache.Refresh (448ms)
-				TypeCache.ScanAssembly (419ms)
-			BuildScriptInfoCaches (168ms)
+			TypeCache.Refresh (446ms)
+				TypeCache.ScanAssembly (416ms)
+			BuildScriptInfoCaches (172ms)
 			ResolveRequiredComponents (22ms)
-	FinalizeReload (2378ms)
+	FinalizeReload (2106ms)
 		ReleaseScriptCaches (0ms)
 		RebuildScriptCaches (0ms)
-		SetupLoadedEditorAssemblies (2022ms)
+		SetupLoadedEditorAssemblies (1801ms)
 			LogAssemblyErrors (0ms)
-			InitializePlatformSupportModulesInManaged (6ms)
-			SetLoadedEditorAssemblies (15ms)
-			BeforeProcessingInitializeOnLoad (403ms)
-			ProcessInitializeOnLoadAttributes (1319ms)
-			ProcessInitializeOnLoadMethodAttributes (264ms)
-			AfterProcessingInitializeOnLoad (15ms)
-			EditorAssembliesLoaded (1ms)
+			InitializePlatformSupportModulesInManaged (4ms)
+			SetLoadedEditorAssemblies (13ms)
+			BeforeProcessingInitializeOnLoad (370ms)
+			ProcessInitializeOnLoadAttributes (1162ms)
+			ProcessInitializeOnLoadMethodAttributes (243ms)
+			AfterProcessingInitializeOnLoad (10ms)
+			EditorAssembliesLoaded (0ms)
 		ExecutionOrderSort2 (0ms)
-		AwakeInstancesAfterBackupRestoration (17ms)
-Launched and connected shader compiler UnityShaderCompiler.exe after 0.03 seconds
-Refreshing native plugins compatible for Editor in 5.63 ms, found 4 plugins.
+		AwakeInstancesAfterBackupRestoration (13ms)
+Launched and connected shader compiler UnityShaderCompiler.exe after 0.02 seconds
+Refreshing native plugins compatible for Editor in 6.31 ms, found 4 plugins.
 Preloading 0 native plugins for Editor in 0.00 ms.
 Unloading 13 Unused Serialized files (Serialized files now loaded: 0)
-Unloading 6891 unused Assets / (6.4 MB). Loaded Objects now: 7620.
-Memory consumption went from 143.6 MB to 137.2 MB.
-Total: 22.283800 ms (FindLiveObjects: 1.137100 ms CreateObjectMapping: 1.097000 ms MarkObjects: 13.975700 ms  DeleteObjects: 6.071400 ms)
+Unloading 6891 unused Assets / (4.8 MB). Loaded Objects now: 7620.
+Memory consumption went from 143.7 MB to 138.9 MB.
+Total: 23.197000 ms (FindLiveObjects: 1.849000 ms CreateObjectMapping: 2.638600 ms MarkObjects: 12.182100 ms  DeleteObjects: 6.525500 ms)
 
 ========================================================================
 Received Import Request.
-  Time since last request: 54618.287882 seconds.
-  path: Assets/RavenmoreIconPack2023/512/AxeT2.png
-  artifactKey: Guid(61a58745f9bf2124780207ba05df96eb) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
-Start importing Assets/RavenmoreIconPack2023/512/AxeT2.png using Guid(61a58745f9bf2124780207ba05df96eb) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: 'e688901048a0ef5eaa4ca47bddd1debd') in 0.2564937 seconds
-Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
-
-========================================================================
-Received Import Request.
-  Time since last request: 0.000039 seconds.
-  path: Assets/RavenmoreIconPack2023/512/Scroll.png
-  artifactKey: Guid(ca9a00860107608409cc3f989ed591b4) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
-Start importing Assets/RavenmoreIconPack2023/512/Scroll.png using Guid(ca9a00860107608409cc3f989ed591b4) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: 'e2586ea692786b45d49af182d58b2a72') in 0.0515019 seconds
-Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
-
-========================================================================
-Received Import Request.
-  Time since last request: 0.000049 seconds.
-  path: Assets/RavenmoreIconPack2023/512/DaggerT2.png
-  artifactKey: Guid(7f3b3a43938a60240bb8e7dc767b0ec6) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
-Start importing Assets/RavenmoreIconPack2023/512/DaggerT2.png using Guid(7f3b3a43938a60240bb8e7dc767b0ec6) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '6db898e83ff625adede4fef79e3c6b46') in 0.0537391 seconds
-Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
-
-========================================================================
-Received Import Request.
-  Time since last request: 0.000031 seconds.
-  path: Assets/RavenmoreIconPack2023/256/ArmorT1.png
-  artifactKey: Guid(becb0a60e01ec0143a6e46ce8c578361) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
-Start importing Assets/RavenmoreIconPack2023/256/ArmorT1.png using Guid(becb0a60e01ec0143a6e46ce8c578361) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '684b9c9480ceaf80f4ea7549f20aac7b') in 0.0604263 seconds
-Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
-
-========================================================================
-Received Import Request.
-  Time since last request: 0.000031 seconds.
-  path: Assets/RavenmoreIconPack2023/512/ShieldSmallT1.png
-  artifactKey: Guid(274f94dfe82c96a43afc7732bf50989d) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
-Start importing Assets/RavenmoreIconPack2023/512/ShieldSmallT1.png using Guid(274f94dfe82c96a43afc7732bf50989d) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: 'ef26ca062949191bbe5d44984f9e7429') in 0.0495719 seconds
+  Time since last request: 83076.497141 seconds.
+  path: Assets/Sprites/Scenes/Backgrounds/ComfyUI_01347_.png
+  artifactKey: Guid(ad811949b92c623408a7962c0b596fdc) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Sprites/Scenes/Backgrounds/ComfyUI_01347_.png using Guid(ad811949b92c623408a7962c0b596fdc) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '81eee448ff520c1151887ac1c696613b') in 0.2572389 seconds
 Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
 
 ========================================================================
 Received Import Request.
   Time since last request: 0.000059 seconds.
-  path: Assets/RavenmoreIconPack2023/512/FrameRound.png
-  artifactKey: Guid(27ff65a8ce2d261458e6e3323735ab42) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
-Start importing Assets/RavenmoreIconPack2023/512/FrameRound.png using Guid(27ff65a8ce2d261458e6e3323735ab42) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: 'd32bd5dbcbaa8b90137d3e5ca43b711a') in 0.055081 seconds
-Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
-
-========================================================================
-Received Import Request.
-  Time since last request: 0.000037 seconds.
-  path: Assets/RavenmoreIconPack2023/512/GemYellow.png
-  artifactKey: Guid(ece2a529e054c744eb1c076b966ff137) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
-Start importing Assets/RavenmoreIconPack2023/512/GemYellow.png using Guid(ece2a529e054c744eb1c076b966ff137) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '6d6da9cd82c87aeec1b83375e67070e7') in 0.0543042 seconds
-Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
-
-========================================================================
-Received Import Request.
-  Time since last request: 0.000031 seconds.
-  path: Assets/RavenmoreIconPack2023/256/Backpack.png
-  artifactKey: Guid(84e98a7ebc3eebe44bbbe2d690c4d1aa) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
-Start importing Assets/RavenmoreIconPack2023/256/Backpack.png using Guid(84e98a7ebc3eebe44bbbe2d690c4d1aa) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: 'd0b499e12b0851261597f749a2ffe491') in 0.0486261 seconds
-Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
-
-========================================================================
-Received Import Request.
-  Time since last request: 0.000054 seconds.
-  path: Assets/RavenmoreIconPack2023/512/SwordT1.png
-  artifactKey: Guid(80665312b03857549abc590006789103) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
-Start importing Assets/RavenmoreIconPack2023/512/SwordT1.png using Guid(80665312b03857549abc590006789103) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: 'b7f8479558127bfbcc34faa2a992ded5') in 0.0548134 seconds
-Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 4
-
-========================================================================
-Received Import Request.
-  Time since last request: 0.000031 seconds.
-  path: Assets/RavenmoreIconPack2023/512/AxeDoubleT2.png
-  artifactKey: Guid(bacfab26bcf09824e8d55198d23a6118) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
-Start importing Assets/RavenmoreIconPack2023/512/AxeDoubleT2.png using Guid(bacfab26bcf09824e8d55198d23a6118) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: 'f6b72e88abf81a8b27a740629d4b3d40') in 0.0460479 seconds
-Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
-
-========================================================================
-Received Import Request.
-  Time since last request: 0.000036 seconds.
-  path: Assets/RavenmoreIconPack2023/256/DaggerT1.png
-  artifactKey: Guid(725753d3070191742869805106059ff5) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
-Start importing Assets/RavenmoreIconPack2023/256/DaggerT1.png using Guid(725753d3070191742869805106059ff5) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '9f531484c3d49773e48e7ff16551b109') in 0.0513265 seconds
-Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
-
-========================================================================
-Received Import Request.
-  Time since last request: 0.000043 seconds.
-  path: Assets/RavenmoreIconPack2023/256/AxeT1.png
-  artifactKey: Guid(155984049fe46e84f8e9c572a7570a94) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
-Start importing Assets/RavenmoreIconPack2023/256/AxeT1.png using Guid(155984049fe46e84f8e9c572a7570a94) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: 'fc35563844492125b12c97817a9fde8e') in 0.0426534 seconds
-Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
-
-========================================================================
-Received Import Request.
-  Time since last request: 0.000031 seconds.
-  path: Assets/RavenmoreIconPack2023/256/Coin.png
-  artifactKey: Guid(45970aa8566c58645bb0e65fe3f637c6) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
-Start importing Assets/RavenmoreIconPack2023/256/Coin.png using Guid(45970aa8566c58645bb0e65fe3f637c6) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: 'a9f7526d26ccf3fec68ac29a69cc83ae') in 0.0398801 seconds
-Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
-
-========================================================================
-Received Import Request.
-  Time since last request: 0.000044 seconds.
-  path: Assets/RavenmoreIconPack2023/512/SwordT2.png
-  artifactKey: Guid(95e9a5708c0d81840a49ad27d28bff77) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
-Start importing Assets/RavenmoreIconPack2023/512/SwordT2.png using Guid(95e9a5708c0d81840a49ad27d28bff77) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '0a7e1fdfb94663fc8e980fb69fe3a7be') in 0.0462017 seconds
-Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
-
-========================================================================
-Received Import Request.
-  Time since last request: 0.000029 seconds.
-  path: Assets/RavenmoreIconPack2023/512/ShieldLargeT1.png
-  artifactKey: Guid(8d6bc903a53d53048bbc25115c63d5c6) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
-Start importing Assets/RavenmoreIconPack2023/512/ShieldLargeT1.png using Guid(8d6bc903a53d53048bbc25115c63d5c6) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '499f8c60d623eb896652ae75156a0282') in 0.0505848 seconds
-Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
-
-========================================================================
-Received Import Request.
-  Time since last request: 0.000040 seconds.
-  path: Assets/RavenmoreIconPack2023/512/GemBlue.png
-  artifactKey: Guid(70338a5edab92904683257cb90b59e04) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
-Start importing Assets/RavenmoreIconPack2023/512/GemBlue.png using Guid(70338a5edab92904683257cb90b59e04) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '8e889e40bcc8ba5d1e11694f7d3d02e5') in 0.0480466 seconds
-Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
-
-========================================================================
-Received Import Request.
-  Time since last request: 34.632372 seconds.
-  path: Assets/Items/HealthPotion.asset
-  artifactKey: Guid(f0c667f8addea864a863b58f3d9b29cb) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
-Start importing Assets/Items/HealthPotion.asset using Guid(f0c667f8addea864a863b58f3d9b29cb) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '0fd3d2f0a022c4950a5463b0d559935a') in 0.0040984 seconds
-Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 2
-
-========================================================================
-Received Import Request.
-  Time since last request: 58.484363 seconds.
-  path: Assets/Prefabs/MapCanvas.prefab
-  artifactKey: Guid(674437139791b754f84b888a2f7ee82a) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
-Start importing Assets/Prefabs/MapCanvas.prefab using Guid(674437139791b754f84b888a2f7ee82a) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: 'e509638a9f763f73071d91a73efa42d4') in 0.0619397 seconds
-Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 37
-
-========================================================================
-Received Import Request.
-  Time since last request: 68.982961 seconds.
-  path: Assets/Sprites/Scenes/Backgrounds
-  artifactKey: Guid(b9efc9ff652d4e54691a4026fcdc4a5b) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
-Start importing Assets/Sprites/Scenes/Backgrounds using Guid(b9efc9ff652d4e54691a4026fcdc4a5b) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '3fc14f3eb2ffdb3f3fc6b16af70e90ad') in 0.010951 seconds
-Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 0
-
-========================================================================
-Received Import Request.
-  Time since last request: 0.024001 seconds.
-  path: Assets/Sprites/Scenes/Backgrounds/ComfyUI_01221_.png
-  artifactKey: Guid(b29f03cc4cfa39f4388da70e5e9cbdda) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
-Start importing Assets/Sprites/Scenes/Backgrounds/ComfyUI_01221_.png using Guid(b29f03cc4cfa39f4388da70e5e9cbdda) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: 'af321444774201df80f691a60c6a569b') in 0.0404947 seconds
-Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
-
-========================================================================
-Received Import Request.
-  Time since last request: 0.000035 seconds.
-  path: Assets/Sprites/Scenes/Backgrounds/ComfyUI_01231_.png
-  artifactKey: Guid(4e47f46661cd936448c7e455d8c325aa) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
-Start importing Assets/Sprites/Scenes/Backgrounds/ComfyUI_01231_.png using Guid(4e47f46661cd936448c7e455d8c325aa) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '9aff63703019013d5450a5edc50893c8') in 0.0410123 seconds
-Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
-
-========================================================================
-Received Import Request.
-  Time since last request: 0.000043 seconds.
-  path: Assets/Sprites/Scenes/Backgrounds/ComfyUI_01235_.png
-  artifactKey: Guid(def29d4a98c47244988aaf72b04b4bb1) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
-Start importing Assets/Sprites/Scenes/Backgrounds/ComfyUI_01235_.png using Guid(def29d4a98c47244988aaf72b04b4bb1) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '49fb37810168f85d4151619897fa7a8e') in 0.0468093 seconds
-Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
-
-========================================================================
-Received Import Request.
-  Time since last request: 0.000043 seconds.
-  path: Assets/Sprites/Scenes/Backgrounds/ComfyUI_01308_.png
-  artifactKey: Guid(12ae8fa61f680ed4e9b47fe7e18a9862) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
-Start importing Assets/Sprites/Scenes/Backgrounds/ComfyUI_01308_.png using Guid(12ae8fa61f680ed4e9b47fe7e18a9862) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: 'bb01ac541ebe98bd0a96b139bdee9fd7') in 0.0442117 seconds
-Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
-
-========================================================================
-Received Import Request.
-  Time since last request: 0.000033 seconds.
-  path: Assets/Sprites/Scenes/Backgrounds/ComfyUI_01307_.png
-  artifactKey: Guid(03358aeb14ab00e4e87d6ec9901df0ae) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
-Start importing Assets/Sprites/Scenes/Backgrounds/ComfyUI_01307_.png using Guid(03358aeb14ab00e4e87d6ec9901df0ae) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: 'edac34eb831b7da59335d9ecfeb6d008') in 0.042989 seconds
-Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
-
-========================================================================
-Received Import Request.
-  Time since last request: 0.000040 seconds.
-  path: Assets/Sprites/Scenes/Backgrounds/ComfyUI_01337_.png
-  artifactKey: Guid(cfe7902176a99c740850a5b34399216b) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
-Start importing Assets/Sprites/Scenes/Backgrounds/ComfyUI_01337_.png using Guid(cfe7902176a99c740850a5b34399216b) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '8b670923f0bd4b5175e4210d9be6976f') in 0.0460164 seconds
-Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
-
-========================================================================
-Received Import Request.
-  Time since last request: 0.000049 seconds.
-  path: Assets/Sprites/Scenes/Backgrounds/ComfyUI_01243_.png
-  artifactKey: Guid(1cb522ba25ef2b44e82d20a73a3f94e0) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
-Start importing Assets/Sprites/Scenes/Backgrounds/ComfyUI_01243_.png using Guid(1cb522ba25ef2b44e82d20a73a3f94e0) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '91f8e564dd065eda2a0081fda8dbcd6a') in 0.0421405 seconds
-Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
-
-========================================================================
-Received Import Request.
-  Time since last request: 0.000039 seconds.
-  path: Assets/Sprites/Scenes/Backgrounds/ComfyUI_01252_.png
-  artifactKey: Guid(4864fb7eb91155148a7f687865605038) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
-Start importing Assets/Sprites/Scenes/Backgrounds/ComfyUI_01252_.png using Guid(4864fb7eb91155148a7f687865605038) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '29d0a282b5bb76ba6a571bbc5b9a5054') in 0.0441703 seconds
-Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
-
-========================================================================
-Received Import Request.
-  Time since last request: 0.000041 seconds.
-  path: Assets/Sprites/Scenes/Backgrounds/ComfyUI_01329_.png
-  artifactKey: Guid(877b9a38ac9a0e842a46f71e0cbc8460) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
-Start importing Assets/Sprites/Scenes/Backgrounds/ComfyUI_01329_.png using Guid(877b9a38ac9a0e842a46f71e0cbc8460) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: 'e8afa8a72e2b8fd3212bac838e1eabf7') in 0.0570989 seconds
-Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
-
-========================================================================
-Received Import Request.
-  Time since last request: 0.000058 seconds.
-  path: Assets/Sprites/Scenes/Backgrounds/ComfyUI_01242_.png
-  artifactKey: Guid(ad25d336ac628044ab758b7716129132) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
-Start importing Assets/Sprites/Scenes/Backgrounds/ComfyUI_01242_.png using Guid(ad25d336ac628044ab758b7716129132) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '7c44e705702b20d45ba08175364ab28c') in 0.046534 seconds
-Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
-
-========================================================================
-Received Import Request.
-  Time since last request: 0.000035 seconds.
-  path: Assets/Sprites/Scenes/Backgrounds/ComfyUI_01253_.png
-  artifactKey: Guid(6e7b18a63a5808548ba6024e22a22c4d) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
-Start importing Assets/Sprites/Scenes/Backgrounds/ComfyUI_01253_.png using Guid(6e7b18a63a5808548ba6024e22a22c4d) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '68c6970be57bcbc30936a214798f18bd') in 0.0440595 seconds
-Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
-
-========================================================================
-Received Import Request.
-  Time since last request: 0.000036 seconds.
-  path: Assets/Sprites/Scenes/Backgrounds/ComfyUI_01334_.png
-  artifactKey: Guid(164606fd92b21ee42b1f277a15a752f9) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
-Start importing Assets/Sprites/Scenes/Backgrounds/ComfyUI_01334_.png using Guid(164606fd92b21ee42b1f277a15a752f9) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '2e89e4f9cc46c7467be9d746a40a0415') in 0.0428812 seconds
+  path: Assets/Sprites/Scenes/Backgrounds/ComfyUI_01348_.png
+  artifactKey: Guid(a99639595de68fd4a9c44fbab5ecffc2) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Sprites/Scenes/Backgrounds/ComfyUI_01348_.png using Guid(a99639595de68fd4a9c44fbab5ecffc2) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '6c7a4d9be5f295335c47b63bd4ceaa1c') in 0.0503146 seconds
 Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
 
 ========================================================================
 Received Import Request.
   Time since last request: 0.000055 seconds.
-  path: Assets/Sprites/Scenes/Backgrounds/ComfyUI_01241_.png
-  artifactKey: Guid(7396ec4c58c49f74c9fb3446573ac33d) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
-Start importing Assets/Sprites/Scenes/Backgrounds/ComfyUI_01241_.png using Guid(7396ec4c58c49f74c9fb3446573ac33d) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: 'd10d6b4e1a7e9e4f4a53de3e68cb9ba6') in 0.0469052 seconds
+  path: Assets/Sprites/Scenes/Backgrounds/ComfyUI_01342_.png
+  artifactKey: Guid(eb5f0bce5f6a63749940dbbebdedd9f2) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Sprites/Scenes/Backgrounds/ComfyUI_01342_.png using Guid(eb5f0bce5f6a63749940dbbebdedd9f2) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '0f8bef37fc0b7563f1325925f2c2a5a1') in 0.0492012 seconds
 Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
 
 ========================================================================
 Received Import Request.
-  Time since last request: 0.000031 seconds.
-  path: Assets/Sprites/Scenes/Backgrounds/ComfyUI_01237_.png
-  artifactKey: Guid(cf620b055e4ba664c913a9f412bac209) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
-Start importing Assets/Sprites/Scenes/Backgrounds/ComfyUI_01237_.png using Guid(cf620b055e4ba664c913a9f412bac209) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '40f416eb83927f6952eac2618cb61cfb') in 0.0537212 seconds
+  Time since last request: 0.000036 seconds.
+  path: Assets/Sprites/Scenes/Backgrounds/ComfyUI_01340_.png
+  artifactKey: Guid(dfe8fd4ee2ce32e4d8f097e7cfe92a6a) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Sprites/Scenes/Backgrounds/ComfyUI_01340_.png using Guid(dfe8fd4ee2ce32e4d8f097e7cfe92a6a) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: 'a9e312fa94bbfabe41718398c7465e53') in 0.042935 seconds
 Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
 
 ========================================================================
 Received Import Request.
-  Time since last request: 0.000042 seconds.
-  path: Assets/Sprites/Scenes/Backgrounds/ComfyUI_01245_.png
-  artifactKey: Guid(30145c96c1d5b1b4b9cfb998f76f6f04) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
-Start importing Assets/Sprites/Scenes/Backgrounds/ComfyUI_01245_.png using Guid(30145c96c1d5b1b4b9cfb998f76f6f04) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: 'bfd12615e9604079cceb916e067449d4') in 0.0433051 seconds
-Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+  Time since last request: 5150.934615 seconds.
+  path: Assets/Dialogues/1.asset
+  artifactKey: Guid(cd41f428ab56e5848bd387e39ed15f52) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Dialogues/1.asset using Guid(cd41f428ab56e5848bd387e39ed15f52) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '61fc6cbb980f4266d73d358fe4c0e9b1') in 0.0073572 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 2
 
 ========================================================================
 Received Import Request.
   Time since last request: 0.000046 seconds.
-  path: Assets/Sprites/Scenes/Backgrounds/ComfyUI_01251_.png
-  artifactKey: Guid(6b90172fcb37adc43b1507b04f1654a8) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
-Start importing Assets/Sprites/Scenes/Backgrounds/ComfyUI_01251_.png using Guid(6b90172fcb37adc43b1507b04f1654a8) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: 'b26f2de020c4c7d27b1a043bea0da2ad') in 0.0434066 seconds
+  path: Assets/Dialogues/NPC_Greeting.asset
+  artifactKey: Guid(d312f41d23f953b41b07ec8d5bc4f0ea) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Dialogues/NPC_Greeting.asset using Guid(d312f41d23f953b41b07ec8d5bc4f0ea) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '24063c2422ccc014f23ba0913826b5bf') in 0.002283 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 2752.709987 seconds.
+  path: Assets/Dialogues/1.asset
+  artifactKey: Guid(cd41f428ab56e5848bd387e39ed15f52) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Dialogues/1.asset using Guid(cd41f428ab56e5848bd387e39ed15f52) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: 'aa81ed39ceb51f4d27d555d741811fe3') in 0.0035264 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 2
+
+========================================================================
+Received Import Request.
+  Time since last request: 32.808771 seconds.
+  path: Assets/Dialogues/1.asset
+  artifactKey: Guid(cd41f428ab56e5848bd387e39ed15f52) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Dialogues/1.asset using Guid(cd41f428ab56e5848bd387e39ed15f52) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '0febdb94f5b24ef945fe8b1555bb858c') in 0.0060134 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 2
+
+========================================================================
+Received Import Request.
+  Time since last request: 109.351771 seconds.
+  path: Assets/Dialogues/2.asset
+  artifactKey: Guid(f3fd501290c1b0149a330d1eb6157b2c) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Dialogues/2.asset using Guid(f3fd501290c1b0149a330d1eb6157b2c) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: 'd2bb98970d3fd7ba105a5130b4a4c64a') in 0.002057 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 6.230707 seconds.
+  path: Assets/Dialogues/2.asset
+  artifactKey: Guid(f3fd501290c1b0149a330d1eb6157b2c) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Dialogues/2.asset using Guid(f3fd501290c1b0149a330d1eb6157b2c) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: 'e90a59218b96c1b01870c490cf2f800a') in 0.0019845 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 4.434152 seconds.
+  path: Assets/Dialogues/1.asset
+  artifactKey: Guid(cd41f428ab56e5848bd387e39ed15f52) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Dialogues/1.asset using Guid(cd41f428ab56e5848bd387e39ed15f52) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: 'b79a5c880ca70cdd2a672f68a82c8c1a') in 0.0024138 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 2
+
+========================================================================
+Received Import Request.
+  Time since last request: 4.975409 seconds.
+  path: Assets/Dialogues/S1D1.asset
+  artifactKey: Guid(cd41f428ab56e5848bd387e39ed15f52) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Dialogues/S1D1.asset using Guid(cd41f428ab56e5848bd387e39ed15f52) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '5de4d96a4f4a23b7652af9ad7fcc58a3') in 0.0024374 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 2
+
+========================================================================
+Received Import Request.
+  Time since last request: 4.286030 seconds.
+  path: Assets/Dialogues/S1D2.asset
+  artifactKey: Guid(f3fd501290c1b0149a330d1eb6157b2c) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Dialogues/S1D2.asset using Guid(f3fd501290c1b0149a330d1eb6157b2c) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: 'c20b90ce44da84ebff79f8ce7e2abd38') in 0.0027823 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Prepare
+Refreshing native plugins compatible for Editor in 6.61 ms, found 4 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Unloading 13 Unused Serialized files (Serialized files now loaded: 0)
+Unloading 6877 unused Assets / (4.9 MB). Loaded Objects now: 7629.
+Memory consumption went from 149.5 MB to 144.5 MB.
+Total: 39.052200 ms (FindLiveObjects: 3.372300 ms CreateObjectMapping: 2.125000 ms MarkObjects: 27.886800 ms  DeleteObjects: 5.665500 ms)
+
+Prepare: number of updated asset objects reloaded= 0
+========================================================================
+Received Prepare
+Begin MonoManager ReloadAssembly
+[Licensing::Client] Successfully resolved entitlement details
+DirectoryNotFoundException: Could not find a part of the path "C:\Users\johnt\Desktop\Programming\Project\C# - .NET Framework\Unity\Whispers-of-the-Night\Gecenin Fısıltıları\Library\PackageCache\com.unity.collections@d49facba0036\Unity.Collections.Tests\System.Runtime.CompilerServices.Unsafe\System.Runtime.CompilerServices.Unsafe.dll"
+  at System.IO.FileStream..ctor (System.String path, System.IO.FileMode mode, System.IO.FileAccess access, System.IO.FileShare share, System.Int32 bufferSize, System.Boolean anonymous, System.IO.FileOptions options) [0x0019e] in <59bd7c40c082431db25e1e728ab62789>:0 
+  at System.IO.FileStream..ctor (System.String path, System.IO.FileMode mode, System.IO.FileAccess access, System.IO.FileShare share) [0x00000] in <59bd7c40c082431db25e1e728ab62789>:0 
+  at (wrapper remoting-invoke-with-check) System.IO.FileStream..ctor(string,System.IO.FileMode,System.IO.FileAccess,System.IO.FileShare)
+  at Mono.Cecil.ModuleDefinition.GetFileStream (System.String fileName, System.IO.FileMode mode, System.IO.FileAccess access, System.IO.FileShare share) [0x00006] in <4e339395f8074c75847e518298d9c5fd>:0 
+  at Mono.Cecil.ModuleDefinition.ReadModule (System.String fileName, Mono.Cecil.ReaderParameters parameters) [0x00008] in <4e339395f8074c75847e518298d9c5fd>:0 
+  at Mono.Cecil.AssemblyDefinition.ReadAssembly (System.String fileName, Mono.Cecil.ReaderParameters parameters) [0x00000] in <4e339395f8074c75847e518298d9c5fd>:0 
+  at UnityEditor.AssemblyValidation.LoadAssemblyDefinitions (System.String[] assemblyPaths, System.String[] searchPaths) [0x00048] in <8081513dc2364383b8289d30d2169b2e>:0 
+  at UnityEditor.AssemblyValidation.ValidateAssemblies (System.String[] assemblyPaths, System.Boolean enableLogging) [0x00007] in <8081513dc2364383b8289d30d2169b2e>:0 
+
+- Loaded All Assemblies, in  1.905 seconds
+Refreshing native plugins compatible for Editor in 4.64 ms, found 4 plugins.
+Native extension for UWP target not found
+Native extension for WindowsStandalone target not found
+[Package Manager] Failed to launch server process. Reason: Unity was launched with the -noUpm command-line argument
+[Package Manager] Unable to send message (not connected to server process).
+[Package Manager] Cannot connect to Unity Package Manager local server
+Mono: successfully reloaded assembly
+- Finished resetting the current domain, in  1.909 seconds
+Domain Reload Profiling: 3806ms
+	BeginReloadAssembly (697ms)
+		ExecutionOrderSort (0ms)
+		DisableScriptedObjects (51ms)
+		BackupInstance (0ms)
+		ReleaseScriptingObjects (2ms)
+		CreateAndSetChildDomain (176ms)
+	RebuildCommonClasses (113ms)
+	RebuildNativeTypeToScriptingClass (33ms)
+	initialDomainReloadingComplete (90ms)
+	LoadAllAssembliesAndSetupDomain (962ms)
+		LoadAssemblies (710ms)
+		RebuildTransferFunctionScriptingTraits (0ms)
+		AnalyzeDomain (566ms)
+			TypeCache.Refresh (40ms)
+				TypeCache.ScanAssembly (4ms)
+			BuildScriptInfoCaches (466ms)
+			ResolveRequiredComponents (24ms)
+	FinalizeReload (1910ms)
+		ReleaseScriptCaches (0ms)
+		RebuildScriptCaches (0ms)
+		SetupLoadedEditorAssemblies (1526ms)
+			LogAssemblyErrors (0ms)
+			InitializePlatformSupportModulesInManaged (5ms)
+			SetLoadedEditorAssemblies (10ms)
+			BeforeProcessingInitializeOnLoad (350ms)
+			ProcessInitializeOnLoadAttributes (1030ms)
+			ProcessInitializeOnLoadMethodAttributes (120ms)
+			AfterProcessingInitializeOnLoad (11ms)
+			EditorAssembliesLoaded (1ms)
+		ExecutionOrderSort2 (0ms)
+		AwakeInstancesAfterBackupRestoration (28ms)
+Refreshing native plugins compatible for Editor in 3.57 ms, found 4 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Unloading 13 Unused Serialized files (Serialized files now loaded: 0)
+Unloading 6889 unused Assets / (5.0 MB). Loaded Objects now: 7632.
+Memory consumption went from 154.6 MB to 149.6 MB.
+Total: 15.097100 ms (FindLiveObjects: 1.038500 ms CreateObjectMapping: 0.963000 ms MarkObjects: 9.464700 ms  DeleteObjects: 3.628300 ms)
+
+Prepare: number of updated asset objects reloaded= 0
+========================================================================
+Received Import Request.
+  Time since last request: 279.500691 seconds.
+  path: Assets/Scripts/Core/Dialogue
+  artifactKey: Guid(2de36a8a4c2916f4d9adcd1204d85191) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Scripts/Core/Dialogue using Guid(2de36a8a4c2916f4d9adcd1204d85191) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '3b4724189fd8fc43187d7e6b9c5ccc53') in 0.0109248 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 0
+
+========================================================================
+Received Import Request.
+  Time since last request: 1.671843 seconds.
+  path: Assets/Scripts/Core/Dialogue/DialogueManager.cs
+  artifactKey: Guid(cbea01f87d4b89f418119d705a3d7cd4) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Scripts/Core/Dialogue/DialogueManager.cs using Guid(cbea01f87d4b89f418119d705a3d7cd4) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: 'cf786cd61258e12c4b6efa6ecf751ed3') in 0.0010448 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 0
+
+========================================================================
+Received Prepare
+Refreshing native plugins compatible for Editor in 4.57 ms, found 4 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Unloading 13 Unused Serialized files (Serialized files now loaded: 0)
+Unloading 6877 unused Assets / (4.2 MB). Loaded Objects now: 7632.
+Memory consumption went from 152.4 MB to 148.1 MB.
+Total: 19.854600 ms (FindLiveObjects: 1.063400 ms CreateObjectMapping: 1.002000 ms MarkObjects: 13.349400 ms  DeleteObjects: 4.437500 ms)
+
+Prepare: number of updated asset objects reloaded= 0
+========================================================================
+Received Prepare
+Refreshing native plugins compatible for Editor in 4.04 ms, found 4 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Unloading 13 Unused Serialized files (Serialized files now loaded: 0)
+Unloading 6877 unused Assets / (5.2 MB). Loaded Objects now: 7632.
+Memory consumption went from 154.7 MB to 149.5 MB.
+Total: 20.917700 ms (FindLiveObjects: 1.102400 ms CreateObjectMapping: 1.034000 ms MarkObjects: 13.117600 ms  DeleteObjects: 5.662300 ms)
+
+Prepare: number of updated asset objects reloaded= 0
+========================================================================
+Received Prepare
+Begin MonoManager ReloadAssembly
+[Licensing::Client] Successfully resolved entitlement details
+DirectoryNotFoundException: Could not find a part of the path "C:\Users\johnt\Desktop\Programming\Project\C# - .NET Framework\Unity\Whispers-of-the-Night\Gecenin Fısıltıları\Library\PackageCache\com.unity.collections@d49facba0036\Unity.Collections.Tests\System.Runtime.CompilerServices.Unsafe\System.Runtime.CompilerServices.Unsafe.dll"
+  at System.IO.FileStream..ctor (System.String path, System.IO.FileMode mode, System.IO.FileAccess access, System.IO.FileShare share, System.Int32 bufferSize, System.Boolean anonymous, System.IO.FileOptions options) [0x0019e] in <59bd7c40c082431db25e1e728ab62789>:0 
+  at System.IO.FileStream..ctor (System.String path, System.IO.FileMode mode, System.IO.FileAccess access, System.IO.FileShare share) [0x00000] in <59bd7c40c082431db25e1e728ab62789>:0 
+  at (wrapper remoting-invoke-with-check) System.IO.FileStream..ctor(string,System.IO.FileMode,System.IO.FileAccess,System.IO.FileShare)
+  at Mono.Cecil.ModuleDefinition.GetFileStream (System.String fileName, System.IO.FileMode mode, System.IO.FileAccess access, System.IO.FileShare share) [0x00006] in <4e339395f8074c75847e518298d9c5fd>:0 
+  at Mono.Cecil.ModuleDefinition.ReadModule (System.String fileName, Mono.Cecil.ReaderParameters parameters) [0x00008] in <4e339395f8074c75847e518298d9c5fd>:0 
+  at Mono.Cecil.AssemblyDefinition.ReadAssembly (System.String fileName, Mono.Cecil.ReaderParameters parameters) [0x00000] in <4e339395f8074c75847e518298d9c5fd>:0 
+  at UnityEditor.AssemblyValidation.LoadAssemblyDefinitions (System.String[] assemblyPaths, System.String[] searchPaths) [0x00048] in <8081513dc2364383b8289d30d2169b2e>:0 
+  at UnityEditor.AssemblyValidation.ValidateAssemblies (System.String[] assemblyPaths, System.Boolean enableLogging) [0x00007] in <8081513dc2364383b8289d30d2169b2e>:0 
+
+- Loaded All Assemblies, in  1.368 seconds
+Refreshing native plugins compatible for Editor in 3.28 ms, found 4 plugins.
+Native extension for UWP target not found
+Native extension for WindowsStandalone target not found
+[Package Manager] Failed to launch server process. Reason: Unity was launched with the -noUpm command-line argument
+[Package Manager] Unable to send message (not connected to server process).
+[Package Manager] Cannot connect to Unity Package Manager local server
+Mono: successfully reloaded assembly
+- Finished resetting the current domain, in  1.789 seconds
+Domain Reload Profiling: 3151ms
+	BeginReloadAssembly (447ms)
+		ExecutionOrderSort (0ms)
+		DisableScriptedObjects (38ms)
+		BackupInstance (0ms)
+		ReleaseScriptingObjects (0ms)
+		CreateAndSetChildDomain (90ms)
+	RebuildCommonClasses (84ms)
+	RebuildNativeTypeToScriptingClass (28ms)
+	initialDomainReloadingComplete (68ms)
+	LoadAllAssembliesAndSetupDomain (733ms)
+		LoadAssemblies (524ms)
+		RebuildTransferFunctionScriptingTraits (0ms)
+		AnalyzeDomain (410ms)
+			TypeCache.Refresh (18ms)
+				TypeCache.ScanAssembly (3ms)
+			BuildScriptInfoCaches (365ms)
+			ResolveRequiredComponents (21ms)
+	FinalizeReload (1790ms)
+		ReleaseScriptCaches (0ms)
+		RebuildScriptCaches (0ms)
+		SetupLoadedEditorAssemblies (1454ms)
+			LogAssemblyErrors (0ms)
+			InitializePlatformSupportModulesInManaged (3ms)
+			SetLoadedEditorAssemblies (9ms)
+			BeforeProcessingInitializeOnLoad (292ms)
+			ProcessInitializeOnLoadAttributes (1011ms)
+			ProcessInitializeOnLoadMethodAttributes (127ms)
+			AfterProcessingInitializeOnLoad (11ms)
+			EditorAssembliesLoaded (1ms)
+		ExecutionOrderSort2 (0ms)
+		AwakeInstancesAfterBackupRestoration (34ms)
+Refreshing native plugins compatible for Editor in 3.91 ms, found 4 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Unloading 13 Unused Serialized files (Serialized files now loaded: 0)
+Unloading 6889 unused Assets / (4.9 MB). Loaded Objects now: 7635.
+Memory consumption went from 158.9 MB to 154.1 MB.
+Total: 15.735700 ms (FindLiveObjects: 1.006900 ms CreateObjectMapping: 0.980800 ms MarkObjects: 9.800300 ms  DeleteObjects: 3.945500 ms)
+
+Prepare: number of updated asset objects reloaded= 0
+========================================================================
+Received Import Request.
+  Time since last request: 178.203835 seconds.
+  path: Assets/Scripts/Core/Dialogue/DialogueNode.cs
+  artifactKey: Guid(23345ab65be3446448624519f7191c10) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Scripts/Core/Dialogue/DialogueNode.cs using Guid(23345ab65be3446448624519f7191c10) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '0c3b8c48a3d2a2c996c955c2348b99f2') in 0.0065642 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 0
+
+========================================================================
+Received Import Request.
+  Time since last request: 183.316025 seconds.
+  path: Assets/Items/HealthPotion.asset
+  artifactKey: Guid(f0c667f8addea864a863b58f3d9b29cb) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Items/HealthPotion.asset using Guid(f0c667f8addea864a863b58f3d9b29cb) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: 'b39e5fff3ea5b55034f056864bb9be20') in 0.4921848 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 2
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000040 seconds.
+  path: Assets/Prefabs/BackgroundCanvas.prefab
+  artifactKey: Guid(a8b92d82e978fae488f4a6e62e46ca1b) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Prefabs/BackgroundCanvas.prefab using Guid(a8b92d82e978fae488f4a6e62e46ca1b) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '71e8387e9ddf6ba532ad7dd4eced8376') in 0.1459226 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 47
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000046 seconds.
+  path: Assets/Dialogues/S1D2.asset
+  artifactKey: Guid(f3fd501290c1b0149a330d1eb6157b2c) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Dialogues/S1D2.asset using Guid(f3fd501290c1b0149a330d1eb6157b2c) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '22fe09b9b8d1dfdcc4f02436eeead55e') in 0.0362369 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Prepare
+Refreshing native plugins compatible for Editor in 5.86 ms, found 4 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Unloading 13 Unused Serialized files (Serialized files now loaded: 0)
+Unloading 6877 unused Assets / (5.1 MB). Loaded Objects now: 7635.
+Memory consumption went from 154.6 MB to 149.4 MB.
+Total: 23.351900 ms (FindLiveObjects: 1.366800 ms CreateObjectMapping: 2.014400 ms MarkObjects: 14.109300 ms  DeleteObjects: 5.858000 ms)
+
+Prepare: number of updated asset objects reloaded= 0
+========================================================================
+Received Import Request.
+  Time since last request: 98.983829 seconds.
+  path: Assets/Scripts/Core/Profile/ProfileManager.cs
+  artifactKey: Guid(ac7c08b4971fe7b4cba10630359dea41) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Scripts/Core/Profile/ProfileManager.cs using Guid(ac7c08b4971fe7b4cba10630359dea41) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: 'c7ea4b768aa665ee34ef875fc9864e6f') in 0.0585395 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 0
+
+========================================================================
+Received Prepare
+Begin MonoManager ReloadAssembly
+[Licensing::Client] Successfully resolved entitlement details
+DirectoryNotFoundException: Could not find a part of the path "C:\Users\johnt\Desktop\Programming\Project\C# - .NET Framework\Unity\Whispers-of-the-Night\Gecenin Fısıltıları\Library\PackageCache\com.unity.collections@d49facba0036\Unity.Collections.Tests\System.Runtime.CompilerServices.Unsafe\System.Runtime.CompilerServices.Unsafe.dll"
+  at System.IO.FileStream..ctor (System.String path, System.IO.FileMode mode, System.IO.FileAccess access, System.IO.FileShare share, System.Int32 bufferSize, System.Boolean anonymous, System.IO.FileOptions options) [0x0019e] in <59bd7c40c082431db25e1e728ab62789>:0 
+  at System.IO.FileStream..ctor (System.String path, System.IO.FileMode mode, System.IO.FileAccess access, System.IO.FileShare share) [0x00000] in <59bd7c40c082431db25e1e728ab62789>:0 
+  at (wrapper remoting-invoke-with-check) System.IO.FileStream..ctor(string,System.IO.FileMode,System.IO.FileAccess,System.IO.FileShare)
+  at Mono.Cecil.ModuleDefinition.GetFileStream (System.String fileName, System.IO.FileMode mode, System.IO.FileAccess access, System.IO.FileShare share) [0x00006] in <4e339395f8074c75847e518298d9c5fd>:0 
+  at Mono.Cecil.ModuleDefinition.ReadModule (System.String fileName, Mono.Cecil.ReaderParameters parameters) [0x00008] in <4e339395f8074c75847e518298d9c5fd>:0 
+  at Mono.Cecil.AssemblyDefinition.ReadAssembly (System.String fileName, Mono.Cecil.ReaderParameters parameters) [0x00000] in <4e339395f8074c75847e518298d9c5fd>:0 
+  at UnityEditor.AssemblyValidation.LoadAssemblyDefinitions (System.String[] assemblyPaths, System.String[] searchPaths) [0x00048] in <8081513dc2364383b8289d30d2169b2e>:0 
+  at UnityEditor.AssemblyValidation.ValidateAssemblies (System.String[] assemblyPaths, System.Boolean enableLogging) [0x00007] in <8081513dc2364383b8289d30d2169b2e>:0 
+
+- Loaded All Assemblies, in  1.791 seconds
+Refreshing native plugins compatible for Editor in 5.20 ms, found 4 plugins.
+Native extension for UWP target not found
+Native extension for WindowsStandalone target not found
+[Package Manager] Failed to launch server process. Reason: Unity was launched with the -noUpm command-line argument
+[Package Manager] Unable to send message (not connected to server process).
+[Package Manager] Cannot connect to Unity Package Manager local server
+Mono: successfully reloaded assembly
+- Finished resetting the current domain, in  2.557 seconds
+Domain Reload Profiling: 4344ms
+	BeginReloadAssembly (572ms)
+		ExecutionOrderSort (0ms)
+		DisableScriptedObjects (40ms)
+		BackupInstance (0ms)
+		ReleaseScriptingObjects (0ms)
+		CreateAndSetChildDomain (151ms)
+	RebuildCommonClasses (112ms)
+	RebuildNativeTypeToScriptingClass (37ms)
+	initialDomainReloadingComplete (71ms)
+	LoadAllAssembliesAndSetupDomain (994ms)
+		LoadAssemblies (640ms)
+		RebuildTransferFunctionScriptingTraits (0ms)
+		AnalyzeDomain (599ms)
+			TypeCache.Refresh (21ms)
+				TypeCache.ScanAssembly (3ms)
+			BuildScriptInfoCaches (537ms)
+			ResolveRequiredComponents (31ms)
+	FinalizeReload (2558ms)
+		ReleaseScriptCaches (0ms)
+		RebuildScriptCaches (0ms)
+		SetupLoadedEditorAssemblies (2102ms)
+			LogAssemblyErrors (0ms)
+			InitializePlatformSupportModulesInManaged (5ms)
+			SetLoadedEditorAssemblies (15ms)
+			BeforeProcessingInitializeOnLoad (426ms)
+			ProcessInitializeOnLoadAttributes (1478ms)
+			ProcessInitializeOnLoadMethodAttributes (164ms)
+			AfterProcessingInitializeOnLoad (12ms)
+			EditorAssembliesLoaded (1ms)
+		ExecutionOrderSort2 (0ms)
+		AwakeInstancesAfterBackupRestoration (44ms)
+Refreshing native plugins compatible for Editor in 4.54 ms, found 4 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Unloading 13 Unused Serialized files (Serialized files now loaded: 0)
+Unloading 6889 unused Assets / (5.4 MB). Loaded Objects now: 7638.
+Memory consumption went from 154.3 MB to 148.9 MB.
+Total: 20.149400 ms (FindLiveObjects: 1.167900 ms CreateObjectMapping: 1.122800 ms MarkObjects: 12.618600 ms  DeleteObjects: 5.237800 ms)
+
+Prepare: number of updated asset objects reloaded= 0
+========================================================================
+Received Prepare
+Refreshing native plugins compatible for Editor in 11.88 ms, found 4 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Unloading 13 Unused Serialized files (Serialized files now loaded: 0)
+Unloading 6877 unused Assets / (4.9 MB). Loaded Objects now: 7638.
+Memory consumption went from 156.8 MB to 151.9 MB.
+Total: 40.947700 ms (FindLiveObjects: 1.750500 ms CreateObjectMapping: 2.812300 ms MarkObjects: 29.449700 ms  DeleteObjects: 6.932600 ms)
+
+Prepare: number of updated asset objects reloaded= 0
+========================================================================
+Received Prepare
+Begin MonoManager ReloadAssembly
+[Licensing::Client] Successfully resolved entitlement details
+DirectoryNotFoundException: Could not find a part of the path "C:\Users\johnt\Desktop\Programming\Project\C# - .NET Framework\Unity\Whispers-of-the-Night\Gecenin Fısıltıları\Library\PackageCache\com.unity.collections@d49facba0036\Unity.Collections.Tests\System.Runtime.CompilerServices.Unsafe\System.Runtime.CompilerServices.Unsafe.dll"
+  at System.IO.FileStream..ctor (System.String path, System.IO.FileMode mode, System.IO.FileAccess access, System.IO.FileShare share, System.Int32 bufferSize, System.Boolean anonymous, System.IO.FileOptions options) [0x0019e] in <59bd7c40c082431db25e1e728ab62789>:0 
+  at System.IO.FileStream..ctor (System.String path, System.IO.FileMode mode, System.IO.FileAccess access, System.IO.FileShare share) [0x00000] in <59bd7c40c082431db25e1e728ab62789>:0 
+  at (wrapper remoting-invoke-with-check) System.IO.FileStream..ctor(string,System.IO.FileMode,System.IO.FileAccess,System.IO.FileShare)
+  at Mono.Cecil.ModuleDefinition.GetFileStream (System.String fileName, System.IO.FileMode mode, System.IO.FileAccess access, System.IO.FileShare share) [0x00006] in <4e339395f8074c75847e518298d9c5fd>:0 
+  at Mono.Cecil.ModuleDefinition.ReadModule (System.String fileName, Mono.Cecil.ReaderParameters parameters) [0x00008] in <4e339395f8074c75847e518298d9c5fd>:0 
+  at Mono.Cecil.AssemblyDefinition.ReadAssembly (System.String fileName, Mono.Cecil.ReaderParameters parameters) [0x00000] in <4e339395f8074c75847e518298d9c5fd>:0 
+  at UnityEditor.AssemblyValidation.LoadAssemblyDefinitions (System.String[] assemblyPaths, System.String[] searchPaths) [0x00048] in <8081513dc2364383b8289d30d2169b2e>:0 
+  at UnityEditor.AssemblyValidation.ValidateAssemblies (System.String[] assemblyPaths, System.Boolean enableLogging) [0x00007] in <8081513dc2364383b8289d30d2169b2e>:0 
+
+- Loaded All Assemblies, in  1.711 seconds
+Refreshing native plugins compatible for Editor in 5.11 ms, found 4 plugins.
+Native extension for UWP target not found
+Native extension for WindowsStandalone target not found
+[Package Manager] Failed to launch server process. Reason: Unity was launched with the -noUpm command-line argument
+[Package Manager] Unable to send message (not connected to server process).
+[Package Manager] Cannot connect to Unity Package Manager local server
+Mono: successfully reloaded assembly
+- Finished resetting the current domain, in  2.307 seconds
+Domain Reload Profiling: 4011ms
+	BeginReloadAssembly (537ms)
+		ExecutionOrderSort (0ms)
+		DisableScriptedObjects (40ms)
+		BackupInstance (0ms)
+		ReleaseScriptingObjects (0ms)
+		CreateAndSetChildDomain (116ms)
+	RebuildCommonClasses (94ms)
+	RebuildNativeTypeToScriptingClass (34ms)
+	initialDomainReloadingComplete (79ms)
+	LoadAllAssembliesAndSetupDomain (958ms)
+		LoadAssemblies (612ms)
+		RebuildTransferFunctionScriptingTraits (0ms)
+		AnalyzeDomain (597ms)
+			TypeCache.Refresh (25ms)
+				TypeCache.ScanAssembly (4ms)
+			BuildScriptInfoCaches (544ms)
+			ResolveRequiredComponents (21ms)
+	FinalizeReload (2308ms)
+		ReleaseScriptCaches (0ms)
+		RebuildScriptCaches (0ms)
+		SetupLoadedEditorAssemblies (1901ms)
+			LogAssemblyErrors (0ms)
+			InitializePlatformSupportModulesInManaged (5ms)
+			SetLoadedEditorAssemblies (13ms)
+			BeforeProcessingInitializeOnLoad (407ms)
+			ProcessInitializeOnLoadAttributes (1305ms)
+			ProcessInitializeOnLoadMethodAttributes (152ms)
+			AfterProcessingInitializeOnLoad (20ms)
+			EditorAssembliesLoaded (1ms)
+		ExecutionOrderSort2 (0ms)
+		AwakeInstancesAfterBackupRestoration (39ms)
+Refreshing native plugins compatible for Editor in 4.51 ms, found 4 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Unloading 13 Unused Serialized files (Serialized files now loaded: 0)
+Unloading 6889 unused Assets / (4.6 MB). Loaded Objects now: 7641.
+Memory consumption went from 159.0 MB to 154.5 MB.
+Total: 16.339100 ms (FindLiveObjects: 1.070200 ms CreateObjectMapping: 0.828700 ms MarkObjects: 9.695000 ms  DeleteObjects: 4.743200 ms)
+
+Prepare: number of updated asset objects reloaded= 0
+========================================================================
+Received Prepare
+Refreshing native plugins compatible for Editor in 8.78 ms, found 4 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Unloading 13 Unused Serialized files (Serialized files now loaded: 0)
+Unloading 6877 unused Assets / (4.9 MB). Loaded Objects now: 7641.
+Memory consumption went from 161.6 MB to 156.7 MB.
+Total: 25.008800 ms (FindLiveObjects: 1.723200 ms CreateObjectMapping: 2.299400 ms MarkObjects: 14.467700 ms  DeleteObjects: 6.515800 ms)
+
+Prepare: number of updated asset objects reloaded= 0
+========================================================================
+Received Prepare
+Begin MonoManager ReloadAssembly
+[Licensing::Client] Successfully resolved entitlement details
+DirectoryNotFoundException: Could not find a part of the path "C:\Users\johnt\Desktop\Programming\Project\C# - .NET Framework\Unity\Whispers-of-the-Night\Gecenin Fısıltıları\Library\PackageCache\com.unity.collections@d49facba0036\Unity.Collections.Tests\System.Runtime.CompilerServices.Unsafe\System.Runtime.CompilerServices.Unsafe.dll"
+  at System.IO.FileStream..ctor (System.String path, System.IO.FileMode mode, System.IO.FileAccess access, System.IO.FileShare share, System.Int32 bufferSize, System.Boolean anonymous, System.IO.FileOptions options) [0x0019e] in <59bd7c40c082431db25e1e728ab62789>:0 
+  at System.IO.FileStream..ctor (System.String path, System.IO.FileMode mode, System.IO.FileAccess access, System.IO.FileShare share) [0x00000] in <59bd7c40c082431db25e1e728ab62789>:0 
+  at (wrapper remoting-invoke-with-check) System.IO.FileStream..ctor(string,System.IO.FileMode,System.IO.FileAccess,System.IO.FileShare)
+  at Mono.Cecil.ModuleDefinition.GetFileStream (System.String fileName, System.IO.FileMode mode, System.IO.FileAccess access, System.IO.FileShare share) [0x00006] in <4e339395f8074c75847e518298d9c5fd>:0 
+  at Mono.Cecil.ModuleDefinition.ReadModule (System.String fileName, Mono.Cecil.ReaderParameters parameters) [0x00008] in <4e339395f8074c75847e518298d9c5fd>:0 
+  at Mono.Cecil.AssemblyDefinition.ReadAssembly (System.String fileName, Mono.Cecil.ReaderParameters parameters) [0x00000] in <4e339395f8074c75847e518298d9c5fd>:0 
+  at UnityEditor.AssemblyValidation.LoadAssemblyDefinitions (System.String[] assemblyPaths, System.String[] searchPaths) [0x00048] in <8081513dc2364383b8289d30d2169b2e>:0 
+  at UnityEditor.AssemblyValidation.ValidateAssemblies (System.String[] assemblyPaths, System.Boolean enableLogging) [0x00007] in <8081513dc2364383b8289d30d2169b2e>:0 
+
+- Loaded All Assemblies, in  1.518 seconds
+Refreshing native plugins compatible for Editor in 4.07 ms, found 4 plugins.
+Native extension for UWP target not found
+Native extension for WindowsStandalone target not found
+[Package Manager] Failed to launch server process. Reason: Unity was launched with the -noUpm command-line argument
+[Package Manager] Unable to send message (not connected to server process).
+[Package Manager] Cannot connect to Unity Package Manager local server
+Mono: successfully reloaded assembly
+- Finished resetting the current domain, in  2.294 seconds
+Domain Reload Profiling: 3810ms
+	BeginReloadAssembly (493ms)
+		ExecutionOrderSort (0ms)
+		DisableScriptedObjects (42ms)
+		BackupInstance (0ms)
+		ReleaseScriptingObjects (0ms)
+		CreateAndSetChildDomain (104ms)
+	RebuildCommonClasses (88ms)
+	RebuildNativeTypeToScriptingClass (33ms)
+	initialDomainReloadingComplete (77ms)
+	LoadAllAssembliesAndSetupDomain (824ms)
+		LoadAssemblies (568ms)
+		RebuildTransferFunctionScriptingTraits (0ms)
+		AnalyzeDomain (472ms)
+			TypeCache.Refresh (26ms)
+				TypeCache.ScanAssembly (4ms)
+			BuildScriptInfoCaches (413ms)
+			ResolveRequiredComponents (24ms)
+	FinalizeReload (2295ms)
+		ReleaseScriptCaches (0ms)
+		RebuildScriptCaches (0ms)
+		SetupLoadedEditorAssemblies (1923ms)
+			LogAssemblyErrors (0ms)
+			InitializePlatformSupportModulesInManaged (4ms)
+			SetLoadedEditorAssemblies (15ms)
+			BeforeProcessingInitializeOnLoad (415ms)
+			ProcessInitializeOnLoadAttributes (1309ms)
+			ProcessInitializeOnLoadMethodAttributes (169ms)
+			AfterProcessingInitializeOnLoad (11ms)
+			EditorAssembliesLoaded (1ms)
+		ExecutionOrderSort2 (0ms)
+		AwakeInstancesAfterBackupRestoration (35ms)
+Refreshing native plugins compatible for Editor in 3.58 ms, found 4 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Unloading 13 Unused Serialized files (Serialized files now loaded: 0)
+Unloading 6889 unused Assets / (4.8 MB). Loaded Objects now: 7644.
+Memory consumption went from 163.9 MB to 159.1 MB.
+Total: 15.956000 ms (FindLiveObjects: 1.471500 ms CreateObjectMapping: 1.284400 ms MarkObjects: 9.098200 ms  DeleteObjects: 4.099600 ms)
+
+Prepare: number of updated asset objects reloaded= 0
+========================================================================
+Received Prepare
+Begin MonoManager ReloadAssembly
+DirectoryNotFoundException: Could not find a part of the path "C:\Users\johnt\Desktop\Programming\Project\C# - .NET Framework\Unity\Whispers-of-the-Night\Gecenin Fısıltıları\Library\PackageCache\com.unity.collections@d49facba0036\Unity.Collections.Tests\System.Runtime.CompilerServices.Unsafe\System.Runtime.CompilerServices.Unsafe.dll"
+  at System.IO.FileStream..ctor (System.String path, System.IO.FileMode mode, System.IO.FileAccess access, System.IO.FileShare share, System.Int32 bufferSize, System.Boolean anonymous, System.IO.FileOptions options) [0x0019e] in <59bd7c40c082431db25e1e728ab62789>:0 
+  at System.IO.FileStream..ctor (System.String path, System.IO.FileMode mode, System.IO.FileAccess access, System.IO.FileShare share) [0x00000] in <59bd7c40c082431db25e1e728ab62789>:0 
+  at (wrapper remoting-invoke-with-check) System.IO.FileStream..ctor(string,System.IO.FileMode,System.IO.FileAccess,System.IO.FileShare)
+  at Mono.Cecil.ModuleDefinition.GetFileStream (System.String fileName, System.IO.FileMode mode, System.IO.FileAccess access, System.IO.FileShare share) [0x00006] in <4e339395f8074c75847e518298d9c5fd>:0 
+  at Mono.Cecil.ModuleDefinition.ReadModule (System.String fileName, Mono.Cecil.ReaderParameters parameters) [0x00008] in <4e339395f8074c75847e518298d9c5fd>:0 
+  at Mono.Cecil.AssemblyDefinition.ReadAssembly (System.String fileName, Mono.Cecil.ReaderParameters parameters) [0x00000] in <4e339395f8074c75847e518298d9c5fd>:0 
+  at UnityEditor.AssemblyValidation.LoadAssemblyDefinitions (System.String[] assemblyPaths, System.String[] searchPaths) [0x00048] in <8081513dc2364383b8289d30d2169b2e>:0 
+  at UnityEditor.AssemblyValidation.ValidateAssemblies (System.String[] assemblyPaths, System.Boolean enableLogging) [0x00007] in <8081513dc2364383b8289d30d2169b2e>:0 
+
+- Loaded All Assemblies, in  1.717 seconds
+Refreshing native plugins compatible for Editor in 4.98 ms, found 4 plugins.
+Native extension for UWP target not found
+Native extension for WindowsStandalone target not found
+[Package Manager] Failed to launch server process. Reason: Unity was launched with the -noUpm command-line argument
+[Package Manager] Unable to send message (not connected to server process).
+[Package Manager] Cannot connect to Unity Package Manager local server
+Mono: successfully reloaded assembly
+- Finished resetting the current domain, in  2.168 seconds
+Domain Reload Profiling: 3878ms
+	BeginReloadAssembly (493ms)
+		ExecutionOrderSort (0ms)
+		DisableScriptedObjects (30ms)
+		BackupInstance (0ms)
+		ReleaseScriptingObjects (0ms)
+		CreateAndSetChildDomain (107ms)
+	RebuildCommonClasses (96ms)
+	RebuildNativeTypeToScriptingClass (31ms)
+	initialDomainReloadingComplete (88ms)
+	LoadAllAssembliesAndSetupDomain (1000ms)
+		LoadAssemblies (670ms)
+		RebuildTransferFunctionScriptingTraits (0ms)
+		AnalyzeDomain (578ms)
+			TypeCache.Refresh (26ms)
+				TypeCache.ScanAssembly (4ms)
+			BuildScriptInfoCaches (499ms)
+			ResolveRequiredComponents (43ms)
+	FinalizeReload (2169ms)
+		ReleaseScriptCaches (0ms)
+		RebuildScriptCaches (0ms)
+		SetupLoadedEditorAssemblies (1814ms)
+			LogAssemblyErrors (0ms)
+			InitializePlatformSupportModulesInManaged (4ms)
+			SetLoadedEditorAssemblies (15ms)
+			BeforeProcessingInitializeOnLoad (423ms)
+			ProcessInitializeOnLoadAttributes (1224ms)
+			ProcessInitializeOnLoadMethodAttributes (133ms)
+			AfterProcessingInitializeOnLoad (15ms)
+			EditorAssembliesLoaded (1ms)
+		ExecutionOrderSort2 (0ms)
+		AwakeInstancesAfterBackupRestoration (33ms)
+Refreshing native plugins compatible for Editor in 4.03 ms, found 4 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Unloading 13 Unused Serialized files (Serialized files now loaded: 0)
+Unloading 6889 unused Assets / (5.0 MB). Loaded Objects now: 7647.
+Memory consumption went from 166.3 MB to 161.3 MB.
+Total: 20.989700 ms (FindLiveObjects: 1.035200 ms CreateObjectMapping: 0.897700 ms MarkObjects: 13.644200 ms  DeleteObjects: 5.410400 ms)
+
+Prepare: number of updated asset objects reloaded= 0
+========================================================================
+Received Prepare
+Refreshing native plugins compatible for Editor in 5.11 ms, found 4 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Unloading 13 Unused Serialized files (Serialized files now loaded: 0)
+Unloading 6877 unused Assets / (6.2 MB). Loaded Objects now: 7647.
+Memory consumption went from 168.8 MB to 162.6 MB.
+Total: 24.420600 ms (FindLiveObjects: 1.345600 ms CreateObjectMapping: 1.210100 ms MarkObjects: 15.053800 ms  DeleteObjects: 6.808700 ms)
+
+Prepare: number of updated asset objects reloaded= 0
+========================================================================
+Received Import Request.
+  Time since last request: 371.785850 seconds.
+  path: Assets/Scripts/Core/Name/NameValidator.cs
+  artifactKey: Guid(06256e2fca9337f418e932b7502a476f) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Scripts/Core/Name/NameValidator.cs using Guid(06256e2fca9337f418e932b7502a476f) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: 'ab6aaa1a9f428a8a45d1b6d16ea463b0') in 0.0146679 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 0
+
+========================================================================
+Received Prepare
+Begin MonoManager ReloadAssembly
+[Licensing::Client] Successfully resolved entitlement details
+DirectoryNotFoundException: Could not find a part of the path "C:\Users\johnt\Desktop\Programming\Project\C# - .NET Framework\Unity\Whispers-of-the-Night\Gecenin Fısıltıları\Library\PackageCache\com.unity.collections@d49facba0036\Unity.Collections.Tests\System.Runtime.CompilerServices.Unsafe\System.Runtime.CompilerServices.Unsafe.dll"
+  at System.IO.FileStream..ctor (System.String path, System.IO.FileMode mode, System.IO.FileAccess access, System.IO.FileShare share, System.Int32 bufferSize, System.Boolean anonymous, System.IO.FileOptions options) [0x0019e] in <59bd7c40c082431db25e1e728ab62789>:0 
+  at System.IO.FileStream..ctor (System.String path, System.IO.FileMode mode, System.IO.FileAccess access, System.IO.FileShare share) [0x00000] in <59bd7c40c082431db25e1e728ab62789>:0 
+  at (wrapper remoting-invoke-with-check) System.IO.FileStream..ctor(string,System.IO.FileMode,System.IO.FileAccess,System.IO.FileShare)
+  at Mono.Cecil.ModuleDefinition.GetFileStream (System.String fileName, System.IO.FileMode mode, System.IO.FileAccess access, System.IO.FileShare share) [0x00006] in <4e339395f8074c75847e518298d9c5fd>:0 
+  at Mono.Cecil.ModuleDefinition.ReadModule (System.String fileName, Mono.Cecil.ReaderParameters parameters) [0x00008] in <4e339395f8074c75847e518298d9c5fd>:0 
+  at Mono.Cecil.AssemblyDefinition.ReadAssembly (System.String fileName, Mono.Cecil.ReaderParameters parameters) [0x00000] in <4e339395f8074c75847e518298d9c5fd>:0 
+  at UnityEditor.AssemblyValidation.LoadAssemblyDefinitions (System.String[] assemblyPaths, System.String[] searchPaths) [0x00048] in <8081513dc2364383b8289d30d2169b2e>:0 
+  at UnityEditor.AssemblyValidation.ValidateAssemblies (System.String[] assemblyPaths, System.Boolean enableLogging) [0x00007] in <8081513dc2364383b8289d30d2169b2e>:0 
+
+- Loaded All Assemblies, in  1.723 seconds
+Refreshing native plugins compatible for Editor in 5.04 ms, found 4 plugins.
+Native extension for UWP target not found
+Native extension for WindowsStandalone target not found
+[Package Manager] Failed to launch server process. Reason: Unity was launched with the -noUpm command-line argument
+[Package Manager] Unable to send message (not connected to server process).
+[Package Manager] Cannot connect to Unity Package Manager local server
+Mono: successfully reloaded assembly
+- Finished resetting the current domain, in  2.274 seconds
+Domain Reload Profiling: 3993ms
+	BeginReloadAssembly (544ms)
+		ExecutionOrderSort (0ms)
+		DisableScriptedObjects (43ms)
+		BackupInstance (0ms)
+		ReleaseScriptingObjects (0ms)
+		CreateAndSetChildDomain (109ms)
+	RebuildCommonClasses (108ms)
+	RebuildNativeTypeToScriptingClass (39ms)
+	initialDomainReloadingComplete (86ms)
+	LoadAllAssembliesAndSetupDomain (941ms)
+		LoadAssemblies (619ms)
+		RebuildTransferFunctionScriptingTraits (0ms)
+		AnalyzeDomain (575ms)
+			TypeCache.Refresh (24ms)
+				TypeCache.ScanAssembly (4ms)
+			BuildScriptInfoCaches (509ms)
+			ResolveRequiredComponents (31ms)
+	FinalizeReload (2275ms)
+		ReleaseScriptCaches (0ms)
+		RebuildScriptCaches (0ms)
+		SetupLoadedEditorAssemblies (1889ms)
+			LogAssemblyErrors (0ms)
+			InitializePlatformSupportModulesInManaged (5ms)
+			SetLoadedEditorAssemblies (21ms)
+			BeforeProcessingInitializeOnLoad (487ms)
+			ProcessInitializeOnLoadAttributes (1214ms)
+			ProcessInitializeOnLoadMethodAttributes (144ms)
+			AfterProcessingInitializeOnLoad (17ms)
+			EditorAssembliesLoaded (1ms)
+		ExecutionOrderSort2 (0ms)
+		AwakeInstancesAfterBackupRestoration (29ms)
+Refreshing native plugins compatible for Editor in 4.30 ms, found 4 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Unloading 13 Unused Serialized files (Serialized files now loaded: 0)
+Unloading 6889 unused Assets / (5.0 MB). Loaded Objects now: 7650.
+Memory consumption went from 154.5 MB to 149.6 MB.
+Total: 16.602800 ms (FindLiveObjects: 1.129200 ms CreateObjectMapping: 0.905300 ms MarkObjects: 9.197700 ms  DeleteObjects: 5.368400 ms)
+
+Prepare: number of updated asset objects reloaded= 0
+========================================================================
+Received Prepare
+Refreshing native plugins compatible for Editor in 5.49 ms, found 4 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Unloading 13 Unused Serialized files (Serialized files now loaded: 0)
+Unloading 6877 unused Assets / (5.0 MB). Loaded Objects now: 7650.
+Memory consumption went from 157.1 MB to 152.0 MB.
+Total: 24.599900 ms (FindLiveObjects: 1.328200 ms CreateObjectMapping: 2.293700 ms MarkObjects: 13.952700 ms  DeleteObjects: 7.022900 ms)
+
+Prepare: number of updated asset objects reloaded= 0
+========================================================================
+Received Prepare
+Begin MonoManager ReloadAssembly
+[Licensing::Client] Successfully resolved entitlement details
+DirectoryNotFoundException: Could not find a part of the path "C:\Users\johnt\Desktop\Programming\Project\C# - .NET Framework\Unity\Whispers-of-the-Night\Gecenin Fısıltıları\Library\PackageCache\com.unity.collections@d49facba0036\Unity.Collections.Tests\System.Runtime.CompilerServices.Unsafe\System.Runtime.CompilerServices.Unsafe.dll"
+  at System.IO.FileStream..ctor (System.String path, System.IO.FileMode mode, System.IO.FileAccess access, System.IO.FileShare share, System.Int32 bufferSize, System.Boolean anonymous, System.IO.FileOptions options) [0x0019e] in <59bd7c40c082431db25e1e728ab62789>:0 
+  at System.IO.FileStream..ctor (System.String path, System.IO.FileMode mode, System.IO.FileAccess access, System.IO.FileShare share) [0x00000] in <59bd7c40c082431db25e1e728ab62789>:0 
+  at (wrapper remoting-invoke-with-check) System.IO.FileStream..ctor(string,System.IO.FileMode,System.IO.FileAccess,System.IO.FileShare)
+  at Mono.Cecil.ModuleDefinition.GetFileStream (System.String fileName, System.IO.FileMode mode, System.IO.FileAccess access, System.IO.FileShare share) [0x00006] in <4e339395f8074c75847e518298d9c5fd>:0 
+  at Mono.Cecil.ModuleDefinition.ReadModule (System.String fileName, Mono.Cecil.ReaderParameters parameters) [0x00008] in <4e339395f8074c75847e518298d9c5fd>:0 
+  at Mono.Cecil.AssemblyDefinition.ReadAssembly (System.String fileName, Mono.Cecil.ReaderParameters parameters) [0x00000] in <4e339395f8074c75847e518298d9c5fd>:0 
+  at UnityEditor.AssemblyValidation.LoadAssemblyDefinitions (System.String[] assemblyPaths, System.String[] searchPaths) [0x00048] in <8081513dc2364383b8289d30d2169b2e>:0 
+  at UnityEditor.AssemblyValidation.ValidateAssemblies (System.String[] assemblyPaths, System.Boolean enableLogging) [0x00007] in <8081513dc2364383b8289d30d2169b2e>:0 
+
+- Loaded All Assemblies, in  1.804 seconds
+Refreshing native plugins compatible for Editor in 5.14 ms, found 4 plugins.
+Native extension for UWP target not found
+Native extension for WindowsStandalone target not found
+[Package Manager] Failed to launch server process. Reason: Unity was launched with the -noUpm command-line argument
+[Package Manager] Unable to send message (not connected to server process).
+[Package Manager] Cannot connect to Unity Package Manager local server
+Mono: successfully reloaded assembly
+- Finished resetting the current domain, in  2.424 seconds
+Domain Reload Profiling: 4221ms
+	BeginReloadAssembly (532ms)
+		ExecutionOrderSort (0ms)
+		DisableScriptedObjects (41ms)
+		BackupInstance (0ms)
+		ReleaseScriptingObjects (0ms)
+		CreateAndSetChildDomain (98ms)
+	RebuildCommonClasses (111ms)
+	RebuildNativeTypeToScriptingClass (42ms)
+	initialDomainReloadingComplete (90ms)
+	LoadAllAssembliesAndSetupDomain (1021ms)
+		LoadAssemblies (655ms)
+		RebuildTransferFunctionScriptingTraits (0ms)
+		AnalyzeDomain (628ms)
+			TypeCache.Refresh (25ms)
+				TypeCache.ScanAssembly (5ms)
+			BuildScriptInfoCaches (561ms)
+			ResolveRequiredComponents (32ms)
+	FinalizeReload (2425ms)
+		ReleaseScriptCaches (0ms)
+		RebuildScriptCaches (0ms)
+		SetupLoadedEditorAssemblies (1976ms)
+			LogAssemblyErrors (0ms)
+			InitializePlatformSupportModulesInManaged (5ms)
+			SetLoadedEditorAssemblies (15ms)
+			BeforeProcessingInitializeOnLoad (430ms)
+			ProcessInitializeOnLoadAttributes (1338ms)
+			ProcessInitializeOnLoadMethodAttributes (166ms)
+			AfterProcessingInitializeOnLoad (20ms)
+			EditorAssembliesLoaded (1ms)
+		ExecutionOrderSort2 (0ms)
+		AwakeInstancesAfterBackupRestoration (42ms)
+Refreshing native plugins compatible for Editor in 4.75 ms, found 4 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Unloading 13 Unused Serialized files (Serialized files now loaded: 0)
+Unloading 6889 unused Assets / (5.0 MB). Loaded Objects now: 7653.
+Memory consumption went from 159.3 MB to 154.3 MB.
+Total: 17.188500 ms (FindLiveObjects: 1.033200 ms CreateObjectMapping: 1.269800 ms MarkObjects: 9.835100 ms  DeleteObjects: 5.048200 ms)
+
+Prepare: number of updated asset objects reloaded= 0
+========================================================================
+Received Prepare
+Refreshing native plugins compatible for Editor in 8.32 ms, found 4 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Unloading 13 Unused Serialized files (Serialized files now loaded: 0)
+Unloading 6877 unused Assets / (3.1 MB). Loaded Objects now: 7653.
+Memory consumption went from 161.8 MB to 158.7 MB.
+Total: 34.513800 ms (FindLiveObjects: 2.122500 ms CreateObjectMapping: 2.897800 ms MarkObjects: 20.495600 ms  DeleteObjects: 8.995100 ms)
+
+Prepare: number of updated asset objects reloaded= 0
+========================================================================
+Received Prepare
+Begin MonoManager ReloadAssembly
+DirectoryNotFoundException: Could not find a part of the path "C:\Users\johnt\Desktop\Programming\Project\C# - .NET Framework\Unity\Whispers-of-the-Night\Gecenin Fısıltıları\Library\PackageCache\com.unity.collections@d49facba0036\Unity.Collections.Tests\System.Runtime.CompilerServices.Unsafe\System.Runtime.CompilerServices.Unsafe.dll"
+  at System.IO.FileStream..ctor (System.String path, System.IO.FileMode mode, System.IO.FileAccess access, System.IO.FileShare share, System.Int32 bufferSize, System.Boolean anonymous, System.IO.FileOptions options) [0x0019e] in <59bd7c40c082431db25e1e728ab62789>:0 
+  at System.IO.FileStream..ctor (System.String path, System.IO.FileMode mode, System.IO.FileAccess access, System.IO.FileShare share) [0x00000] in <59bd7c40c082431db25e1e728ab62789>:0 
+  at (wrapper remoting-invoke-with-check) System.IO.FileStream..ctor(string,System.IO.FileMode,System.IO.FileAccess,System.IO.FileShare)
+  at Mono.Cecil.ModuleDefinition.GetFileStream (System.String fileName, System.IO.FileMode mode, System.IO.FileAccess access, System.IO.FileShare share) [0x00006] in <4e339395f8074c75847e518298d9c5fd>:0 
+  at Mono.Cecil.ModuleDefinition.ReadModule (System.String fileName, Mono.Cecil.ReaderParameters parameters) [0x00008] in <4e339395f8074c75847e518298d9c5fd>:0 
+  at Mono.Cecil.AssemblyDefinition.ReadAssembly (System.String fileName, Mono.Cecil.ReaderParameters parameters) [0x00000] in <4e339395f8074c75847e518298d9c5fd>:0 
+  at UnityEditor.AssemblyValidation.LoadAssemblyDefinitions (System.String[] assemblyPaths, System.String[] searchPaths) [0x00048] in <8081513dc2364383b8289d30d2169b2e>:0 
+  at UnityEditor.AssemblyValidation.ValidateAssemblies (System.String[] assemblyPaths, System.Boolean enableLogging) [0x00007] in <8081513dc2364383b8289d30d2169b2e>:0 
+
+- Loaded All Assemblies, in  1.623 seconds
+Refreshing native plugins compatible for Editor in 4.58 ms, found 4 plugins.
+Native extension for UWP target not found
+Native extension for WindowsStandalone target not found
+[Package Manager] Failed to launch server process. Reason: Unity was launched with the -noUpm command-line argument
+[Package Manager] Unable to send message (not connected to server process).
+[Package Manager] Cannot connect to Unity Package Manager local server
+Mono: successfully reloaded assembly
+- Finished resetting the current domain, in  2.118 seconds
+Domain Reload Profiling: 3732ms
+	BeginReloadAssembly (499ms)
+		ExecutionOrderSort (0ms)
+		DisableScriptedObjects (35ms)
+		BackupInstance (0ms)
+		ReleaseScriptingObjects (0ms)
+		CreateAndSetChildDomain (110ms)
+	RebuildCommonClasses (96ms)
+	RebuildNativeTypeToScriptingClass (41ms)
+	initialDomainReloadingComplete (86ms)
+	LoadAllAssembliesAndSetupDomain (891ms)
+		LoadAssemblies (604ms)
+		RebuildTransferFunctionScriptingTraits (0ms)
+		AnalyzeDomain (511ms)
+			TypeCache.Refresh (20ms)
+				TypeCache.ScanAssembly (3ms)
+			BuildScriptInfoCaches (456ms)
+			ResolveRequiredComponents (27ms)
+	FinalizeReload (2119ms)
+		ReleaseScriptCaches (0ms)
+		RebuildScriptCaches (0ms)
+		SetupLoadedEditorAssemblies (1760ms)
+			LogAssemblyErrors (0ms)
+			InitializePlatformSupportModulesInManaged (4ms)
+			SetLoadedEditorAssemblies (16ms)
+			BeforeProcessingInitializeOnLoad (413ms)
+			ProcessInitializeOnLoadAttributes (1175ms)
+			ProcessInitializeOnLoadMethodAttributes (141ms)
+			AfterProcessingInitializeOnLoad (11ms)
+			EditorAssembliesLoaded (1ms)
+		ExecutionOrderSort2 (0ms)
+		AwakeInstancesAfterBackupRestoration (37ms)
+Refreshing native plugins compatible for Editor in 3.99 ms, found 4 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Unloading 13 Unused Serialized files (Serialized files now loaded: 0)
+Unloading 6889 unused Assets / (10.2 MB). Loaded Objects now: 7656.
+Memory consumption went from 164.1 MB to 153.9 MB.
+Total: 29.238200 ms (FindLiveObjects: 1.053300 ms CreateObjectMapping: 0.844900 ms MarkObjects: 9.465200 ms  DeleteObjects: 17.872800 ms)
+
+Prepare: number of updated asset objects reloaded= 0
+========================================================================
+Received Prepare
+Refreshing native plugins compatible for Editor in 8.36 ms, found 4 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Unloading 13 Unused Serialized files (Serialized files now loaded: 0)
+Unloading 6877 unused Assets / (4.5 MB). Loaded Objects now: 7656.
+Memory consumption went from 166.6 MB to 162.1 MB.
+Total: 26.109000 ms (FindLiveObjects: 1.954500 ms CreateObjectMapping: 2.497800 ms MarkObjects: 14.180400 ms  DeleteObjects: 7.473800 ms)
+
+Prepare: number of updated asset objects reloaded= 0
+========================================================================
+Received Prepare
+Begin MonoManager ReloadAssembly
+[Licensing::Client] Successfully resolved entitlement details
+DirectoryNotFoundException: Could not find a part of the path "C:\Users\johnt\Desktop\Programming\Project\C# - .NET Framework\Unity\Whispers-of-the-Night\Gecenin Fısıltıları\Library\PackageCache\com.unity.collections@d49facba0036\Unity.Collections.Tests\System.Runtime.CompilerServices.Unsafe\System.Runtime.CompilerServices.Unsafe.dll"
+  at System.IO.FileStream..ctor (System.String path, System.IO.FileMode mode, System.IO.FileAccess access, System.IO.FileShare share, System.Int32 bufferSize, System.Boolean anonymous, System.IO.FileOptions options) [0x0019e] in <59bd7c40c082431db25e1e728ab62789>:0 
+  at System.IO.FileStream..ctor (System.String path, System.IO.FileMode mode, System.IO.FileAccess access, System.IO.FileShare share) [0x00000] in <59bd7c40c082431db25e1e728ab62789>:0 
+  at (wrapper remoting-invoke-with-check) System.IO.FileStream..ctor(string,System.IO.FileMode,System.IO.FileAccess,System.IO.FileShare)
+  at Mono.Cecil.ModuleDefinition.GetFileStream (System.String fileName, System.IO.FileMode mode, System.IO.FileAccess access, System.IO.FileShare share) [0x00006] in <4e339395f8074c75847e518298d9c5fd>:0 
+  at Mono.Cecil.ModuleDefinition.ReadModule (System.String fileName, Mono.Cecil.ReaderParameters parameters) [0x00008] in <4e339395f8074c75847e518298d9c5fd>:0 
+  at Mono.Cecil.AssemblyDefinition.ReadAssembly (System.String fileName, Mono.Cecil.ReaderParameters parameters) [0x00000] in <4e339395f8074c75847e518298d9c5fd>:0 
+  at UnityEditor.AssemblyValidation.LoadAssemblyDefinitions (System.String[] assemblyPaths, System.String[] searchPaths) [0x00048] in <8081513dc2364383b8289d30d2169b2e>:0 
+  at UnityEditor.AssemblyValidation.ValidateAssemblies (System.String[] assemblyPaths, System.Boolean enableLogging) [0x00007] in <8081513dc2364383b8289d30d2169b2e>:0 
+
+- Loaded All Assemblies, in  1.725 seconds
+Refreshing native plugins compatible for Editor in 4.83 ms, found 4 plugins.
+Native extension for UWP target not found
+Native extension for WindowsStandalone target not found
+[Package Manager] Failed to launch server process. Reason: Unity was launched with the -noUpm command-line argument
+[Package Manager] Unable to send message (not connected to server process).
+[Package Manager] Cannot connect to Unity Package Manager local server
+Mono: successfully reloaded assembly
+- Finished resetting the current domain, in  2.336 seconds
+Domain Reload Profiling: 4060ms
+	BeginReloadAssembly (577ms)
+		ExecutionOrderSort (0ms)
+		DisableScriptedObjects (39ms)
+		BackupInstance (0ms)
+		ReleaseScriptingObjects (0ms)
+		CreateAndSetChildDomain (122ms)
+	RebuildCommonClasses (113ms)
+	RebuildNativeTypeToScriptingClass (40ms)
+	initialDomainReloadingComplete (82ms)
+	LoadAllAssembliesAndSetupDomain (910ms)
+		LoadAssemblies (646ms)
+		RebuildTransferFunctionScriptingTraits (0ms)
+		AnalyzeDomain (538ms)
+			TypeCache.Refresh (18ms)
+				TypeCache.ScanAssembly (3ms)
+			BuildScriptInfoCaches (480ms)
+			ResolveRequiredComponents (30ms)
+	FinalizeReload (2338ms)
+		ReleaseScriptCaches (0ms)
+		RebuildScriptCaches (0ms)
+		SetupLoadedEditorAssemblies (1933ms)
+			LogAssemblyErrors (0ms)
+			InitializePlatformSupportModulesInManaged (5ms)
+			SetLoadedEditorAssemblies (14ms)
+			BeforeProcessingInitializeOnLoad (432ms)
+			ProcessInitializeOnLoadAttributes (1311ms)
+			ProcessInitializeOnLoadMethodAttributes (150ms)
+			AfterProcessingInitializeOnLoad (20ms)
+			EditorAssembliesLoaded (1ms)
+		ExecutionOrderSort2 (0ms)
+		AwakeInstancesAfterBackupRestoration (35ms)
+Refreshing native plugins compatible for Editor in 4.72 ms, found 4 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Unloading 13 Unused Serialized files (Serialized files now loaded: 0)
+Unloading 6889 unused Assets / (4.4 MB). Loaded Objects now: 7659.
+Memory consumption went from 168.9 MB to 164.5 MB.
+Total: 15.406300 ms (FindLiveObjects: 1.086500 ms CreateObjectMapping: 0.876200 ms MarkObjects: 9.259800 ms  DeleteObjects: 4.182100 ms)
+
+Prepare: number of updated asset objects reloaded= 0
+========================================================================
+Received Import Request.
+  Time since last request: 920.863563 seconds.
+  path: Assets/Dialogues/S1D1.asset
+  artifactKey: Guid(cd41f428ab56e5848bd387e39ed15f52) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Dialogues/S1D1.asset using Guid(cd41f428ab56e5848bd387e39ed15f52) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '40c1f547caee81cee67e43412155a044') in 0.0454808 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 2
+
+========================================================================
+Received Prepare
+Begin MonoManager ReloadAssembly
+[Licensing::Client] Successfully resolved entitlement details
+DirectoryNotFoundException: Could not find a part of the path "C:\Users\johnt\Desktop\Programming\Project\C# - .NET Framework\Unity\Whispers-of-the-Night\Gecenin Fısıltıları\Library\PackageCache\com.unity.collections@d49facba0036\Unity.Collections.Tests\System.Runtime.CompilerServices.Unsafe\System.Runtime.CompilerServices.Unsafe.dll"
+  at System.IO.FileStream..ctor (System.String path, System.IO.FileMode mode, System.IO.FileAccess access, System.IO.FileShare share, System.Int32 bufferSize, System.Boolean anonymous, System.IO.FileOptions options) [0x0019e] in <59bd7c40c082431db25e1e728ab62789>:0 
+  at System.IO.FileStream..ctor (System.String path, System.IO.FileMode mode, System.IO.FileAccess access, System.IO.FileShare share) [0x00000] in <59bd7c40c082431db25e1e728ab62789>:0 
+  at (wrapper remoting-invoke-with-check) System.IO.FileStream..ctor(string,System.IO.FileMode,System.IO.FileAccess,System.IO.FileShare)
+  at Mono.Cecil.ModuleDefinition.GetFileStream (System.String fileName, System.IO.FileMode mode, System.IO.FileAccess access, System.IO.FileShare share) [0x00006] in <4e339395f8074c75847e518298d9c5fd>:0 
+  at Mono.Cecil.ModuleDefinition.ReadModule (System.String fileName, Mono.Cecil.ReaderParameters parameters) [0x00008] in <4e339395f8074c75847e518298d9c5fd>:0 
+  at Mono.Cecil.AssemblyDefinition.ReadAssembly (System.String fileName, Mono.Cecil.ReaderParameters parameters) [0x00000] in <4e339395f8074c75847e518298d9c5fd>:0 
+  at UnityEditor.AssemblyValidation.LoadAssemblyDefinitions (System.String[] assemblyPaths, System.String[] searchPaths) [0x00048] in <8081513dc2364383b8289d30d2169b2e>:0 
+  at UnityEditor.AssemblyValidation.ValidateAssemblies (System.String[] assemblyPaths, System.Boolean enableLogging) [0x00007] in <8081513dc2364383b8289d30d2169b2e>:0 
+
+- Loaded All Assemblies, in  1.380 seconds
+Refreshing native plugins compatible for Editor in 3.68 ms, found 4 plugins.
+Native extension for UWP target not found
+Native extension for WindowsStandalone target not found
+[Package Manager] Failed to launch server process. Reason: Unity was launched with the -noUpm command-line argument
+[Package Manager] Unable to send message (not connected to server process).
+[Package Manager] Cannot connect to Unity Package Manager local server
+Mono: successfully reloaded assembly
+- Finished resetting the current domain, in  1.811 seconds
+Domain Reload Profiling: 3188ms
+	BeginReloadAssembly (461ms)
+		ExecutionOrderSort (0ms)
+		DisableScriptedObjects (36ms)
+		BackupInstance (0ms)
+		ReleaseScriptingObjects (0ms)
+		CreateAndSetChildDomain (107ms)
+	RebuildCommonClasses (67ms)
+	RebuildNativeTypeToScriptingClass (31ms)
+	initialDomainReloadingComplete (63ms)
+	LoadAllAssembliesAndSetupDomain (754ms)
+		LoadAssemblies (495ms)
+		RebuildTransferFunctionScriptingTraits (0ms)
+		AnalyzeDomain (457ms)
+			TypeCache.Refresh (17ms)
+				TypeCache.ScanAssembly (0ms)
+			BuildScriptInfoCaches (409ms)
+			ResolveRequiredComponents (22ms)
+	FinalizeReload (1811ms)
+		ReleaseScriptCaches (0ms)
+		RebuildScriptCaches (0ms)
+		SetupLoadedEditorAssemblies (1488ms)
+			LogAssemblyErrors (0ms)
+			InitializePlatformSupportModulesInManaged (3ms)
+			SetLoadedEditorAssemblies (11ms)
+			BeforeProcessingInitializeOnLoad (295ms)
+			ProcessInitializeOnLoadAttributes (1018ms)
+			ProcessInitializeOnLoadMethodAttributes (147ms)
+			AfterProcessingInitializeOnLoad (13ms)
+			EditorAssembliesLoaded (1ms)
+		ExecutionOrderSort2 (0ms)
+		AwakeInstancesAfterBackupRestoration (37ms)
+Refreshing native plugins compatible for Editor in 3.88 ms, found 4 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Unloading 13 Unused Serialized files (Serialized files now loaded: 0)
+Unloading 6889 unused Assets / (4.8 MB). Loaded Objects now: 7662.
+Memory consumption went from 154.7 MB to 149.9 MB.
+Total: 18.635400 ms (FindLiveObjects: 1.797300 ms CreateObjectMapping: 2.127400 ms MarkObjects: 10.298200 ms  DeleteObjects: 4.409400 ms)
+
+Prepare: number of updated asset objects reloaded= 0
+========================================================================
+Received Prepare
+Begin MonoManager ReloadAssembly
+[Licensing::Client] Successfully resolved entitlement details
+DirectoryNotFoundException: Could not find a part of the path "C:\Users\johnt\Desktop\Programming\Project\C# - .NET Framework\Unity\Whispers-of-the-Night\Gecenin Fısıltıları\Library\PackageCache\com.unity.collections@d49facba0036\Unity.Collections.Tests\System.Runtime.CompilerServices.Unsafe\System.Runtime.CompilerServices.Unsafe.dll"
+  at System.IO.FileStream..ctor (System.String path, System.IO.FileMode mode, System.IO.FileAccess access, System.IO.FileShare share, System.Int32 bufferSize, System.Boolean anonymous, System.IO.FileOptions options) [0x0019e] in <59bd7c40c082431db25e1e728ab62789>:0 
+  at System.IO.FileStream..ctor (System.String path, System.IO.FileMode mode, System.IO.FileAccess access, System.IO.FileShare share) [0x00000] in <59bd7c40c082431db25e1e728ab62789>:0 
+  at (wrapper remoting-invoke-with-check) System.IO.FileStream..ctor(string,System.IO.FileMode,System.IO.FileAccess,System.IO.FileShare)
+  at Mono.Cecil.ModuleDefinition.GetFileStream (System.String fileName, System.IO.FileMode mode, System.IO.FileAccess access, System.IO.FileShare share) [0x00006] in <4e339395f8074c75847e518298d9c5fd>:0 
+  at Mono.Cecil.ModuleDefinition.ReadModule (System.String fileName, Mono.Cecil.ReaderParameters parameters) [0x00008] in <4e339395f8074c75847e518298d9c5fd>:0 
+  at Mono.Cecil.AssemblyDefinition.ReadAssembly (System.String fileName, Mono.Cecil.ReaderParameters parameters) [0x00000] in <4e339395f8074c75847e518298d9c5fd>:0 
+  at UnityEditor.AssemblyValidation.LoadAssemblyDefinitions (System.String[] assemblyPaths, System.String[] searchPaths) [0x00048] in <8081513dc2364383b8289d30d2169b2e>:0 
+  at UnityEditor.AssemblyValidation.ValidateAssemblies (System.String[] assemblyPaths, System.Boolean enableLogging) [0x00007] in <8081513dc2364383b8289d30d2169b2e>:0 
+
+- Loaded All Assemblies, in  1.637 seconds
+Refreshing native plugins compatible for Editor in 6.61 ms, found 4 plugins.
+Native extension for UWP target not found
+Native extension for WindowsStandalone target not found
+[Package Manager] Failed to launch server process. Reason: Unity was launched with the -noUpm command-line argument
+[Package Manager] Unable to send message (not connected to server process).
+[Package Manager] Cannot connect to Unity Package Manager local server
+Mono: successfully reloaded assembly
+- Finished resetting the current domain, in  2.250 seconds
+Domain Reload Profiling: 3880ms
+	BeginReloadAssembly (491ms)
+		ExecutionOrderSort (0ms)
+		DisableScriptedObjects (33ms)
+		BackupInstance (0ms)
+		ReleaseScriptingObjects (0ms)
+		CreateAndSetChildDomain (96ms)
+	RebuildCommonClasses (87ms)
+	RebuildNativeTypeToScriptingClass (36ms)
+	initialDomainReloadingComplete (79ms)
+	LoadAllAssembliesAndSetupDomain (937ms)
+		LoadAssemblies (601ms)
+		RebuildTransferFunctionScriptingTraits (0ms)
+		AnalyzeDomain (560ms)
+			TypeCache.Refresh (11ms)
+				TypeCache.ScanAssembly (0ms)
+			BuildScriptInfoCaches (513ms)
+			ResolveRequiredComponents (28ms)
+	FinalizeReload (2250ms)
+		ReleaseScriptCaches (0ms)
+		RebuildScriptCaches (0ms)
+		SetupLoadedEditorAssemblies (1856ms)
+			LogAssemblyErrors (0ms)
+			InitializePlatformSupportModulesInManaged (4ms)
+			SetLoadedEditorAssemblies (15ms)
+			BeforeProcessingInitializeOnLoad (430ms)
+			ProcessInitializeOnLoadAttributes (1241ms)
+			ProcessInitializeOnLoadMethodAttributes (153ms)
+			AfterProcessingInitializeOnLoad (11ms)
+			EditorAssembliesLoaded (1ms)
+		ExecutionOrderSort2 (0ms)
+		AwakeInstancesAfterBackupRestoration (30ms)
+Refreshing native plugins compatible for Editor in 4.40 ms, found 4 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Unloading 13 Unused Serialized files (Serialized files now loaded: 0)
+Unloading 6889 unused Assets / (4.5 MB). Loaded Objects now: 7665.
+Memory consumption went from 157.1 MB to 152.7 MB.
+Total: 16.985400 ms (FindLiveObjects: 1.174400 ms CreateObjectMapping: 1.201000 ms MarkObjects: 9.761700 ms  DeleteObjects: 4.846000 ms)
+
+Prepare: number of updated asset objects reloaded= 0
+========================================================================
+Received Import Request.
+  Time since last request: 638.660220 seconds.
+  path: Assets/Scenes/GameScene.unity
+  artifactKey: Guid(8c9cfa26abfee488c85f1582747f6a02) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Scenes/GameScene.unity using Guid(8c9cfa26abfee488c85f1582747f6a02) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: 'f6c4abc37891bdde68334fda3bc10514') in 0.0035196 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 0
+
+========================================================================
+Received Prepare
+Begin MonoManager ReloadAssembly
+[Licensing::Client] Successfully resolved entitlement details
+DirectoryNotFoundException: Could not find a part of the path "C:\Users\johnt\Desktop\Programming\Project\C# - .NET Framework\Unity\Whispers-of-the-Night\Gecenin Fısıltıları\Library\PackageCache\com.unity.collections@d49facba0036\Unity.Collections.Tests\System.Runtime.CompilerServices.Unsafe\System.Runtime.CompilerServices.Unsafe.dll"
+  at System.IO.FileStream..ctor (System.String path, System.IO.FileMode mode, System.IO.FileAccess access, System.IO.FileShare share, System.Int32 bufferSize, System.Boolean anonymous, System.IO.FileOptions options) [0x0019e] in <59bd7c40c082431db25e1e728ab62789>:0 
+  at System.IO.FileStream..ctor (System.String path, System.IO.FileMode mode, System.IO.FileAccess access, System.IO.FileShare share) [0x00000] in <59bd7c40c082431db25e1e728ab62789>:0 
+  at (wrapper remoting-invoke-with-check) System.IO.FileStream..ctor(string,System.IO.FileMode,System.IO.FileAccess,System.IO.FileShare)
+  at Mono.Cecil.ModuleDefinition.GetFileStream (System.String fileName, System.IO.FileMode mode, System.IO.FileAccess access, System.IO.FileShare share) [0x00006] in <4e339395f8074c75847e518298d9c5fd>:0 
+  at Mono.Cecil.ModuleDefinition.ReadModule (System.String fileName, Mono.Cecil.ReaderParameters parameters) [0x00008] in <4e339395f8074c75847e518298d9c5fd>:0 
+  at Mono.Cecil.AssemblyDefinition.ReadAssembly (System.String fileName, Mono.Cecil.ReaderParameters parameters) [0x00000] in <4e339395f8074c75847e518298d9c5fd>:0 
+  at UnityEditor.AssemblyValidation.LoadAssemblyDefinitions (System.String[] assemblyPaths, System.String[] searchPaths) [0x00048] in <8081513dc2364383b8289d30d2169b2e>:0 
+  at UnityEditor.AssemblyValidation.ValidateAssemblies (System.String[] assemblyPaths, System.Boolean enableLogging) [0x00007] in <8081513dc2364383b8289d30d2169b2e>:0 
+
+- Loaded All Assemblies, in  1.255 seconds
+Refreshing native plugins compatible for Editor in 4.40 ms, found 4 plugins.
+Native extension for UWP target not found
+Native extension for WindowsStandalone target not found
+[Package Manager] Failed to launch server process. Reason: Unity was launched with the -noUpm command-line argument
+[Package Manager] Unable to send message (not connected to server process).
+[Package Manager] Cannot connect to Unity Package Manager local server
+Mono: successfully reloaded assembly
+- Finished resetting the current domain, in  1.849 seconds
+Domain Reload Profiling: 3103ms
+	BeginReloadAssembly (408ms)
+		ExecutionOrderSort (0ms)
+		DisableScriptedObjects (39ms)
+		BackupInstance (0ms)
+		ReleaseScriptingObjects (0ms)
+		CreateAndSetChildDomain (85ms)
+	RebuildCommonClasses (67ms)
+	RebuildNativeTypeToScriptingClass (24ms)
+	initialDomainReloadingComplete (59ms)
+	LoadAllAssembliesAndSetupDomain (695ms)
+		LoadAssemblies (465ms)
+		RebuildTransferFunctionScriptingTraits (0ms)
+		AnalyzeDomain (408ms)
+			TypeCache.Refresh (11ms)
+				TypeCache.ScanAssembly (0ms)
+			BuildScriptInfoCaches (367ms)
+			ResolveRequiredComponents (23ms)
+	FinalizeReload (1850ms)
+		ReleaseScriptCaches (0ms)
+		RebuildScriptCaches (0ms)
+		SetupLoadedEditorAssemblies (1542ms)
+			LogAssemblyErrors (0ms)
+			InitializePlatformSupportModulesInManaged (3ms)
+			SetLoadedEditorAssemblies (10ms)
+			BeforeProcessingInitializeOnLoad (296ms)
+			ProcessInitializeOnLoadAttributes (1066ms)
+			ProcessInitializeOnLoadMethodAttributes (153ms)
+			AfterProcessingInitializeOnLoad (12ms)
+			EditorAssembliesLoaded (1ms)
+		ExecutionOrderSort2 (0ms)
+		AwakeInstancesAfterBackupRestoration (32ms)
+Refreshing native plugins compatible for Editor in 4.98 ms, found 4 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Unloading 13 Unused Serialized files (Serialized files now loaded: 0)
+Unloading 6889 unused Assets / (4.8 MB). Loaded Objects now: 7668.
+Memory consumption went from 154.8 MB to 150.0 MB.
+Total: 18.390400 ms (FindLiveObjects: 1.259500 ms CreateObjectMapping: 1.250400 ms MarkObjects: 11.054200 ms  DeleteObjects: 4.823900 ms)
+
+Prepare: number of updated asset objects reloaded= 0
+========================================================================
+Received Import Request.
+  Time since last request: 67.649381 seconds.
+  path: Assets/Dialogues/S1D1.asset
+  artifactKey: Guid(cd41f428ab56e5848bd387e39ed15f52) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Dialogues/S1D1.asset using Guid(cd41f428ab56e5848bd387e39ed15f52) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '15efb54c4e2d59684ea84edf511ad7a3') in 0.0382514 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 2
+
+========================================================================
+Received Import Request.
+  Time since last request: 19.902478 seconds.
+  path: Assets/Items/Iron Sword.asset
+  artifactKey: Guid(83a3cd609de438441b5a4aa7c733eacb) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Items/Iron Sword.asset using Guid(83a3cd609de438441b5a4aa7c733eacb) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '7898d6e72d0ada3520176a574d64229b') in 0.003554 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 2
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.524931 seconds.
+  path: Assets/Prefabs/BackgroundCanvas.prefab
+  artifactKey: Guid(a8b92d82e978fae488f4a6e62e46ca1b) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Prefabs/BackgroundCanvas.prefab using Guid(a8b92d82e978fae488f4a6e62e46ca1b) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '7e6cd19f444d14566dc9b6bd8d450466') in 0.0516408 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 47
+
+========================================================================
+Received Import Request.
+  Time since last request: 28.577329 seconds.
+  path: Assets/Prefabs/DialogueCanvas.prefab
+  artifactKey: Guid(bc2436bd8d9a7904dae27d699b586547) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Prefabs/DialogueCanvas.prefab using Guid(bc2436bd8d9a7904dae27d699b586547) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: 'ac1f25dac1072ac508d689e7af2c8c57') in 0.1310819 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 44
+
+========================================================================
+Received Import Request.
+  Time since last request: 36.287940 seconds.
+  path: Assets/Prefabs/DialogueCanvas.prefab
+  artifactKey: Guid(bc2436bd8d9a7904dae27d699b586547) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Prefabs/DialogueCanvas.prefab using Guid(bc2436bd8d9a7904dae27d699b586547) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '9983369c428ffb2aed675ffac563d61b') in 0.0404775 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 44
+
+========================================================================
+Received Import Request.
+  Time since last request: 4.520906 seconds.
+  path: Assets/Prefabs/DialogueCanvas.prefab
+  artifactKey: Guid(bc2436bd8d9a7904dae27d699b586547) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Prefabs/DialogueCanvas.prefab using Guid(bc2436bd8d9a7904dae27d699b586547) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '6e0567ecceddb20dc657b823b12cb848') in 0.0399134 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 44
+
+========================================================================
+Received Import Request.
+  Time since last request: 10.676318 seconds.
+  path: Assets/Prefabs/DialogueCanvas.prefab
+  artifactKey: Guid(bc2436bd8d9a7904dae27d699b586547) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Prefabs/DialogueCanvas.prefab using Guid(bc2436bd8d9a7904dae27d699b586547) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: 'a14483f24f6455a3ba95d8a3df77410b') in 0.0374735 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 44
+
+========================================================================
+Received Import Request.
+  Time since last request: 6.299562 seconds.
+  path: Assets/Prefabs/DialogueCanvas.prefab
+  artifactKey: Guid(bc2436bd8d9a7904dae27d699b586547) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Prefabs/DialogueCanvas.prefab using Guid(bc2436bd8d9a7904dae27d699b586547) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '0f65b2396c26e68ab93b79b20db0317a') in 0.0410601 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 44
+
+========================================================================
+Received Import Request.
+  Time since last request: 12.054469 seconds.
+  path: Assets/Prefabs/DialogueCanvas.prefab
+  artifactKey: Guid(bc2436bd8d9a7904dae27d699b586547) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Prefabs/DialogueCanvas.prefab using Guid(bc2436bd8d9a7904dae27d699b586547) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '802c305f3f7f7278d05485bca5ac49c3') in 0.0392209 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 44
+
+========================================================================
+Received Import Request.
+  Time since last request: 3.754814 seconds.
+  path: Assets/Prefabs/DialogueCanvas.prefab
+  artifactKey: Guid(bc2436bd8d9a7904dae27d699b586547) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Prefabs/DialogueCanvas.prefab using Guid(bc2436bd8d9a7904dae27d699b586547) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '3c4f57549630e195ed7110ed91b901e9') in 0.0393849 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 44
+
+========================================================================
+Received Import Request.
+  Time since last request: 16.254907 seconds.
+  path: Assets/Prefabs/DialogueCanvas.prefab
+  artifactKey: Guid(bc2436bd8d9a7904dae27d699b586547) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Prefabs/DialogueCanvas.prefab using Guid(bc2436bd8d9a7904dae27d699b586547) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: 'b8b8e20300168bc8e5c5f20819da350a') in 0.0402009 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 44
+
+========================================================================
+Received Import Request.
+  Time since last request: 11.300430 seconds.
+  path: Assets/Prefabs/DialogueCanvas.prefab
+  artifactKey: Guid(bc2436bd8d9a7904dae27d699b586547) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Prefabs/DialogueCanvas.prefab using Guid(bc2436bd8d9a7904dae27d699b586547) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: 'afcee6c8d177a081ed473c3604ac2b79') in 0.0384687 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 44
+
+========================================================================
+Received Import Request.
+  Time since last request: 3.765744 seconds.
+  path: Assets/Prefabs/DialogueCanvas.prefab
+  artifactKey: Guid(bc2436bd8d9a7904dae27d699b586547) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Prefabs/DialogueCanvas.prefab using Guid(bc2436bd8d9a7904dae27d699b586547) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '48b1c8b578b043bc9861719d14a3d17c') in 0.038723 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 44
+
+========================================================================
+Received Prepare
+Begin MonoManager ReloadAssembly
+[Licensing::Client] Successfully resolved entitlement details
+DirectoryNotFoundException: Could not find a part of the path "C:\Users\johnt\Desktop\Programming\Project\C# - .NET Framework\Unity\Whispers-of-the-Night\Gecenin Fısıltıları\Library\PackageCache\com.unity.collections@d49facba0036\Unity.Collections.Tests\System.Runtime.CompilerServices.Unsafe\System.Runtime.CompilerServices.Unsafe.dll"
+  at System.IO.FileStream..ctor (System.String path, System.IO.FileMode mode, System.IO.FileAccess access, System.IO.FileShare share, System.Int32 bufferSize, System.Boolean anonymous, System.IO.FileOptions options) [0x0019e] in <59bd7c40c082431db25e1e728ab62789>:0 
+  at System.IO.FileStream..ctor (System.String path, System.IO.FileMode mode, System.IO.FileAccess access, System.IO.FileShare share) [0x00000] in <59bd7c40c082431db25e1e728ab62789>:0 
+  at (wrapper remoting-invoke-with-check) System.IO.FileStream..ctor(string,System.IO.FileMode,System.IO.FileAccess,System.IO.FileShare)
+  at Mono.Cecil.ModuleDefinition.GetFileStream (System.String fileName, System.IO.FileMode mode, System.IO.FileAccess access, System.IO.FileShare share) [0x00006] in <4e339395f8074c75847e518298d9c5fd>:0 
+  at Mono.Cecil.ModuleDefinition.ReadModule (System.String fileName, Mono.Cecil.ReaderParameters parameters) [0x00008] in <4e339395f8074c75847e518298d9c5fd>:0 
+  at Mono.Cecil.AssemblyDefinition.ReadAssembly (System.String fileName, Mono.Cecil.ReaderParameters parameters) [0x00000] in <4e339395f8074c75847e518298d9c5fd>:0 
+  at UnityEditor.AssemblyValidation.LoadAssemblyDefinitions (System.String[] assemblyPaths, System.String[] searchPaths) [0x00048] in <8081513dc2364383b8289d30d2169b2e>:0 
+  at UnityEditor.AssemblyValidation.ValidateAssemblies (System.String[] assemblyPaths, System.Boolean enableLogging) [0x00007] in <8081513dc2364383b8289d30d2169b2e>:0 
+
+- Loaded All Assemblies, in  1.261 seconds
+Refreshing native plugins compatible for Editor in 3.36 ms, found 4 plugins.
+Native extension for UWP target not found
+Native extension for WindowsStandalone target not found
+[Package Manager] Failed to launch server process. Reason: Unity was launched with the -noUpm command-line argument
+[Package Manager] Unable to send message (not connected to server process).
+[Package Manager] Cannot connect to Unity Package Manager local server
+Mono: successfully reloaded assembly
+- Finished resetting the current domain, in  1.743 seconds
+Domain Reload Profiling: 3003ms
+	BeginReloadAssembly (399ms)
+		ExecutionOrderSort (0ms)
+		DisableScriptedObjects (33ms)
+		BackupInstance (0ms)
+		ReleaseScriptingObjects (0ms)
+		CreateAndSetChildDomain (90ms)
+	RebuildCommonClasses (68ms)
+	RebuildNativeTypeToScriptingClass (24ms)
+	initialDomainReloadingComplete (55ms)
+	LoadAllAssembliesAndSetupDomain (713ms)
+		LoadAssemblies (458ms)
+		RebuildTransferFunctionScriptingTraits (0ms)
+		AnalyzeDomain (429ms)
+			TypeCache.Refresh (11ms)
+				TypeCache.ScanAssembly (0ms)
+			BuildScriptInfoCaches (389ms)
+			ResolveRequiredComponents (21ms)
+	FinalizeReload (1744ms)
+		ReleaseScriptCaches (0ms)
+		RebuildScriptCaches (0ms)
+		SetupLoadedEditorAssemblies (1446ms)
+			LogAssemblyErrors (0ms)
+			InitializePlatformSupportModulesInManaged (3ms)
+			SetLoadedEditorAssemblies (11ms)
+			BeforeProcessingInitializeOnLoad (308ms)
+			ProcessInitializeOnLoadAttributes (991ms)
+			ProcessInitializeOnLoadMethodAttributes (120ms)
+			AfterProcessingInitializeOnLoad (12ms)
+			EditorAssembliesLoaded (1ms)
+		ExecutionOrderSort2 (0ms)
+		AwakeInstancesAfterBackupRestoration (30ms)
+Refreshing native plugins compatible for Editor in 4.23 ms, found 4 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Unloading 13 Unused Serialized files (Serialized files now loaded: 0)
+Unloading 6891 unused Assets / (4.8 MB). Loaded Objects now: 7671.
+Memory consumption went from 154.9 MB to 150.1 MB.
+Total: 18.299800 ms (FindLiveObjects: 1.138300 ms CreateObjectMapping: 1.007900 ms MarkObjects: 11.446400 ms  DeleteObjects: 4.705200 ms)
+
+Prepare: number of updated asset objects reloaded= 0
+========================================================================
+Received Import Request.
+  Time since last request: 93.667526 seconds.
+  path: Assets/Prefabs/DialogueCanvas.prefab
+  artifactKey: Guid(bc2436bd8d9a7904dae27d699b586547) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Prefabs/DialogueCanvas.prefab using Guid(bc2436bd8d9a7904dae27d699b586547) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '7666fb48aebd9f91e741101befd2391c') in 0.1369192 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 44
+
+========================================================================
+Received Import Request.
+  Time since last request: 558.299856 seconds.
+  path: Assets/Enemies/Goblin.asset
+  artifactKey: Guid(b74446eb8e0535e4d89142a5d15123e3) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Enemies/Goblin.asset using Guid(b74446eb8e0535e4d89142a5d15123e3) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '2bd848db2b3a447084ef382447122440') in 0.0392947 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 4
+
+========================================================================
+Received Import Request.
+  Time since last request: 5378.084698 seconds.
+  path: Assets/Card RPG Monsters/death_1.png
+  artifactKey: Guid(6ab4dbcf4336d38488a62102453ad46a) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Card RPG Monsters/death_1.png using Guid(6ab4dbcf4336d38488a62102453ad46a) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: 'e61d5e49828a668ea9ea92a9e6dbda04') in 0.1862298 seconds
 Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
 
 ========================================================================
 Received Import Request.
-  Time since last request: 0.000030 seconds.
-  path: Assets/Sprites/Scenes/Backgrounds/ComfyUI_01338_.png
-  artifactKey: Guid(756885db53b1c7d4a95064d1785634a0) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
-Start importing Assets/Sprites/Scenes/Backgrounds/ComfyUI_01338_.png using Guid(756885db53b1c7d4a95064d1785634a0) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: 'f49a03f6fe82772b21b14e3fda29eb15') in 0.0425549 seconds
+  Time since last request: 0.000061 seconds.
+  path: Assets/Card RPG Monsters/goblin_4.png
+  artifactKey: Guid(53d7a098269d69641814e683ba1f98a0) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Card RPG Monsters/goblin_4.png using Guid(53d7a098269d69641814e683ba1f98a0) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '9a6a9a2f31b59babd98ef427178512f7') in 0.0454557 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000047 seconds.
+  path: Assets/Card RPG Monsters/goblin_10.png
+  artifactKey: Guid(747b271363ac4dc4ba31c5d893c75e94) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Card RPG Monsters/goblin_10.png using Guid(747b271363ac4dc4ba31c5d893c75e94) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '3b1fff142654da5ffc7807e8d8a90dd1') in 0.0547338 seconds
 Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
 
 ========================================================================
 Received Import Request.
   Time since last request: 0.000035 seconds.
-  path: Assets/Sprites/Scenes/Backgrounds/ComfyUI_01233_.png
-  artifactKey: Guid(a4128ea17e68c8744b34b6b9b0956e64) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
-Start importing Assets/Sprites/Scenes/Backgrounds/ComfyUI_01233_.png using Guid(a4128ea17e68c8744b34b6b9b0956e64) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: 'd496466f01e0f37d027ba90bae69bf65') in 0.043763 seconds
+  path: Assets/Card RPG Monsters/goblin_1.png
+  artifactKey: Guid(744a7e3c4df3a3a4b97f39fb0ec67764) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Card RPG Monsters/goblin_1.png using Guid(744a7e3c4df3a3a4b97f39fb0ec67764) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: 'f340d5c70f034378918f2267d78dabd5') in 0.0461559 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000075 seconds.
+  path: Assets/Card RPG Monsters/skull_1.png
+  artifactKey: Guid(9c784574112d3e04eb1737d98d465bc9) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Card RPG Monsters/skull_1.png using Guid(9c784574112d3e04eb1737d98d465bc9) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: 'e9657a1ff233681691522542e7c320de') in 0.0478312 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000042 seconds.
+  path: Assets/Card RPG Monsters/troll_3.png
+  artifactKey: Guid(a73253a0b3777c941a7146c6936e8f93) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Card RPG Monsters/troll_3.png using Guid(a73253a0b3777c941a7146c6936e8f93) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '8f70aee512845319be772c418203aa21') in 0.0453883 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000041 seconds.
+  path: Assets/Card RPG Monsters/skull_3.png
+  artifactKey: Guid(fc371f66574c7fa488d56b56e1a40dc2) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Card RPG Monsters/skull_3.png using Guid(fc371f66574c7fa488d56b56e1a40dc2) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: 'a7f0dd19d71bea057cd672c03b02dad8') in 0.0569312 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000039 seconds.
+  path: Assets/Card RPG Monsters/goblin_6.png
+  artifactKey: Guid(99de0be70af842a419f4baeb16883f0e) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Card RPG Monsters/goblin_6.png using Guid(99de0be70af842a419f4baeb16883f0e) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: 'e65ddc7033de79031b3ba034d3341a9f') in 0.0462893 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000057 seconds.
+  path: Assets/Card RPG Monsters/wolf_2.png
+  artifactKey: Guid(8c19b87998add9e44a7a44b85219cf75) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Card RPG Monsters/wolf_2.png using Guid(8c19b87998add9e44a7a44b85219cf75) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: 'b24eb98eabf70ecc3798cfef6bbdce10') in 0.0516826 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000028 seconds.
+  path: Assets/Card RPG Monsters/goblin_2.png
+  artifactKey: Guid(dd6f2f3951a5e7d47bf5e7b49c1e052d) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Card RPG Monsters/goblin_2.png using Guid(dd6f2f3951a5e7d47bf5e7b49c1e052d) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: 'c7005135b55cc21a51f8fc3cf17445aa') in 0.0488412 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000041 seconds.
+  path: Assets/Card RPG Monsters/skeleton_6.png
+  artifactKey: Guid(67bc96a9f15a5ad4898d2807b95b48db) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Card RPG Monsters/skeleton_6.png using Guid(67bc96a9f15a5ad4898d2807b95b48db) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '6d56b01864b33a820a6a456d424cb2da') in 0.0776934 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000044 seconds.
+  path: Assets/Card RPG Monsters/orc_3.png
+  artifactKey: Guid(db019c818b3cb6148a14691194ed5d67) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Card RPG Monsters/orc_3.png using Guid(db019c818b3cb6148a14691194ed5d67) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: 'b0be7906559699dbfb4885859d5dac9e') in 0.0456781 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000028 seconds.
+  path: Assets/Card RPG Monsters/skeleton_5.png
+  artifactKey: Guid(f2ff67963d12e3b43aa6afae3bd6ac92) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Card RPG Monsters/skeleton_5.png using Guid(f2ff67963d12e3b43aa6afae3bd6ac92) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '76f3b73a596ab8426426f6b9730772a1') in 0.0458567 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000032 seconds.
+  path: Assets/Card RPG Monsters/troll_2.png
+  artifactKey: Guid(222320d807431e448b1a82d61691070a) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Card RPG Monsters/troll_2.png using Guid(222320d807431e448b1a82d61691070a) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '5f7e7877eb633905ab0cb9b99933d5ba') in 0.0396838 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000052 seconds.
+  path: Assets/Card RPG Monsters/lich.png
+  artifactKey: Guid(3ca9da0eb66795a42b8180ab568f6581) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Card RPG Monsters/lich.png using Guid(3ca9da0eb66795a42b8180ab568f6581) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: 'b7e4642dad6e6db2c6f16ae288e5cb1c') in 0.0430028 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.249076 seconds.
+  path: Assets/Card RPG items/Accessory_belt1.png
+  artifactKey: Guid(e04c9070f83f4fb48b87fa94ab7e6c59) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Card RPG items/Accessory_belt1.png using Guid(e04c9070f83f4fb48b87fa94ab7e6c59) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: 'e1a37c9ec070c40a36b550667682b80a') in 0.0381881 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000033 seconds.
+  path: Assets/Card RPG items/Accessory_cape1.png
+  artifactKey: Guid(64a5d2f204edbd946aa6f2ae6f681cbb) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Card RPG items/Accessory_cape1.png using Guid(64a5d2f204edbd946aa6f2ae6f681cbb) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '05add08bdbd8541f09b51c36fab30293') in 0.0379116 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000066 seconds.
+  path: Assets/Card RPG items/Accessory_cape2.png
+  artifactKey: Guid(0344c9891b0894c43a7e4bb1792eb581) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Card RPG items/Accessory_cape2.png using Guid(0344c9891b0894c43a7e4bb1792eb581) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '51ac33947c78bbc321347c3ebc56fa56') in 0.037121 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000032 seconds.
+  path: Assets/Card RPG items/Accessory_necklace2.png
+  artifactKey: Guid(3552f08406dfd2841a835258481050c9) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Card RPG items/Accessory_necklace2.png using Guid(3552f08406dfd2841a835258481050c9) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: 'f29161d8e1e8fc386be91f32497eba1f') in 0.0387387 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000035 seconds.
+  path: Assets/Card RPG items/Accessory_ring3.png
+  artifactKey: Guid(6386a967e9e0a3441b546aeaf2aab587) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Card RPG items/Accessory_ring3.png using Guid(6386a967e9e0a3441b546aeaf2aab587) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '17af91ddd19e72ee67f470c2f176c075') in 0.0422232 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000049 seconds.
+  path: Assets/Card RPG items/Accessory_orb2.png
+  artifactKey: Guid(ce609da3f768cbf468a1fbcf6d8af016) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Card RPG items/Accessory_orb2.png using Guid(ce609da3f768cbf468a1fbcf6d8af016) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: 'fa1a739c06807eb9c52d682f2740873b') in 0.0441792 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000037 seconds.
+  path: Assets/Card RPG items/armor_leather4.png
+  artifactKey: Guid(7b3d55372508c2c4db20a98d98fbcd8d) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Card RPG items/armor_leather4.png using Guid(7b3d55372508c2c4db20a98d98fbcd8d) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '12fee6178ef436b9342671f71c57011f') in 0.0364587 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000036 seconds.
+  path: Assets/Card RPG items/weapon_axe2.png
+  artifactKey: Guid(ae498fc193c8f6e4287ca6315a14b400) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Card RPG items/weapon_axe2.png using Guid(ae498fc193c8f6e4287ca6315a14b400) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: 'f3005e82896363399534df2c9703c58b') in 0.0387958 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000059 seconds.
+  path: Assets/Card RPG items/potion_3.png
+  artifactKey: Guid(177cb5f281d02b047b8e6d13eabd1161) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Card RPG items/potion_3.png using Guid(177cb5f281d02b047b8e6d13eabd1161) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '217fadbe7a52e2adac66bfb817b374a1') in 0.0476103 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000031 seconds.
+  path: Assets/Card RPG items/potion_1.png
+  artifactKey: Guid(eed7a89973e44b94cb5aa680558c31c2) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Card RPG items/potion_1.png using Guid(eed7a89973e44b94cb5aa680558c31c2) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '2a9d9048d85a2892c5fa60cccc79b7a1') in 0.0462495 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000036 seconds.
+  path: Assets/Card RPG items/armor_cloth4.png
+  artifactKey: Guid(e6c507b3a880afc4cbf06c2703ce168c) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Card RPG items/armor_cloth4.png using Guid(e6c507b3a880afc4cbf06c2703ce168c) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '6cca1904aadee0f6fa3d5bc9c0215a2a') in 0.0459961 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000050 seconds.
+  path: Assets/Card RPG items/Accessory_earring1.png
+  artifactKey: Guid(426b1b441de4d3f44b06353883840f5b) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Card RPG items/Accessory_earring1.png using Guid(426b1b441de4d3f44b06353883840f5b) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: 'c67a4439f4650554811c708b847fe1f5') in 0.0457552 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000026 seconds.
+  path: Assets/Card RPG items/armor_plate5.png
+  artifactKey: Guid(3f504041796d7f24183b6550fbe7e329) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Card RPG items/armor_plate5.png using Guid(3f504041796d7f24183b6550fbe7e329) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '82c598eede24e7ef174d4afcebee4287') in 0.0415187 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000029 seconds.
+  path: Assets/Card RPG items/Accessory_ring2.png
+  artifactKey: Guid(682b4d7530f2a7047bf177c94885dbd2) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Card RPG items/Accessory_ring2.png using Guid(682b4d7530f2a7047bf177c94885dbd2) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: 'b693c9b2814db95c7a43ff83b619f219') in 0.0384903 seconds
 Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
 
 ========================================================================
 Received Import Request.
   Time since last request: 0.000053 seconds.
-  path: Assets/Sprites/Scenes/Backgrounds/ComfyUI_01328_.png
-  artifactKey: Guid(916452c98f5f4004a864241a54db376c) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
-Start importing Assets/Sprites/Scenes/Backgrounds/ComfyUI_01328_.png using Guid(916452c98f5f4004a864241a54db376c) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '3b62c8f0dc68e6e7bfaee10cd9c4ba08') in 0.0439221 seconds
+  path: Assets/Card RPG items/armor_plate1.png
+  artifactKey: Guid(f944820f1607b96428a9a907f864e68f) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Card RPG items/armor_plate1.png using Guid(f944820f1607b96428a9a907f864e68f) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '31156454cb9bcb524d6bcc89e77aaf1f') in 0.0509031 seconds
 Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000029 seconds.
+  path: Assets/Card RPG items/Accessory_necklace1.png
+  artifactKey: Guid(76763e2fbb0de6f468fda1e558284369) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Card RPG items/Accessory_necklace1.png using Guid(76763e2fbb0de6f468fda1e558284369) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '01f2b6ff882d9b48e6704869d74cf669') in 0.0419837 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000042 seconds.
+  path: Assets/Card RPG items/Accessory_earring2.png
+  artifactKey: Guid(3f2402d8714a2d943b63faa3fa79fb1c) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Card RPG items/Accessory_earring2.png using Guid(3f2402d8714a2d943b63faa3fa79fb1c) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: 'aca676a6781778d67fc6a9369a86e9cf') in 0.0490268 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 4
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000063 seconds.
+  path: Assets/Card RPG items/armor_plate2.png
+  artifactKey: Guid(ef0ca8668fdf9a74ca1b78e2c7f0fe05) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Card RPG items/armor_plate2.png using Guid(ef0ca8668fdf9a74ca1b78e2c7f0fe05) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: 'a96d529d61d5cf04598643188ac523a3') in 0.0473603 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000046 seconds.
+  path: Assets/Card RPG items/armor_leather3.png
+  artifactKey: Guid(79af852413389e9478bad3c5edf4fa4b) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Card RPG items/armor_leather3.png using Guid(79af852413389e9478bad3c5edf4fa4b) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: 'f481a362c618792d231f024a2ed95aa2') in 0.0528775 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000041 seconds.
+  path: Assets/Card RPG items/armor_cloth3.png
+  artifactKey: Guid(ff6d2741eb288ed468ad4f75992efb19) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Card RPG items/armor_cloth3.png using Guid(ff6d2741eb288ed468ad4f75992efb19) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '57961c9dfde4fc52dc9279bd265be1ad') in 0.0503279 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000059 seconds.
+  path: Assets/Card RPG items/potion_2.png
+  artifactKey: Guid(947a6004eddbcb24d936859f425abdeb) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Card RPG items/potion_2.png using Guid(947a6004eddbcb24d936859f425abdeb) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '84d717c7fec415285ef07e17f4f1d725') in 0.0367509 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.845464 seconds.
+  path: Assets/Card RPG items/weapon_club2.png
+  artifactKey: Guid(6a8c1616e328730498131b7908e9e01c) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Card RPG items/weapon_club2.png using Guid(6a8c1616e328730498131b7908e9e01c) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '8ef9880868af17e77f5709fe81cbb390') in 0.0556751 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000041 seconds.
+  path: Assets/Card RPG items/weapon_club4.png
+  artifactKey: Guid(099cd4264bbee00448c7be240aa6f98b) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Card RPG items/weapon_club4.png using Guid(099cd4264bbee00448c7be240aa6f98b) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: 'f1a7fb30c39538448880b5c10aac0359') in 0.0377714 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000053 seconds.
+  path: Assets/Card RPG items/weapon_spear1.png
+  artifactKey: Guid(03e5a8eba1e2bc54aaa1a005f46364e5) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Card RPG items/weapon_spear1.png using Guid(03e5a8eba1e2bc54aaa1a005f46364e5) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: 'e8220c939a814e4ef94d72087660d9e2') in 0.0414256 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000024 seconds.
+  path: Assets/Card RPG items/weapon_sword3.png
+  artifactKey: Guid(7641cc57452c2be46bd0865c2e918171) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Card RPG items/weapon_sword3.png using Guid(7641cc57452c2be46bd0865c2e918171) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: 'ba078a63d261b6f571af1eb4bad61c8e') in 0.2190108 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000038 seconds.
+  path: Assets/Card RPG items/weapon_wand4.png
+  artifactKey: Guid(f13fa1f5b1f94c94993a2bec03483b04) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Card RPG items/weapon_wand4.png using Guid(f13fa1f5b1f94c94993a2bec03483b04) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '365cf2fc3f0c8834b2842d1fb85a8e8c') in 0.0463641 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000047 seconds.
+  path: Assets/Card RPG items/weapon_sword1.png
+  artifactKey: Guid(6f765baed48c3284980126b0ae8fbe73) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Card RPG items/weapon_sword1.png using Guid(6f765baed48c3284980126b0ae8fbe73) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '479bcb02fe60bd08a1a69f6f703d39a0') in 0.0393129 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000026 seconds.
+  path: Assets/Card RPG items/weapon_sword4.png
+  artifactKey: Guid(aec3a246959e2c546b854c17d3662b9e) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Card RPG items/weapon_sword4.png using Guid(aec3a246959e2c546b854c17d3662b9e) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: 'eee8747d10a05caf1f8501669a109e0c') in 0.0443674 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000035 seconds.
+  path: Assets/Card RPG items/weapon_spear5.png
+  artifactKey: Guid(d930c6acaeee6c84ea40102fb92fd000) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Card RPG items/weapon_spear5.png using Guid(d930c6acaeee6c84ea40102fb92fd000) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '0f5336035a9e667b3fdb88910c69d822') in 0.0466738 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000040 seconds.
+  path: Assets/Card RPG items/weapon_wand2.png
+  artifactKey: Guid(7f565ee7a3c140d41be9866064b1e002) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Card RPG items/weapon_wand2.png using Guid(7f565ee7a3c140d41be9866064b1e002) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: 'fb295e6aaf36436759cc4e8c47980885') in 0.0505239 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000133 seconds.
+  path: Assets/Card RPG items/weapon_wand3.png
+  artifactKey: Guid(496aab6d175e25d4590b532385dd78d8) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Card RPG items/weapon_wand3.png using Guid(496aab6d175e25d4590b532385dd78d8) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '60f226cc7f9d5397e8b1631e66954665') in 0.0442955 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 63.696135 seconds.
+  path: Assets/Settings/Lit2DSceneTemplate.scenetemplate
+  artifactKey: Guid(d03ed43fc9d8a4f2e9fa70c1c7916eb9) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Settings/Lit2DSceneTemplate.scenetemplate using Guid(d03ed43fc9d8a4f2e9fa70c1c7916eb9) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '857eef42167e2f3ff0d162c750a2d76e') in 0.1129885 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 4
+
+========================================================================
+Received Import Request.
+  Time since last request: 128.420616 seconds.
+  path: Assets/Prefabs/EquipmentCanvas.prefab
+  artifactKey: Guid(be07e9fecdf2ddd4f99696545e327e21) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Prefabs/EquipmentCanvas.prefab using Guid(be07e9fecdf2ddd4f99696545e327e21) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '27a4e9c0bfdc3700dbb782274f935413') in 0.1292706 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 297
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.782905 seconds.
+  path: Assets/Prefabs/EquipmentCanvas.prefab
+  artifactKey: Guid(be07e9fecdf2ddd4f99696545e327e21) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Prefabs/EquipmentCanvas.prefab using Guid(be07e9fecdf2ddd4f99696545e327e21) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '5c6c97f4f69ed2324912615bd0b8ded6') in 0.0548408 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 297
+
+========================================================================
+Received Import Request.
+  Time since last request: 62.710640 seconds.
+  path: Assets/Dialogues
+  artifactKey: Guid(892a848855cf7104b87c2b039c42c8ea) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Dialogues using Guid(892a848855cf7104b87c2b039c42c8ea) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '18da0e9a616154815bcc1599a2efab7a') in 0.001111 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 0
+
+========================================================================
+Received Import Request.
+  Time since last request: 11.534448 seconds.
+  path: Assets/Scripts/Core/Dialogue/DialogueManager.cs
+  artifactKey: Guid(cbea01f87d4b89f418119d705a3d7cd4) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Scripts/Core/Dialogue/DialogueManager.cs using Guid(cbea01f87d4b89f418119d705a3d7cd4) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: 'c0074657e8588453d442995b8ae005ed') in 0.434834 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 0
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000032 seconds.
+  path: Assets/Dialogues/S1D1.asset
+  artifactKey: Guid(cd41f428ab56e5848bd387e39ed15f52) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Dialogues/S1D1.asset using Guid(cd41f428ab56e5848bd387e39ed15f52) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '588d3aa49388bbc26725eaacec37fd52') in 0.0766115 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 2
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000042 seconds.
+  path: Assets/TextMesh Pro/Resources/Fonts & Materials/LiberationSans SDF - Fallback.asset
+  artifactKey: Guid(2e498d1c8094910479dc3e1b768306a4) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/TextMesh Pro/Resources/Fonts & Materials/LiberationSans SDF - Fallback.asset using Guid(2e498d1c8094910479dc3e1b768306a4) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '6d1c158d4b0c9872086d27c525367a02') in 0.1344859 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 5
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000049 seconds.
+  path: Assets/Prefabs/DialogueCanvas.prefab
+  artifactKey: Guid(bc2436bd8d9a7904dae27d699b586547) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Prefabs/DialogueCanvas.prefab using Guid(bc2436bd8d9a7904dae27d699b586547) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: 'b8a24917a337790503aa1f1e11f81af0') in 0.1422062 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 44
+
+========================================================================
+Received Import Request.
+  Time since last request: 1.545288 seconds.
+  path: Assets/Dialogues/S2D1.asset
+  artifactKey: Guid(86e74812d2f48d04d9cdf16c089db9bc) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Dialogues/S2D1.asset using Guid(86e74812d2f48d04d9cdf16c089db9bc) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '7cec47dd7138421972b9ae79b3d0d4f9') in 0.0021427 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 1.083331 seconds.
+  path: Assets/Dialogues/S2D1.asset
+  artifactKey: Guid(86e74812d2f48d04d9cdf16c089db9bc) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Dialogues/S2D1.asset using Guid(86e74812d2f48d04d9cdf16c089db9bc) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '80f0ea71d6b4977531f0f56885610a5e') in 0.0301921 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 13.784066 seconds.
+  path: Assets/Dialogues/New Folder
+  artifactKey: Guid(8848f796cb87ba440aeef700e5b08309) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Dialogues/New Folder using Guid(8848f796cb87ba440aeef700e5b08309) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: 'a2480c34943a93b119091c2c93e8848e') in 0.0405467 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 4.392756 seconds.
+  path: Assets/Dialogues/New Folder
+  artifactKey: Guid(8848f796cb87ba440aeef700e5b08309) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Dialogues/New Folder using Guid(8848f796cb87ba440aeef700e5b08309) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '3325a6223e2abcd3a198ad01c0510c24') in 0.0008941 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 0
+
+========================================================================
+Received Import Request.
+  Time since last request: 3.777755 seconds.
+  path: Assets/Dialogues/Day 1
+  artifactKey: Guid(8848f796cb87ba440aeef700e5b08309) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Dialogues/Day 1 using Guid(8848f796cb87ba440aeef700e5b08309) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '23b00d1c161c181056650828bd46fe58') in 0.0011311 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 0
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.753170 seconds.
+  path: Assets/Dialogues/Day 1
+  artifactKey: Guid(8848f796cb87ba440aeef700e5b08309) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Dialogues/Day 1 using Guid(8848f796cb87ba440aeef700e5b08309) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: 'a7d46b19c56e6495e6bb693f9d9a63a4') in 0.043683 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 5.786043 seconds.
+  path: Assets/Dialogues/Day 1/S1D2.asset
+  artifactKey: Guid(f3fd501290c1b0149a330d1eb6157b2c) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Dialogues/Day 1/S1D2.asset using Guid(f3fd501290c1b0149a330d1eb6157b2c) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '3b2049eaee47ec6f52ae7b8545d35927') in 0.0390022 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
 
 Editor requested this worker to shutdown with reason: Scaling down because of idle timeout
 AssetImportWorker is now disconnected from the server
