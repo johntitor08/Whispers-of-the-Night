@@ -301,7 +301,7 @@ GameObject:
   - component: {fileID: 3861220148614868178}
   - component: {fileID: 6646922096735759463}
   - component: {fileID: 168093304748126428}
-  - component: {fileID: 9139786660098458147}
+  - component: {fileID: 3781364556485159382}
   m_Layer: 5
   m_Name: IconPanel
   m_TagString: Untagged
@@ -329,10 +329,10 @@ RectTransform:
   - {fileID: 8875511100296743099}
   m_Father: {fileID: 6506862484882372292}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
-  m_AnchorMin: {x: 0, y: 0}
-  m_AnchorMax: {x: 0, y: 0}
-  m_AnchoredPosition: {x: 300, y: 50}
-  m_SizeDelta: {x: 600, y: 100}
+  m_AnchorMin: {x: 0, y: 1}
+  m_AnchorMax: {x: 0, y: 1}
+  m_AnchoredPosition: {x: 52.5, y: -300}
+  m_SizeDelta: {x: 105, y: 600}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!222 &6646922096735759463
 CanvasRenderer:
@@ -372,7 +372,7 @@ MonoBehaviour:
   m_FillOrigin: 0
   m_UseSpriteMesh: 0
   m_PixelsPerUnitMultiplier: 1
---- !u!114 &9139786660098458147
+--- !u!114 &3781364556485159382
 MonoBehaviour:
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}
@@ -381,15 +381,15 @@ MonoBehaviour:
   m_GameObject: {fileID: 3076360287827597807}
   m_Enabled: 1
   m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 30649d3a9faa99c48a7b1166b86bf2a0, type: 3}
+  m_Script: {fileID: 11500000, guid: 59f8146938fff824cb5fd77236b75775, type: 3}
   m_Name: 
-  m_EditorClassIdentifier: UnityEngine.UI::UnityEngine.UI.HorizontalLayoutGroup
+  m_EditorClassIdentifier: UnityEngine.UI::UnityEngine.UI.VerticalLayoutGroup
   m_Padding:
     m_Left: 15
     m_Right: 15
-    m_Top: 0
-    m_Bottom: 0
-  m_ChildAlignment: 3
+    m_Top: 15
+    m_Bottom: 15
+  m_ChildAlignment: 0
   m_Spacing: 15
   m_ChildForceExpandWidth: 1
   m_ChildForceExpandHeight: 1

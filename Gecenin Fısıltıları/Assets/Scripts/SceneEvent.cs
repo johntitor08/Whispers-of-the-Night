@@ -1,9 +1,16 @@
+﻿using System.Collections;
 using UnityEngine;
 using UnityEngine.UI;
 
 public class SceneEvent : MonoBehaviour
 {
+    private static readonly WaitForSeconds _waitForSeconds0_5 = new(0.5f);
+    bool hasTriggered = false;
+
     public static SceneEvent Instance { get; private set; }
+
+    [Header("Dialogues")]
+    public DialogueNode scene2AStartDialogueNode;
 
     [Header("Backgrounds")]
     public GameObject bg1;
@@ -66,14 +73,6 @@ public class SceneEvent : MonoBehaviour
 
         // Initially hide all panels
         HideAllPanels();
-    }
-
-    private void Update()
-    {
-        if (bg2 != null && bg2.activeInHierarchy && char1 != null)
-        {
-            char1.SetActive(false);
-        }
     }
 
     void SetupIconButtons()
@@ -150,11 +149,28 @@ public class SceneEvent : MonoBehaviour
 
     public void Trigger()
     {
+        HandleDialogueEnd();
+    }
+
+    IEnumerator TriggerDelayed()
+    {
+        yield return _waitForSeconds0_5;
+
         if (bg1 != null)
             bg1.SetActive(false);
 
         if (bg2 != null)
             bg2.SetActive(true);
+
+        if (char1 != null)
+            char1.SetActive(false);
+
+        DialogueNode nextNode = scene2AStartDialogueNode;
+
+        if (nextNode != null && DialogueManager.Instance != null)
+        {
+            DialogueManager.Instance.StartDialogue(nextNode);
+        }
     }
 
     // Public methods to programmatically control panels
@@ -180,4 +196,29 @@ public class SceneEvent : MonoBehaviour
 
         panel.SetActive(true);
     }
+
+    private void OnEnable()
+    {
+        if (DialogueManager.Instance != null)
+        {
+            DialogueManager.Instance.OnDialogueEnd += HandleDialogueEnd;
+        }
+    }
+
+    private void OnDisable()
+    {
+        if (DialogueManager.Instance != null)
+        {
+            DialogueManager.Instance.OnDialogueEnd -= HandleDialogueEnd;
+        }
+    }
+
+    void HandleDialogueEnd()
+    {
+        if (hasTriggered) return;
+        hasTriggered = true;
+
+        StartCoroutine(TriggerDelayed());
+    }
+
 }

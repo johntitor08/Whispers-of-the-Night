@@ -622,6 +622,57 @@ Transform:
   m_Children: []
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!1 &493575396
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 493575398}
+  - component: {fileID: 493575397}
+  m_Layer: 0
+  m_Name: ProfileSystem
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!114 &493575397
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 493575396}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ac7c08b4971fe7b4cba10630359dea41, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::ProfileManager
+  profile:
+    playerName: Player
+    level: 1
+    experience: 0
+    experienceToNextLevel: 100
+    currency: 100
+    profileIconID: default
+--- !u!4 &493575398
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 493575396}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 0}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1 &619394800
 GameObject:
   m_ObjectHideFlags: 0
@@ -1162,6 +1213,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 060b39a297304af49adeb8de1b4fb2fc, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::SceneEvent
+  scene2AStartDialogueNode: {fileID: 11400000, guid: ce5e662665972c94db36dfb4e8267602, type: 2}
   bg1: {fileID: 1595800594}
   bg2: {fileID: 671648944}
   char1: {fileID: 820561366}
@@ -3615,10 +3667,11 @@ SceneRoots:
   - {fileID: 2594944352528843048}
   - {fileID: 838707759554968647}
   - {fileID: 2024474133}
-  - {fileID: 709834045}
+  - {fileID: 493575398}
   - {fileID: 145724836}
-  - {fileID: 48826267}
   - {fileID: 82253825}
+  - {fileID: 48826267}
+  - {fileID: 709834045}
   - {fileID: 480454457}
   - {fileID: 1839332249}
   - {fileID: 1961050458}

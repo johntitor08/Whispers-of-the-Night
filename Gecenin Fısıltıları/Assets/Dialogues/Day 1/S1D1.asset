@@ -10,17 +10,18 @@ MonoBehaviour:
   m_Enabled: 1
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: 23345ab65be3446448624519f7191c10, type: 3}
-  m_Name: 1
+  m_Name: S1D1
   m_EditorClassIdentifier: Assembly-CSharp::DialogueNode
-  speakerName: NPC
+  speakerName: Serena
   speakerPortrait: {fileID: 0}
-  speakerNameColor: {r: 1, g: 1, b: 1, a: 1}
+  speakerNameColor: {r: 0.9607843, g: 0.87058824, b: 0.7019608, a: 1}
   lines:
-  - Hi, Eren!
-  - Do you wanna fuck with me?
-  - Come with me into my home.
+  - Hi, {playerName}!
+  - We need to develop a defense strategy against the creatures to keep the town
+    safe.
+  - If you're free, come over to my place.
   choices:
-  - choiceText: Yes, bitch.
+  - choiceText: Sure.
     nextNode: {fileID: 11400000, guid: f3fd501290c1b0149a330d1eb6157b2c, type: 2}
     requiresFlag: 0
     requiredFlag: 
@@ -39,10 +40,10 @@ MonoBehaviour:
     currencyRewards: []
     itemRewards: []
     experienceReward: 0
-    choiceColor: {r: 1, g: 1, b: 1, a: 1}
+    choiceColor: {r: 0, g: 0, b: 0, a: 1}
     isDisabledChoice: 0
-  - choiceText: Suck my dick.
-    nextNode: {fileID: 11400000, guid: f3fd501290c1b0149a330d1eb6157b2c, type: 2}
+  - choiceText: Gotta go.
+    nextNode: {fileID: 0}
     requiresFlag: 0
     requiredFlag: 
     requiresItem: 0
@@ -60,7 +61,7 @@ MonoBehaviour:
     currencyRewards: []
     itemRewards: []
     experienceReward: 0
-    choiceColor: {r: 1, g: 1, b: 1, a: 1}
+    choiceColor: {r: 0, g: 0, b: 0, a: 1}
     isDisabledChoice: 0
   autoAdvance: 0
   autoAdvanceDelay: 3
