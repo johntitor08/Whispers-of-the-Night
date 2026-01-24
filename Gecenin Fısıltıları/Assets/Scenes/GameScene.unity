@@ -169,107 +169,6 @@ MonoBehaviour:
   timeScale: 1
   changeScreenColor: 1
   mainCamera: {fileID: 2128820643}
---- !u!1 &82253823
-GameObject:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  serializedVersion: 6
-  m_Component:
-  - component: {fileID: 82253825}
-  - component: {fileID: 82253824}
-  m_Layer: 0
-  m_Name: PlayerStats
-  m_TagString: Untagged
-  m_Icon: {fileID: 0}
-  m_NavMeshLayer: 0
-  m_StaticEditorFlags: 0
-  m_IsActive: 1
---- !u!114 &82253824
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 82253823}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 7d3b3f44eed52694189ffd22db15ff2c, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::PlayerStats
-  stats:
-  - type: 0
-    baseValue: 100
-    currentValue: 100
-    minValue: 0
-    maxValue: 999
-  - type: 1
-    baseValue: 100
-    currentValue: 100
-    minValue: 1
-    maxValue: 999
-  - type: 2
-    baseValue: 100
-    currentValue: 100
-    minValue: 0
-    maxValue: 999
-  - type: 3
-    baseValue: 100
-    currentValue: 100
-    minValue: 1
-    maxValue: 999
-  - type: 5
-    baseValue: 10
-    currentValue: 10
-    minValue: 0
-    maxValue: 999
-  - type: 6
-    baseValue: 10
-    currentValue: 10
-    minValue: 0
-    maxValue: 999
-  - type: 4
-    baseValue: 10
-    currentValue: 10
-    minValue: 0
-    maxValue: 999
-  - type: 7
-    baseValue: 5
-    currentValue: 5
-    minValue: 0
-    maxValue: 999
-  - type: 8
-    baseValue: 10
-    currentValue: 10
-    minValue: 0
-    maxValue: 999
-  - type: 9
-    baseValue: 5
-    currentValue: 5
-    minValue: 0
-    maxValue: 999
-  enableHealthRegen: 1
-  healthRegenRate: 1
-  healthRegenDelay: 5
-  enableEnergyRegen: 1
-  energyRegenRate: 2
-  energyRegenDelay: 2
---- !u!4 &82253825
-Transform:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 82253823}
-  serializedVersion: 2
-  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: 0, y: 0, z: 0}
-  m_LocalScale: {x: 1, y: 1, z: 1}
-  m_ConstrainProportionsScale: 0
-  m_Children: []
-  m_Father: {fileID: 0}
-  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1 &145724834
 GameObject:
   m_ObjectHideFlags: 0
@@ -352,6 +251,7 @@ MonoBehaviour:
   dialoguePanelAnimator: {fileID: 3897305062265729076}
   openTrigger: Open
   closeTrigger: Close
+  closedStateName: Closed
 --- !u!1001 &265903428
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -530,6 +430,17 @@ PrefabInstance:
     m_AddedGameObjects: []
     m_AddedComponents: []
   m_SourcePrefab: {fileID: 100100000, guid: ebe8eff41740043459f0c4f95df38c77, type: 3}
+--- !u!114 &440340211 stripped
+MonoBehaviour:
+  m_CorrespondingSourceObject: {fileID: 90484391351112769, guid: e0fb2df507f1b6f4cb3691baa627ac8a, type: 3}
+  m_PrefabInstance: {fileID: 3118180884494587116}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: dc229b6118dda0a48b27066071dbefb0, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::EnemyStats
 --- !u!1 &480454455
 GameObject:
   m_ObjectHideFlags: 0
@@ -560,7 +471,8 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::CombatManager
   inCombat: 0
-  currentEnemy: {fileID: 0}
+  currentEnemy: {fileID: 11400000, guid: b74446eb8e0535e4d89142a5d15123e3, type: 2}
+  enemyStats: {fileID: 440340211}
   enemyCurrentHealth: 0
   enemyDefenseBonus: 0
   defaultActions:
@@ -1217,19 +1129,19 @@ MonoBehaviour:
   bg1: {fileID: 1595800594}
   bg2: {fileID: 671648944}
   char1: {fileID: 820561366}
-  profileIcon: {fileID: 2120820877064393198}
+  statsIcon: {fileID: 2120820877064393198}
   inventoryIcon: {fileID: 2120820877064393197}
   shopIcon: {fileID: 2120820877064393196}
   mapIcon: {fileID: 2120820877064393195}
-  equipmentIcon: {fileID: 2120820877064393194}
-  statsIcon: {fileID: 2120820877064393193}
+  combatIcon: {fileID: 2120820877064393194}
+  equipmentIcon: {fileID: 2120820877064393193}
   closeMapButton: {fileID: 2594944352528843050}
-  profilePanel: {fileID: 2388009510677104835}
+  statsPanel: {fileID: 2388009510677104835}
   inventoryPanel: {fileID: 6951560192318252924}
   shopPanel: {fileID: 2406450613633862526}
   mapPanel: {fileID: 2594944352528843049}
-  equipmentPanel: {fileID: 3118180884494587117}
-  statsPanel: {fileID: 6961252706512682384}
+  combatPanel: {fileID: 3118180884494587117}
+  equipmentPanel: {fileID: 6961252706512682384}
   closeOtherPanelsOnOpen: 1
   allowMultiplePanels: 0
 --- !u!4 &2024474133
@@ -3669,7 +3581,6 @@ SceneRoots:
   - {fileID: 2024474133}
   - {fileID: 493575398}
   - {fileID: 145724836}
-  - {fileID: 82253825}
   - {fileID: 48826267}
   - {fileID: 709834045}
   - {fileID: 480454457}

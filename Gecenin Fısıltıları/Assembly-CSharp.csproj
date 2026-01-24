@@ -66,13 +66,16 @@
     <Compile Include="Assets\Scripts\Core\TimePhase\TimePhaseManager.cs" />
     <Compile Include="Assets\Scripts\Core\TimePhase\TimeDebugPanel.cs" />
     <Compile Include="Assets\Scripts\Core\Quest\QuestGiver.cs" />
+    <Compile Include="Assets\Scripts\Core\Combat\StatusEffect\StatusEffectManager.cs" />
     <Compile Include="Assets\TextMesh Pro\Examples &amp; Extras\Scripts\EnvMapAnimator.cs" />
     <Compile Include="Assets\Scripts\Core\Scenario\ScenarioData.cs" />
     <Compile Include="Assets\TextMesh Pro\Examples &amp; Extras\Scripts\TMP_TextSelector_A.cs" />
     <Compile Include="Assets\Scripts\Core\Combat\DamageFlash.cs" />
+    <Compile Include="Assets\Scripts\Core\Combat\StatusEffect\StatusEffectIcon.cs" />
     <Compile Include="Assets\Scripts\Core\Quest\QuestObjectiveUI.cs" />
     <Compile Include="Assets\Scripts\Core\Dialogue\DialogueTrigger.cs" />
     <Compile Include="Assets\Scripts\Core\Inventory\ItemData.cs" />
+    <Compile Include="Assets\Scripts\Core\Stat\EnemyStats.cs" />
     <Compile Include="Assets\TextMesh Pro\Examples &amp; Extras\Scripts\Benchmark02.cs" />
     <Compile Include="Assets\Scripts\Core\TimePhase\PhaseDebug.cs" />
     <Compile Include="Assets\Scripts\Core\Inventory\WorldItem.cs" />
@@ -83,6 +86,7 @@
     <Compile Include="Assets\Scripts\Core\Dialogue\Typewriter.cs" />
     <Compile Include="Assets\Scripts\SceneEvent.cs" />
     <Compile Include="Assets\Scripts\Core\Equipment\EquipmentUI.cs" />
+    <Compile Include="Assets\Scripts\Core\Stat\StatModifier.cs" />
     <Compile Include="Assets\Scripts\Core\Combat\CombatActionButton.cs" />
     <Compile Include="Assets\Scripts\Core\TimePhase\PhaseLockedObject.cs" />
     <Compile Include="Assets\Scripts\Menu\SettingsManager.cs" />
@@ -92,6 +96,7 @@
     <Compile Include="Assets\TextMesh Pro\Examples &amp; Extras\Scripts\VertexShakeB.cs" />
     <Compile Include="Assets\Scripts\Core\Equipment\ItemSlotEquipment.cs" />
     <Compile Include="Assets\Scripts\Menu\ConfirmationDialog.cs" />
+    <Compile Include="Assets\Scripts\Core\Combat\StatusEffect\ActiveStatusEffect.cs" />
     <Compile Include="Assets\Scripts\Core\Profile\ProfileUI.cs" />
     <Compile Include="Assets\TextMesh Pro\Examples &amp; Extras\Scripts\VertexJitter.cs" />
     <Compile Include="Assets\Scripts\Core\Scenario\ScenarioManager.cs" />
@@ -106,6 +111,7 @@
     <Compile Include="Assets\TextMesh Pro\Examples &amp; Extras\Scripts\ShaderPropAnimator.cs" />
     <Compile Include="Assets\Scripts\Core\Quest\RewardItemUI.cs" />
     <Compile Include="Assets\Scripts\Core\Quest\QuestTrackerEntry.cs" />
+    <Compile Include="Assets\Scripts\Core\Combat\StatusEffect\StatusEffectType.cs" />
     <Compile Include="Assets\Scripts\Core\Currency\CurrencyManager.cs" />
     <Compile Include="Assets\Scripts\Core\Currency\CurrencyType.cs" />
     <Compile Include="Assets\Scripts\Core\Stat\StatType.cs" />
@@ -131,6 +137,7 @@
     <Compile Include="Assets\TextMesh Pro\Examples &amp; Extras\Scripts\TextMeshSpawner.cs" />
     <Compile Include="Assets\Scripts\Core\Save - Load\StoryFlags.cs" />
     <Compile Include="Assets\Scripts\Core\Stat\StatsUI.cs" />
+    <Compile Include="Assets\Scripts\Core\Inventory\EnemyLoot.cs" />
     <Compile Include="Assets\Scripts\Core\Inventory\ItemSlot.cs" />
     <Compile Include="Assets\Scripts\Core\Shop - Market\ShopItemData.cs" />
     <Compile Include="Assets\Scripts\Core\Combat\EnemyData.cs" />
@@ -139,6 +146,7 @@
     <Compile Include="Assets\Scripts\Core\Equipment\EquipmentSlotUI.cs" />
     <Compile Include="Assets\TextMesh Pro\Examples &amp; Extras\Scripts\Benchmark03.cs" />
     <Compile Include="Assets\Scripts\Core\Currency\CurrencyPickup.cs" />
+    <Compile Include="Assets\Scripts\Core\Equipment\EquipmentTooltip.cs" />
     <Compile Include="Assets\Scripts\Core\TimePhase\TimePhase.cs" />
     <Compile Include="Assets\Scripts\Core\Quest\QuestData.cs" />
     <Compile Include="Assets\Scripts\Core\Equipment\EquipmentDetailPanel.cs" />
@@ -152,11 +160,13 @@
     <Compile Include="Assets\Scripts\Core\Dialogue\NPCDialogue.cs" />
     <Compile Include="Assets\Scripts\Core\Name\NameValidator.cs" />
     <Compile Include="Assets\Scripts\Core\Save - Load\SaveData.cs" />
+    <Compile Include="Assets\Scripts\Core\Combat\StatusEffect\StatusEffectData.cs" />
     <Compile Include="Assets\Scripts\Core\Combat\CombatUI.cs" />
     <Compile Include="Assets\Scripts\Core\Dialogue\DialogueNode.cs" />
     <Compile Include="Assets\TextMesh Pro\Examples &amp; Extras\Scripts\ObjectSpin.cs" />
     <Compile Include="Assets\TextMesh Pro\Examples &amp; Extras\Scripts\TMP_PhoneNumberValidator.cs" />
     <Compile Include="Assets\Scripts\Core\Shop - Market\ShopUI.cs" />
+    <Compile Include="Assets\Scripts\Core\Combat\StatusEffect\StatusEffectUI.cs" />
     <Compile Include="Assets\TextMesh Pro\Examples &amp; Extras\Scripts\TextConsoleSimulator.cs" />
     <Compile Include="Assets\TextMesh Pro\Examples &amp; Extras\Scripts\TeleType.cs" />
     <Compile Include="Assets\Scripts\Core\Quest\QuestMarker.cs" />
@@ -166,6 +176,7 @@
     <Compile Include="Assets\Scripts\Core\Currency\CurrencyConverter.cs" />
     <Compile Include="Assets\Scripts\Core\Name\GameStartNameInput.cs" />
     <Compile Include="Assets\Scripts\Core\Stat\StatModifierItem.cs" />
+    <Compile Include="Assets\Scripts\Core\Stat\StatsBase.cs" />
     <Compile Include="Assets\Scripts\Core\Profile\ProfileManager.cs" />
     <Compile Include="Assets\Scripts\Core\Quest\QuestRewardUI.cs" />
     <Compile Include="Assets\Scripts\Core\Quest\QuestTrackerUI.cs" />
@@ -174,6 +185,7 @@
     <Compile Include="Assets\Scripts\Core\Save - Load\SaveSystem.cs" />
     <Compile Include="Assets\Scripts\Core\Shop - Market\ShopSlot.cs" />
     <Compile Include="Assets\Scripts\Core\Equipment\EquipmentSetBonus.cs" />
+    <Compile Include="Assets\Scripts\Core\Stat\IStatOwner.cs" />
     <Compile Include="Assets\Scripts\Core\TimePhase\TimeUI.cs" />
     <Compile Include="Assets\Scripts\Core\Dialogue\DialogueManager.cs" />
     <Compile Include="Assets\Scripts\Core\Currency\CurrencyReward.cs" />
@@ -1244,6 +1256,10 @@
       <HintPath>Library\ScriptAssemblies\PsdPlugin.dll</HintPath>
       <Private>False</Private>
     </Reference>
+    <Reference Include="Volorf.Figmage.Runtime">
+      <HintPath>Library\ScriptAssemblies\Volorf.Figmage.Runtime.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
     <Reference Include="Unity.RenderPipelines.Core.ShaderLibrary">
       <HintPath>Library\ScriptAssemblies\Unity.RenderPipelines.Core.ShaderLibrary.dll</HintPath>
       <Private>False</Private>
@@ -1268,12 +1284,16 @@
       <HintPath>Library\ScriptAssemblies\Unity.RenderPipelines.Universal.Editor.dll</HintPath>
       <Private>False</Private>
     </Reference>
-    <Reference Include="Unity.2D.Common.Editor">
-      <HintPath>Library\ScriptAssemblies\Unity.2D.Common.Editor.dll</HintPath>
+    <Reference Include="Volorf.Figmage.Editor">
+      <HintPath>Library\ScriptAssemblies\Volorf.Figmage.Editor.dll</HintPath>
       <Private>False</Private>
     </Reference>
     <Reference Include="Unity.Timeline">
       <HintPath>Library\ScriptAssemblies\Unity.Timeline.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Unity.2D.Common.Editor">
+      <HintPath>Library\ScriptAssemblies\Unity.2D.Common.Editor.dll</HintPath>
       <Private>False</Private>
     </Reference>
     <Reference Include="PPv2URPConverters">

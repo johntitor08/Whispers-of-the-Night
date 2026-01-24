@@ -148,6 +148,7 @@ GameObject:
   - component: {fileID: 7518340460235170635}
   - component: {fileID: 5017211822040795319}
   - component: {fileID: 233502810038711110}
+  - component: {fileID: 9124345951567452529}
   m_Layer: 5
   m_Name: StatCanvas
   m_TagString: Untagged
@@ -238,6 +239,37 @@ MonoBehaviour:
   m_BlockingMask:
     serializedVersion: 2
     m_Bits: 4294967295
+--- !u!114 &9124345951567452529
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 428661482585309648}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 120cd1b4928102649adaa74d691c5620, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::StatsUI
+  healthBar: {fileID: 2277325229333595650}
+  healthText: {fileID: 8924209789085955238}
+  healthFillImage: {fileID: 1476595508296495388}
+  healthHighColor: {r: 0, g: 1, b: 0, a: 1}
+  healthMediumColor: {r: 1, g: 0.92156863, b: 0.015686275, a: 1}
+  healthLowColor: {r: 1, g: 0, b: 0, a: 1}
+  energyBar: {fileID: 662253698853812757}
+  energyText: {fileID: 8275835597558203769}
+  energyFillImage: {fileID: 8027519496194540977}
+  energyColor: {r: 0.3, g: 0.5, b: 1, a: 1}
+  statsPanel: {fileID: 3616061526421632884}
+  strengthText: {fileID: 7790907280795201596}
+  intelligenceText: {fileID: 4831445718900090713}
+  charismaText: {fileID: 8274361425014590104}
+  defenseText: {fileID: 7203820946628207266}
+  speedText: {fileID: 1243971163814969403}
+  luckText: {fileID: 9048401232734944195}
+  showStatsPanel: 1
+  toggleKey: 99
 --- !u!1 &558409772562897181
 GameObject:
   m_ObjectHideFlags: 0
@@ -1361,7 +1393,6 @@ GameObject:
   - component: {fileID: 8133121924955822482}
   - component: {fileID: 5886444835171077597}
   - component: {fileID: 5417610035184817441}
-  - component: {fileID: 6448280940792916814}
   m_Layer: 5
   m_Name: StatsPanel
   m_TagString: Untagged
@@ -1429,37 +1460,6 @@ MonoBehaviour:
   m_FillOrigin: 0
   m_UseSpriteMesh: 0
   m_PixelsPerUnitMultiplier: 1
---- !u!114 &6448280940792916814
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 5671581304332753972}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 120cd1b4928102649adaa74d691c5620, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::StatsUI
-  healthBar: {fileID: 2277325229333595650}
-  healthText: {fileID: 8924209789085955238}
-  healthFillImage: {fileID: 1476595508296495388}
-  healthHighColor: {r: 0, g: 1, b: 0, a: 1}
-  healthMediumColor: {r: 1, g: 0.92156863, b: 0.015686275, a: 1}
-  healthLowColor: {r: 1, g: 0, b: 0, a: 1}
-  energyBar: {fileID: 662253698853812757}
-  energyText: {fileID: 8275835597558203769}
-  energyFillImage: {fileID: 8027519496194540977}
-  energyColor: {r: 0.3, g: 0.5, b: 1, a: 1}
-  statsPanel: {fileID: 3616061526421632884}
-  strengthText: {fileID: 7790907280795201596}
-  intelligenceText: {fileID: 4831445718900090713}
-  charismaText: {fileID: 8274361425014590104}
-  defenseText: {fileID: 7203820946628207266}
-  speedText: {fileID: 1243971163814969403}
-  luckText: {fileID: 9048401232734944195}
-  showStatsPanel: 1
-  toggleKey: 99
 --- !u!1 &5789895909162655312
 GameObject:
   m_ObjectHideFlags: 0

@@ -409,9 +409,6 @@ public class GameStartNameInput : MonoBehaviour
         {
             DialogueManager.Instance.StartDialogue(DialogueManager.Instance.startNodeForButton);
         }
-
-        // Show tutorial or first scene
-        Debug.Log("Game started!");
     }
 
     void ShowError(string message)
