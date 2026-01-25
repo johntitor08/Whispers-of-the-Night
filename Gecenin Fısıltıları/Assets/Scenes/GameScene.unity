@@ -251,7 +251,6 @@ MonoBehaviour:
   dialoguePanelAnimator: {fileID: 3897305062265729076}
   openTrigger: Open
   closeTrigger: Close
-  closedStateName: Closed
 --- !u!1001 &265903428
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -264,10 +263,6 @@ PrefabInstance:
       propertyPath: m_Name
       value: HoverRegion
       objectReference: {fileID: 0}
-    - target: {fileID: 1341827912306116922, guid: ebe8eff41740043459f0c4f95df38c77, type: 3}
-      propertyPath: rect
-      value: 
-      objectReference: {fileID: 842478721}
     - target: {fileID: 1341827912306116922, guid: ebe8eff41740043459f0c4f95df38c77, type: 3}
       propertyPath: uiCamera
       value: 
@@ -451,6 +446,9 @@ GameObject:
   m_Component:
   - component: {fileID: 480454457}
   - component: {fileID: 480454456}
+  - component: {fileID: 480454459}
+  - component: {fileID: 480454458}
+  - component: {fileID: 480454460}
   m_Layer: 0
   m_Name: CombatSystem
   m_TagString: Untagged
@@ -470,11 +468,11 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: aa4ac9d84d5a24c44a2b4f9d02c6e4ba, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::CombatManager
+  buffUIParent: {fileID: 0}
+  buffUIPrefab: {fileID: 0}
   inCombat: 0
   currentEnemy: {fileID: 11400000, guid: b74446eb8e0535e4d89142a5d15123e3, type: 2}
   enemyStats: {fileID: 440340211}
-  enemyCurrentHealth: 0
-  enemyDefenseBonus: 0
   defaultActions:
   - actionName: Attack
     description: 
@@ -489,6 +487,7 @@ MonoBehaviour:
     guaranteedCrit: 0
     critChanceBonus: 0
     ignoreDefense: 0
+    armorPenetration: 0
   - actionName: Heavy Strike
     description: 
     icon: {fileID: 0}
@@ -502,6 +501,7 @@ MonoBehaviour:
     guaranteedCrit: 0
     critChanceBonus: 0
     ignoreDefense: 0
+    armorPenetration: 0
   - actionName: Defend
     description: 
     icon: {fileID: 0}
@@ -515,10 +515,13 @@ MonoBehaviour:
     guaranteedCrit: 0
     critChanceBonus: 0
     ignoreDefense: 0
+    armorPenetration: 0
   turnDelay: 1
   enemyActionDelay: 1.5
   baseCritChance: 0.1
   critDamageMultiplier: 1.5
+  burnEffect: {fileID: 11400000, guid: 487877dea690b9245af0eccf73f35ded, type: 2}
+  poisonEffect: {fileID: 11400000, guid: 16e0ce3a04a49ff4c93bc5af2a4805dc, type: 2}
 --- !u!4 &480454457
 Transform:
   m_ObjectHideFlags: 0
@@ -534,6 +537,53 @@ Transform:
   m_Children: []
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &480454458
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 480454455}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 7d3b3f44eed52694189ffd22db15ff2c, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::PlayerStats
+  stats: []
+  enableHealthRegen: 1
+  healthRegenRate: 1
+  healthRegenDelay: 5
+  enableEnergyRegen: 1
+  energyRegenRate: 2
+  energyRegenDelay: 2
+  baseDamage: 10
+  attackCooldown: 1
+--- !u!114 &480454459
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 480454455}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 0bec8566bcbbe2846a7b3db9495fbfd3, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::StatusEffectManager
+  particleParent: {fileID: 0}
+  activeEffects: []
+--- !u!114 &480454460
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 480454455}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 9f30d45649476384fa6d60aa243b7239, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::PlayerBuffManager
 --- !u!1 &493575396
 GameObject:
   m_ObjectHideFlags: 0
@@ -799,37 +849,6 @@ RectTransform:
   m_CorrespondingSourceObject: {fileID: 6024782750393204309, guid: ebe8eff41740043459f0c4f95df38c77, type: 3}
   m_PrefabInstance: {fileID: 265903428}
   m_PrefabAsset: {fileID: 0}
---- !u!1 &1042098110
-GameObject:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  serializedVersion: 6
-  m_Component:
-  - component: {fileID: 1042098111}
-  m_Layer: 0
-  m_Name: Player
-  m_TagString: Player
-  m_Icon: {fileID: 0}
-  m_NavMeshLayer: 0
-  m_StaticEditorFlags: 0
-  m_IsActive: 0
---- !u!4 &1042098111
-Transform:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 1042098110}
-  serializedVersion: 2
-  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: 0, y: 0, z: 0}
-  m_LocalScale: {x: 1, y: 1, z: 1}
-  m_ConstrainProportionsScale: 0
-  m_Children: []
-  m_Father: {fileID: 0}
-  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!114 &1225806088 stripped
 MonoBehaviour:
   m_CorrespondingSourceObject: {fileID: 6047375307737549856, guid: bc2436bd8d9a7904dae27d699b586547, type: 3}
@@ -1005,14 +1024,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 56a14aa0a68947f43a0f92baad0ff74b, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::EquipmentManager
-  equipmentSets:
-  - setID: 1
-    setName: Warrior Set
-    totalPieces: 4
-    twoPieceDefenseBonus: 5
-    threePieceDamageBonus: 10
-    fourPieceStatBonus: 15
-    fourPieceStat: 5
+  equipmentSets: []
 --- !u!4 &1839332249
 Transform:
   m_ObjectHideFlags: 0
@@ -1078,8 +1090,8 @@ MonoBehaviour:
     maxAmount: 999999
     icon: {fileID: 0}
     displayColor: {r: 1, g: 0.92156863, b: 0.015686275, a: 1}
-  coinSound: {fileID: 0}
-  purchaseSound: {fileID: 0}
+  gainSound: {fileID: 0}
+  spendSound: {fileID: 0}
   insufficientFundsSound: {fileID: 0}
 --- !u!4 &1961050458
 Transform:
@@ -1129,14 +1141,14 @@ MonoBehaviour:
   bg1: {fileID: 1595800594}
   bg2: {fileID: 671648944}
   char1: {fileID: 820561366}
-  statsIcon: {fileID: 2120820877064393198}
+  profileIcon: {fileID: 2120820877064393198}
   inventoryIcon: {fileID: 2120820877064393197}
   shopIcon: {fileID: 2120820877064393196}
   mapIcon: {fileID: 2120820877064393195}
   combatIcon: {fileID: 2120820877064393194}
   equipmentIcon: {fileID: 2120820877064393193}
   closeMapButton: {fileID: 2594944352528843050}
-  statsPanel: {fileID: 2388009510677104835}
+  profilePanel: {fileID: 2388009510677104835}
   inventoryPanel: {fileID: 6951560192318252924}
   shopPanel: {fileID: 2406450613633862526}
   mapPanel: {fileID: 2594944352528843049}
@@ -1819,15 +1831,15 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 428661482585309648, guid: 918f9cf5f8d481a47b8aee8804d45290, type: 3}
       propertyPath: m_Name
-      value: StatCanvas
-      objectReference: {fileID: 0}
-    - target: {fileID: 1104069593478802284, guid: 918f9cf5f8d481a47b8aee8804d45290, type: 3}
-      propertyPath: m_AnchoredPosition.x
-      value: 0
+      value: ProfileCanvas
       objectReference: {fileID: 0}
     - target: {fileID: 5220415075297453703, guid: 918f9cf5f8d481a47b8aee8804d45290, type: 3}
       propertyPath: m_AnchorMax.y
       value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 5671581304332753972, guid: 918f9cf5f8d481a47b8aee8804d45290, type: 3}
+      propertyPath: m_Name
+      value: ProfilePanel
       objectReference: {fileID: 0}
     - target: {fileID: 5671581304332753972, guid: 918f9cf5f8d481a47b8aee8804d45290, type: 3}
       propertyPath: m_IsActive
@@ -2850,6 +2862,10 @@ PrefabInstance:
       propertyPath: m_AnchorMax.y
       value: 1
       objectReference: {fileID: 0}
+    - target: {fileID: 5531512285539297046, guid: e0fb2df507f1b6f4cb3691baa627ac8a, type: 3}
+      propertyPath: effectManager
+      value: 
+      objectReference: {fileID: 480454459}
     - target: {fileID: 5813071688003535595, guid: e0fb2df507f1b6f4cb3691baa627ac8a, type: 3}
       propertyPath: m_Pivot.x
       value: 0
@@ -3571,8 +3587,8 @@ SceneRoots:
   - {fileID: 6951560192318252923}
   - {fileID: 2120820877064393192}
   - {fileID: 8357986926511056209}
-  - {fileID: 2406450613633862525}
   - {fileID: 2388009510677104834}
+  - {fileID: 2406450613633862525}
   - {fileID: 3118180884494587116}
   - {fileID: 6961252706512682383}
   - {fileID: 4314447815532699381}
@@ -3587,4 +3603,3 @@ SceneRoots:
   - {fileID: 1839332249}
   - {fileID: 1961050458}
   - {fileID: 1268302801}
-  - {fileID: 1042098111}

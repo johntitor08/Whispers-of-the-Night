@@ -62,20 +62,24 @@
   </ItemGroup>
   <ItemGroup>
     <Compile Include="Assets\Scripts\Core\Stat\PlayerStats.cs" />
+    <Compile Include="Assets\Scripts\Core\Combat\PlayerBuffManager.cs" />
     <Compile Include="Assets\TextMesh Pro\Examples &amp; Extras\Scripts\TMP_TextEventHandler.cs" />
     <Compile Include="Assets\Scripts\Core\TimePhase\TimePhaseManager.cs" />
     <Compile Include="Assets\Scripts\Core\TimePhase\TimeDebugPanel.cs" />
     <Compile Include="Assets\Scripts\Core\Quest\QuestGiver.cs" />
     <Compile Include="Assets\Scripts\Core\Combat\StatusEffect\StatusEffectManager.cs" />
     <Compile Include="Assets\TextMesh Pro\Examples &amp; Extras\Scripts\EnvMapAnimator.cs" />
+    <Compile Include="Assets\Scripts\Core\Inventory\LootNotificationUI.cs" />
     <Compile Include="Assets\Scripts\Core\Scenario\ScenarioData.cs" />
     <Compile Include="Assets\TextMesh Pro\Examples &amp; Extras\Scripts\TMP_TextSelector_A.cs" />
     <Compile Include="Assets\Scripts\Core\Combat\DamageFlash.cs" />
     <Compile Include="Assets\Scripts\Core\Combat\StatusEffect\StatusEffectIcon.cs" />
     <Compile Include="Assets\Scripts\Core\Quest\QuestObjectiveUI.cs" />
     <Compile Include="Assets\Scripts\Core\Dialogue\DialogueTrigger.cs" />
+    <Compile Include="Assets\Scripts\Core\Inventory\LootNotification.cs" />
     <Compile Include="Assets\Scripts\Core\Inventory\ItemData.cs" />
     <Compile Include="Assets\Scripts\Core\Stat\EnemyStats.cs" />
+    <Compile Include="Assets\Scripts\Core\Combat\EnemyLoot.cs" />
     <Compile Include="Assets\TextMesh Pro\Examples &amp; Extras\Scripts\Benchmark02.cs" />
     <Compile Include="Assets\Scripts\Core\TimePhase\PhaseDebug.cs" />
     <Compile Include="Assets\Scripts\Core\Inventory\WorldItem.cs" />
@@ -85,6 +89,7 @@
     <Compile Include="Assets\Scripts\Core\Inventory\InventoryUI.cs" />
     <Compile Include="Assets\Scripts\Core\Dialogue\Typewriter.cs" />
     <Compile Include="Assets\Scripts\SceneEvent.cs" />
+    <Compile Include="Assets\Scripts\Core\Equipment\EquipmentLootTable.cs" />
     <Compile Include="Assets\Scripts\Core\Equipment\EquipmentUI.cs" />
     <Compile Include="Assets\Scripts\Core\Stat\StatModifier.cs" />
     <Compile Include="Assets\Scripts\Core\Combat\CombatActionButton.cs" />
@@ -116,6 +121,7 @@
     <Compile Include="Assets\Scripts\Core\Currency\CurrencyType.cs" />
     <Compile Include="Assets\Scripts\Core\Stat\StatType.cs" />
     <Compile Include="Assets\Scripts\Core\Shop - Market\MarketController.cs" />
+    <Compile Include="Assets\Scripts\Core\Inventory\ItemTooltip.cs" />
     <Compile Include="Assets\TextMesh Pro\Examples &amp; Extras\Scripts\TMP_TextInfoDebugTool.cs" />
     <Compile Include="Assets\Scripts\Core\Quest\QuestObjective.cs" />
     <Compile Include="Assets\Scripts\Core\Inventory\ItemDatabase.cs" />
@@ -137,7 +143,6 @@
     <Compile Include="Assets\TextMesh Pro\Examples &amp; Extras\Scripts\TextMeshSpawner.cs" />
     <Compile Include="Assets\Scripts\Core\Save - Load\StoryFlags.cs" />
     <Compile Include="Assets\Scripts\Core\Stat\StatsUI.cs" />
-    <Compile Include="Assets\Scripts\Core\Inventory\EnemyLoot.cs" />
     <Compile Include="Assets\Scripts\Core\Inventory\ItemSlot.cs" />
     <Compile Include="Assets\Scripts\Core\Shop - Market\ShopItemData.cs" />
     <Compile Include="Assets\Scripts\Core\Combat\EnemyData.cs" />
@@ -162,10 +167,12 @@
     <Compile Include="Assets\Scripts\Core\Save - Load\SaveData.cs" />
     <Compile Include="Assets\Scripts\Core\Combat\StatusEffect\StatusEffectData.cs" />
     <Compile Include="Assets\Scripts\Core\Combat\CombatUI.cs" />
+    <Compile Include="Assets\Scripts\Core\Shop - Market\SellSlot.cs" />
     <Compile Include="Assets\Scripts\Core\Dialogue\DialogueNode.cs" />
     <Compile Include="Assets\TextMesh Pro\Examples &amp; Extras\Scripts\ObjectSpin.cs" />
     <Compile Include="Assets\TextMesh Pro\Examples &amp; Extras\Scripts\TMP_PhoneNumberValidator.cs" />
     <Compile Include="Assets\Scripts\Core\Shop - Market\ShopUI.cs" />
+    <Compile Include="Assets\Scripts\Core\Equipment\EquipmentSetData.cs" />
     <Compile Include="Assets\Scripts\Core\Combat\StatusEffect\StatusEffectUI.cs" />
     <Compile Include="Assets\TextMesh Pro\Examples &amp; Extras\Scripts\TextConsoleSimulator.cs" />
     <Compile Include="Assets\TextMesh Pro\Examples &amp; Extras\Scripts\TeleType.cs" />

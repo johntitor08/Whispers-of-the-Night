@@ -15,13 +15,17 @@ MonoBehaviour:
   itemID: 12
   itemName: Lucky Charm
   icon: {fileID: 0}
-  description: 
+  description: "Ta\u015F\u0131yan\u0131n kaderini hafif\xE7e kendi lehine b\xFCken
+    eski bir t\u0131ls\u0131m."
+  stackable: 1
+  maxStack: 99
   useable: 0
   affectedStat: 9
   statAmount: 10
   onUse:
     m_PersistentCalls:
       m_Calls: []
+  basePrice: 10
   rarity: 0
   slot: 0
   damageBonus: 0
@@ -36,3 +40,4 @@ MonoBehaviour:
   equipmentRarity: 0
   setName: 
   setID: 0
+  setData: {fileID: 0}
