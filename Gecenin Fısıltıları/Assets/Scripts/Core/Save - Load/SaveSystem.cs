@@ -1,23 +1,21 @@
 ﻿using System.Collections.Generic;
 using System.IO;
 using System.Linq;
+using Unity.VisualScripting;
 using UnityEngine;
 using UnityEngine.SceneManagement;
 
 public static class SaveSystem
 {
-    static string Path => Application.persistentDataPath + "/save.json";
+    private static string Path => Application.persistentDataPath + "/save.json";
 
-    public static bool HasSaveFile()
-    {
-        return System.IO.File.Exists(Path);
-    }
+    public static bool HasSaveFile() => File.Exists(Path);
 
     public static void DeleteSave()
     {
-        if (System.IO.File.Exists(Path))
+        if (File.Exists(Path))
         {
-            System.IO.File.Delete(Path);
+            File.Delete(Path);
             Debug.Log("Save file deleted");
         }
     }
@@ -25,6 +23,8 @@ public static class SaveSystem
     public static void SaveGame()
     {
         SaveData data = new();
+        data.itemIDs.Clear();
+        data.itemCounts.Clear();
 
         foreach (var pair in InventoryManager.Instance.GetItems())
         {
@@ -33,6 +33,7 @@ public static class SaveSystem
         }
 
         data.currentScene = SceneManager.GetActiveScene().name;
+        data.storyFlags.Clear();
         data.storyFlags.AddRange(StoryFlags.flags);
 
         if (TimePhaseManager.Instance != null)
@@ -42,9 +43,7 @@ public static class SaveSystem
         }
 
         if (TimeUI.Instance != null)
-        {
             data.currentDay = TimeUI.Instance.GetCurrentDay();
-        }
 
         if (PlayerStats.Instance != null)
         {
@@ -69,14 +68,13 @@ public static class SaveSystem
 
         if (ShopManager.Instance != null)
         {
-            foreach (var item in ShopManager.Instance.shopItems)
+            data.shopStockIDs.Clear();
+            data.shopStockAmounts.Clear();
+
+            foreach (var s in ShopManager.Instance.GetStockDataForSave())
             {
-                if (!item.unlimitedStock)
-                {
-                    int stock = ShopManager.Instance.GetStock(item.item.itemID);
-                    data.shopStockIDs.Add(item.item.itemID);
-                    data.shopStockAmounts.Add(stock);
-                }
+                data.shopStockIDs.Add(s.itemID);
+                data.shopStockAmounts.Add(s.amount);
             }
         }
 
@@ -102,7 +100,7 @@ public static class SaveSystem
             var currencies = CurrencyManager.Instance.GetAllCurrencies();
 
             foreach (var currency in currencies)
-                {
+            {
                 data.currencyTypes.Add(currency.Key);
                 data.currencyAmounts.Add(currency.Value);
             }
@@ -110,6 +108,7 @@ public static class SaveSystem
 
         if (ScenarioManager.Instance != null)
         {
+            data.completedScenarios.Clear();
             data.completedScenarios.AddRange(ScenarioManager.Instance.GetCompletedScenarios());
 
             if (ScenarioManager.Instance.IsScenarioActive())
@@ -137,16 +136,10 @@ public static class SaveSystem
             }
 
             data.completedQuests.Clear();
-
-            foreach (var quest in QuestManager.Instance.GetCompletedQuests())
-            {
-                data.completedQuests.Add(quest.questID);
-            }
+            data.completedQuests.AddRange(QuestManager.Instance.GetCompletedQuests());
 
             if (QuestTrackerUI.Instance != null)
-            {
                 data.trackedQuests = QuestTrackerUI.Instance.GetTrackedQuests();
-            }
         }
 
         File.WriteAllText(Path, JsonUtility.ToJson(data, true));
@@ -156,6 +149,7 @@ public static class SaveSystem
     {
         if (!File.Exists(Path)) return;
         SaveData data = JsonUtility.FromJson<SaveData>(File.ReadAllText(Path));
+        if (data == null) return;
         InventoryManager.Instance.Clear();
 
         for (int i = 0; i < data.itemIDs.Count; i++)
@@ -164,7 +158,7 @@ public static class SaveSystem
             InventoryManager.Instance.AddItem(item, data.itemCounts[i]);
         }
 
-        StoryFlags.flags = new(data.storyFlags);
+        StoryFlags.flags = new HashSet<string>(data.storyFlags);
 
         if (TimePhaseManager.Instance != null)
         {
@@ -174,9 +168,7 @@ public static class SaveSystem
         }
 
         if (TimeUI.Instance != null)
-        {
             TimeUI.Instance.SetDay(data.currentDay);
-        }
 
         if (PlayerStats.Instance != null)
         {
@@ -195,36 +187,36 @@ public static class SaveSystem
             ProfileManager.Instance.profile.currency = data.playerCurrency;
         }
 
+        if (ShopManager.Instance != null)
+        {
+            for (int i = 0; i < data.shopStockIDs.Count; i++)
+            {
+                ShopManager.Instance.SetStock(data.shopStockIDs[i], data.shopStockAmounts[i]);
+            }
+        }
+
         if (EquipmentManager.Instance != null)
         {
             foreach (EquipmentSlot slot in System.Enum.GetValues(typeof(EquipmentSlot)))
-            {
                 EquipmentManager.Instance.Unequip(slot, false);
-            }
 
             foreach (var saved in data.equippedItems)
             {
                 var equipment = ItemDatabase.Instance.GetByID(saved.itemID) as EquipmentData;
 
                 if (equipment != null)
-                {
                     EquipmentManager.Instance.Equip(equipment);
-                }
             }
         }
 
         if (CurrencyManager.Instance != null)
         {
             for (int i = 0; i < data.currencyTypes.Count; i++)
-            {
                 CurrencyManager.Instance.Set(data.currencyTypes[i], data.currencyAmounts[i]);
-            }
         }
 
         if (ScenarioManager.Instance != null)
-        {
             ScenarioManager.Instance.SetCompletedScenarios(new HashSet<string>(data.completedScenarios));
-        }
 
         if (QuestManager.Instance != null)
         {
@@ -248,13 +240,22 @@ public static class SaveSystem
             if (QuestTrackerUI.Instance != null)
             {
                 foreach (var questID in data.trackedQuests)
-                {
                     QuestTrackerUI.Instance.TrackQuest(questID);
-                }
             }
         }
 
         if (!string.IsNullOrEmpty(data.currentScene))
             SceneManager.LoadScene(data.currentScene);
+    }
+
+    public static SaveData LoadShopStockData()
+    {
+        if (!HasSaveFile()) return null;
+        return JsonUtility.FromJson<SaveData>(File.ReadAllText(Path));
+    }
+
+    public static void SaveShopStockData(SaveData data)
+    {
+        File.WriteAllText(Path, JsonUtility.ToJson(data, true));
     }
 }

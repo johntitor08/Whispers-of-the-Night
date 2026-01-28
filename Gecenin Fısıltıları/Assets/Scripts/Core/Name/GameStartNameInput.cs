@@ -9,6 +9,7 @@ public class GameStartNameInput : MonoBehaviour
     private static readonly WaitForSeconds _waitForSeconds1_5 = new(1.5f);
     private static readonly WaitForSeconds _waitForSeconds0_5 = new(0.5f);
     public static GameStartNameInput Instance;
+    private bool typewriterFinished = false;
 
     [Header("Panels")]
     public GameObject nameInputPanel;
@@ -37,21 +38,96 @@ public class GameStartNameInput : MonoBehaviour
     [Header("Random Names")]
     public string[] randomNames = new string[]
     {
-        "Kahraman",
-        "Yiðit",
-        "Aslan",
-        "Ejder",
-        "Þövalye",
-        "Cesur",
-        "Güçlü",
-        "Hýzlý",
-        "Akýllý",
-        "Bilge",
-        "Savaþçý",
-        "Koruyucu",
-        "Özgür",
-        "Zafer",
-        "Umut"
+        "Raven",
+        "Blaze",
+        "Shadow",
+        "Storm",
+        "Ash",
+        "Viper",
+        "Fang",
+        "Drake",
+        "Phoenix",
+        "Ghost",
+        "Onyx",
+        "Nova",
+        "Reaper",
+        "Wolf",
+        "Hawk",
+        "Valor",
+        "Iron",
+        "Steel",
+        "Crusader",
+        "Knightfall",
+        "Bulwark",
+        "Sentinel",
+        "Warden",
+        "Paladin",
+        "Vanguard",
+        "Shade",
+        "Night",
+        "Blade",
+        "Silent",
+        "Rift",
+        "Specter",
+        "Venom",
+        "Whisper",
+        "Obsidian",
+        "Hex",
+        "Void",
+        "Arcane",
+        "Eclipse",
+        "Runeblade",
+        "Frost",
+        "Inferno",
+        "Aether",
+        "Oracle",
+        "Zephyr",
+        "Tempest",
+        "Titan",
+        "Colossus",
+        "Juggernaut",
+        "Phantom",
+        "Mirage",
+        "Cipher",
+        "NovaStrike",
+        "ShadowFang",
+        "CrimsonWolf",
+        "SilverHawk",
+        "GoldenDragon",
+        "DarkPhoenix",
+        "StormRider",
+        "LunarKnight",
+        "SolarFlare",
+        "ThunderClaw",
+        "BlazingArrow",
+        "FrostBite",
+        "VenomousViper",
+        "SilentShadow",
+        "ObsidianBlade",
+        "ArcaneMage",
+        "VoidWalker",
+        "NightStalker",
+        "RiftRunner",
+        "SpectralWraith",
+        "CelestialGuardian",
+        "GalacticRanger",
+        "CosmicSorcerer",
+        "StellarWarrior",
+        "QuantumAssassin",
+        "NeonNinja",
+        "CyberSamurai",
+        "TechnoMage",
+        "DigitalDruid",
+        "PixelPaladin",
+        "VirtualValkyrie",
+        "MatrixMonk",
+        "DataDemon",
+        "CodeCrusader",
+        "ScriptSage",
+        "BinaryBerserker",
+        "AlgorithmArcher",
+        "LogicLancer",
+        "SyntaxSwordsman"
     };
 
     [Header("Audio")]
@@ -87,14 +163,17 @@ public class GameStartNameInput : MonoBehaviour
 
     void SetupUI()
     {
-        // Setup button listeners
+        typewriterFinished = !useTypewriterEffect;
+
         if (confirmButton != null)
-            confirmButton.onClick.AddListener(OnConfirmClicked);
+        {
+            confirmButton.onClick.AddListener(TryConfirm);
+            confirmButton.interactable = false;
+        }
 
         if (randomNameButton != null)
             randomNameButton.onClick.AddListener(OnRandomNameClicked);
 
-        // Setup input field
         if (nameInputField != null)
         {
             nameInputField.characterLimit = maxNameLength;
@@ -102,14 +181,9 @@ public class GameStartNameInput : MonoBehaviour
             nameInputField.onSubmit.AddListener(OnSubmit);
         }
 
-        // Initial UI state
         if (errorMessageText != null)
             errorMessageText.gameObject.SetActive(false);
 
-        if (confirmButton != null)
-            confirmButton.interactable = false;
-
-        // Show welcome message with typewriter effect
         if (useTypewriterEffect && welcomeText != null)
         {
             string originalText = welcomeText.text;
@@ -184,7 +258,7 @@ public class GameStartNameInput : MonoBehaviour
         // Update confirm button
         if (confirmButton != null)
         {
-            confirmButton.interactable = isValid;
+            confirmButton.interactable = isValid && typewriterFinished;
         }
 
         // Play typing sound
@@ -285,13 +359,31 @@ public class GameStartNameInput : MonoBehaviour
         return false;
     }
 
-    void OnSubmit(string name)
+    void OnSubmit(string value)
     {
-        // Enter key pressed
-        if (ValidateName(name, out _))
+        if (!typewriterFinished)
+            return;
+
+        TryConfirm();
+    }
+
+    void TryConfirm()
+    {
+        if (!typewriterFinished)
+            return;
+
+        if (nameInputField == null)
+            return;
+
+        string playerName = nameInputField.text.Trim();
+
+        if (!ValidateName(playerName, out string error))
         {
-            OnConfirmClicked();
+            ShowError(error);
+            return;
         }
+
+        OnConfirmClicked();
     }
 
     void OnConfirmClicked()
@@ -439,14 +531,22 @@ public class GameStartNameInput : MonoBehaviour
         target.transform.localPosition = originalPos;
     }
 
-    IEnumerator TypewriterEffect(TextMeshProUGUI textComponent, string fullText, float delay)
+    IEnumerator TypewriterEffect(TextMeshProUGUI text, string fullText, float speed)
     {
-        textComponent.text = "";
-
         foreach (char c in fullText)
         {
-            textComponent.text += c;
-            yield return new WaitForSeconds(delay);
+            text.text += c;
+            yield return new WaitForSeconds(speed);
+        }
+
+        typewriterFinished = true;
+
+        if (confirmButton != null && nameInputField != null)
+        {
+            if (ValidateName(nameInputField.text, out _))
+            {
+                confirmButton.interactable = true;
+            }
         }
     }
 

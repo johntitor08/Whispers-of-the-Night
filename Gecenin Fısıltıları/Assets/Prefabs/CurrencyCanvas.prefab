@@ -162,7 +162,6 @@ GameObject:
   - component: {fileID: 2780112312831351100}
   - component: {fileID: 8612356311128785252}
   - component: {fileID: 5400518384180119488}
-  - component: {fileID: 3043847768100038825}
   m_Layer: 5
   m_Name: CurrencyPanel
   m_TagString: Untagged
@@ -231,24 +230,6 @@ MonoBehaviour:
   m_FillOrigin: 0
   m_UseSpriteMesh: 0
   m_PixelsPerUnitMultiplier: 1
---- !u!114 &3043847768100038825
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 1214743165184462429}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 95221941687952448b075278d17ea3ef, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::CurrencyUI
-  currencyDisplays:
-  - type: 0
-    container: {fileID: 0}
-    icon: {fileID: 0}
-    amountText: {fileID: 0}
-    animateOnChange: 0
 --- !u!1 &1265919336292467099
 GameObject:
   m_ObjectHideFlags: 0
@@ -299,6 +280,7 @@ GameObject:
   - component: {fileID: 8572207465909938819}
   - component: {fileID: 3992588339395939499}
   - component: {fileID: 3094355981601078513}
+  - component: {fileID: 4979248229433690658}
   m_Layer: 5
   m_Name: CurrencyCanvas
   m_TagString: Untagged
@@ -389,6 +371,19 @@ MonoBehaviour:
   m_BlockingMask:
     serializedVersion: 2
     m_Bits: 4294967295
+--- !u!114 &4979248229433690658
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 3738477493631355956}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 95221941687952448b075278d17ea3ef, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::CurrencyUI
+  currencyDisplays: []
 --- !u!1 &3969647379225604414
 GameObject:
   m_ObjectHideFlags: 0

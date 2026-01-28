@@ -2,14 +2,14 @@
 Built from '6000.2/respin/6000.2.6f2-cc51a95c03' branch; Version is '6000.2.6f2 (4a4dcaec6541) revision 4869578'; Using compiler version '194234433'; Build Type 'Release'
 OS: 'Windows 11  (10.0.26200) 64bit Core' Language: 'tr' Physical Memory: 15713 MB
 BatchMode: 1, IsHumanControllingUs: 0, StartBugReporterOnCrash: 0, Is64bit: 1
-Date: 2026-01-24T23:37:32Z
-[Licensing::IpcConnector] Successfully connected to: "LicenseClient-johnt" at "2026-01-24T23:37:32.6707544Z"
+Date: 2026-01-28T08:06:20Z
 
 COMMAND LINE ARGUMENTS:
 C:\Program Files\Unity\Hub\Editor\6000.2.6f2\Editor\Unity.exe
 -adb2
 -batchMode
 -noUpm
+[Licensing::IpcConnector] Successfully connected to: "LicenseClient-johnt" at "2026-01-28T08:06:20.7429475Z"
 -name
 AssetImportWorker2
 -projectPath
@@ -17,7 +17,7 @@ C:/Users/johnt/Desktop/Programming/Project/C# - .NET Framework/Unity/Whispers-of
 -logFile
 Logs/AssetImportWorker2.log
 -srvPort
-62178
+65366
 -licensingIpc
 LicenseClient-johnt
 -job-worker-count
@@ -65,16 +65,18 @@ C:/Users/johnt/Desktop/Programming/Project/C# - .NET Framework/Unity/Whispers-of
     "memorysetup-temp-allocator-size-gi-baking-worker=262144"
     "memorysetup-temp-allocator-size-gi-baking-worker=262144"
     "memorysetup-temp-allocator-size-gfx=262144"
-Player connection [25556]  Target information:
+Player connection [29656]  Target information:
 
-Player connection [25556]  * "[IP] 192.168.56.1 [Port] 0 [Flags] 2 [Guid] 3821708380 [EditorId] 3821708380 [Version] 1048832 [Id] WindowsEditor(7,EREN) [Debug] 1 [PackageName] WindowsEditor [ProjectName] Editor" 
+Player connection [29656]  * "[IP] 192.168.56.1 [Port] 0 [Flags] 2 [Guid] 340773774 [EditorId] 340773774 [Version] 1048832 [Id] WindowsEditor(7,EREN) [Debug] 1 [PackageName] WindowsEditor [ProjectName] Editor" 
 
-Player connection [25556]  * "[IP] 172.24.64.1 [Port] 0 [Flags] 2 [Guid] 3821708380 [EditorId] 3821708380 [Version] 1048832 [Id] WindowsEditor(7,EREN) [Debug] 1 [PackageName] WindowsEditor [ProjectName] Editor" 
+Player connection [29656]  * "[IP] 172.24.64.1 [Port] 0 [Flags] 2 [Guid] 340773774 [EditorId] 340773774 [Version] 1048832 [Id] WindowsEditor(7,EREN) [Debug] 1 [PackageName] WindowsEditor [ProjectName] Editor" 
 
-Player connection [25556]  * "[IP] 192.168.1.106 [Port] 0 [Flags] 2 [Guid] 3821708380 [EditorId] 3821708380 [Version] 1048832 [Id] WindowsEditor(7,EREN) [Debug] 1 [PackageName] WindowsEditor [ProjectName] Editor" 
+Player connection [29656]  * "[IP] 172.16.0.2 [Port] 0 [Flags] 2 [Guid] 340773774 [EditorId] 340773774 [Version] 1048832 [Id] WindowsEditor(7,EREN) [Debug] 1 [PackageName] WindowsEditor [ProjectName] Editor" 
 
-Player connection [25556] Host joined multi-casting on [225.0.0.222:54997]...
-Player connection [25556] Host joined alternative multi-casting on [225.0.0.222:34997]...
+Player connection [29656]  * "[IP] 192.168.1.109 [Port] 0 [Flags] 2 [Guid] 340773774 [EditorId] 340773774 [Version] 1048832 [Id] WindowsEditor(7,EREN) [Debug] 1 [PackageName] WindowsEditor [ProjectName] Editor" 
+
+Player connection [29656] Host joined multi-casting on [225.0.0.222:54997]...
+Player connection [29656] Host joined alternative multi-casting on [225.0.0.222:34997]...
 JobSystem: Creating JobQueue using job-worker-count value 5
 Input System module state changed to: Initialized.
 [Physics::Module] Initialized fallback backend.
@@ -90,14 +92,14 @@ Library Redirect Path: Library/
 [Licensing::Module] LicensingClient has failed validation; ignoring
 [Licensing::Client] Handshaking with LicensingClient:
   Version:                 1.17.4+4293ba1
-  Session Id:              e3d3d7aa0862438797470da5b36f3ca4
+  Session Id:              4dc0bb830d5c4d4c90fb8299a5f5964e
   Correlation Id:          8f2436b368c48fbd77e70be27ae5ead6
-  External correlation Id: 2178618351392545898
+  External correlation Id: 2488023493257702962
   Machine Id:              9mTSOqlXAJDPIXAfLuYz5g7U+Qo=
-[Licensing::Module] Successfully connected to LicensingClient on channel: "LicenseClient-johnt" (connect: 0.00s, validation: 0.02s, handshake: 0.67s)
-[Licensing::IpcConnector] Successfully connected to: "LicenseClient-johnt-notifications" at "2026-01-24T23:37:33.3577783Z"
-[Licensing::Module] Licensing Background thread has ended after 0.69s
-Refreshing native plugins compatible for Editor in 591.60 ms, found 4 plugins.
+[Licensing::Module] Successfully connected to LicensingClient on channel: "LicenseClient-johnt" (connect: 0.01s, validation: 0.00s, handshake: 1.09s)
+[Licensing::IpcConnector] Successfully connected to: "LicenseClient-johnt-notifications" at "2026-01-28T08:06:21.836769Z"
+[Licensing::Module] Licensing Background thread has ended after 1.11s
+Refreshing native plugins compatible for Editor in 694.14 ms, found 4 plugins.
 Preloading 0 native plugins for Editor in 0.00 ms.
 Initialize engine version: 6000.2.6f2 (4a4dcaec6541)
 [Subsystems] Discovering subsystems at path C:/Program Files/Unity/Hub/Editor/6000.2.6f2/Editor/Data/Resources/UnitySubsystems
@@ -115,7 +117,7 @@ Initialize mono
 Mono path[0] = 'C:/Program Files/Unity/Hub/Editor/6000.2.6f2/Editor/Data/Managed'
 Mono path[1] = 'C:/Program Files/Unity/Hub/Editor/6000.2.6f2/Editor/Data/MonoBleedingEdge/lib/mono/unityjit-win32'
 Mono config path = 'C:/Program Files/Unity/Hub/Editor/6000.2.6f2/Editor/Data/MonoBleedingEdge/etc'
-Using monoOptions --debugger-agent=transport=dt_socket,embedding=1,server=y,suspend=n,address=127.0.0.1:56708
+Using monoOptions --debugger-agent=transport=dt_socket,embedding=1,server=y,suspend=n,address=127.0.0.1:56812
 Begin MonoManager ReloadAssembly
 Registering precompiled unity dll's ...
 Register platform support module: C:/Program Files/Unity/Hub/Editor/6000.2.6f2/Editor/Data/PlaybackEngines/WindowsStandaloneSupport/UnityEditor.WindowsStandalone.Extensions.dll
@@ -126,40 +128,40 @@ Register platform support module: C:/Program Files/Unity/Hub/Editor/6000.2.6f2/E
   Type: Assigned
   Expiration: Unlimited
 Register platform support module: C:/Program Files/Unity/Hub/Editor/6000.2.6f2/Editor/Data/PlaybackEngines/MetroSupport/UnityEditor.UWP.Extensions.dll
-Registered in 0.011676 seconds.
-- Loaded All Assemblies, in  4.416 seconds
+Registered in 0.320869 seconds.
+- Loaded All Assemblies, in 25.729 seconds
 Native extension for UWP target not found
 Native extension for WindowsStandalone target not found
 Mono: successfully reloaded assembly
-- Finished resetting the current domain, in  1.030 seconds
-Domain Reload Profiling: 5442ms
-	BeginReloadAssembly (512ms)
+- Finished resetting the current domain, in  1.031 seconds
+Domain Reload Profiling: 26756ms
+	BeginReloadAssembly (21079ms)
 		ExecutionOrderSort (0ms)
 		DisableScriptedObjects (0ms)
 		BackupInstance (0ms)
 		ReleaseScriptingObjects (0ms)
-		CreateAndSetChildDomain (2ms)
-	RebuildCommonClasses (640ms)
-	RebuildNativeTypeToScriptingClass (30ms)
-	initialDomainReloadingComplete (148ms)
-	LoadAllAssembliesAndSetupDomain (3082ms)
-		LoadAssemblies (503ms)
+		CreateAndSetChildDomain (6ms)
+	RebuildCommonClasses (1256ms)
+	RebuildNativeTypeToScriptingClass (31ms)
+	initialDomainReloadingComplete (462ms)
+	LoadAllAssembliesAndSetupDomain (2896ms)
+		LoadAssemblies (21059ms)
 		RebuildTransferFunctionScriptingTraits (0ms)
-		AnalyzeDomain (3073ms)
-			TypeCache.Refresh (3070ms)
-				TypeCache.ScanAssembly (2235ms)
+		AnalyzeDomain (2870ms)
+			TypeCache.Refresh (2866ms)
+				TypeCache.ScanAssembly (2099ms)
 			BuildScriptInfoCaches (0ms)
-			ResolveRequiredComponents (2ms)
-	FinalizeReload (1031ms)
+			ResolveRequiredComponents (1ms)
+	FinalizeReload (1033ms)
 		ReleaseScriptCaches (0ms)
 		RebuildScriptCaches (0ms)
-		SetupLoadedEditorAssemblies (920ms)
+		SetupLoadedEditorAssemblies (937ms)
 			LogAssemblyErrors (0ms)
-			InitializePlatformSupportModulesInManaged (116ms)
-			SetLoadedEditorAssemblies (7ms)
-			BeforeProcessingInitializeOnLoad (184ms)
-			ProcessInitializeOnLoadAttributes (395ms)
-			ProcessInitializeOnLoadMethodAttributes (218ms)
+			InitializePlatformSupportModulesInManaged (145ms)
+			SetLoadedEditorAssemblies (9ms)
+			BeforeProcessingInitializeOnLoad (191ms)
+			ProcessInitializeOnLoadAttributes (382ms)
+			ProcessInitializeOnLoadMethodAttributes (208ms)
 			AfterProcessingInitializeOnLoad (0ms)
 			EditorAssembliesLoaded (0ms)
 		ExecutionOrderSort2 (0ms)
@@ -179,8 +181,8 @@ DirectoryNotFoundException: Could not find a part of the path "C:\Users\johnt\De
   at UnityEditor.AssemblyValidation.LoadAssemblyDefinitions (System.String[] assemblyPaths, System.String[] searchPaths) [0x00048] in <8081513dc2364383b8289d30d2169b2e>:0 
   at UnityEditor.AssemblyValidation.ValidateAssemblies (System.String[] assemblyPaths, System.Boolean enableLogging) [0x00007] in <8081513dc2364383b8289d30d2169b2e>:0 
 
-- Loaded All Assemblies, in  2.276 seconds
-Refreshing native plugins compatible for Editor in 5.88 ms, found 4 plugins.
+- Loaded All Assemblies, in 21.139 seconds
+Refreshing native plugins compatible for Editor in 9.30 ms, found 4 plugins.
 Native extension for UWP target not found
 Native extension for WindowsStandalone target not found
 Package Manager log level set to [2]
@@ -188,1914 +190,128 @@ Package Manager log level set to [2]
 [Package Manager] Unable to send message (not connected to server process).
 [Package Manager] Cannot connect to Unity Package Manager local server
 Mono: successfully reloaded assembly
-- Finished resetting the current domain, in  3.497 seconds
-Domain Reload Profiling: 5761ms
-	BeginReloadAssembly (695ms)
+- Finished resetting the current domain, in  3.825 seconds
+Domain Reload Profiling: 24926ms
+	BeginReloadAssembly (369ms)
 		ExecutionOrderSort (0ms)
-		DisableScriptedObjects (20ms)
+		DisableScriptedObjects (14ms)
 		BackupInstance (0ms)
 		ReleaseScriptingObjects (0ms)
-		CreateAndSetChildDomain (72ms)
-	RebuildCommonClasses (130ms)
-	RebuildNativeTypeToScriptingClass (32ms)
-	initialDomainReloadingComplete (107ms)
-	LoadAllAssembliesAndSetupDomain (1299ms)
-		LoadAssemblies (1043ms)
+		CreateAndSetChildDomain (59ms)
+	RebuildCommonClasses (76ms)
+	RebuildNativeTypeToScriptingClass (25ms)
+	initialDomainReloadingComplete (83ms)
+	LoadAllAssembliesAndSetupDomain (20548ms)
+		LoadAssemblies (18396ms)
 		RebuildTransferFunctionScriptingTraits (0ms)
-		AnalyzeDomain (727ms)
-			TypeCache.Refresh (499ms)
-				TypeCache.ScanAssembly (467ms)
-			BuildScriptInfoCaches (190ms)
-			ResolveRequiredComponents (29ms)
-	FinalizeReload (3498ms)
+		AnalyzeDomain (2363ms)
+			TypeCache.Refresh (2178ms)
+				TypeCache.ScanAssembly (2154ms)
+			BuildScriptInfoCaches (153ms)
+			ResolveRequiredComponents (24ms)
+	FinalizeReload (3826ms)
 		ReleaseScriptCaches (0ms)
 		RebuildScriptCaches (0ms)
-		SetupLoadedEditorAssemblies (3010ms)
+		SetupLoadedEditorAssemblies (2718ms)
 			LogAssemblyErrors (0ms)
 			InitializePlatformSupportModulesInManaged (4ms)
-			SetLoadedEditorAssemblies (12ms)
-			BeforeProcessingInitializeOnLoad (516ms)
-			ProcessInitializeOnLoadAttributes (1859ms)
-			ProcessInitializeOnLoadMethodAttributes (596ms)
-			AfterProcessingInitializeOnLoad (23ms)
+			SetLoadedEditorAssemblies (10ms)
+			BeforeProcessingInitializeOnLoad (336ms)
+			ProcessInitializeOnLoadAttributes (1241ms)
+			ProcessInitializeOnLoadMethodAttributes (1114ms)
+			AfterProcessingInitializeOnLoad (12ms)
 			EditorAssembliesLoaded (0ms)
 		ExecutionOrderSort2 (0ms)
-		AwakeInstancesAfterBackupRestoration (20ms)
-Launched and connected shader compiler UnityShaderCompiler.exe after 0.11 seconds
-Refreshing native plugins compatible for Editor in 5.07 ms, found 4 plugins.
+		AwakeInstancesAfterBackupRestoration (15ms)
+Launched and connected shader compiler UnityShaderCompiler.exe after 0.12 seconds
+Refreshing native plugins compatible for Editor in 5.67 ms, found 4 plugins.
 Preloading 0 native plugins for Editor in 0.00 ms.
 Unloading 13 Unused Serialized files (Serialized files now loaded: 0)
-Unloading 6914 unused Assets / (6.6 MB). Loaded Objects now: 7643.
-Memory consumption went from 145.7 MB to 139.1 MB.
-Total: 22.124900 ms (FindLiveObjects: 2.157400 ms CreateObjectMapping: 2.414400 ms MarkObjects: 10.285000 ms  DeleteObjects: 7.265300 ms)
-
-========================================================================
-Received Prepare
-Begin MonoManager ReloadAssembly
-DirectoryNotFoundException: Could not find a part of the path "C:\Users\johnt\Desktop\Programming\Project\C# - .NET Framework\Unity\Whispers-of-the-Night\Gecenin Fısıltıları\Library\PackageCache\com.unity.collections@d49facba0036\Unity.Collections.Tests\System.Runtime.CompilerServices.Unsafe\System.Runtime.CompilerServices.Unsafe.dll"
-  at System.IO.FileStream..ctor (System.String path, System.IO.FileMode mode, System.IO.FileAccess access, System.IO.FileShare share, System.Int32 bufferSize, System.Boolean anonymous, System.IO.FileOptions options) [0x0019e] in <59bd7c40c082431db25e1e728ab62789>:0 
-  at System.IO.FileStream..ctor (System.String path, System.IO.FileMode mode, System.IO.FileAccess access, System.IO.FileShare share) [0x00000] in <59bd7c40c082431db25e1e728ab62789>:0 
-  at (wrapper remoting-invoke-with-check) System.IO.FileStream..ctor(string,System.IO.FileMode,System.IO.FileAccess,System.IO.FileShare)
-  at Mono.Cecil.ModuleDefinition.GetFileStream (System.String fileName, System.IO.FileMode mode, System.IO.FileAccess access, System.IO.FileShare share) [0x00006] in <4e339395f8074c75847e518298d9c5fd>:0 
-  at Mono.Cecil.ModuleDefinition.ReadModule (System.String fileName, Mono.Cecil.ReaderParameters parameters) [0x00008] in <4e339395f8074c75847e518298d9c5fd>:0 
-  at Mono.Cecil.AssemblyDefinition.ReadAssembly (System.String fileName, Mono.Cecil.ReaderParameters parameters) [0x00000] in <4e339395f8074c75847e518298d9c5fd>:0 
-  at UnityEditor.AssemblyValidation.LoadAssemblyDefinitions (System.String[] assemblyPaths, System.String[] searchPaths) [0x00048] in <8081513dc2364383b8289d30d2169b2e>:0 
-  at UnityEditor.AssemblyValidation.ValidateAssemblies (System.String[] assemblyPaths, System.Boolean enableLogging) [0x00007] in <8081513dc2364383b8289d30d2169b2e>:0 
-
-- Loaded All Assemblies, in  1.876 seconds
-Refreshing native plugins compatible for Editor in 5.87 ms, found 4 plugins.
-Native extension for UWP target not found
-Native extension for WindowsStandalone target not found
-[Package Manager] Failed to launch server process. Reason: Unity was launched with the -noUpm command-line argument
-[Package Manager] Unable to send message (not connected to server process).
-[Package Manager] Cannot connect to Unity Package Manager local server
-Mono: successfully reloaded assembly
-- Finished resetting the current domain, in  4.410 seconds
-Domain Reload Profiling: 6276ms
-	BeginReloadAssembly (606ms)
-		ExecutionOrderSort (0ms)
-		DisableScriptedObjects (44ms)
-		BackupInstance (0ms)
-		ReleaseScriptingObjects (0ms)
-		CreateAndSetChildDomain (127ms)
-	RebuildCommonClasses (112ms)
-	RebuildNativeTypeToScriptingClass (38ms)
-	initialDomainReloadingComplete (78ms)
-	LoadAllAssembliesAndSetupDomain (1030ms)
-		LoadAssemblies (682ms)
-		RebuildTransferFunctionScriptingTraits (0ms)
-		AnalyzeDomain (640ms)
-			TypeCache.Refresh (26ms)
-				TypeCache.ScanAssembly (6ms)
-			BuildScriptInfoCaches (565ms)
-			ResolveRequiredComponents (39ms)
-	FinalizeReload (4411ms)
-		ReleaseScriptCaches (0ms)
-		RebuildScriptCaches (0ms)
-		SetupLoadedEditorAssemblies (3553ms)
-			LogAssemblyErrors (0ms)
-			InitializePlatformSupportModulesInManaged (5ms)
-			SetLoadedEditorAssemblies (17ms)
-			BeforeProcessingInitializeOnLoad (646ms)
-			ProcessInitializeOnLoadAttributes (2639ms)
-			ProcessInitializeOnLoadMethodAttributes (222ms)
-			AfterProcessingInitializeOnLoad (22ms)
-			EditorAssembliesLoaded (1ms)
-		ExecutionOrderSort2 (0ms)
-		AwakeInstancesAfterBackupRestoration (47ms)
-Refreshing native plugins compatible for Editor in 5.57 ms, found 4 plugins.
-Preloading 0 native plugins for Editor in 0.00 ms.
-Unloading 13 Unused Serialized files (Serialized files now loaded: 0)
-Unloading 6912 unused Assets / (5.3 MB). Loaded Objects now: 7647.
-Memory consumption went from 148.3 MB to 143.0 MB.
-Total: 27.898800 ms (FindLiveObjects: 1.827400 ms CreateObjectMapping: 2.094900 ms MarkObjects: 16.342800 ms  DeleteObjects: 7.630900 ms)
-
-Prepare: number of updated asset objects reloaded= 0
-========================================================================
-Received Prepare
-Refreshing native plugins compatible for Editor in 7.72 ms, found 4 plugins.
-Preloading 0 native plugins for Editor in 0.00 ms.
-Unloading 13 Unused Serialized files (Serialized files now loaded: 0)
-Unloading 6900 unused Assets / (4.8 MB). Loaded Objects now: 7647.
-Memory consumption went from 150.7 MB to 145.9 MB.
-Total: 37.735800 ms (FindLiveObjects: 1.926200 ms CreateObjectMapping: 3.920400 ms MarkObjects: 22.753200 ms  DeleteObjects: 9.133100 ms)
-
-Prepare: number of updated asset objects reloaded= 0
-========================================================================
-Received Import Request.
-  Time since last request: 175920.303904 seconds.
-  path: Assets/Scripts/Core/Equipment/EquipmentLootTable.cs
-  artifactKey: Guid(f225a87d0ae73b34aa0870f4443c29f0) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
-Start importing Assets/Scripts/Core/Equipment/EquipmentLootTable.cs using Guid(f225a87d0ae73b34aa0870f4443c29f0) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: 'a5dde8b421e77c90fcacaf0e128b5d0c') in 0.0469416 seconds
-Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 0
-
-========================================================================
-Received Prepare
-Refreshing native plugins compatible for Editor in 5.52 ms, found 4 plugins.
-Preloading 0 native plugins for Editor in 0.00 ms.
-Unloading 13 Unused Serialized files (Serialized files now loaded: 0)
-Unloading 6900 unused Assets / (4.5 MB). Loaded Objects now: 7649.
-Memory consumption went from 149.3 MB to 144.8 MB.
-Total: 58.182600 ms (FindLiveObjects: 1.957700 ms CreateObjectMapping: 4.261500 ms MarkObjects: 37.134200 ms  DeleteObjects: 14.825400 ms)
-
-Prepare: number of updated asset objects reloaded= 0
-========================================================================
-Received Import Request.
-  Time since last request: 5.404689 seconds.
-  path: Assets/Scripts/Core/Equipment/EquipmentLootTable.cs
-  artifactKey: Guid(f225a87d0ae73b34aa0870f4443c29f0) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
-Start importing Assets/Scripts/Core/Equipment/EquipmentLootTable.cs using Guid(f225a87d0ae73b34aa0870f4443c29f0) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '2fbc6ed0f0c8bac04d4d2ec0607ffd31') in 0.0536685 seconds
-Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 0
-
-========================================================================
-Received Prepare
-Begin MonoManager ReloadAssembly
-DirectoryNotFoundException: Could not find a part of the path "C:\Users\johnt\Desktop\Programming\Project\C# - .NET Framework\Unity\Whispers-of-the-Night\Gecenin Fısıltıları\Library\PackageCache\com.unity.collections@d49facba0036\Unity.Collections.Tests\System.Runtime.CompilerServices.Unsafe\System.Runtime.CompilerServices.Unsafe.dll"
-  at System.IO.FileStream..ctor (System.String path, System.IO.FileMode mode, System.IO.FileAccess access, System.IO.FileShare share, System.Int32 bufferSize, System.Boolean anonymous, System.IO.FileOptions options) [0x0019e] in <59bd7c40c082431db25e1e728ab62789>:0 
-  at System.IO.FileStream..ctor (System.String path, System.IO.FileMode mode, System.IO.FileAccess access, System.IO.FileShare share) [0x00000] in <59bd7c40c082431db25e1e728ab62789>:0 
-  at (wrapper remoting-invoke-with-check) System.IO.FileStream..ctor(string,System.IO.FileMode,System.IO.FileAccess,System.IO.FileShare)
-  at Mono.Cecil.ModuleDefinition.GetFileStream (System.String fileName, System.IO.FileMode mode, System.IO.FileAccess access, System.IO.FileShare share) [0x00006] in <4e339395f8074c75847e518298d9c5fd>:0 
-  at Mono.Cecil.ModuleDefinition.ReadModule (System.String fileName, Mono.Cecil.ReaderParameters parameters) [0x00008] in <4e339395f8074c75847e518298d9c5fd>:0 
-  at Mono.Cecil.AssemblyDefinition.ReadAssembly (System.String fileName, Mono.Cecil.ReaderParameters parameters) [0x00000] in <4e339395f8074c75847e518298d9c5fd>:0 
-  at UnityEditor.AssemblyValidation.LoadAssemblyDefinitions (System.String[] assemblyPaths, System.String[] searchPaths) [0x00048] in <8081513dc2364383b8289d30d2169b2e>:0 
-  at UnityEditor.AssemblyValidation.ValidateAssemblies (System.String[] assemblyPaths, System.Boolean enableLogging) [0x00007] in <8081513dc2364383b8289d30d2169b2e>:0 
-
-- Loaded All Assemblies, in  1.842 seconds
-Refreshing native plugins compatible for Editor in 7.16 ms, found 4 plugins.
-Native extension for UWP target not found
-Native extension for WindowsStandalone target not found
-[Package Manager] Failed to launch server process. Reason: Unity was launched with the -noUpm command-line argument
-[Package Manager] Unable to send message (not connected to server process).
-[Package Manager] Cannot connect to Unity Package Manager local server
-Mono: successfully reloaded assembly
-- Finished resetting the current domain, in  2.532 seconds
-Domain Reload Profiling: 4368ms
-	BeginReloadAssembly (537ms)
-		ExecutionOrderSort (0ms)
-		DisableScriptedObjects (38ms)
-		BackupInstance (0ms)
-		ReleaseScriptingObjects (0ms)
-		CreateAndSetChildDomain (113ms)
-	RebuildCommonClasses (106ms)
-	RebuildNativeTypeToScriptingClass (40ms)
-	initialDomainReloadingComplete (86ms)
-	LoadAllAssembliesAndSetupDomain (1066ms)
-		LoadAssemblies (670ms)
-		RebuildTransferFunctionScriptingTraits (0ms)
-		AnalyzeDomain (652ms)
-			TypeCache.Refresh (27ms)
-				TypeCache.ScanAssembly (5ms)
-			BuildScriptInfoCaches (577ms)
-			ResolveRequiredComponents (37ms)
-	FinalizeReload (2533ms)
-		ReleaseScriptCaches (0ms)
-		RebuildScriptCaches (0ms)
-		SetupLoadedEditorAssemblies (2099ms)
-			LogAssemblyErrors (0ms)
-			InitializePlatformSupportModulesInManaged (5ms)
-			SetLoadedEditorAssemblies (15ms)
-			BeforeProcessingInitializeOnLoad (450ms)
-			ProcessInitializeOnLoadAttributes (1450ms)
-			ProcessInitializeOnLoadMethodAttributes (159ms)
-			AfterProcessingInitializeOnLoad (18ms)
-			EditorAssembliesLoaded (1ms)
-		ExecutionOrderSort2 (0ms)
-		AwakeInstancesAfterBackupRestoration (46ms)
-Refreshing native plugins compatible for Editor in 6.41 ms, found 4 plugins.
-Preloading 0 native plugins for Editor in 0.00 ms.
-Unloading 13 Unused Serialized files (Serialized files now loaded: 0)
-Unloading 6912 unused Assets / (4.2 MB). Loaded Objects now: 7652.
-Memory consumption went from 149.1 MB to 144.9 MB.
-Total: 20.852900 ms (FindLiveObjects: 1.520500 ms CreateObjectMapping: 1.795800 ms MarkObjects: 12.888700 ms  DeleteObjects: 4.645400 ms)
-
-Prepare: number of updated asset objects reloaded= 0
-========================================================================
-Received Prepare
-Refreshing native plugins compatible for Editor in 4.78 ms, found 4 plugins.
-Preloading 0 native plugins for Editor in 0.00 ms.
-Unloading 13 Unused Serialized files (Serialized files now loaded: 0)
-Unloading 6900 unused Assets / (4.1 MB). Loaded Objects now: 7652.
-Memory consumption went from 151.5 MB to 147.4 MB.
-Total: 29.679100 ms (FindLiveObjects: 1.645200 ms CreateObjectMapping: 1.676500 ms MarkObjects: 16.026200 ms  DeleteObjects: 10.328800 ms)
-
-Prepare: number of updated asset objects reloaded= 0
-========================================================================
-Received Import Request.
-  Time since last request: 24.463258 seconds.
-  path: Assets/Scripts/Core/Equipment/EquipmentLootTable.cs
-  artifactKey: Guid(f225a87d0ae73b34aa0870f4443c29f0) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
-Start importing Assets/Scripts/Core/Equipment/EquipmentLootTable.cs using Guid(f225a87d0ae73b34aa0870f4443c29f0) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: 'b858c2cfb68489cf5fc9e2dd3dc807b6') in 0.0096532 seconds
-Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 0
-
-========================================================================
-Received Prepare
-Begin MonoManager ReloadAssembly
-[Licensing::Client] Successfully resolved entitlement details
-DirectoryNotFoundException: Could not find a part of the path "C:\Users\johnt\Desktop\Programming\Project\C# - .NET Framework\Unity\Whispers-of-the-Night\Gecenin Fısıltıları\Library\PackageCache\com.unity.collections@d49facba0036\Unity.Collections.Tests\System.Runtime.CompilerServices.Unsafe\System.Runtime.CompilerServices.Unsafe.dll"
-  at System.IO.FileStream..ctor (System.String path, System.IO.FileMode mode, System.IO.FileAccess access, System.IO.FileShare share, System.Int32 bufferSize, System.Boolean anonymous, System.IO.FileOptions options) [0x0019e] in <59bd7c40c082431db25e1e728ab62789>:0 
-  at System.IO.FileStream..ctor (System.String path, System.IO.FileMode mode, System.IO.FileAccess access, System.IO.FileShare share) [0x00000] in <59bd7c40c082431db25e1e728ab62789>:0 
-  at (wrapper remoting-invoke-with-check) System.IO.FileStream..ctor(string,System.IO.FileMode,System.IO.FileAccess,System.IO.FileShare)
-  at Mono.Cecil.ModuleDefinition.GetFileStream (System.String fileName, System.IO.FileMode mode, System.IO.FileAccess access, System.IO.FileShare share) [0x00006] in <4e339395f8074c75847e518298d9c5fd>:0 
-  at Mono.Cecil.ModuleDefinition.ReadModule (System.String fileName, Mono.Cecil.ReaderParameters parameters) [0x00008] in <4e339395f8074c75847e518298d9c5fd>:0 
-  at Mono.Cecil.AssemblyDefinition.ReadAssembly (System.String fileName, Mono.Cecil.ReaderParameters parameters) [0x00000] in <4e339395f8074c75847e518298d9c5fd>:0 
-  at UnityEditor.AssemblyValidation.LoadAssemblyDefinitions (System.String[] assemblyPaths, System.String[] searchPaths) [0x00048] in <8081513dc2364383b8289d30d2169b2e>:0 
-  at UnityEditor.AssemblyValidation.ValidateAssemblies (System.String[] assemblyPaths, System.Boolean enableLogging) [0x00007] in <8081513dc2364383b8289d30d2169b2e>:0 
-
-- Loaded All Assemblies, in  1.594 seconds
-Refreshing native plugins compatible for Editor in 5.23 ms, found 4 plugins.
-Native extension for UWP target not found
-Native extension for WindowsStandalone target not found
-[Package Manager] Failed to launch server process. Reason: Unity was launched with the -noUpm command-line argument
-[Package Manager] Unable to send message (not connected to server process).
-[Package Manager] Cannot connect to Unity Package Manager local server
-Mono: successfully reloaded assembly
-- Finished resetting the current domain, in  2.310 seconds
-Domain Reload Profiling: 3903ms
-	BeginReloadAssembly (527ms)
-		ExecutionOrderSort (0ms)
-		DisableScriptedObjects (44ms)
-		BackupInstance (0ms)
-		ReleaseScriptingObjects (2ms)
-		CreateAndSetChildDomain (114ms)
-	RebuildCommonClasses (86ms)
-	RebuildNativeTypeToScriptingClass (28ms)
-	initialDomainReloadingComplete (71ms)
-	LoadAllAssembliesAndSetupDomain (880ms)
-		LoadAssemblies (600ms)
-		RebuildTransferFunctionScriptingTraits (0ms)
-		AnalyzeDomain (523ms)
-			TypeCache.Refresh (19ms)
-				TypeCache.ScanAssembly (3ms)
-			BuildScriptInfoCaches (468ms)
-			ResolveRequiredComponents (25ms)
-	FinalizeReload (2311ms)
-		ReleaseScriptCaches (0ms)
-		RebuildScriptCaches (0ms)
-		SetupLoadedEditorAssemblies (1861ms)
-			LogAssemblyErrors (0ms)
-			InitializePlatformSupportModulesInManaged (5ms)
-			SetLoadedEditorAssemblies (15ms)
-			BeforeProcessingInitializeOnLoad (419ms)
-			ProcessInitializeOnLoadAttributes (1248ms)
-			ProcessInitializeOnLoadMethodAttributes (154ms)
-			AfterProcessingInitializeOnLoad (20ms)
-			EditorAssembliesLoaded (1ms)
-		ExecutionOrderSort2 (0ms)
-		AwakeInstancesAfterBackupRestoration (38ms)
-Refreshing native plugins compatible for Editor in 4.58 ms, found 4 plugins.
-Preloading 0 native plugins for Editor in 0.00 ms.
-Unloading 13 Unused Serialized files (Serialized files now loaded: 0)
-Unloading 6912 unused Assets / (5.3 MB). Loaded Objects now: 7655.
-Memory consumption went from 149.2 MB to 143.9 MB.
-Total: 22.320000 ms (FindLiveObjects: 1.400100 ms CreateObjectMapping: 1.893100 ms MarkObjects: 13.596200 ms  DeleteObjects: 5.429000 ms)
-
-Prepare: number of updated asset objects reloaded= 0
-========================================================================
-Received Prepare
-Refreshing native plugins compatible for Editor in 5.50 ms, found 4 plugins.
-Preloading 0 native plugins for Editor in 0.00 ms.
-Unloading 13 Unused Serialized files (Serialized files now loaded: 0)
-Unloading 6900 unused Assets / (4.8 MB). Loaded Objects now: 7655.
-Memory consumption went from 151.5 MB to 146.8 MB.
-Total: 24.251300 ms (FindLiveObjects: 2.012600 ms CreateObjectMapping: 1.815400 ms MarkObjects: 14.749400 ms  DeleteObjects: 5.671500 ms)
-
-Prepare: number of updated asset objects reloaded= 0
-========================================================================
-Received Import Request.
-  Time since last request: 39.306802 seconds.
-  path: Assets/Scripts/Core/Equipment/EquipmentLootTable.cs
-  artifactKey: Guid(f225a87d0ae73b34aa0870f4443c29f0) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
-Start importing Assets/Scripts/Core/Equipment/EquipmentLootTable.cs using Guid(f225a87d0ae73b34aa0870f4443c29f0) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '4e545ae7202caf75c524072290d502be') in 0.0067456 seconds
-Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 0
-
-========================================================================
-Received Prepare
-Begin MonoManager ReloadAssembly
-DirectoryNotFoundException: Could not find a part of the path "C:\Users\johnt\Desktop\Programming\Project\C# - .NET Framework\Unity\Whispers-of-the-Night\Gecenin Fısıltıları\Library\PackageCache\com.unity.collections@d49facba0036\Unity.Collections.Tests\System.Runtime.CompilerServices.Unsafe\System.Runtime.CompilerServices.Unsafe.dll"
-  at System.IO.FileStream..ctor (System.String path, System.IO.FileMode mode, System.IO.FileAccess access, System.IO.FileShare share, System.Int32 bufferSize, System.Boolean anonymous, System.IO.FileOptions options) [0x0019e] in <59bd7c40c082431db25e1e728ab62789>:0 
-  at System.IO.FileStream..ctor (System.String path, System.IO.FileMode mode, System.IO.FileAccess access, System.IO.FileShare share) [0x00000] in <59bd7c40c082431db25e1e728ab62789>:0 
-  at (wrapper remoting-invoke-with-check) System.IO.FileStream..ctor(string,System.IO.FileMode,System.IO.FileAccess,System.IO.FileShare)
-  at Mono.Cecil.ModuleDefinition.GetFileStream (System.String fileName, System.IO.FileMode mode, System.IO.FileAccess access, System.IO.FileShare share) [0x00006] in <4e339395f8074c75847e518298d9c5fd>:0 
-  at Mono.Cecil.ModuleDefinition.ReadModule (System.String fileName, Mono.Cecil.ReaderParameters parameters) [0x00008] in <4e339395f8074c75847e518298d9c5fd>:0 
-  at Mono.Cecil.AssemblyDefinition.ReadAssembly (System.String fileName, Mono.Cecil.ReaderParameters parameters) [0x00000] in <4e339395f8074c75847e518298d9c5fd>:0 
-  at UnityEditor.AssemblyValidation.LoadAssemblyDefinitions (System.String[] assemblyPaths, System.String[] searchPaths) [0x00048] in <8081513dc2364383b8289d30d2169b2e>:0 
-  at UnityEditor.AssemblyValidation.ValidateAssemblies (System.String[] assemblyPaths, System.Boolean enableLogging) [0x00007] in <8081513dc2364383b8289d30d2169b2e>:0 
-
-- Loaded All Assemblies, in  1.693 seconds
-Refreshing native plugins compatible for Editor in 9.73 ms, found 4 plugins.
-Native extension for UWP target not found
-Native extension for WindowsStandalone target not found
-[Package Manager] Failed to launch server process. Reason: Unity was launched with the -noUpm command-line argument
-[Package Manager] Unable to send message (not connected to server process).
-[Package Manager] Cannot connect to Unity Package Manager local server
-Mono: successfully reloaded assembly
-- Finished resetting the current domain, in  2.873 seconds
-Domain Reload Profiling: 4560ms
-	BeginReloadAssembly (562ms)
-		ExecutionOrderSort (0ms)
-		DisableScriptedObjects (40ms)
-		BackupInstance (0ms)
-		ReleaseScriptingObjects (0ms)
-		CreateAndSetChildDomain (131ms)
-	RebuildCommonClasses (98ms)
-	RebuildNativeTypeToScriptingClass (31ms)
-	initialDomainReloadingComplete (74ms)
-	LoadAllAssembliesAndSetupDomain (920ms)
-		LoadAssemblies (611ms)
-		RebuildTransferFunctionScriptingTraits (0ms)
-		AnalyzeDomain (559ms)
-			TypeCache.Refresh (24ms)
-				TypeCache.ScanAssembly (6ms)
-			BuildScriptInfoCaches (495ms)
-			ResolveRequiredComponents (29ms)
-	FinalizeReload (2874ms)
-		ReleaseScriptCaches (0ms)
-		RebuildScriptCaches (0ms)
-		SetupLoadedEditorAssemblies (2367ms)
-			LogAssemblyErrors (0ms)
-			InitializePlatformSupportModulesInManaged (5ms)
-			SetLoadedEditorAssemblies (16ms)
-			BeforeProcessingInitializeOnLoad (452ms)
-			ProcessInitializeOnLoadAttributes (1674ms)
-			ProcessInitializeOnLoadMethodAttributes (200ms)
-			AfterProcessingInitializeOnLoad (18ms)
-			EditorAssembliesLoaded (1ms)
-		ExecutionOrderSort2 (0ms)
-		AwakeInstancesAfterBackupRestoration (45ms)
-Refreshing native plugins compatible for Editor in 5.20 ms, found 4 plugins.
-Preloading 0 native plugins for Editor in 0.00 ms.
-Unloading 13 Unused Serialized files (Serialized files now loaded: 0)
-Unloading 6912 unused Assets / (4.0 MB). Loaded Objects now: 7658.
-Memory consumption went from 149.2 MB to 145.3 MB.
-Total: 20.510000 ms (FindLiveObjects: 1.418100 ms CreateObjectMapping: 1.115700 ms MarkObjects: 13.853100 ms  DeleteObjects: 4.121000 ms)
-
-Prepare: number of updated asset objects reloaded= 0
-========================================================================
-Received Prepare
-Refreshing native plugins compatible for Editor in 5.05 ms, found 4 plugins.
-Preloading 0 native plugins for Editor in 0.00 ms.
-Unloading 13 Unused Serialized files (Serialized files now loaded: 0)
-Unloading 6900 unused Assets / (4.8 MB). Loaded Objects now: 7658.
-Memory consumption went from 151.6 MB to 146.8 MB.
-Total: 19.460600 ms (FindLiveObjects: 1.019500 ms CreateObjectMapping: 0.858000 ms MarkObjects: 12.197400 ms  DeleteObjects: 5.383900 ms)
-
-Prepare: number of updated asset objects reloaded= 0
-========================================================================
-Received Prepare
-Begin MonoManager ReloadAssembly
-DirectoryNotFoundException: Could not find a part of the path "C:\Users\johnt\Desktop\Programming\Project\C# - .NET Framework\Unity\Whispers-of-the-Night\Gecenin Fısıltıları\Library\PackageCache\com.unity.collections@d49facba0036\Unity.Collections.Tests\System.Runtime.CompilerServices.Unsafe\System.Runtime.CompilerServices.Unsafe.dll"
-  at System.IO.FileStream..ctor (System.String path, System.IO.FileMode mode, System.IO.FileAccess access, System.IO.FileShare share, System.Int32 bufferSize, System.Boolean anonymous, System.IO.FileOptions options) [0x0019e] in <59bd7c40c082431db25e1e728ab62789>:0 
-  at System.IO.FileStream..ctor (System.String path, System.IO.FileMode mode, System.IO.FileAccess access, System.IO.FileShare share) [0x00000] in <59bd7c40c082431db25e1e728ab62789>:0 
-  at (wrapper remoting-invoke-with-check) System.IO.FileStream..ctor(string,System.IO.FileMode,System.IO.FileAccess,System.IO.FileShare)
-  at Mono.Cecil.ModuleDefinition.GetFileStream (System.String fileName, System.IO.FileMode mode, System.IO.FileAccess access, System.IO.FileShare share) [0x00006] in <4e339395f8074c75847e518298d9c5fd>:0 
-  at Mono.Cecil.ModuleDefinition.ReadModule (System.String fileName, Mono.Cecil.ReaderParameters parameters) [0x00008] in <4e339395f8074c75847e518298d9c5fd>:0 
-  at Mono.Cecil.AssemblyDefinition.ReadAssembly (System.String fileName, Mono.Cecil.ReaderParameters parameters) [0x00000] in <4e339395f8074c75847e518298d9c5fd>:0 
-  at UnityEditor.AssemblyValidation.LoadAssemblyDefinitions (System.String[] assemblyPaths, System.String[] searchPaths) [0x00048] in <8081513dc2364383b8289d30d2169b2e>:0 
-  at UnityEditor.AssemblyValidation.ValidateAssemblies (System.String[] assemblyPaths, System.Boolean enableLogging) [0x00007] in <8081513dc2364383b8289d30d2169b2e>:0 
-
-- Loaded All Assemblies, in  1.768 seconds
-Refreshing native plugins compatible for Editor in 5.51 ms, found 4 plugins.
-Native extension for UWP target not found
-Native extension for WindowsStandalone target not found
-[Package Manager] Failed to launch server process. Reason: Unity was launched with the -noUpm command-line argument
-[Package Manager] Unable to send message (not connected to server process).
-[Package Manager] Cannot connect to Unity Package Manager local server
-Mono: successfully reloaded assembly
-- Finished resetting the current domain, in  2.468 seconds
-Domain Reload Profiling: 4227ms
-	BeginReloadAssembly (537ms)
-		ExecutionOrderSort (0ms)
-		DisableScriptedObjects (38ms)
-		BackupInstance (0ms)
-		ReleaseScriptingObjects (0ms)
-		CreateAndSetChildDomain (114ms)
-	RebuildCommonClasses (106ms)
-	RebuildNativeTypeToScriptingClass (31ms)
-	initialDomainReloadingComplete (78ms)
-	LoadAllAssembliesAndSetupDomain (1006ms)
-		LoadAssemblies (633ms)
-		RebuildTransferFunctionScriptingTraits (0ms)
-		AnalyzeDomain (623ms)
-			TypeCache.Refresh (28ms)
-				TypeCache.ScanAssembly (6ms)
-			BuildScriptInfoCaches (552ms)
-			ResolveRequiredComponents (33ms)
-	FinalizeReload (2469ms)
-		ReleaseScriptCaches (0ms)
-		RebuildScriptCaches (0ms)
-		SetupLoadedEditorAssemblies (2038ms)
-			LogAssemblyErrors (0ms)
-			InitializePlatformSupportModulesInManaged (4ms)
-			SetLoadedEditorAssemblies (14ms)
-			BeforeProcessingInitializeOnLoad (449ms)
-			ProcessInitializeOnLoadAttributes (1385ms)
-			ProcessInitializeOnLoadMethodAttributes (165ms)
-			AfterProcessingInitializeOnLoad (20ms)
-			EditorAssembliesLoaded (1ms)
-		ExecutionOrderSort2 (0ms)
-		AwakeInstancesAfterBackupRestoration (32ms)
-Refreshing native plugins compatible for Editor in 5.25 ms, found 4 plugins.
-Preloading 0 native plugins for Editor in 0.00 ms.
-Unloading 13 Unused Serialized files (Serialized files now loaded: 0)
-Unloading 6912 unused Assets / (6.0 MB). Loaded Objects now: 7661.
-Memory consumption went from 153.7 MB to 147.7 MB.
-Total: 22.191300 ms (FindLiveObjects: 1.772200 ms CreateObjectMapping: 1.741400 ms MarkObjects: 11.857600 ms  DeleteObjects: 6.816900 ms)
-
-Prepare: number of updated asset objects reloaded= 0
-========================================================================
-Received Import Request.
-  Time since last request: 30.928332 seconds.
-  path: Assets/Scripts/Core/Equipment/EquipmentLootTable.cs
-  artifactKey: Guid(f225a87d0ae73b34aa0870f4443c29f0) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
-Start importing Assets/Scripts/Core/Equipment/EquipmentLootTable.cs using Guid(f225a87d0ae73b34aa0870f4443c29f0) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '00000000000000000000000000000000') in 0.0043177 seconds
-Import Error Code:(4)
-Message: Build asset version error: assets/scripts/core/equipment/equipmentloottable.cs in SourceAssetDB has modification time of '2026-01-24T23:39:31.6420082Z' while content on disk has modification time of '2026-01-24T23:39:44.1946692Z'
-  ERROR: Build asset version error: assets/scripts/core/equipment/equipmentloottable.cs in SourceAssetDB has modification time of '2026-01-24T23:39:31.6420082Z' while content on disk has modification time of '2026-01-24T23:39:44.1946692Z'
-Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 0
+Unloading 6922 unused Assets / (5.1 MB). Loaded Objects now: 7651.
+Memory consumption went from 143.1 MB to 138.0 MB.
+Total: 24.427700 ms (FindLiveObjects: 1.161100 ms CreateObjectMapping: 1.218000 ms MarkObjects: 17.280800 ms  DeleteObjects: 4.765600 ms)
 
 ========================================================================
 Received Import Request.
-  Time since last request: 0.000037 seconds.
-  path: Assets/Scripts/Core/Equipment/EquipmentLootTable.cs
-  artifactKey: Guid(f225a87d0ae73b34aa0870f4443c29f0) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
-Start importing Assets/Scripts/Core/Equipment/EquipmentLootTable.cs using Guid(f225a87d0ae73b34aa0870f4443c29f0) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '00000000000000000000000000000000') in 0.0011342 seconds
-Import Error Code:(4)
-Message: Build asset version error: assets/scripts/core/equipment/equipmentloottable.cs in SourceAssetDB has modification time of '2026-01-24T23:39:31.6420082Z' while content on disk has modification time of '2026-01-24T23:39:44.1946692Z'
-  ERROR: Build asset version error: assets/scripts/core/equipment/equipmentloottable.cs in SourceAssetDB has modification time of '2026-01-24T23:39:31.6420082Z' while content on disk has modification time of '2026-01-24T23:39:44.1946692Z'
-Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 0
-
-========================================================================
-Received Import Request.
-  Time since last request: 0.000031 seconds.
-  path: Assets/Scripts/Core/Equipment/EquipmentLootTable.cs
-  artifactKey: Guid(f225a87d0ae73b34aa0870f4443c29f0) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
-Start importing Assets/Scripts/Core/Equipment/EquipmentLootTable.cs using Guid(f225a87d0ae73b34aa0870f4443c29f0) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '00000000000000000000000000000000') in 0.0009457 seconds
-Import Error Code:(4)
-Message: Build asset version error: assets/scripts/core/equipment/equipmentloottable.cs in SourceAssetDB has modification time of '2026-01-24T23:39:31.6420082Z' while content on disk has modification time of '2026-01-24T23:39:44.1946692Z'
-  ERROR: Build asset version error: assets/scripts/core/equipment/equipmentloottable.cs in SourceAssetDB has modification time of '2026-01-24T23:39:31.6420082Z' while content on disk has modification time of '2026-01-24T23:39:44.1946692Z'
-Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 0
+  Time since last request: 465672.700885 seconds.
+  path: Assets/Items/Equipments/Leather Armor.asset
+  artifactKey: Guid(d300ced9671ce334f867f91707aa59a5) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Items/Equipments/Leather Armor.asset using Guid(d300ced9671ce334f867f91707aa59a5) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '2a665eb6890bce6a0a11633f7de7b7e4') in 0.5298458 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
 
 ========================================================================
 Received Import Request.
   Time since last request: 0.000055 seconds.
-  path: Assets/Scripts/Core/Equipment/EquipmentLootTable.cs
-  artifactKey: Guid(f225a87d0ae73b34aa0870f4443c29f0) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
-Start importing Assets/Scripts/Core/Equipment/EquipmentLootTable.cs using Guid(f225a87d0ae73b34aa0870f4443c29f0) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '00000000000000000000000000000000') in 0.0010066 seconds
-Import Error Code:(4)
-Message: Build asset version error: assets/scripts/core/equipment/equipmentloottable.cs in SourceAssetDB has modification time of '2026-01-24T23:39:31.6420082Z' while content on disk has modification time of '2026-01-24T23:39:44.1946692Z'
-  ERROR: Build asset version error: assets/scripts/core/equipment/equipmentloottable.cs in SourceAssetDB has modification time of '2026-01-24T23:39:31.6420082Z' while content on disk has modification time of '2026-01-24T23:39:44.1946692Z'
-Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 0
-
-========================================================================
-Received Import Request.
-  Time since last request: 0.000027 seconds.
-  path: Assets/Scripts/Core/Equipment/EquipmentLootTable.cs
-  artifactKey: Guid(f225a87d0ae73b34aa0870f4443c29f0) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
-Start importing Assets/Scripts/Core/Equipment/EquipmentLootTable.cs using Guid(f225a87d0ae73b34aa0870f4443c29f0) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '00000000000000000000000000000000') in 0.0010613 seconds
-Import Error Code:(4)
-Message: Build asset version error: assets/scripts/core/equipment/equipmentloottable.cs in SourceAssetDB has modification time of '2026-01-24T23:39:31.6420082Z' while content on disk has modification time of '2026-01-24T23:39:44.1946692Z'
-  ERROR: Build asset version error: assets/scripts/core/equipment/equipmentloottable.cs in SourceAssetDB has modification time of '2026-01-24T23:39:31.6420082Z' while content on disk has modification time of '2026-01-24T23:39:44.1946692Z'
-Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 0
-
-========================================================================
-Received Import Request.
-  Time since last request: 0.000025 seconds.
-  path: Assets/Scripts/Core/Equipment/EquipmentLootTable.cs
-  artifactKey: Guid(f225a87d0ae73b34aa0870f4443c29f0) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
-Start importing Assets/Scripts/Core/Equipment/EquipmentLootTable.cs using Guid(f225a87d0ae73b34aa0870f4443c29f0) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '00000000000000000000000000000000') in 0.0010254 seconds
-Import Error Code:(4)
-Message: Build asset version error: assets/scripts/core/equipment/equipmentloottable.cs in SourceAssetDB has modification time of '2026-01-24T23:39:31.6420082Z' while content on disk has modification time of '2026-01-24T23:39:44.1946692Z'
-  ERROR: Build asset version error: assets/scripts/core/equipment/equipmentloottable.cs in SourceAssetDB has modification time of '2026-01-24T23:39:31.6420082Z' while content on disk has modification time of '2026-01-24T23:39:44.1946692Z'
-Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 0
-
-========================================================================
-Received Import Request.
-  Time since last request: 0.000040 seconds.
-  path: Assets/Scripts/Core/Equipment/EquipmentLootTable.cs
-  artifactKey: Guid(f225a87d0ae73b34aa0870f4443c29f0) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
-Start importing Assets/Scripts/Core/Equipment/EquipmentLootTable.cs using Guid(f225a87d0ae73b34aa0870f4443c29f0) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '00000000000000000000000000000000') in 0.0009875 seconds
-Import Error Code:(4)
-Message: Build asset version error: assets/scripts/core/equipment/equipmentloottable.cs in SourceAssetDB has modification time of '2026-01-24T23:39:31.6420082Z' while content on disk has modification time of '2026-01-24T23:39:44.1946692Z'
-  ERROR: Build asset version error: assets/scripts/core/equipment/equipmentloottable.cs in SourceAssetDB has modification time of '2026-01-24T23:39:31.6420082Z' while content on disk has modification time of '2026-01-24T23:39:44.1946692Z'
-Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 0
-
-========================================================================
-Received Import Request.
-  Time since last request: 0.000056 seconds.
-  path: Assets/Scripts/Core/Equipment/EquipmentLootTable.cs
-  artifactKey: Guid(f225a87d0ae73b34aa0870f4443c29f0) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
-Start importing Assets/Scripts/Core/Equipment/EquipmentLootTable.cs using Guid(f225a87d0ae73b34aa0870f4443c29f0) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '00000000000000000000000000000000') in 0.0010499 seconds
-Import Error Code:(4)
-Message: Build asset version error: assets/scripts/core/equipment/equipmentloottable.cs in SourceAssetDB has modification time of '2026-01-24T23:39:31.6420082Z' while content on disk has modification time of '2026-01-24T23:39:44.1946692Z'
-  ERROR: Build asset version error: assets/scripts/core/equipment/equipmentloottable.cs in SourceAssetDB has modification time of '2026-01-24T23:39:31.6420082Z' while content on disk has modification time of '2026-01-24T23:39:44.1946692Z'
-Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 0
-
-========================================================================
-Received Import Request.
-  Time since last request: 0.000038 seconds.
-  path: Assets/Scripts/Core/Equipment/EquipmentLootTable.cs
-  artifactKey: Guid(f225a87d0ae73b34aa0870f4443c29f0) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
-Start importing Assets/Scripts/Core/Equipment/EquipmentLootTable.cs using Guid(f225a87d0ae73b34aa0870f4443c29f0) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '00000000000000000000000000000000') in 0.0011973 seconds
-Import Error Code:(4)
-Message: Build asset version error: assets/scripts/core/equipment/equipmentloottable.cs in SourceAssetDB has modification time of '2026-01-24T23:39:31.6420082Z' while content on disk has modification time of '2026-01-24T23:39:44.1946692Z'
-  ERROR: Build asset version error: assets/scripts/core/equipment/equipmentloottable.cs in SourceAssetDB has modification time of '2026-01-24T23:39:31.6420082Z' while content on disk has modification time of '2026-01-24T23:39:44.1946692Z'
-Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 0
-
-========================================================================
-Received Import Request.
-  Time since last request: 0.000033 seconds.
-  path: Assets/Scripts/Core/Equipment/EquipmentLootTable.cs
-  artifactKey: Guid(f225a87d0ae73b34aa0870f4443c29f0) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
-Start importing Assets/Scripts/Core/Equipment/EquipmentLootTable.cs using Guid(f225a87d0ae73b34aa0870f4443c29f0) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '00000000000000000000000000000000') in 0.0009215 seconds
-Import Error Code:(4)
-Message: Build asset version error: assets/scripts/core/equipment/equipmentloottable.cs in SourceAssetDB has modification time of '2026-01-24T23:39:31.6420082Z' while content on disk has modification time of '2026-01-24T23:39:44.1946692Z'
-  ERROR: Build asset version error: assets/scripts/core/equipment/equipmentloottable.cs in SourceAssetDB has modification time of '2026-01-24T23:39:31.6420082Z' while content on disk has modification time of '2026-01-24T23:39:44.1946692Z'
-Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 0
-
-========================================================================
-Received Import Request.
-  Time since last request: 0.000030 seconds.
-  path: Assets/Scripts/Core/Equipment/EquipmentLootTable.cs
-  artifactKey: Guid(f225a87d0ae73b34aa0870f4443c29f0) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
-Start importing Assets/Scripts/Core/Equipment/EquipmentLootTable.cs using Guid(f225a87d0ae73b34aa0870f4443c29f0) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '00000000000000000000000000000000') in 0.0009612 seconds
-Import Error Code:(4)
-Message: Build asset version error: assets/scripts/core/equipment/equipmentloottable.cs in SourceAssetDB has modification time of '2026-01-24T23:39:31.6420082Z' while content on disk has modification time of '2026-01-24T23:39:44.1946692Z'
-  ERROR: Build asset version error: assets/scripts/core/equipment/equipmentloottable.cs in SourceAssetDB has modification time of '2026-01-24T23:39:31.6420082Z' while content on disk has modification time of '2026-01-24T23:39:44.1946692Z'
+  path: Assets/Scripts/Core/Name/GameStartNameInput.cs
+  artifactKey: Guid(cd80dab6b5631fb42817aa2e3237125f) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Scripts/Core/Name/GameStartNameInput.cs using Guid(cd80dab6b5631fb42817aa2e3237125f) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '71e1f98d1524df16abd0376ec47ed357') in 0.0537544 seconds
 Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 0
 
 ========================================================================
 Received Import Request.
   Time since last request: 0.000046 seconds.
-  path: Assets/Scripts/Core/Equipment/EquipmentLootTable.cs
-  artifactKey: Guid(f225a87d0ae73b34aa0870f4443c29f0) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
-Start importing Assets/Scripts/Core/Equipment/EquipmentLootTable.cs using Guid(f225a87d0ae73b34aa0870f4443c29f0) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '00000000000000000000000000000000') in 0.0011471 seconds
-Import Error Code:(4)
-Message: Build asset version error: assets/scripts/core/equipment/equipmentloottable.cs in SourceAssetDB has modification time of '2026-01-24T23:39:31.6420082Z' while content on disk has modification time of '2026-01-24T23:39:44.1946692Z'
-  ERROR: Build asset version error: assets/scripts/core/equipment/equipmentloottable.cs in SourceAssetDB has modification time of '2026-01-24T23:39:31.6420082Z' while content on disk has modification time of '2026-01-24T23:39:44.1946692Z'
-Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 0
-
-========================================================================
-Received Import Request.
-  Time since last request: 0.000032 seconds.
-  path: Assets/Scripts/Core/Equipment/EquipmentLootTable.cs
-  artifactKey: Guid(f225a87d0ae73b34aa0870f4443c29f0) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
-Start importing Assets/Scripts/Core/Equipment/EquipmentLootTable.cs using Guid(f225a87d0ae73b34aa0870f4443c29f0) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '00000000000000000000000000000000') in 0.0011402 seconds
-Import Error Code:(4)
-Message: Build asset version error: assets/scripts/core/equipment/equipmentloottable.cs in SourceAssetDB has modification time of '2026-01-24T23:39:31.6420082Z' while content on disk has modification time of '2026-01-24T23:39:44.1946692Z'
-  ERROR: Build asset version error: assets/scripts/core/equipment/equipmentloottable.cs in SourceAssetDB has modification time of '2026-01-24T23:39:31.6420082Z' while content on disk has modification time of '2026-01-24T23:39:44.1946692Z'
+  path: Assets/Scripts/Core/Combat/DamageFlash.cs
+  artifactKey: Guid(c78f8318a68064d4aa2559ac0b9440c0) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Scripts/Core/Combat/DamageFlash.cs using Guid(c78f8318a68064d4aa2559ac0b9440c0) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: 'f23a900927bd267b881d02e319f1563d') in 0.0320028 seconds
 Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 0
 
 ========================================================================
 Received Import Request.
   Time since last request: 0.000037 seconds.
-  path: Assets/Scripts/Core/Equipment/EquipmentLootTable.cs
-  artifactKey: Guid(f225a87d0ae73b34aa0870f4443c29f0) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
-Start importing Assets/Scripts/Core/Equipment/EquipmentLootTable.cs using Guid(f225a87d0ae73b34aa0870f4443c29f0) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '00000000000000000000000000000000') in 0.0009357 seconds
-Import Error Code:(4)
-Message: Build asset version error: assets/scripts/core/equipment/equipmentloottable.cs in SourceAssetDB has modification time of '2026-01-24T23:39:31.6420082Z' while content on disk has modification time of '2026-01-24T23:39:44.1946692Z'
-  ERROR: Build asset version error: assets/scripts/core/equipment/equipmentloottable.cs in SourceAssetDB has modification time of '2026-01-24T23:39:31.6420082Z' while content on disk has modification time of '2026-01-24T23:39:44.1946692Z'
-Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 0
-
-========================================================================
-Received Import Request.
-  Time since last request: 0.000044 seconds.
-  path: Assets/Scripts/Core/Equipment/EquipmentLootTable.cs
-  artifactKey: Guid(f225a87d0ae73b34aa0870f4443c29f0) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
-Start importing Assets/Scripts/Core/Equipment/EquipmentLootTable.cs using Guid(f225a87d0ae73b34aa0870f4443c29f0) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '00000000000000000000000000000000') in 0.0009923 seconds
-Import Error Code:(4)
-Message: Build asset version error: assets/scripts/core/equipment/equipmentloottable.cs in SourceAssetDB has modification time of '2026-01-24T23:39:31.6420082Z' while content on disk has modification time of '2026-01-24T23:39:44.1946692Z'
-  ERROR: Build asset version error: assets/scripts/core/equipment/equipmentloottable.cs in SourceAssetDB has modification time of '2026-01-24T23:39:31.6420082Z' while content on disk has modification time of '2026-01-24T23:39:44.1946692Z'
-Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 0
-
-========================================================================
-Received Import Request.
-  Time since last request: 0.000035 seconds.
-  path: Assets/Scripts/Core/Equipment/EquipmentLootTable.cs
-  artifactKey: Guid(f225a87d0ae73b34aa0870f4443c29f0) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
-Start importing Assets/Scripts/Core/Equipment/EquipmentLootTable.cs using Guid(f225a87d0ae73b34aa0870f4443c29f0) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '00000000000000000000000000000000') in 0.0009165 seconds
-Import Error Code:(4)
-Message: Build asset version error: assets/scripts/core/equipment/equipmentloottable.cs in SourceAssetDB has modification time of '2026-01-24T23:39:31.6420082Z' while content on disk has modification time of '2026-01-24T23:39:44.1946692Z'
-  ERROR: Build asset version error: assets/scripts/core/equipment/equipmentloottable.cs in SourceAssetDB has modification time of '2026-01-24T23:39:31.6420082Z' while content on disk has modification time of '2026-01-24T23:39:44.1946692Z'
-Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 0
-
-========================================================================
-Received Import Request.
-  Time since last request: 0.000027 seconds.
-  path: Assets/Scripts/Core/Equipment/EquipmentLootTable.cs
-  artifactKey: Guid(f225a87d0ae73b34aa0870f4443c29f0) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
-Start importing Assets/Scripts/Core/Equipment/EquipmentLootTable.cs using Guid(f225a87d0ae73b34aa0870f4443c29f0) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '00000000000000000000000000000000') in 0.0009503 seconds
-Import Error Code:(4)
-Message: Build asset version error: assets/scripts/core/equipment/equipmentloottable.cs in SourceAssetDB has modification time of '2026-01-24T23:39:31.6420082Z' while content on disk has modification time of '2026-01-24T23:39:44.1946692Z'
-  ERROR: Build asset version error: assets/scripts/core/equipment/equipmentloottable.cs in SourceAssetDB has modification time of '2026-01-24T23:39:31.6420082Z' while content on disk has modification time of '2026-01-24T23:39:44.1946692Z'
-Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 0
-
-========================================================================
-Received Import Request.
-  Time since last request: 0.000041 seconds.
-  path: Assets/Scripts/Core/Equipment/EquipmentLootTable.cs
-  artifactKey: Guid(f225a87d0ae73b34aa0870f4443c29f0) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
-Start importing Assets/Scripts/Core/Equipment/EquipmentLootTable.cs using Guid(f225a87d0ae73b34aa0870f4443c29f0) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '00000000000000000000000000000000') in 0.0011181 seconds
-Import Error Code:(4)
-Message: Build asset version error: assets/scripts/core/equipment/equipmentloottable.cs in SourceAssetDB has modification time of '2026-01-24T23:39:31.6420082Z' while content on disk has modification time of '2026-01-24T23:39:44.1946692Z'
-  ERROR: Build asset version error: assets/scripts/core/equipment/equipmentloottable.cs in SourceAssetDB has modification time of '2026-01-24T23:39:31.6420082Z' while content on disk has modification time of '2026-01-24T23:39:44.1946692Z'
-Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 0
-
-========================================================================
-Received Import Request.
-  Time since last request: 0.000045 seconds.
-  path: Assets/Scripts/Core/Equipment/EquipmentLootTable.cs
-  artifactKey: Guid(f225a87d0ae73b34aa0870f4443c29f0) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
-Start importing Assets/Scripts/Core/Equipment/EquipmentLootTable.cs using Guid(f225a87d0ae73b34aa0870f4443c29f0) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '00000000000000000000000000000000') in 0.0009456 seconds
-Import Error Code:(4)
-Message: Build asset version error: assets/scripts/core/equipment/equipmentloottable.cs in SourceAssetDB has modification time of '2026-01-24T23:39:31.6420082Z' while content on disk has modification time of '2026-01-24T23:39:44.1946692Z'
-  ERROR: Build asset version error: assets/scripts/core/equipment/equipmentloottable.cs in SourceAssetDB has modification time of '2026-01-24T23:39:31.6420082Z' while content on disk has modification time of '2026-01-24T23:39:44.1946692Z'
-Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 0
-
-========================================================================
-Received Import Request.
-  Time since last request: 0.000033 seconds.
-  path: Assets/Scripts/Core/Equipment/EquipmentLootTable.cs
-  artifactKey: Guid(f225a87d0ae73b34aa0870f4443c29f0) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
-Start importing Assets/Scripts/Core/Equipment/EquipmentLootTable.cs using Guid(f225a87d0ae73b34aa0870f4443c29f0) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '00000000000000000000000000000000') in 0.0011275 seconds
-Import Error Code:(4)
-Message: Build asset version error: assets/scripts/core/equipment/equipmentloottable.cs in SourceAssetDB has modification time of '2026-01-24T23:39:31.6420082Z' while content on disk has modification time of '2026-01-24T23:39:44.1946692Z'
-  ERROR: Build asset version error: assets/scripts/core/equipment/equipmentloottable.cs in SourceAssetDB has modification time of '2026-01-24T23:39:31.6420082Z' while content on disk has modification time of '2026-01-24T23:39:44.1946692Z'
-Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 0
-
-========================================================================
-Received Import Request.
-  Time since last request: 0.000028 seconds.
-  path: Assets/Scripts/Core/Equipment/EquipmentLootTable.cs
-  artifactKey: Guid(f225a87d0ae73b34aa0870f4443c29f0) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
-Start importing Assets/Scripts/Core/Equipment/EquipmentLootTable.cs using Guid(f225a87d0ae73b34aa0870f4443c29f0) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '00000000000000000000000000000000') in 0.0013424 seconds
-Import Error Code:(4)
-Message: Build asset version error: assets/scripts/core/equipment/equipmentloottable.cs in SourceAssetDB has modification time of '2026-01-24T23:39:31.6420082Z' while content on disk has modification time of '2026-01-24T23:39:44.1946692Z'
-  ERROR: Build asset version error: assets/scripts/core/equipment/equipmentloottable.cs in SourceAssetDB has modification time of '2026-01-24T23:39:31.6420082Z' while content on disk has modification time of '2026-01-24T23:39:44.1946692Z'
+  path: Assets/Scripts/Core/Inventory/ItemSlot.cs
+  artifactKey: Guid(ac3c7a1b2ec05dd44926e3889e5258c1) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Scripts/Core/Inventory/ItemSlot.cs using Guid(ac3c7a1b2ec05dd44926e3889e5258c1) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '4176e752b4546c48fc08e90b49a79002') in 0.0383735 seconds
 Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 0
 
 ========================================================================
 Received Import Request.
   Time since last request: 0.000042 seconds.
-  path: Assets/Scripts/Core/Equipment/EquipmentLootTable.cs
-  artifactKey: Guid(f225a87d0ae73b34aa0870f4443c29f0) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
-Start importing Assets/Scripts/Core/Equipment/EquipmentLootTable.cs using Guid(f225a87d0ae73b34aa0870f4443c29f0) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '00000000000000000000000000000000') in 0.0011215 seconds
-Import Error Code:(4)
-Message: Build asset version error: assets/scripts/core/equipment/equipmentloottable.cs in SourceAssetDB has modification time of '2026-01-24T23:39:31.6420082Z' while content on disk has modification time of '2026-01-24T23:39:44.1946692Z'
-  ERROR: Build asset version error: assets/scripts/core/equipment/equipmentloottable.cs in SourceAssetDB has modification time of '2026-01-24T23:39:31.6420082Z' while content on disk has modification time of '2026-01-24T23:39:44.1946692Z'
+  path: Assets/Prefabs/ItemSlot.prefab
+  artifactKey: Guid(2412956e0e856aa479a187f9cd0f474c) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Prefabs/ItemSlot.prefab using Guid(2412956e0e856aa479a187f9cd0f474c) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '5ff7d93af23c90974647f39d6fb961c7') in 0.267368 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 26
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000072 seconds.
+  path: Assets/Scripts/Core/Equipment/EquipmentUI.cs
+  artifactKey: Guid(f86b915baef7c534599fdfa5e197d440) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Scripts/Core/Equipment/EquipmentUI.cs using Guid(f86b915baef7c534599fdfa5e197d440) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: 'cfa691024d87f2317c98352e90b1b247') in 0.0629109 seconds
 Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 0
 
 ========================================================================
 Received Import Request.
-  Time since last request: 0.000053 seconds.
-  path: Assets/Scripts/Core/Equipment/EquipmentLootTable.cs
-  artifactKey: Guid(f225a87d0ae73b34aa0870f4443c29f0) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
-Start importing Assets/Scripts/Core/Equipment/EquipmentLootTable.cs using Guid(f225a87d0ae73b34aa0870f4443c29f0) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '00000000000000000000000000000000') in 0.0010589 seconds
-Import Error Code:(4)
-Message: Build asset version error: assets/scripts/core/equipment/equipmentloottable.cs in SourceAssetDB has modification time of '2026-01-24T23:39:31.6420082Z' while content on disk has modification time of '2026-01-24T23:39:44.1946692Z'
-  ERROR: Build asset version error: assets/scripts/core/equipment/equipmentloottable.cs in SourceAssetDB has modification time of '2026-01-24T23:39:31.6420082Z' while content on disk has modification time of '2026-01-24T23:39:44.1946692Z'
-Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 0
-
-========================================================================
-Received Import Request.
-  Time since last request: 0.000028 seconds.
-  path: Assets/Scripts/Core/Equipment/EquipmentLootTable.cs
-  artifactKey: Guid(f225a87d0ae73b34aa0870f4443c29f0) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
-Start importing Assets/Scripts/Core/Equipment/EquipmentLootTable.cs using Guid(f225a87d0ae73b34aa0870f4443c29f0) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '00000000000000000000000000000000') in 0.0009427 seconds
-Import Error Code:(4)
-Message: Build asset version error: assets/scripts/core/equipment/equipmentloottable.cs in SourceAssetDB has modification time of '2026-01-24T23:39:31.6420082Z' while content on disk has modification time of '2026-01-24T23:39:44.1946692Z'
-  ERROR: Build asset version error: assets/scripts/core/equipment/equipmentloottable.cs in SourceAssetDB has modification time of '2026-01-24T23:39:31.6420082Z' while content on disk has modification time of '2026-01-24T23:39:44.1946692Z'
-Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 0
-
-========================================================================
-Received Import Request.
-  Time since last request: 0.000040 seconds.
-  path: Assets/Scripts/Core/Equipment/EquipmentLootTable.cs
-  artifactKey: Guid(f225a87d0ae73b34aa0870f4443c29f0) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
-Start importing Assets/Scripts/Core/Equipment/EquipmentLootTable.cs using Guid(f225a87d0ae73b34aa0870f4443c29f0) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '00000000000000000000000000000000') in 0.001141 seconds
-Import Error Code:(4)
-Message: Build asset version error: assets/scripts/core/equipment/equipmentloottable.cs in SourceAssetDB has modification time of '2026-01-24T23:39:31.6420082Z' while content on disk has modification time of '2026-01-24T23:39:44.1946692Z'
-  ERROR: Build asset version error: assets/scripts/core/equipment/equipmentloottable.cs in SourceAssetDB has modification time of '2026-01-24T23:39:31.6420082Z' while content on disk has modification time of '2026-01-24T23:39:44.1946692Z'
-Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 0
-
-========================================================================
-Received Import Request.
-  Time since last request: 0.000049 seconds.
-  path: Assets/Scripts/Core/Equipment/EquipmentLootTable.cs
-  artifactKey: Guid(f225a87d0ae73b34aa0870f4443c29f0) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
-Start importing Assets/Scripts/Core/Equipment/EquipmentLootTable.cs using Guid(f225a87d0ae73b34aa0870f4443c29f0) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '00000000000000000000000000000000') in 0.0008927 seconds
-Import Error Code:(4)
-Message: Build asset version error: assets/scripts/core/equipment/equipmentloottable.cs in SourceAssetDB has modification time of '2026-01-24T23:39:31.6420082Z' while content on disk has modification time of '2026-01-24T23:39:44.1946692Z'
-  ERROR: Build asset version error: assets/scripts/core/equipment/equipmentloottable.cs in SourceAssetDB has modification time of '2026-01-24T23:39:31.6420082Z' while content on disk has modification time of '2026-01-24T23:39:44.1946692Z'
-Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 0
-
-========================================================================
-Received Import Request.
-  Time since last request: 0.000036 seconds.
-  path: Assets/Scripts/Core/Equipment/EquipmentLootTable.cs
-  artifactKey: Guid(f225a87d0ae73b34aa0870f4443c29f0) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
-Start importing Assets/Scripts/Core/Equipment/EquipmentLootTable.cs using Guid(f225a87d0ae73b34aa0870f4443c29f0) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '00000000000000000000000000000000') in 0.0010795 seconds
-Import Error Code:(4)
-Message: Build asset version error: assets/scripts/core/equipment/equipmentloottable.cs in SourceAssetDB has modification time of '2026-01-24T23:39:31.6420082Z' while content on disk has modification time of '2026-01-24T23:39:44.1946692Z'
-  ERROR: Build asset version error: assets/scripts/core/equipment/equipmentloottable.cs in SourceAssetDB has modification time of '2026-01-24T23:39:31.6420082Z' while content on disk has modification time of '2026-01-24T23:39:44.1946692Z'
-Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 0
-
-========================================================================
-Received Import Request.
-  Time since last request: 0.000031 seconds.
-  path: Assets/Scripts/Core/Equipment/EquipmentLootTable.cs
-  artifactKey: Guid(f225a87d0ae73b34aa0870f4443c29f0) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
-Start importing Assets/Scripts/Core/Equipment/EquipmentLootTable.cs using Guid(f225a87d0ae73b34aa0870f4443c29f0) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '00000000000000000000000000000000') in 0.0010352 seconds
-Import Error Code:(4)
-Message: Build asset version error: assets/scripts/core/equipment/equipmentloottable.cs in SourceAssetDB has modification time of '2026-01-24T23:39:31.6420082Z' while content on disk has modification time of '2026-01-24T23:39:44.1946692Z'
-  ERROR: Build asset version error: assets/scripts/core/equipment/equipmentloottable.cs in SourceAssetDB has modification time of '2026-01-24T23:39:31.6420082Z' while content on disk has modification time of '2026-01-24T23:39:44.1946692Z'
-Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 0
-
-========================================================================
-Received Import Request.
-  Time since last request: 0.000049 seconds.
-  path: Assets/Scripts/Core/Equipment/EquipmentLootTable.cs
-  artifactKey: Guid(f225a87d0ae73b34aa0870f4443c29f0) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
-Start importing Assets/Scripts/Core/Equipment/EquipmentLootTable.cs using Guid(f225a87d0ae73b34aa0870f4443c29f0) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '00000000000000000000000000000000') in 0.0009181 seconds
-Import Error Code:(4)
-Message: Build asset version error: assets/scripts/core/equipment/equipmentloottable.cs in SourceAssetDB has modification time of '2026-01-24T23:39:31.6420082Z' while content on disk has modification time of '2026-01-24T23:39:44.1946692Z'
-  ERROR: Build asset version error: assets/scripts/core/equipment/equipmentloottable.cs in SourceAssetDB has modification time of '2026-01-24T23:39:31.6420082Z' while content on disk has modification time of '2026-01-24T23:39:44.1946692Z'
-Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 0
-
-========================================================================
-Received Import Request.
-  Time since last request: 0.000029 seconds.
-  path: Assets/Scripts/Core/Equipment/EquipmentLootTable.cs
-  artifactKey: Guid(f225a87d0ae73b34aa0870f4443c29f0) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
-Start importing Assets/Scripts/Core/Equipment/EquipmentLootTable.cs using Guid(f225a87d0ae73b34aa0870f4443c29f0) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '00000000000000000000000000000000') in 0.0010018 seconds
-Import Error Code:(4)
-Message: Build asset version error: assets/scripts/core/equipment/equipmentloottable.cs in SourceAssetDB has modification time of '2026-01-24T23:39:31.6420082Z' while content on disk has modification time of '2026-01-24T23:39:44.1946692Z'
-  ERROR: Build asset version error: assets/scripts/core/equipment/equipmentloottable.cs in SourceAssetDB has modification time of '2026-01-24T23:39:31.6420082Z' while content on disk has modification time of '2026-01-24T23:39:44.1946692Z'
-Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 0
-
-========================================================================
-Received Import Request.
-  Time since last request: 0.000033 seconds.
-  path: Assets/Scripts/Core/Equipment/EquipmentLootTable.cs
-  artifactKey: Guid(f225a87d0ae73b34aa0870f4443c29f0) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
-Start importing Assets/Scripts/Core/Equipment/EquipmentLootTable.cs using Guid(f225a87d0ae73b34aa0870f4443c29f0) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '00000000000000000000000000000000') in 0.0009324 seconds
-Import Error Code:(4)
-Message: Build asset version error: assets/scripts/core/equipment/equipmentloottable.cs in SourceAssetDB has modification time of '2026-01-24T23:39:31.6420082Z' while content on disk has modification time of '2026-01-24T23:39:44.1946692Z'
-  ERROR: Build asset version error: assets/scripts/core/equipment/equipmentloottable.cs in SourceAssetDB has modification time of '2026-01-24T23:39:31.6420082Z' while content on disk has modification time of '2026-01-24T23:39:44.1946692Z'
-Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 0
-
-========================================================================
-Received Import Request.
-  Time since last request: 0.000030 seconds.
-  path: Assets/Scripts/Core/Equipment/EquipmentLootTable.cs
-  artifactKey: Guid(f225a87d0ae73b34aa0870f4443c29f0) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
-Start importing Assets/Scripts/Core/Equipment/EquipmentLootTable.cs using Guid(f225a87d0ae73b34aa0870f4443c29f0) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '00000000000000000000000000000000') in 0.0009855 seconds
-Import Error Code:(4)
-Message: Build asset version error: assets/scripts/core/equipment/equipmentloottable.cs in SourceAssetDB has modification time of '2026-01-24T23:39:31.6420082Z' while content on disk has modification time of '2026-01-24T23:39:44.1946692Z'
-  ERROR: Build asset version error: assets/scripts/core/equipment/equipmentloottable.cs in SourceAssetDB has modification time of '2026-01-24T23:39:31.6420082Z' while content on disk has modification time of '2026-01-24T23:39:44.1946692Z'
-Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 0
-
-========================================================================
-Received Import Request.
-  Time since last request: 0.000049 seconds.
-  path: Assets/Scripts/Core/Equipment/EquipmentLootTable.cs
-  artifactKey: Guid(f225a87d0ae73b34aa0870f4443c29f0) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
-Start importing Assets/Scripts/Core/Equipment/EquipmentLootTable.cs using Guid(f225a87d0ae73b34aa0870f4443c29f0) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '00000000000000000000000000000000') in 0.0009248 seconds
-Import Error Code:(4)
-Message: Build asset version error: assets/scripts/core/equipment/equipmentloottable.cs in SourceAssetDB has modification time of '2026-01-24T23:39:31.6420082Z' while content on disk has modification time of '2026-01-24T23:39:44.1946692Z'
-  ERROR: Build asset version error: assets/scripts/core/equipment/equipmentloottable.cs in SourceAssetDB has modification time of '2026-01-24T23:39:31.6420082Z' while content on disk has modification time of '2026-01-24T23:39:44.1946692Z'
-Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 0
-
-========================================================================
-Received Import Request.
-  Time since last request: 0.000032 seconds.
-  path: Assets/Scripts/Core/Equipment/EquipmentLootTable.cs
-  artifactKey: Guid(f225a87d0ae73b34aa0870f4443c29f0) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
-Start importing Assets/Scripts/Core/Equipment/EquipmentLootTable.cs using Guid(f225a87d0ae73b34aa0870f4443c29f0) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '00000000000000000000000000000000') in 0.0009622 seconds
-Import Error Code:(4)
-Message: Build asset version error: assets/scripts/core/equipment/equipmentloottable.cs in SourceAssetDB has modification time of '2026-01-24T23:39:31.6420082Z' while content on disk has modification time of '2026-01-24T23:39:44.1946692Z'
-  ERROR: Build asset version error: assets/scripts/core/equipment/equipmentloottable.cs in SourceAssetDB has modification time of '2026-01-24T23:39:31.6420082Z' while content on disk has modification time of '2026-01-24T23:39:44.1946692Z'
-Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 0
-
-========================================================================
-Received Import Request.
-  Time since last request: 0.000044 seconds.
-  path: Assets/Scripts/Core/Equipment/EquipmentLootTable.cs
-  artifactKey: Guid(f225a87d0ae73b34aa0870f4443c29f0) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
-Start importing Assets/Scripts/Core/Equipment/EquipmentLootTable.cs using Guid(f225a87d0ae73b34aa0870f4443c29f0) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '00000000000000000000000000000000') in 0.0009403 seconds
-Import Error Code:(4)
-Message: Build asset version error: assets/scripts/core/equipment/equipmentloottable.cs in SourceAssetDB has modification time of '2026-01-24T23:39:31.6420082Z' while content on disk has modification time of '2026-01-24T23:39:44.1946692Z'
-  ERROR: Build asset version error: assets/scripts/core/equipment/equipmentloottable.cs in SourceAssetDB has modification time of '2026-01-24T23:39:31.6420082Z' while content on disk has modification time of '2026-01-24T23:39:44.1946692Z'
-Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 0
-
-========================================================================
-Received Import Request.
-  Time since last request: 0.000030 seconds.
-  path: Assets/Scripts/Core/Equipment/EquipmentLootTable.cs
-  artifactKey: Guid(f225a87d0ae73b34aa0870f4443c29f0) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
-Start importing Assets/Scripts/Core/Equipment/EquipmentLootTable.cs using Guid(f225a87d0ae73b34aa0870f4443c29f0) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '00000000000000000000000000000000') in 0.0011882 seconds
-Import Error Code:(4)
-Message: Build asset version error: assets/scripts/core/equipment/equipmentloottable.cs in SourceAssetDB has modification time of '2026-01-24T23:39:31.6420082Z' while content on disk has modification time of '2026-01-24T23:39:44.1946692Z'
-  ERROR: Build asset version error: assets/scripts/core/equipment/equipmentloottable.cs in SourceAssetDB has modification time of '2026-01-24T23:39:31.6420082Z' while content on disk has modification time of '2026-01-24T23:39:44.1946692Z'
-Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 0
-
-========================================================================
-Received Import Request.
-  Time since last request: 0.000052 seconds.
-  path: Assets/Scripts/Core/Equipment/EquipmentLootTable.cs
-  artifactKey: Guid(f225a87d0ae73b34aa0870f4443c29f0) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
-Start importing Assets/Scripts/Core/Equipment/EquipmentLootTable.cs using Guid(f225a87d0ae73b34aa0870f4443c29f0) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '00000000000000000000000000000000') in 0.0009199 seconds
-Import Error Code:(4)
-Message: Build asset version error: assets/scripts/core/equipment/equipmentloottable.cs in SourceAssetDB has modification time of '2026-01-24T23:39:31.6420082Z' while content on disk has modification time of '2026-01-24T23:39:44.1946692Z'
-  ERROR: Build asset version error: assets/scripts/core/equipment/equipmentloottable.cs in SourceAssetDB has modification time of '2026-01-24T23:39:31.6420082Z' while content on disk has modification time of '2026-01-24T23:39:44.1946692Z'
-Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 0
-
-========================================================================
-Received Import Request.
-  Time since last request: 0.000034 seconds.
-  path: Assets/Scripts/Core/Equipment/EquipmentLootTable.cs
-  artifactKey: Guid(f225a87d0ae73b34aa0870f4443c29f0) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
-Start importing Assets/Scripts/Core/Equipment/EquipmentLootTable.cs using Guid(f225a87d0ae73b34aa0870f4443c29f0) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '00000000000000000000000000000000') in 0.0010861 seconds
-Import Error Code:(4)
-Message: Build asset version error: assets/scripts/core/equipment/equipmentloottable.cs in SourceAssetDB has modification time of '2026-01-24T23:39:31.6420082Z' while content on disk has modification time of '2026-01-24T23:39:44.1946692Z'
-  ERROR: Build asset version error: assets/scripts/core/equipment/equipmentloottable.cs in SourceAssetDB has modification time of '2026-01-24T23:39:31.6420082Z' while content on disk has modification time of '2026-01-24T23:39:44.1946692Z'
-Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 0
-
-========================================================================
-Received Import Request.
-  Time since last request: 0.000029 seconds.
-  path: Assets/Scripts/Core/Equipment/EquipmentLootTable.cs
-  artifactKey: Guid(f225a87d0ae73b34aa0870f4443c29f0) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
-Start importing Assets/Scripts/Core/Equipment/EquipmentLootTable.cs using Guid(f225a87d0ae73b34aa0870f4443c29f0) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '00000000000000000000000000000000') in 0.0011752 seconds
-Import Error Code:(4)
-Message: Build asset version error: assets/scripts/core/equipment/equipmentloottable.cs in SourceAssetDB has modification time of '2026-01-24T23:39:31.6420082Z' while content on disk has modification time of '2026-01-24T23:39:44.1946692Z'
-  ERROR: Build asset version error: assets/scripts/core/equipment/equipmentloottable.cs in SourceAssetDB has modification time of '2026-01-24T23:39:31.6420082Z' while content on disk has modification time of '2026-01-24T23:39:44.1946692Z'
-Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 0
+  Time since last request: 0.000042 seconds.
+  path: Assets/Items/Equipments/Ring of Strength.asset
+  artifactKey: Guid(010cc6b7513b3c94b859835006c2cf83) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Items/Equipments/Ring of Strength.asset using Guid(010cc6b7513b3c94b859835006c2cf83) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: 'cd4f9fede029dcfa5ce7934836d4cfcc') in 0.1111082 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 2
 
 ========================================================================
 Received Import Request.
   Time since last request: 0.000037 seconds.
-  path: Assets/Scripts/Core/Equipment/EquipmentLootTable.cs
-  artifactKey: Guid(f225a87d0ae73b34aa0870f4443c29f0) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
-Start importing Assets/Scripts/Core/Equipment/EquipmentLootTable.cs using Guid(f225a87d0ae73b34aa0870f4443c29f0) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '00000000000000000000000000000000') in 0.0011775 seconds
-Import Error Code:(4)
-Message: Build asset version error: assets/scripts/core/equipment/equipmentloottable.cs in SourceAssetDB has modification time of '2026-01-24T23:39:31.6420082Z' while content on disk has modification time of '2026-01-24T23:39:44.1946692Z'
-  ERROR: Build asset version error: assets/scripts/core/equipment/equipmentloottable.cs in SourceAssetDB has modification time of '2026-01-24T23:39:31.6420082Z' while content on disk has modification time of '2026-01-24T23:39:44.1946692Z'
-Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 0
+  path: Assets/Items/Equipments/Chainmail Vest.asset
+  artifactKey: Guid(4a103015f6e17cb4981ddf7d2f528732) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Items/Equipments/Chainmail Vest.asset using Guid(4a103015f6e17cb4981ddf7d2f528732) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '026f202c1ba822593d1aab253f6246f1') in 0.0900304 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 2
 
 ========================================================================
 Received Import Request.
-  Time since last request: 0.000059 seconds.
-  path: Assets/Scripts/Core/Equipment/EquipmentLootTable.cs
-  artifactKey: Guid(f225a87d0ae73b34aa0870f4443c29f0) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
-Start importing Assets/Scripts/Core/Equipment/EquipmentLootTable.cs using Guid(f225a87d0ae73b34aa0870f4443c29f0) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '00000000000000000000000000000000') in 0.0009817 seconds
-Import Error Code:(4)
-Message: Build asset version error: assets/scripts/core/equipment/equipmentloottable.cs in SourceAssetDB has modification time of '2026-01-24T23:39:31.6420082Z' while content on disk has modification time of '2026-01-24T23:39:44.1946692Z'
-  ERROR: Build asset version error: assets/scripts/core/equipment/equipmentloottable.cs in SourceAssetDB has modification time of '2026-01-24T23:39:31.6420082Z' while content on disk has modification time of '2026-01-24T23:39:44.1946692Z'
-Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 0
+  Time since last request: 0.000074 seconds.
+  path: Assets/TextMesh Pro/Resources/Fonts & Materials/LiberationSans SDF - Fallback.asset
+  artifactKey: Guid(2e498d1c8094910479dc3e1b768306a4) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/TextMesh Pro/Resources/Fonts & Materials/LiberationSans SDF - Fallback.asset using Guid(2e498d1c8094910479dc3e1b768306a4) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '708e2c2046a986d95e8fcfd84d15df80') in 0.2059291 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 5
 
 ========================================================================
 Received Import Request.
-  Time since last request: 0.000027 seconds.
-  path: Assets/Scripts/Core/Equipment/EquipmentLootTable.cs
-  artifactKey: Guid(f225a87d0ae73b34aa0870f4443c29f0) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
-Start importing Assets/Scripts/Core/Equipment/EquipmentLootTable.cs using Guid(f225a87d0ae73b34aa0870f4443c29f0) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '00000000000000000000000000000000') in 0.000933 seconds
-Import Error Code:(4)
-Message: Build asset version error: assets/scripts/core/equipment/equipmentloottable.cs in SourceAssetDB has modification time of '2026-01-24T23:39:31.6420082Z' while content on disk has modification time of '2026-01-24T23:39:44.1946692Z'
-  ERROR: Build asset version error: assets/scripts/core/equipment/equipmentloottable.cs in SourceAssetDB has modification time of '2026-01-24T23:39:31.6420082Z' while content on disk has modification time of '2026-01-24T23:39:44.1946692Z'
+  Time since last request: 0.000050 seconds.
+  path: Assets/Scripts/Core/Equipment/EquipmentDetailPanel.cs
+  artifactKey: Guid(5e669d02fe1ebd443985b1318368b2c7) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Scripts/Core/Equipment/EquipmentDetailPanel.cs using Guid(5e669d02fe1ebd443985b1318368b2c7) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '28cd62400c2d77023e878fea54dc9fb8') in 0.0757172 seconds
 Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 0
 
-========================================================================
-Received Import Request.
-  Time since last request: 0.000025 seconds.
-  path: Assets/Scripts/Core/Equipment/EquipmentLootTable.cs
-  artifactKey: Guid(f225a87d0ae73b34aa0870f4443c29f0) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
-Start importing Assets/Scripts/Core/Equipment/EquipmentLootTable.cs using Guid(f225a87d0ae73b34aa0870f4443c29f0) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '00000000000000000000000000000000') in 0.0009304 seconds
-Import Error Code:(4)
-Message: Build asset version error: assets/scripts/core/equipment/equipmentloottable.cs in SourceAssetDB has modification time of '2026-01-24T23:39:31.6420082Z' while content on disk has modification time of '2026-01-24T23:39:44.1946692Z'
-  ERROR: Build asset version error: assets/scripts/core/equipment/equipmentloottable.cs in SourceAssetDB has modification time of '2026-01-24T23:39:31.6420082Z' while content on disk has modification time of '2026-01-24T23:39:44.1946692Z'
-Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 0
-
-========================================================================
-Received Import Request.
-  Time since last request: 0.000034 seconds.
-  path: Assets/Scripts/Core/Equipment/EquipmentLootTable.cs
-  artifactKey: Guid(f225a87d0ae73b34aa0870f4443c29f0) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
-Start importing Assets/Scripts/Core/Equipment/EquipmentLootTable.cs using Guid(f225a87d0ae73b34aa0870f4443c29f0) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '00000000000000000000000000000000') in 0.0011998 seconds
-Import Error Code:(4)
-Message: Build asset version error: assets/scripts/core/equipment/equipmentloottable.cs in SourceAssetDB has modification time of '2026-01-24T23:39:31.6420082Z' while content on disk has modification time of '2026-01-24T23:39:44.1946692Z'
-  ERROR: Build asset version error: assets/scripts/core/equipment/equipmentloottable.cs in SourceAssetDB has modification time of '2026-01-24T23:39:31.6420082Z' while content on disk has modification time of '2026-01-24T23:39:44.1946692Z'
-Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 0
-
-========================================================================
-Received Import Request.
-  Time since last request: 0.000055 seconds.
-  path: Assets/Scripts/Core/Equipment/EquipmentLootTable.cs
-  artifactKey: Guid(f225a87d0ae73b34aa0870f4443c29f0) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
-Start importing Assets/Scripts/Core/Equipment/EquipmentLootTable.cs using Guid(f225a87d0ae73b34aa0870f4443c29f0) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '00000000000000000000000000000000') in 0.0010343 seconds
-Import Error Code:(4)
-Message: Build asset version error: assets/scripts/core/equipment/equipmentloottable.cs in SourceAssetDB has modification time of '2026-01-24T23:39:31.6420082Z' while content on disk has modification time of '2026-01-24T23:39:44.1946692Z'
-  ERROR: Build asset version error: assets/scripts/core/equipment/equipmentloottable.cs in SourceAssetDB has modification time of '2026-01-24T23:39:31.6420082Z' while content on disk has modification time of '2026-01-24T23:39:44.1946692Z'
-Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 0
-
-========================================================================
-Received Import Request.
-  Time since last request: 0.000026 seconds.
-  path: Assets/Scripts/Core/Equipment/EquipmentLootTable.cs
-  artifactKey: Guid(f225a87d0ae73b34aa0870f4443c29f0) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
-Start importing Assets/Scripts/Core/Equipment/EquipmentLootTable.cs using Guid(f225a87d0ae73b34aa0870f4443c29f0) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '00000000000000000000000000000000') in 0.0011162 seconds
-Import Error Code:(4)
-Message: Build asset version error: assets/scripts/core/equipment/equipmentloottable.cs in SourceAssetDB has modification time of '2026-01-24T23:39:31.6420082Z' while content on disk has modification time of '2026-01-24T23:39:44.1946692Z'
-  ERROR: Build asset version error: assets/scripts/core/equipment/equipmentloottable.cs in SourceAssetDB has modification time of '2026-01-24T23:39:31.6420082Z' while content on disk has modification time of '2026-01-24T23:39:44.1946692Z'
-Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 0
-
-========================================================================
-Received Import Request.
-  Time since last request: 0.000033 seconds.
-  path: Assets/Scripts/Core/Equipment/EquipmentLootTable.cs
-  artifactKey: Guid(f225a87d0ae73b34aa0870f4443c29f0) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
-Start importing Assets/Scripts/Core/Equipment/EquipmentLootTable.cs using Guid(f225a87d0ae73b34aa0870f4443c29f0) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '00000000000000000000000000000000') in 0.0011043 seconds
-Import Error Code:(4)
-Message: Build asset version error: assets/scripts/core/equipment/equipmentloottable.cs in SourceAssetDB has modification time of '2026-01-24T23:39:31.6420082Z' while content on disk has modification time of '2026-01-24T23:39:44.1946692Z'
-  ERROR: Build asset version error: assets/scripts/core/equipment/equipmentloottable.cs in SourceAssetDB has modification time of '2026-01-24T23:39:31.6420082Z' while content on disk has modification time of '2026-01-24T23:39:44.1946692Z'
-Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 0
-
-========================================================================
-Received Import Request.
-  Time since last request: 0.000041 seconds.
-  path: Assets/Scripts/Core/Equipment/EquipmentLootTable.cs
-  artifactKey: Guid(f225a87d0ae73b34aa0870f4443c29f0) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
-Start importing Assets/Scripts/Core/Equipment/EquipmentLootTable.cs using Guid(f225a87d0ae73b34aa0870f4443c29f0) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '00000000000000000000000000000000') in 0.000968 seconds
-Import Error Code:(4)
-Message: Build asset version error: assets/scripts/core/equipment/equipmentloottable.cs in SourceAssetDB has modification time of '2026-01-24T23:39:31.6420082Z' while content on disk has modification time of '2026-01-24T23:39:44.1946692Z'
-  ERROR: Build asset version error: assets/scripts/core/equipment/equipmentloottable.cs in SourceAssetDB has modification time of '2026-01-24T23:39:31.6420082Z' while content on disk has modification time of '2026-01-24T23:39:44.1946692Z'
-Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 0
-
-========================================================================
-Received Import Request.
-  Time since last request: 0.000042 seconds.
-  path: Assets/Scripts/Core/Equipment/EquipmentLootTable.cs
-  artifactKey: Guid(f225a87d0ae73b34aa0870f4443c29f0) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
-Start importing Assets/Scripts/Core/Equipment/EquipmentLootTable.cs using Guid(f225a87d0ae73b34aa0870f4443c29f0) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '00000000000000000000000000000000') in 0.0009147 seconds
-Import Error Code:(4)
-Message: Build asset version error: assets/scripts/core/equipment/equipmentloottable.cs in SourceAssetDB has modification time of '2026-01-24T23:39:31.6420082Z' while content on disk has modification time of '2026-01-24T23:39:44.1946692Z'
-  ERROR: Build asset version error: assets/scripts/core/equipment/equipmentloottable.cs in SourceAssetDB has modification time of '2026-01-24T23:39:31.6420082Z' while content on disk has modification time of '2026-01-24T23:39:44.1946692Z'
-Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 0
-
-========================================================================
-Received Import Request.
-  Time since last request: 0.000026 seconds.
-  path: Assets/Scripts/Core/Equipment/EquipmentLootTable.cs
-  artifactKey: Guid(f225a87d0ae73b34aa0870f4443c29f0) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
-Start importing Assets/Scripts/Core/Equipment/EquipmentLootTable.cs using Guid(f225a87d0ae73b34aa0870f4443c29f0) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '00000000000000000000000000000000') in 0.0009629 seconds
-Import Error Code:(4)
-Message: Build asset version error: assets/scripts/core/equipment/equipmentloottable.cs in SourceAssetDB has modification time of '2026-01-24T23:39:31.6420082Z' while content on disk has modification time of '2026-01-24T23:39:44.1946692Z'
-  ERROR: Build asset version error: assets/scripts/core/equipment/equipmentloottable.cs in SourceAssetDB has modification time of '2026-01-24T23:39:31.6420082Z' while content on disk has modification time of '2026-01-24T23:39:44.1946692Z'
-Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 0
-
-========================================================================
-Received Import Request.
-  Time since last request: 0.000030 seconds.
-  path: Assets/Scripts/Core/Equipment/EquipmentLootTable.cs
-  artifactKey: Guid(f225a87d0ae73b34aa0870f4443c29f0) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
-Start importing Assets/Scripts/Core/Equipment/EquipmentLootTable.cs using Guid(f225a87d0ae73b34aa0870f4443c29f0) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '00000000000000000000000000000000') in 0.0010861 seconds
-Import Error Code:(4)
-Message: Build asset version error: assets/scripts/core/equipment/equipmentloottable.cs in SourceAssetDB has modification time of '2026-01-24T23:39:31.6420082Z' while content on disk has modification time of '2026-01-24T23:39:44.1946692Z'
-  ERROR: Build asset version error: assets/scripts/core/equipment/equipmentloottable.cs in SourceAssetDB has modification time of '2026-01-24T23:39:31.6420082Z' while content on disk has modification time of '2026-01-24T23:39:44.1946692Z'
-Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 0
-
-========================================================================
-Received Import Request.
-  Time since last request: 0.000030 seconds.
-  path: Assets/Scripts/Core/Equipment/EquipmentLootTable.cs
-  artifactKey: Guid(f225a87d0ae73b34aa0870f4443c29f0) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
-Start importing Assets/Scripts/Core/Equipment/EquipmentLootTable.cs using Guid(f225a87d0ae73b34aa0870f4443c29f0) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '00000000000000000000000000000000') in 0.0011501 seconds
-Import Error Code:(4)
-Message: Build asset version error: assets/scripts/core/equipment/equipmentloottable.cs in SourceAssetDB has modification time of '2026-01-24T23:39:31.6420082Z' while content on disk has modification time of '2026-01-24T23:39:44.1946692Z'
-  ERROR: Build asset version error: assets/scripts/core/equipment/equipmentloottable.cs in SourceAssetDB has modification time of '2026-01-24T23:39:31.6420082Z' while content on disk has modification time of '2026-01-24T23:39:44.1946692Z'
-Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 0
-
-========================================================================
-Received Import Request.
-  Time since last request: 0.000061 seconds.
-  path: Assets/Scripts/Core/Equipment/EquipmentLootTable.cs
-  artifactKey: Guid(f225a87d0ae73b34aa0870f4443c29f0) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
-Start importing Assets/Scripts/Core/Equipment/EquipmentLootTable.cs using Guid(f225a87d0ae73b34aa0870f4443c29f0) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '00000000000000000000000000000000') in 0.0008511 seconds
-Import Error Code:(4)
-Message: Build asset version error: assets/scripts/core/equipment/equipmentloottable.cs in SourceAssetDB has modification time of '2026-01-24T23:39:31.6420082Z' while content on disk has modification time of '2026-01-24T23:39:44.1946692Z'
-  ERROR: Build asset version error: assets/scripts/core/equipment/equipmentloottable.cs in SourceAssetDB has modification time of '2026-01-24T23:39:31.6420082Z' while content on disk has modification time of '2026-01-24T23:39:44.1946692Z'
-Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 0
-
-========================================================================
-Received Import Request.
-  Time since last request: 0.000034 seconds.
-  path: Assets/Scripts/Core/Equipment/EquipmentLootTable.cs
-  artifactKey: Guid(f225a87d0ae73b34aa0870f4443c29f0) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
-Start importing Assets/Scripts/Core/Equipment/EquipmentLootTable.cs using Guid(f225a87d0ae73b34aa0870f4443c29f0) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '00000000000000000000000000000000') in 0.0009241 seconds
-Import Error Code:(4)
-Message: Build asset version error: assets/scripts/core/equipment/equipmentloottable.cs in SourceAssetDB has modification time of '2026-01-24T23:39:31.6420082Z' while content on disk has modification time of '2026-01-24T23:39:44.1946692Z'
-  ERROR: Build asset version error: assets/scripts/core/equipment/equipmentloottable.cs in SourceAssetDB has modification time of '2026-01-24T23:39:31.6420082Z' while content on disk has modification time of '2026-01-24T23:39:44.1946692Z'
-Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 0
-
-========================================================================
-Received Prepare
-Begin MonoManager ReloadAssembly
-[Licensing::Client] Successfully resolved entitlement details
-DirectoryNotFoundException: Could not find a part of the path "C:\Users\johnt\Desktop\Programming\Project\C# - .NET Framework\Unity\Whispers-of-the-Night\Gecenin Fısıltıları\Library\PackageCache\com.unity.collections@d49facba0036\Unity.Collections.Tests\System.Runtime.CompilerServices.Unsafe\System.Runtime.CompilerServices.Unsafe.dll"
-  at System.IO.FileStream..ctor (System.String path, System.IO.FileMode mode, System.IO.FileAccess access, System.IO.FileShare share, System.Int32 bufferSize, System.Boolean anonymous, System.IO.FileOptions options) [0x0019e] in <59bd7c40c082431db25e1e728ab62789>:0 
-  at System.IO.FileStream..ctor (System.String path, System.IO.FileMode mode, System.IO.FileAccess access, System.IO.FileShare share) [0x00000] in <59bd7c40c082431db25e1e728ab62789>:0 
-  at (wrapper remoting-invoke-with-check) System.IO.FileStream..ctor(string,System.IO.FileMode,System.IO.FileAccess,System.IO.FileShare)
-  at Mono.Cecil.ModuleDefinition.GetFileStream (System.String fileName, System.IO.FileMode mode, System.IO.FileAccess access, System.IO.FileShare share) [0x00006] in <4e339395f8074c75847e518298d9c5fd>:0 
-  at Mono.Cecil.ModuleDefinition.ReadModule (System.String fileName, Mono.Cecil.ReaderParameters parameters) [0x00008] in <4e339395f8074c75847e518298d9c5fd>:0 
-  at Mono.Cecil.AssemblyDefinition.ReadAssembly (System.String fileName, Mono.Cecil.ReaderParameters parameters) [0x00000] in <4e339395f8074c75847e518298d9c5fd>:0 
-  at UnityEditor.AssemblyValidation.LoadAssemblyDefinitions (System.String[] assemblyPaths, System.String[] searchPaths) [0x00048] in <8081513dc2364383b8289d30d2169b2e>:0 
-  at UnityEditor.AssemblyValidation.ValidateAssemblies (System.String[] assemblyPaths, System.Boolean enableLogging) [0x00007] in <8081513dc2364383b8289d30d2169b2e>:0 
-
-- Loaded All Assemblies, in  1.690 seconds
-Refreshing native plugins compatible for Editor in 3.96 ms, found 4 plugins.
-Native extension for UWP target not found
-Native extension for WindowsStandalone target not found
-[Package Manager] Failed to launch server process. Reason: Unity was launched with the -noUpm command-line argument
-[Package Manager] Unable to send message (not connected to server process).
-[Package Manager] Cannot connect to Unity Package Manager local server
-Mono: successfully reloaded assembly
-- Finished resetting the current domain, in  2.333 seconds
-Domain Reload Profiling: 4021ms
-	BeginReloadAssembly (567ms)
-		ExecutionOrderSort (0ms)
-		DisableScriptedObjects (45ms)
-		BackupInstance (0ms)
-		ReleaseScriptingObjects (0ms)
-		CreateAndSetChildDomain (113ms)
-	RebuildCommonClasses (98ms)
-	RebuildNativeTypeToScriptingClass (30ms)
-	initialDomainReloadingComplete (75ms)
-	LoadAllAssembliesAndSetupDomain (918ms)
-		LoadAssemblies (646ms)
-		RebuildTransferFunctionScriptingTraits (0ms)
-		AnalyzeDomain (548ms)
-			TypeCache.Refresh (27ms)
-				TypeCache.ScanAssembly (7ms)
-			BuildScriptInfoCaches (492ms)
-			ResolveRequiredComponents (21ms)
-	FinalizeReload (2334ms)
-		ReleaseScriptCaches (0ms)
-		RebuildScriptCaches (0ms)
-		SetupLoadedEditorAssemblies (1947ms)
-			LogAssemblyErrors (0ms)
-			InitializePlatformSupportModulesInManaged (5ms)
-			SetLoadedEditorAssemblies (13ms)
-			BeforeProcessingInitializeOnLoad (447ms)
-			ProcessInitializeOnLoadAttributes (1336ms)
-			ProcessInitializeOnLoadMethodAttributes (133ms)
-			AfterProcessingInitializeOnLoad (12ms)
-			EditorAssembliesLoaded (1ms)
-		ExecutionOrderSort2 (0ms)
-		AwakeInstancesAfterBackupRestoration (31ms)
-Refreshing native plugins compatible for Editor in 4.31 ms, found 4 plugins.
-Preloading 0 native plugins for Editor in 0.00 ms.
-Unloading 13 Unused Serialized files (Serialized files now loaded: 0)
-Unloading 6912 unused Assets / (4.9 MB). Loaded Objects now: 7664.
-Memory consumption went from 149.4 MB to 144.5 MB.
-Total: 15.916300 ms (FindLiveObjects: 1.059700 ms CreateObjectMapping: 1.028900 ms MarkObjects: 8.929600 ms  DeleteObjects: 4.896100 ms)
-
-Prepare: number of updated asset objects reloaded= 0
-========================================================================
-Received Import Request.
-  Time since last request: 16.796743 seconds.
-  path: Assets/Scripts/Core/Equipment/EquipmentLootTable.cs
-  artifactKey: Guid(f225a87d0ae73b34aa0870f4443c29f0) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
-Start importing Assets/Scripts/Core/Equipment/EquipmentLootTable.cs using Guid(f225a87d0ae73b34aa0870f4443c29f0) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '170f0f5258827888edc53bb81b13b8a4') in 0.0036797 seconds
-Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 0
-
-========================================================================
-Received Import Request.
-  Time since last request: 7.159880 seconds.
-  path: Assets/Scripts/Core/Equipment/EquipmentLootTable.cs
-  artifactKey: Guid(f225a87d0ae73b34aa0870f4443c29f0) Importer(2089858483,192608db42251d675da83286b1cce702)
-Start importing Assets/Scripts/Core/Equipment/EquipmentLootTable.cs using Guid(f225a87d0ae73b34aa0870f4443c29f0) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '7cfd92c0cc1873d25a656452fe713b4a') in 0.434222 seconds
-Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 0
-
-========================================================================
-Received Prepare
-Refreshing native plugins compatible for Editor in 3.75 ms, found 4 plugins.
-Preloading 0 native plugins for Editor in 0.00 ms.
-Unloading 13 Unused Serialized files (Serialized files now loaded: 0)
-Unloading 6901 unused Assets / (4.7 MB). Loaded Objects now: 7665.
-Memory consumption went from 149.6 MB to 144.9 MB.
-Total: 18.830700 ms (FindLiveObjects: 1.193600 ms CreateObjectMapping: 1.196500 ms MarkObjects: 12.373500 ms  DeleteObjects: 4.064000 ms)
-
-Prepare: number of updated asset objects reloaded= 0
-========================================================================
-Received Import Request.
-  Time since last request: 5.238124 seconds.
-  path: Assets/Scripts/Core/Combat/EnemyLoot.cs
-  artifactKey: Guid(8f543baabe0056c4f903a01b0b32e282) Importer(2089858483,192608db42251d675da83286b1cce702)
-Start importing Assets/Scripts/Core/Combat/EnemyLoot.cs using Guid(8f543baabe0056c4f903a01b0b32e282) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: 'f3f959186874657c7f380db9bce2cc6d') in 0.0527038 seconds
-Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 0
-
-========================================================================
-Received Import Request.
-  Time since last request: 0.062816 seconds.
-  path: Assets/Scripts/Core/Combat/EnemyLoot.cs
-  artifactKey: Guid(8f543baabe0056c4f903a01b0b32e282) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
-Start importing Assets/Scripts/Core/Combat/EnemyLoot.cs using Guid(8f543baabe0056c4f903a01b0b32e282) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '365c908c949329edd9e4de4e4a214cae') in 0.0013533 seconds
-Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 0
-
-========================================================================
-Received Prepare
-Refreshing native plugins compatible for Editor in 12.97 ms, found 4 plugins.
-Preloading 0 native plugins for Editor in 0.00 ms.
-Unloading 13 Unused Serialized files (Serialized files now loaded: 0)
-Unloading 6901 unused Assets / (6.3 MB). Loaded Objects now: 7665.
-Memory consumption went from 149.6 MB to 143.3 MB.
-Total: 110.844400 ms (FindLiveObjects: 3.014900 ms CreateObjectMapping: 45.351700 ms MarkObjects: 29.292800 ms  DeleteObjects: 33.182200 ms)
-
-Prepare: number of updated asset objects reloaded= 0
-========================================================================
-Received Import Request.
-  Time since last request: 55.451331 seconds.
-  path: Assets/Scripts/Core/Combat/EnemyLoot.cs
-  artifactKey: Guid(8f543baabe0056c4f903a01b0b32e282) Importer(2089858483,192608db42251d675da83286b1cce702)
-Start importing Assets/Scripts/Core/Combat/EnemyLoot.cs using Guid(8f543baabe0056c4f903a01b0b32e282) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '5ad86e1e774ca1b03f18fe1eaec2033c') in 0.0398348 seconds
-Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 0
-
-========================================================================
-Received Prepare
-Refreshing native plugins compatible for Editor in 10.59 ms, found 4 plugins.
-Preloading 0 native plugins for Editor in 0.00 ms.
-Unloading 13 Unused Serialized files (Serialized files now loaded: 0)
-Unloading 6901 unused Assets / (4.8 MB). Loaded Objects now: 7665.
-Memory consumption went from 149.6 MB to 144.8 MB.
-Total: 61.538100 ms (FindLiveObjects: 2.286300 ms CreateObjectMapping: 28.955600 ms MarkObjects: 22.569100 ms  DeleteObjects: 7.724800 ms)
-
-Prepare: number of updated asset objects reloaded= 0
-========================================================================
-Received Import Request.
-  Time since last request: 16.979322 seconds.
-  path: Assets/Scripts/Core/Combat/EnemyLoot.cs
-  artifactKey: Guid(8f543baabe0056c4f903a01b0b32e282) Importer(2089858483,192608db42251d675da83286b1cce702)
-Start importing Assets/Scripts/Core/Combat/EnemyLoot.cs using Guid(8f543baabe0056c4f903a01b0b32e282) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: 'c39c646657157ee57b107d055dbf131f') in 0.0467116 seconds
-Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 0
-
-========================================================================
-Received Prepare
-Refreshing native plugins compatible for Editor in 6.90 ms, found 4 plugins.
-Preloading 0 native plugins for Editor in 0.00 ms.
-Unloading 13 Unused Serialized files (Serialized files now loaded: 0)
-Unloading 6901 unused Assets / (4.4 MB). Loaded Objects now: 7665.
-Memory consumption went from 149.6 MB to 145.2 MB.
-Total: 33.412100 ms (FindLiveObjects: 2.251300 ms CreateObjectMapping: 3.076700 ms MarkObjects: 20.632200 ms  DeleteObjects: 7.449600 ms)
-
-Prepare: number of updated asset objects reloaded= 0
-========================================================================
-Received Import Request.
-  Time since last request: 6.936239 seconds.
-  path: Assets/Scripts/Core/Combat/EnemyLoot.cs
-  artifactKey: Guid(8f543baabe0056c4f903a01b0b32e282) Importer(2089858483,192608db42251d675da83286b1cce702)
-Start importing Assets/Scripts/Core/Combat/EnemyLoot.cs using Guid(8f543baabe0056c4f903a01b0b32e282) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '1cc994cf4908540fed38ed484ae8ad35') in 0.0346698 seconds
-Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 0
-
-========================================================================
-Received Prepare
-Refreshing native plugins compatible for Editor in 6.08 ms, found 4 plugins.
-Preloading 0 native plugins for Editor in 0.00 ms.
-Unloading 13 Unused Serialized files (Serialized files now loaded: 0)
-Unloading 6901 unused Assets / (4.6 MB). Loaded Objects now: 7665.
-Memory consumption went from 149.6 MB to 145.0 MB.
-Total: 76.522100 ms (FindLiveObjects: 10.688800 ms CreateObjectMapping: 2.538300 ms MarkObjects: 45.826300 ms  DeleteObjects: 17.466000 ms)
-
-Prepare: number of updated asset objects reloaded= 0
-========================================================================
-Received Import Request.
-  Time since last request: 10.743810 seconds.
-  path: Assets/Scripts/Core/Combat/EnemyLoot.cs
-  artifactKey: Guid(8f543baabe0056c4f903a01b0b32e282) Importer(2089858483,192608db42251d675da83286b1cce702)
-Start importing Assets/Scripts/Core/Combat/EnemyLoot.cs using Guid(8f543baabe0056c4f903a01b0b32e282) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '9e46bdb6dd34c9547c7e5c32a2ae09a1') in 0.0394682 seconds
-Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 0
-
-========================================================================
-Received Prepare
-Refreshing native plugins compatible for Editor in 6.12 ms, found 4 plugins.
-Preloading 0 native plugins for Editor in 0.00 ms.
-Unloading 13 Unused Serialized files (Serialized files now loaded: 0)
-Unloading 6901 unused Assets / (4.8 MB). Loaded Objects now: 7665.
-Memory consumption went from 149.6 MB to 144.8 MB.
-Total: 69.794600 ms (FindLiveObjects: 2.047300 ms CreateObjectMapping: 2.487900 ms MarkObjects: 16.518200 ms  DeleteObjects: 48.737900 ms)
-
-Prepare: number of updated asset objects reloaded= 0
-========================================================================
-Received Import Request.
-  Time since last request: 17.472836 seconds.
-  path: Assets/Scripts/Core/Combat/EnemyLoot.cs
-  artifactKey: Guid(8f543baabe0056c4f903a01b0b32e282) Importer(2089858483,192608db42251d675da83286b1cce702)
-Start importing Assets/Scripts/Core/Combat/EnemyLoot.cs using Guid(8f543baabe0056c4f903a01b0b32e282) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '21c1b595261abd95297da73d7f08dc23') in 0.0495989 seconds
-Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 0
-
-========================================================================
-Received Prepare
-Refreshing native plugins compatible for Editor in 8.69 ms, found 4 plugins.
-Preloading 0 native plugins for Editor in 0.00 ms.
-Unloading 13 Unused Serialized files (Serialized files now loaded: 0)
-Unloading 6901 unused Assets / (4.3 MB). Loaded Objects now: 7665.
-Memory consumption went from 149.6 MB to 145.3 MB.
-Total: 50.530800 ms (FindLiveObjects: 1.917700 ms CreateObjectMapping: 5.624700 ms MarkObjects: 26.904400 ms  DeleteObjects: 16.081500 ms)
-
-Prepare: number of updated asset objects reloaded= 0
-========================================================================
-Received Import Request.
-  Time since last request: 9.170694 seconds.
-  path: Assets/Scripts/Core/Combat/EnemyLoot.cs
-  artifactKey: Guid(8f543baabe0056c4f903a01b0b32e282) Importer(2089858483,192608db42251d675da83286b1cce702)
-Start importing Assets/Scripts/Core/Combat/EnemyLoot.cs using Guid(8f543baabe0056c4f903a01b0b32e282) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '5470628ca43e51c3602158d476cc85c6') in 0.0504121 seconds
-Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 0
-
-========================================================================
-Received Prepare
-Refreshing native plugins compatible for Editor in 6.80 ms, found 4 plugins.
-Preloading 0 native plugins for Editor in 0.00 ms.
-Unloading 13 Unused Serialized files (Serialized files now loaded: 0)
-Unloading 6901 unused Assets / (3.6 MB). Loaded Objects now: 7665.
-Memory consumption went from 149.6 MB to 146.0 MB.
-Total: 31.239900 ms (FindLiveObjects: 1.961700 ms CreateObjectMapping: 2.867800 ms MarkObjects: 17.789900 ms  DeleteObjects: 8.618100 ms)
-
-Prepare: number of updated asset objects reloaded= 0
-========================================================================
-Received Import Request.
-  Time since last request: 3.741463 seconds.
-  path: Assets/Scripts/Core/Combat/EnemyLoot.cs
-  artifactKey: Guid(8f543baabe0056c4f903a01b0b32e282) Importer(2089858483,192608db42251d675da83286b1cce702)
-Start importing Assets/Scripts/Core/Combat/EnemyLoot.cs using Guid(8f543baabe0056c4f903a01b0b32e282) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: 'a67a4591b743f159c30a6076dd6de561') in 0.031203 seconds
-Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 0
-
-========================================================================
-Received Prepare
-Refreshing native plugins compatible for Editor in 10.10 ms, found 4 plugins.
-Preloading 0 native plugins for Editor in 0.00 ms.
-Unloading 13 Unused Serialized files (Serialized files now loaded: 0)
-Unloading 6901 unused Assets / (4.3 MB). Loaded Objects now: 7665.
-Memory consumption went from 149.6 MB to 145.3 MB.
-Total: 112.242600 ms (FindLiveObjects: 2.052400 ms CreateObjectMapping: 2.361600 ms MarkObjects: 101.313000 ms  DeleteObjects: 6.513300 ms)
-
-Prepare: number of updated asset objects reloaded= 0
-========================================================================
-Received Import Request.
-  Time since last request: 13.255989 seconds.
-  path: Assets/Scripts/Core/Combat/EnemyLoot.cs
-  artifactKey: Guid(8f543baabe0056c4f903a01b0b32e282) Importer(2089858483,192608db42251d675da83286b1cce702)
-Start importing Assets/Scripts/Core/Combat/EnemyLoot.cs using Guid(8f543baabe0056c4f903a01b0b32e282) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: 'a4f3a01f5f34e84b5ffb0eb3a516475d') in 0.0396873 seconds
-Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 0
-
-========================================================================
-Received Prepare
-Refreshing native plugins compatible for Editor in 5.54 ms, found 4 plugins.
-Preloading 0 native plugins for Editor in 0.00 ms.
-Unloading 13 Unused Serialized files (Serialized files now loaded: 0)
-Unloading 6900 unused Assets / (5.0 MB). Loaded Objects now: 7664.
-Memory consumption went from 149.6 MB to 144.6 MB.
-Total: 25.310500 ms (FindLiveObjects: 2.096000 ms CreateObjectMapping: 2.834400 ms MarkObjects: 14.358900 ms  DeleteObjects: 6.018000 ms)
-
-Prepare: number of updated asset objects reloaded= 0
-========================================================================
-Received Prepare
-Refreshing native plugins compatible for Editor in 5.29 ms, found 4 plugins.
-Preloading 0 native plugins for Editor in 0.00 ms.
-Unloading 13 Unused Serialized files (Serialized files now loaded: 0)
-Unloading 6900 unused Assets / (4.8 MB). Loaded Objects now: 7664.
-Memory consumption went from 151.8 MB to 147.0 MB.
-Total: 25.867800 ms (FindLiveObjects: 1.774300 ms CreateObjectMapping: 2.625900 ms MarkObjects: 15.112700 ms  DeleteObjects: 6.352400 ms)
-
-Prepare: number of updated asset objects reloaded= 0
-========================================================================
-Received Import Request.
-  Time since last request: 135.717249 seconds.
-  path: Assets/Scripts/Core/Combat/EnemyData.cs
-  artifactKey: Guid(35976c5b71794394a8685d836a7e97a9) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
-Start importing Assets/Scripts/Core/Combat/EnemyData.cs using Guid(35976c5b71794394a8685d836a7e97a9) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '92672cf458103cd1342a3da14c162553') in 0.0015297 seconds
-Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 0
-
-========================================================================
-Received Import Request.
-  Time since last request: 0.070912 seconds.
-  path: Assets/Scripts/Core/Combat/EnemyData.cs
-  artifactKey: Guid(35976c5b71794394a8685d836a7e97a9) Importer(2089858483,192608db42251d675da83286b1cce702)
-Start importing Assets/Scripts/Core/Combat/EnemyData.cs using Guid(35976c5b71794394a8685d836a7e97a9) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '2f84de90ab8759be46efa7b130482d60') in 0.0426678 seconds
-Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 0
-
-========================================================================
-Received Prepare
-Refreshing native plugins compatible for Editor in 5.82 ms, found 4 plugins.
-Preloading 0 native plugins for Editor in 0.00 ms.
-Unloading 13 Unused Serialized files (Serialized files now loaded: 0)
-Unloading 6901 unused Assets / (5.0 MB). Loaded Objects now: 7665.
-Memory consumption went from 149.6 MB to 144.6 MB.
-Total: 21.342900 ms (FindLiveObjects: 1.847800 ms CreateObjectMapping: 2.154700 ms MarkObjects: 11.604200 ms  DeleteObjects: 5.733900 ms)
-
-Prepare: number of updated asset objects reloaded= 0
-========================================================================
-Received Import Request.
-  Time since last request: 23.349335 seconds.
-  path: Assets/Scripts/Core/Inventory/LootNotificationUI.cs
-  artifactKey: Guid(69bae7dc9532a8b4a959b48a6618597f) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
-Start importing Assets/Scripts/Core/Inventory/LootNotificationUI.cs using Guid(69bae7dc9532a8b4a959b48a6618597f) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: 'fe44225c23f2e8a299a0c9c1e60e03c2') in 0.0037572 seconds
-Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 0
-
-========================================================================
-Received Import Request.
-  Time since last request: 2.447864 seconds.
-  path: Assets/Scripts/Core/Inventory/LootNotificationUI.cs
-  artifactKey: Guid(69bae7dc9532a8b4a959b48a6618597f) Importer(2089858483,192608db42251d675da83286b1cce702)
-Start importing Assets/Scripts/Core/Inventory/LootNotificationUI.cs using Guid(69bae7dc9532a8b4a959b48a6618597f) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: 'aea2a21565fdc6fd6b3a48c8cb1e813e') in 0.2026751 seconds
-Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 0
-
-========================================================================
-Received Prepare
-Refreshing native plugins compatible for Editor in 6.68 ms, found 4 plugins.
-Preloading 0 native plugins for Editor in 0.00 ms.
-Unloading 13 Unused Serialized files (Serialized files now loaded: 0)
-Unloading 6901 unused Assets / (3.7 MB). Loaded Objects now: 7665.
-Memory consumption went from 149.6 MB to 145.9 MB.
-Total: 40.229700 ms (FindLiveObjects: 1.959600 ms CreateObjectMapping: 2.749200 ms MarkObjects: 16.113500 ms  DeleteObjects: 19.405000 ms)
-
-Prepare: number of updated asset objects reloaded= 0
-========================================================================
-Received Import Request.
-  Time since last request: 11.061512 seconds.
-  path: Assets/Scripts/Core/Inventory/LootNotificationUI.cs
-  artifactKey: Guid(69bae7dc9532a8b4a959b48a6618597f) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
-Start importing Assets/Scripts/Core/Inventory/LootNotificationUI.cs using Guid(69bae7dc9532a8b4a959b48a6618597f) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '8b8770f3f60d71251cf7b7fbd9e909c0') in 0.0017112 seconds
-Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 0
-
-========================================================================
-Received Import Request.
-  Time since last request: 0.014805 seconds.
-  path: Assets/Scripts/Core/Inventory/LootNotificationUI.cs
-  artifactKey: Guid(69bae7dc9532a8b4a959b48a6618597f) Importer(2089858483,192608db42251d675da83286b1cce702)
-Start importing Assets/Scripts/Core/Inventory/LootNotificationUI.cs using Guid(69bae7dc9532a8b4a959b48a6618597f) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: 'b497b4455bb00f69cf1aea4b488ad875') in 0.0478802 seconds
-Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 0
-
-========================================================================
-Received Prepare
-Refreshing native plugins compatible for Editor in 6.41 ms, found 4 plugins.
-Preloading 0 native plugins for Editor in 0.00 ms.
-Unloading 13 Unused Serialized files (Serialized files now loaded: 0)
-Unloading 6901 unused Assets / (4.8 MB). Loaded Objects now: 7665.
-Memory consumption went from 149.6 MB to 144.8 MB.
-Total: 91.246300 ms (FindLiveObjects: 2.775600 ms CreateObjectMapping: 3.220100 ms MarkObjects: 66.864100 ms  DeleteObjects: 18.383500 ms)
-
-Prepare: number of updated asset objects reloaded= 0
-========================================================================
-Received Import Request.
-  Time since last request: 11.684971 seconds.
-  path: Assets/Scripts/Core/Inventory/LootNotificationUI.cs
-  artifactKey: Guid(69bae7dc9532a8b4a959b48a6618597f) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
-Start importing Assets/Scripts/Core/Inventory/LootNotificationUI.cs using Guid(69bae7dc9532a8b4a959b48a6618597f) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '33df223b5eb4b65a2da713528b30162f') in 0.0013845 seconds
-Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 0
-
-========================================================================
-Received Import Request.
-  Time since last request: 0.000049 seconds.
-  path: Assets/Scripts/Core/Inventory/LootNotificationUI.cs
-  artifactKey: Guid(69bae7dc9532a8b4a959b48a6618597f) Importer(2089858483,192608db42251d675da83286b1cce702)
-Start importing Assets/Scripts/Core/Inventory/LootNotificationUI.cs using Guid(69bae7dc9532a8b4a959b48a6618597f) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: 'fd033fe7d023897330ef90bfcfaba5f0') in 0.0331777 seconds
-Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 0
-
-========================================================================
-Received Prepare
-Refreshing native plugins compatible for Editor in 10.23 ms, found 4 plugins.
-Preloading 0 native plugins for Editor in 0.00 ms.
-Unloading 13 Unused Serialized files (Serialized files now loaded: 0)
-Unloading 6901 unused Assets / (4.9 MB). Loaded Objects now: 7665.
-Memory consumption went from 149.6 MB to 144.7 MB.
-Total: 42.902300 ms (FindLiveObjects: 8.079000 ms CreateObjectMapping: 3.197800 ms MarkObjects: 24.352700 ms  DeleteObjects: 7.269700 ms)
-
-Prepare: number of updated asset objects reloaded= 0
-========================================================================
-Received Import Request.
-  Time since last request: 20.697385 seconds.
-  path: Assets/Scripts/Core/Inventory/LootNotificationUI.cs
-  artifactKey: Guid(69bae7dc9532a8b4a959b48a6618597f) Importer(2089858483,192608db42251d675da83286b1cce702)
-Start importing Assets/Scripts/Core/Inventory/LootNotificationUI.cs using Guid(69bae7dc9532a8b4a959b48a6618597f) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: 'ec24090d1b94012d694105d2b9879d3b') in 0.0369756 seconds
-Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 0
-
-========================================================================
-Received Prepare
-Refreshing native plugins compatible for Editor in 11.29 ms, found 4 plugins.
-Preloading 0 native plugins for Editor in 0.00 ms.
-Unloading 13 Unused Serialized files (Serialized files now loaded: 0)
-Unloading 6901 unused Assets / (4.8 MB). Loaded Objects now: 7665.
-Memory consumption went from 149.6 MB to 144.8 MB.
-Total: 109.507500 ms (FindLiveObjects: 2.624200 ms CreateObjectMapping: 3.293500 ms MarkObjects: 29.364400 ms  DeleteObjects: 74.222200 ms)
-
-Prepare: number of updated asset objects reloaded= 0
-========================================================================
-Received Import Request.
-  Time since last request: 7.663298 seconds.
-  path: Assets/Scripts/Core/Inventory/LootNotificationUI.cs
-  artifactKey: Guid(69bae7dc9532a8b4a959b48a6618597f) Importer(2089858483,192608db42251d675da83286b1cce702)
-Start importing Assets/Scripts/Core/Inventory/LootNotificationUI.cs using Guid(69bae7dc9532a8b4a959b48a6618597f) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '9e8db1024a12417163cd77502352cfa6') in 0.0313161 seconds
-Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 0
-
-========================================================================
-Received Prepare
-Refreshing native plugins compatible for Editor in 5.99 ms, found 4 plugins.
-Preloading 0 native plugins for Editor in 0.00 ms.
-Unloading 13 Unused Serialized files (Serialized files now loaded: 0)
-Unloading 6901 unused Assets / (3.6 MB). Loaded Objects now: 7665.
-Memory consumption went from 149.6 MB to 145.9 MB.
-Total: 40.439600 ms (FindLiveObjects: 3.014800 ms CreateObjectMapping: 2.627900 ms MarkObjects: 28.042100 ms  DeleteObjects: 6.751700 ms)
-
-Prepare: number of updated asset objects reloaded= 0
-========================================================================
-Received Import Request.
-  Time since last request: 3.084057 seconds.
-  path: Assets/Scripts/Core/Inventory/LootNotificationUI.cs
-  artifactKey: Guid(69bae7dc9532a8b4a959b48a6618597f) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
-Start importing Assets/Scripts/Core/Inventory/LootNotificationUI.cs using Guid(69bae7dc9532a8b4a959b48a6618597f) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '461472ff135a3c1c64db985d050a36e1') in 0.0014087 seconds
-Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 0
-
-========================================================================
-Received Import Request.
-  Time since last request: 0.645632 seconds.
-  path: Assets/Scripts/Core/Inventory/LootNotificationUI.cs
-  artifactKey: Guid(69bae7dc9532a8b4a959b48a6618597f) Importer(2089858483,192608db42251d675da83286b1cce702)
-Start importing Assets/Scripts/Core/Inventory/LootNotificationUI.cs using Guid(69bae7dc9532a8b4a959b48a6618597f) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '62e8e8d2ba7a7e1e5a6277d07f710a8a') in 0.0519109 seconds
-Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 0
-
-========================================================================
-Received Prepare
-Refreshing native plugins compatible for Editor in 6.11 ms, found 4 plugins.
-Preloading 0 native plugins for Editor in 0.00 ms.
-Unloading 13 Unused Serialized files (Serialized files now loaded: 0)
-Unloading 6901 unused Assets / (3.8 MB). Loaded Objects now: 7665.
-Memory consumption went from 149.6 MB to 145.8 MB.
-Total: 43.424900 ms (FindLiveObjects: 2.242100 ms CreateObjectMapping: 3.207700 ms MarkObjects: 31.801100 ms  DeleteObjects: 6.171100 ms)
-
-Prepare: number of updated asset objects reloaded= 0
-========================================================================
-Received Import Request.
-  Time since last request: 3.026691 seconds.
-  path: Assets/Scripts/Core/Inventory/LootNotificationUI.cs
-  artifactKey: Guid(69bae7dc9532a8b4a959b48a6618597f) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
-Start importing Assets/Scripts/Core/Inventory/LootNotificationUI.cs using Guid(69bae7dc9532a8b4a959b48a6618597f) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '8b6ccbf62ec380ac0c303c27f7c94997') in 0.0013865 seconds
-Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 0
-
-========================================================================
-Received Import Request.
-  Time since last request: 1.222205 seconds.
-  path: Assets/Scripts/Core/Inventory/LootNotificationUI.cs
-  artifactKey: Guid(69bae7dc9532a8b4a959b48a6618597f) Importer(2089858483,192608db42251d675da83286b1cce702)
-Start importing Assets/Scripts/Core/Inventory/LootNotificationUI.cs using Guid(69bae7dc9532a8b4a959b48a6618597f) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: 'dc4bbeb24a3f795c737f2daed0fa5a7b') in 0.0317311 seconds
-Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 0
-
-========================================================================
-Received Prepare
-Refreshing native plugins compatible for Editor in 5.89 ms, found 4 plugins.
-Preloading 0 native plugins for Editor in 0.00 ms.
-Unloading 13 Unused Serialized files (Serialized files now loaded: 0)
-Unloading 6901 unused Assets / (4.6 MB). Loaded Objects now: 7665.
-Memory consumption went from 149.6 MB to 145.0 MB.
-Total: 42.227000 ms (FindLiveObjects: 2.109400 ms CreateObjectMapping: 2.378400 ms MarkObjects: 30.530900 ms  DeleteObjects: 7.204700 ms)
-
-Prepare: number of updated asset objects reloaded= 0
-========================================================================
-Received Import Request.
-  Time since last request: 57.653976 seconds.
-  path: Assets/Scripts/Core/Combat/CombatManager.cs
-  artifactKey: Guid(aa4ac9d84d5a24c44a2b4f9d02c6e4ba) Importer(2089858483,192608db42251d675da83286b1cce702)
-Start importing Assets/Scripts/Core/Combat/CombatManager.cs using Guid(aa4ac9d84d5a24c44a2b4f9d02c6e4ba) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: 'dc48282d3b45646ff875035edbd89a04') in 0.0371489 seconds
-Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 0
-
-========================================================================
-Received Prepare
-Refreshing native plugins compatible for Editor in 5.55 ms, found 4 plugins.
-Preloading 0 native plugins for Editor in 0.00 ms.
-Unloading 13 Unused Serialized files (Serialized files now loaded: 0)
-Unloading 6901 unused Assets / (5.2 MB). Loaded Objects now: 7665.
-Memory consumption went from 149.6 MB to 144.4 MB.
-Total: 63.897100 ms (FindLiveObjects: 2.125900 ms CreateObjectMapping: 1.925200 ms MarkObjects: 52.291200 ms  DeleteObjects: 7.552100 ms)
-
-Prepare: number of updated asset objects reloaded= 0
-========================================================================
-Received Import Request.
-  Time since last request: 9.095792 seconds.
-  path: Assets/Scripts/Core/Combat/CombatManager.cs
-  artifactKey: Guid(aa4ac9d84d5a24c44a2b4f9d02c6e4ba) Importer(2089858483,192608db42251d675da83286b1cce702)
-Start importing Assets/Scripts/Core/Combat/CombatManager.cs using Guid(aa4ac9d84d5a24c44a2b4f9d02c6e4ba) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '218f4e9fc4f23666bbdef3cc617aac9c') in 0.0364631 seconds
-Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 0
-
-========================================================================
-Received Prepare
-Refreshing native plugins compatible for Editor in 5.36 ms, found 4 plugins.
-Preloading 0 native plugins for Editor in 0.00 ms.
-Unloading 13 Unused Serialized files (Serialized files now loaded: 0)
-Unloading 6901 unused Assets / (3.7 MB). Loaded Objects now: 7665.
-Memory consumption went from 149.6 MB to 145.9 MB.
-Total: 37.450000 ms (FindLiveObjects: 1.994300 ms CreateObjectMapping: 8.360900 ms MarkObjects: 19.510300 ms  DeleteObjects: 7.581700 ms)
-
-Prepare: number of updated asset objects reloaded= 0
-========================================================================
-Received Prepare
-Refreshing native plugins compatible for Editor in 4.40 ms, found 4 plugins.
-Preloading 0 native plugins for Editor in 0.00 ms.
-Unloading 13 Unused Serialized files (Serialized files now loaded: 0)
-Unloading 6901 unused Assets / (4.8 MB). Loaded Objects now: 7665.
-Memory consumption went from 151.8 MB to 147.0 MB.
-Total: 26.913800 ms (FindLiveObjects: 2.027500 ms CreateObjectMapping: 2.429600 ms MarkObjects: 15.817800 ms  DeleteObjects: 6.636200 ms)
-
-Prepare: number of updated asset objects reloaded= 0
-========================================================================
-Received Import Request.
-  Time since last request: 57.306567 seconds.
-  path: Assets/Scripts/Core/Combat/CombatManager.cs
-  artifactKey: Guid(aa4ac9d84d5a24c44a2b4f9d02c6e4ba) Importer(2089858483,192608db42251d675da83286b1cce702)
-Start importing Assets/Scripts/Core/Combat/CombatManager.cs using Guid(aa4ac9d84d5a24c44a2b4f9d02c6e4ba) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '6b9db3b2d6aa3586ef6a343fe2064a5c') in 0.0302849 seconds
-Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 0
-
-========================================================================
-Received Prepare
-Refreshing native plugins compatible for Editor in 7.90 ms, found 4 plugins.
-Preloading 0 native plugins for Editor in 0.00 ms.
-Unloading 13 Unused Serialized files (Serialized files now loaded: 0)
-Unloading 6901 unused Assets / (5.0 MB). Loaded Objects now: 7665.
-Memory consumption went from 149.6 MB to 144.6 MB.
-Total: 35.477200 ms (FindLiveObjects: 2.996900 ms CreateObjectMapping: 3.237000 ms MarkObjects: 20.303100 ms  DeleteObjects: 8.937400 ms)
-
-Prepare: number of updated asset objects reloaded= 0
-========================================================================
-Received Import Request.
-  Time since last request: 36.360999 seconds.
-  path: Assets/Scripts/Core/Combat/CombatManager.cs
-  artifactKey: Guid(aa4ac9d84d5a24c44a2b4f9d02c6e4ba) Importer(2089858483,192608db42251d675da83286b1cce702)
-Start importing Assets/Scripts/Core/Combat/CombatManager.cs using Guid(aa4ac9d84d5a24c44a2b4f9d02c6e4ba) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '42b179d34b4f75e1a9c34619ccf49cc4') in 0.0490352 seconds
-Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 0
-
-========================================================================
-Received Prepare
-Refreshing native plugins compatible for Editor in 6.80 ms, found 4 plugins.
-Preloading 0 native plugins for Editor in 0.00 ms.
-Unloading 13 Unused Serialized files (Serialized files now loaded: 0)
-Unloading 6901 unused Assets / (5.2 MB). Loaded Objects now: 7665.
-Memory consumption went from 149.6 MB to 144.4 MB.
-Total: 31.365000 ms (FindLiveObjects: 2.215000 ms CreateObjectMapping: 3.372700 ms MarkObjects: 15.447100 ms  DeleteObjects: 10.326400 ms)
-
-Prepare: number of updated asset objects reloaded= 0
-========================================================================
-Received Import Request.
-  Time since last request: 71.068263 seconds.
-  path: Assets/Scripts/Core/Combat/CombatManager.cs
-  artifactKey: Guid(aa4ac9d84d5a24c44a2b4f9d02c6e4ba) Importer(2089858483,192608db42251d675da83286b1cce702)
-Start importing Assets/Scripts/Core/Combat/CombatManager.cs using Guid(aa4ac9d84d5a24c44a2b4f9d02c6e4ba) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: 'f823244ccdea827878ccd09b912d68c3') in 0.0466639 seconds
-Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 0
-
-========================================================================
-Received Prepare
-Refreshing native plugins compatible for Editor in 44.11 ms, found 4 plugins.
-Preloading 0 native plugins for Editor in 0.00 ms.
-Unloading 13 Unused Serialized files (Serialized files now loaded: 0)
-Unloading 6901 unused Assets / (4.9 MB). Loaded Objects now: 7665.
-Memory consumption went from 149.6 MB to 144.7 MB.
-Total: 49.207800 ms (FindLiveObjects: 2.350000 ms CreateObjectMapping: 22.108200 ms MarkObjects: 18.316200 ms  DeleteObjects: 6.431600 ms)
-
-Prepare: number of updated asset objects reloaded= 0
-========================================================================
-Received Import Request.
-  Time since last request: 15.615796 seconds.
-  path: Assets/Scripts/Core/Combat/CombatManager.cs
-  artifactKey: Guid(aa4ac9d84d5a24c44a2b4f9d02c6e4ba) Importer(2089858483,192608db42251d675da83286b1cce702)
-Start importing Assets/Scripts/Core/Combat/CombatManager.cs using Guid(aa4ac9d84d5a24c44a2b4f9d02c6e4ba) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: 'c57a94a4e19a8f26c2fd45b181120ddb') in 0.0991289 seconds
-Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 0
-
-========================================================================
-Received Prepare
-Refreshing native plugins compatible for Editor in 5.57 ms, found 4 plugins.
-Preloading 0 native plugins for Editor in 0.00 ms.
-Unloading 13 Unused Serialized files (Serialized files now loaded: 0)
-Unloading 6901 unused Assets / (4.2 MB). Loaded Objects now: 7665.
-Memory consumption went from 149.6 MB to 145.4 MB.
-Total: 27.916600 ms (FindLiveObjects: 2.061900 ms CreateObjectMapping: 1.465600 ms MarkObjects: 16.508400 ms  DeleteObjects: 7.878500 ms)
-
-Prepare: number of updated asset objects reloaded= 0
-========================================================================
-Received Import Request.
-  Time since last request: 7.262163 seconds.
-  path: Assets/Scripts/Core/Combat/CombatManager.cs
-  artifactKey: Guid(aa4ac9d84d5a24c44a2b4f9d02c6e4ba) Importer(2089858483,192608db42251d675da83286b1cce702)
-Start importing Assets/Scripts/Core/Combat/CombatManager.cs using Guid(aa4ac9d84d5a24c44a2b4f9d02c6e4ba) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '297058de7a9548f60563ffc73aa8ad11') in 0.0390203 seconds
-Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 0
-
-========================================================================
-Received Prepare
-Refreshing native plugins compatible for Editor in 4.81 ms, found 4 plugins.
-Preloading 0 native plugins for Editor in 0.00 ms.
-Unloading 13 Unused Serialized files (Serialized files now loaded: 0)
-Unloading 6901 unused Assets / (4.2 MB). Loaded Objects now: 7665.
-Memory consumption went from 149.6 MB to 145.4 MB.
-Total: 40.073400 ms (FindLiveObjects: 1.797500 ms CreateObjectMapping: 15.186900 ms MarkObjects: 15.230200 ms  DeleteObjects: 7.856100 ms)
-
-Prepare: number of updated asset objects reloaded= 0
-========================================================================
-Received Import Request.
-  Time since last request: 19.495760 seconds.
-  path: Assets/Scripts/Core/Combat/CombatManager.cs
-  artifactKey: Guid(aa4ac9d84d5a24c44a2b4f9d02c6e4ba) Importer(2089858483,192608db42251d675da83286b1cce702)
-Start importing Assets/Scripts/Core/Combat/CombatManager.cs using Guid(aa4ac9d84d5a24c44a2b4f9d02c6e4ba) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '965645549af8f31a863bdd1fe7d06ac6') in 0.0402998 seconds
-Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 0
-
-========================================================================
-Received Prepare
-Refreshing native plugins compatible for Editor in 5.07 ms, found 4 plugins.
-Preloading 0 native plugins for Editor in 0.00 ms.
-Unloading 13 Unused Serialized files (Serialized files now loaded: 0)
-Unloading 6901 unused Assets / (5.7 MB). Loaded Objects now: 7665.
-Memory consumption went from 149.6 MB to 143.9 MB.
-Total: 41.925700 ms (FindLiveObjects: 2.677000 ms CreateObjectMapping: 7.647800 ms MarkObjects: 24.733700 ms  DeleteObjects: 6.864300 ms)
-
-Prepare: number of updated asset objects reloaded= 0
-========================================================================
-Received Import Request.
-  Time since last request: 37.056339 seconds.
-  path: Assets/Scripts/Core/Combat/CombatManager.cs
-  artifactKey: Guid(aa4ac9d84d5a24c44a2b4f9d02c6e4ba) Importer(2089858483,192608db42251d675da83286b1cce702)
-Start importing Assets/Scripts/Core/Combat/CombatManager.cs using Guid(aa4ac9d84d5a24c44a2b4f9d02c6e4ba) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '295ee6c651702d9af8c03a6fbb796134') in 0.0318776 seconds
-Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 0
-
-========================================================================
-Received Prepare
-Refreshing native plugins compatible for Editor in 22.30 ms, found 4 plugins.
-Preloading 0 native plugins for Editor in 0.00 ms.
-Unloading 13 Unused Serialized files (Serialized files now loaded: 0)
-Unloading 6901 unused Assets / (4.2 MB). Loaded Objects now: 7665.
-Memory consumption went from 149.6 MB to 145.4 MB.
-Total: 37.692600 ms (FindLiveObjects: 2.033300 ms CreateObjectMapping: 4.534000 ms MarkObjects: 24.548200 ms  DeleteObjects: 6.575200 ms)
-
-Prepare: number of updated asset objects reloaded= 0
-========================================================================
-Received Import Request.
-  Time since last request: 16.689227 seconds.
-  path: Assets/Scripts/Core/Combat/CombatManager.cs
-  artifactKey: Guid(aa4ac9d84d5a24c44a2b4f9d02c6e4ba) Importer(2089858483,192608db42251d675da83286b1cce702)
-Start importing Assets/Scripts/Core/Combat/CombatManager.cs using Guid(aa4ac9d84d5a24c44a2b4f9d02c6e4ba) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: 'd2f4f73c7812a6b58f6983196805bcf7') in 0.0424131 seconds
-Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 0
-
-========================================================================
-Received Prepare
-Refreshing native plugins compatible for Editor in 5.29 ms, found 4 plugins.
-Preloading 0 native plugins for Editor in 0.00 ms.
-Unloading 13 Unused Serialized files (Serialized files now loaded: 0)
-Unloading 6901 unused Assets / (4.6 MB). Loaded Objects now: 7665.
-Memory consumption went from 149.6 MB to 145.1 MB.
-Total: 21.331200 ms (FindLiveObjects: 1.388300 ms CreateObjectMapping: 1.990200 ms MarkObjects: 13.246600 ms  DeleteObjects: 4.703800 ms)
-
-Prepare: number of updated asset objects reloaded= 0
-========================================================================
-Received Import Request.
-  Time since last request: 122.441767 seconds.
-  path: Assets/Scripts/Core/Combat/EnemyLoot.cs
-  artifactKey: Guid(8f543baabe0056c4f903a01b0b32e282) Importer(2089858483,192608db42251d675da83286b1cce702)
-Start importing Assets/Scripts/Core/Combat/EnemyLoot.cs using Guid(8f543baabe0056c4f903a01b0b32e282) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: 'da5c109e37904e2b187f059d9ad9c794') in 0.0427315 seconds
-Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 0
-
-========================================================================
-Received Prepare
-Refreshing native plugins compatible for Editor in 5.59 ms, found 4 plugins.
-Preloading 0 native plugins for Editor in 0.00 ms.
-Unloading 13 Unused Serialized files (Serialized files now loaded: 0)
-Unloading 6901 unused Assets / (4.5 MB). Loaded Objects now: 7665.
-Memory consumption went from 149.6 MB to 145.1 MB.
-Total: 22.453800 ms (FindLiveObjects: 1.678600 ms CreateObjectMapping: 1.424600 ms MarkObjects: 14.573500 ms  DeleteObjects: 4.774900 ms)
-
-Prepare: number of updated asset objects reloaded= 0
-========================================================================
-Received Import Request.
-  Time since last request: 11.267344 seconds.
-  path: Assets/Scripts/Core/Combat/EnemyLoot.cs
-  artifactKey: Guid(8f543baabe0056c4f903a01b0b32e282) Importer(2089858483,192608db42251d675da83286b1cce702)
-Start importing Assets/Scripts/Core/Combat/EnemyLoot.cs using Guid(8f543baabe0056c4f903a01b0b32e282) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: 'ca0188235f23b558fdbcc81328f4d2fd') in 0.0328469 seconds
-Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 0
-
-========================================================================
-Received Prepare
-Refreshing native plugins compatible for Editor in 4.79 ms, found 4 plugins.
-Preloading 0 native plugins for Editor in 0.00 ms.
-Unloading 13 Unused Serialized files (Serialized files now loaded: 0)
-Unloading 6901 unused Assets / (4.7 MB). Loaded Objects now: 7665.
-Memory consumption went from 149.6 MB to 144.9 MB.
-Total: 21.749400 ms (FindLiveObjects: 1.161600 ms CreateObjectMapping: 0.953200 ms MarkObjects: 13.672800 ms  DeleteObjects: 5.959800 ms)
-
-Prepare: number of updated asset objects reloaded= 0
-========================================================================
-Received Import Request.
-  Time since last request: 6.864703 seconds.
-  path: Assets/Scripts/Core/Combat/EnemyLoot.cs
-  artifactKey: Guid(8f543baabe0056c4f903a01b0b32e282) Importer(2089858483,192608db42251d675da83286b1cce702)
-Start importing Assets/Scripts/Core/Combat/EnemyLoot.cs using Guid(8f543baabe0056c4f903a01b0b32e282) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: 'f8be4bdf322c8bf3aa117881ea6cd799') in 0.0348932 seconds
-Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 0
-
-========================================================================
-Received Prepare
-Refreshing native plugins compatible for Editor in 5.96 ms, found 4 plugins.
-Preloading 0 native plugins for Editor in 0.00 ms.
-Unloading 13 Unused Serialized files (Serialized files now loaded: 0)
-Unloading 6901 unused Assets / (5.1 MB). Loaded Objects now: 7665.
-Memory consumption went from 149.6 MB to 144.5 MB.
-Total: 25.747600 ms (FindLiveObjects: 1.670600 ms CreateObjectMapping: 1.514100 ms MarkObjects: 14.190300 ms  DeleteObjects: 8.370200 ms)
-
-Prepare: number of updated asset objects reloaded= 0
-========================================================================
-Received Import Request.
-  Time since last request: 3.741145 seconds.
-  path: Assets/Scripts/Core/Combat/EnemyLoot.cs
-  artifactKey: Guid(8f543baabe0056c4f903a01b0b32e282) Importer(2089858483,192608db42251d675da83286b1cce702)
-Start importing Assets/Scripts/Core/Combat/EnemyLoot.cs using Guid(8f543baabe0056c4f903a01b0b32e282) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '03140141bc511054423947c86b4ea6a1') in 0.057185 seconds
-Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 0
-
-========================================================================
-Received Prepare
-Refreshing native plugins compatible for Editor in 4.89 ms, found 4 plugins.
-Preloading 0 native plugins for Editor in 0.00 ms.
-Unloading 13 Unused Serialized files (Serialized files now loaded: 0)
-Unloading 6901 unused Assets / (4.5 MB). Loaded Objects now: 7665.
-Memory consumption went from 149.6 MB to 145.1 MB.
-Total: 21.004900 ms (FindLiveObjects: 1.961100 ms CreateObjectMapping: 2.335200 ms MarkObjects: 10.821200 ms  DeleteObjects: 5.884200 ms)
-
-Prepare: number of updated asset objects reloaded= 0
-========================================================================
-Received Import Request.
-  Time since last request: 20.698328 seconds.
-  path: Assets/Scripts/Core/Combat/EnemyLoot.cs
-  artifactKey: Guid(8f543baabe0056c4f903a01b0b32e282) Importer(2089858483,192608db42251d675da83286b1cce702)
-Start importing Assets/Scripts/Core/Combat/EnemyLoot.cs using Guid(8f543baabe0056c4f903a01b0b32e282) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '126e388262ea77854f530352d51314da') in 0.032627 seconds
-Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 0
-
-========================================================================
-Received Prepare
-Refreshing native plugins compatible for Editor in 5.52 ms, found 4 plugins.
-Preloading 0 native plugins for Editor in 0.00 ms.
-Unloading 13 Unused Serialized files (Serialized files now loaded: 0)
-Unloading 6901 unused Assets / (4.9 MB). Loaded Objects now: 7665.
-Memory consumption went from 149.6 MB to 144.7 MB.
-Total: 24.477100 ms (FindLiveObjects: 1.554300 ms CreateObjectMapping: 1.885900 ms MarkObjects: 14.610300 ms  DeleteObjects: 6.424400 ms)
-
-Prepare: number of updated asset objects reloaded= 0
-========================================================================
-Received Import Request.
-  Time since last request: 5.955018 seconds.
-  path: Assets/Scripts/Core/Combat/EnemyLoot.cs
-  artifactKey: Guid(8f543baabe0056c4f903a01b0b32e282) Importer(2089858483,192608db42251d675da83286b1cce702)
-Start importing Assets/Scripts/Core/Combat/EnemyLoot.cs using Guid(8f543baabe0056c4f903a01b0b32e282) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '3eca3e8f5c68ad499a6d08cdc2527056') in 0.0330667 seconds
-Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 0
-
-========================================================================
-Received Prepare
-Refreshing native plugins compatible for Editor in 5.16 ms, found 4 plugins.
-Preloading 0 native plugins for Editor in 0.00 ms.
-Unloading 13 Unused Serialized files (Serialized files now loaded: 0)
-Unloading 6901 unused Assets / (4.7 MB). Loaded Objects now: 7665.
-Memory consumption went from 149.6 MB to 144.9 MB.
-Total: 23.393300 ms (FindLiveObjects: 1.644400 ms CreateObjectMapping: 1.944600 ms MarkObjects: 13.709200 ms  DeleteObjects: 6.093000 ms)
-
-Prepare: number of updated asset objects reloaded= 0
-========================================================================
-Received Import Request.
-  Time since last request: 2.825011 seconds.
-  path: Assets/Scripts/Core/Combat/EnemyLoot.cs
-  artifactKey: Guid(8f543baabe0056c4f903a01b0b32e282) Importer(2089858483,192608db42251d675da83286b1cce702)
-Start importing Assets/Scripts/Core/Combat/EnemyLoot.cs using Guid(8f543baabe0056c4f903a01b0b32e282) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: 'e737681dc7ecd7d5e07b36dd08aa4b36') in 0.0415462 seconds
-Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 0
-
-========================================================================
-Received Prepare
-Refreshing native plugins compatible for Editor in 5.96 ms, found 4 plugins.
-Preloading 0 native plugins for Editor in 0.00 ms.
-Unloading 13 Unused Serialized files (Serialized files now loaded: 0)
-Unloading 6901 unused Assets / (4.5 MB). Loaded Objects now: 7665.
-Memory consumption went from 149.6 MB to 145.1 MB.
-Total: 23.892000 ms (FindLiveObjects: 1.457500 ms CreateObjectMapping: 2.010200 ms MarkObjects: 14.790800 ms  DeleteObjects: 5.631300 ms)
-
-Prepare: number of updated asset objects reloaded= 0
-========================================================================
-Received Import Request.
-  Time since last request: 93.997362 seconds.
-  path: Assets/Scripts/Core/Inventory/LootNotificationUI.cs
-  artifactKey: Guid(69bae7dc9532a8b4a959b48a6618597f) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
-Start importing Assets/Scripts/Core/Inventory/LootNotificationUI.cs using Guid(69bae7dc9532a8b4a959b48a6618597f) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '18c100bf64307ba1eb3c5717254d5888') in 0.0013754 seconds
-Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 0
-
-========================================================================
-Received Import Request.
-  Time since last request: 0.067860 seconds.
-  path: Assets/Scripts/Core/Inventory/LootNotificationUI.cs
-  artifactKey: Guid(69bae7dc9532a8b4a959b48a6618597f) Importer(2089858483,192608db42251d675da83286b1cce702)
-Start importing Assets/Scripts/Core/Inventory/LootNotificationUI.cs using Guid(69bae7dc9532a8b4a959b48a6618597f) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '7b05d6ac072f5fb271bb95c34eaea15b') in 0.0422497 seconds
-Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 0
-
-========================================================================
-Received Prepare
-Refreshing native plugins compatible for Editor in 4.86 ms, found 4 plugins.
-Preloading 0 native plugins for Editor in 0.00 ms.
-Unloading 13 Unused Serialized files (Serialized files now loaded: 0)
-Unloading 6901 unused Assets / (4.5 MB). Loaded Objects now: 7665.
-Memory consumption went from 149.6 MB to 145.1 MB.
-Total: 24.125800 ms (FindLiveObjects: 1.125100 ms CreateObjectMapping: 1.769700 ms MarkObjects: 15.279700 ms  DeleteObjects: 5.949000 ms)
-
-Prepare: number of updated asset objects reloaded= 0
-========================================================================
-Received Import Request.
-  Time since last request: 11.568198 seconds.
-  path: Assets/Scripts/Core/Inventory/LootNotificationUI.cs
-  artifactKey: Guid(69bae7dc9532a8b4a959b48a6618597f) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
-Start importing Assets/Scripts/Core/Inventory/LootNotificationUI.cs using Guid(69bae7dc9532a8b4a959b48a6618597f) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '3c8ab7c0d1d86bf0eb3652e2f28d1847') in 0.0012903 seconds
-Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 0
-
-========================================================================
-Received Import Request.
-  Time since last request: 0.186924 seconds.
-  path: Assets/Scripts/Core/Inventory/LootNotificationUI.cs
-  artifactKey: Guid(69bae7dc9532a8b4a959b48a6618597f) Importer(2089858483,192608db42251d675da83286b1cce702)
-Start importing Assets/Scripts/Core/Inventory/LootNotificationUI.cs using Guid(69bae7dc9532a8b4a959b48a6618597f) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: 'b462f572b893885dbc67952b59402aa0') in 0.034091 seconds
-Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 0
-
-========================================================================
-Received Prepare
-Begin MonoManager ReloadAssembly
-[Licensing::Client] Successfully resolved entitlement details
-DirectoryNotFoundException: Could not find a part of the path "C:\Users\johnt\Desktop\Programming\Project\C# - .NET Framework\Unity\Whispers-of-the-Night\Gecenin Fısıltıları\Library\PackageCache\com.unity.collections@d49facba0036\Unity.Collections.Tests\System.Runtime.CompilerServices.Unsafe\System.Runtime.CompilerServices.Unsafe.dll"
-  at System.IO.FileStream..ctor (System.String path, System.IO.FileMode mode, System.IO.FileAccess access, System.IO.FileShare share, System.Int32 bufferSize, System.Boolean anonymous, System.IO.FileOptions options) [0x0019e] in <59bd7c40c082431db25e1e728ab62789>:0 
-  at System.IO.FileStream..ctor (System.String path, System.IO.FileMode mode, System.IO.FileAccess access, System.IO.FileShare share) [0x00000] in <59bd7c40c082431db25e1e728ab62789>:0 
-  at (wrapper remoting-invoke-with-check) System.IO.FileStream..ctor(string,System.IO.FileMode,System.IO.FileAccess,System.IO.FileShare)
-  at Mono.Cecil.ModuleDefinition.GetFileStream (System.String fileName, System.IO.FileMode mode, System.IO.FileAccess access, System.IO.FileShare share) [0x00006] in <4e339395f8074c75847e518298d9c5fd>:0 
-  at Mono.Cecil.ModuleDefinition.ReadModule (System.String fileName, Mono.Cecil.ReaderParameters parameters) [0x00008] in <4e339395f8074c75847e518298d9c5fd>:0 
-  at Mono.Cecil.AssemblyDefinition.ReadAssembly (System.String fileName, Mono.Cecil.ReaderParameters parameters) [0x00000] in <4e339395f8074c75847e518298d9c5fd>:0 
-  at UnityEditor.AssemblyValidation.LoadAssemblyDefinitions (System.String[] assemblyPaths, System.String[] searchPaths) [0x00048] in <8081513dc2364383b8289d30d2169b2e>:0 
-  at UnityEditor.AssemblyValidation.ValidateAssemblies (System.String[] assemblyPaths, System.Boolean enableLogging) [0x00007] in <8081513dc2364383b8289d30d2169b2e>:0 
-
-- Loaded All Assemblies, in  1.315 seconds
-Refreshing native plugins compatible for Editor in 3.44 ms, found 4 plugins.
-Native extension for UWP target not found
-Native extension for WindowsStandalone target not found
-[Package Manager] Failed to launch server process. Reason: Unity was launched with the -noUpm command-line argument
-[Package Manager] Unable to send message (not connected to server process).
-[Package Manager] Cannot connect to Unity Package Manager local server
-Mono: successfully reloaded assembly
-- Finished resetting the current domain, in  1.787 seconds
-Domain Reload Profiling: 3101ms
-	BeginReloadAssembly (423ms)
-		ExecutionOrderSort (0ms)
-		DisableScriptedObjects (31ms)
-		BackupInstance (0ms)
-		ReleaseScriptingObjects (0ms)
-		CreateAndSetChildDomain (113ms)
-	RebuildCommonClasses (77ms)
-	RebuildNativeTypeToScriptingClass (24ms)
-	initialDomainReloadingComplete (61ms)
-	LoadAllAssembliesAndSetupDomain (727ms)
-		LoadAssemblies (460ms)
-		RebuildTransferFunctionScriptingTraits (0ms)
-		AnalyzeDomain (446ms)
-			TypeCache.Refresh (21ms)
-				TypeCache.ScanAssembly (3ms)
-			BuildScriptInfoCaches (396ms)
-			ResolveRequiredComponents (22ms)
-	FinalizeReload (1788ms)
-		ReleaseScriptCaches (0ms)
-		RebuildScriptCaches (0ms)
-		SetupLoadedEditorAssemblies (1482ms)
-			LogAssemblyErrors (0ms)
-			InitializePlatformSupportModulesInManaged (4ms)
-			SetLoadedEditorAssemblies (10ms)
-			BeforeProcessingInitializeOnLoad (304ms)
-			ProcessInitializeOnLoadAttributes (1031ms)
-			ProcessInitializeOnLoadMethodAttributes (120ms)
-			AfterProcessingInitializeOnLoad (13ms)
-			EditorAssembliesLoaded (1ms)
-		ExecutionOrderSort2 (0ms)
-		AwakeInstancesAfterBackupRestoration (29ms)
-Refreshing native plugins compatible for Editor in 4.48 ms, found 4 plugins.
-Preloading 0 native plugins for Editor in 0.00 ms.
-Unloading 13 Unused Serialized files (Serialized files now loaded: 0)
-Unloading 6913 unused Assets / (4.7 MB). Loaded Objects now: 7668.
-Memory consumption went from 149.4 MB to 144.7 MB.
-Total: 15.354000 ms (FindLiveObjects: 1.101800 ms CreateObjectMapping: 1.062400 ms MarkObjects: 9.375400 ms  DeleteObjects: 3.812200 ms)
-
-Prepare: number of updated asset objects reloaded= 0
-AssetImportWorkerClient::OnTransportError - code=10054 error=Varolan bir ba�lant� uzaktaki bir ana bilgisayar taraf�ndan zorla kapat�ld�.
+Editor requested this worker to shutdown with reason: Scaling down because of idle timeout
+AssetImportWorker is now disconnected from the server
+Process exiting
+Exiting without the bug reporter. Application will terminate with return code 0

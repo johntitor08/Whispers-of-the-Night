@@ -87,6 +87,7 @@ GameObject:
   - component: {fileID: 7107658868436512386}
   - component: {fileID: 6357088024871943188}
   - component: {fileID: 7019720796561705038}
+  - component: {fileID: 1304205093628422195}
   m_Layer: 5
   m_Name: ModernTimeCanvas
   m_TagString: Untagged
@@ -177,6 +178,33 @@ MonoBehaviour:
   m_BlockingMask:
     serializedVersion: 2
     m_Bits: 4294967295
+--- !u!114 &1304205093628422195
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 4735561131697996991}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: da757e5b91af53647a3cb4518fe3def9, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::TimeUI
+  phaseText: {fileID: 2363919778435395997}
+  dayCounterText: {fileID: 3068516792634218154}
+  phaseIcon: {fileID: 320422536068650261}
+  progressBar: {fileID: 4783399979226806079}
+  morningIcon: {fileID: 21300000, guid: ec690613e765ece4796f1b669a671c4c, type: 3}
+  noonIcon: {fileID: 21300000, guid: 260bf8ca5ab65c14bad86c31fbec81e6, type: 3}
+  eveningIcon: {fileID: 21300000, guid: 260bf8ca5ab65c14bad86c31fbec81e6, type: 3}
+  nightIcon: {fileID: 21300000, guid: 59df9481f82dfcc408f4e72507c2da46, type: 3}
+  morningColor: {r: 1, g: 0.9, b: 0.7, a: 1}
+  noonColor: {r: 1, g: 1, b: 0.9, a: 1}
+  eveningColor: {r: 1, g: 0.6, b: 0.4, a: 1}
+  nightColor: {r: 0.4, g: 0.4, b: 0.7, a: 1}
+  showDayCounter: 1
+  showProgressBar: 1
+  animateTransitions: 1
 --- !u!1 &5055462273808056120
 GameObject:
   m_ObjectHideFlags: 0
@@ -589,7 +617,8 @@ PrefabInstance:
       propertyPath: dayCounterText
       value: 
       objectReference: {fileID: 3068516792634218154}
-    m_RemovedComponents: []
+    m_RemovedComponents:
+    - {fileID: 6571093080196364565, guid: 4c430d74725657a4b88e20b42381f558, type: 3}
     m_RemovedGameObjects: []
     m_AddedGameObjects:
     - targetCorrespondingSourceObject: {fileID: 1887928461165278927, guid: 4c430d74725657a4b88e20b42381f558, type: 3}

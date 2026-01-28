@@ -13,7 +13,6 @@ GameObject:
   - component: {fileID: 8417059271317049902}
   - component: {fileID: 686643230633886638}
   - component: {fileID: 3694022049830662054}
-  - component: {fileID: 304942372816096648}
   m_Layer: 5
   m_Name: Combat
   m_TagString: Untagged
@@ -146,22 +145,6 @@ MonoBehaviour:
   pulseAmount: 0.1
   hoverSound: {fileID: 0}
   clickSound: {fileID: 0}
---- !u!114 &304942372816096648
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 828982503196461611}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 1bbe50c49c50e1140a1cd84ec4a9ba1d, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::CombatTrigger
-  enemy: {fileID: 11400000, guid: b74446eb8e0535e4d89142a5d15123e3, type: 2}
-  oneTimeOnly: 1
-  requirePlayerInRange: 0
-  interactionPrompt: {fileID: 0}
 --- !u!1 &2857766026896658184
 GameObject:
   m_ObjectHideFlags: 0

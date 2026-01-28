@@ -53,7 +53,6 @@ public class ClickableIcon : MonoBehaviour, IPointerEnterHandler, IPointerExitHa
     public void OnPointerEnter(PointerEventData eventData)
     {
         if (!enableHoverEffect) return;
-
         isHovering = true;
         StopAllCoroutines();
         StartCoroutine(ScaleEffect(hoverScale, hoverDuration));
@@ -67,7 +66,6 @@ public class ClickableIcon : MonoBehaviour, IPointerEnterHandler, IPointerExitHa
     public void OnPointerExit(PointerEventData eventData)
     {
         if (!enableHoverEffect) return;
-
         isHovering = false;
         StopAllCoroutines();
         StartCoroutine(ScaleEffect(1f, hoverDuration));
@@ -79,7 +77,6 @@ public class ClickableIcon : MonoBehaviour, IPointerEnterHandler, IPointerExitHa
     public void OnPointerClick(PointerEventData eventData)
     {
         if (!enableClickEffect) return;
-
         StartCoroutine(ClickEffect());
         PlaySound(clickSound);
     }
@@ -103,11 +100,11 @@ public class ClickableIcon : MonoBehaviour, IPointerEnterHandler, IPointerExitHa
 
     System.Collections.IEnumerator ClickEffect()
     {
+        if (gameObject == null) yield break;
         Vector3 currentScale = transform.localScale;
         Vector3 clickedScale = originalScale * clickScale;
-
-        // Shrink
         float elapsed = 0f;
+        
         while (elapsed < clickDuration)
         {
             elapsed += Time.deltaTime;
@@ -116,11 +113,9 @@ public class ClickableIcon : MonoBehaviour, IPointerEnterHandler, IPointerExitHa
             yield return null;
         }
 
-        // Return to hover or normal scale
         float targetScale = isHovering ? hoverScale : 1f;
         Vector3 endScale = originalScale * targetScale;
-
-        elapsed = 0f;
+        
         while (elapsed < clickDuration)
         {
             elapsed += Time.deltaTime;

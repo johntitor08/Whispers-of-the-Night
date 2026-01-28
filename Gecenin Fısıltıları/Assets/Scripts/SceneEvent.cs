@@ -5,10 +5,10 @@ using UnityEngine.UI;
 public class SceneEvent : MonoBehaviour
 {
     private static readonly WaitForSeconds _waitForSeconds0_5 = new(0.5f);
+    public static SceneEvent Instance { get; private set; }
     bool hasTriggered = false;
     bool canTrigger = false;
-
-    public static SceneEvent Instance { get; private set; }
+    public ItemDatabase itemDatabase;
 
     [Header("Dialogues")]
     public DialogueNode scene2AStartDialogueNode;
@@ -36,8 +36,11 @@ public class SceneEvent : MonoBehaviour
     public GameObject inventoryPanel;
     public GameObject shopPanel;
     public GameObject mapPanel;
-    public GameObject combatPanel;
+    public GameObject combatMapPanel;
     public GameObject equipmentPanel;
+
+    [Header("Enemies")]
+    public GameObject[] enemies;
 
     [Header("Icon Settings")]
     public bool closeOtherPanelsOnOpen = true;
@@ -54,6 +57,9 @@ public class SceneEvent : MonoBehaviour
 
         Instance = this;
         DontDestroyOnLoad(gameObject);
+
+        if (itemDatabase != null)
+            itemDatabase.SetInstance();
     }
 
     private void Start()
@@ -71,6 +77,12 @@ public class SceneEvent : MonoBehaviour
 
         SetupIconButtons();
         HideAllPanels();
+        profilePanel.SetActive(false);
+        inventoryPanel.SetActive(false);
+        shopPanel.SetActive(false);
+        mapPanel.SetActive(false);
+        combatMapPanel.SetActive(false);
+        equipmentPanel.SetActive(false);
     }
 
     void SetupIconButtons()
@@ -88,7 +100,7 @@ public class SceneEvent : MonoBehaviour
             mapIcon.onClick.AddListener(() => TogglePanel(mapPanel, "Map"));
 
         if (combatIcon != null)
-            combatIcon.onClick.AddListener(() => TogglePanel(combatPanel, "Combat"));
+            combatIcon.onClick.AddListener(() => TogglePanel(combatMapPanel, "Combat"));
 
         if (equipmentIcon != null)
             equipmentIcon.onClick.AddListener(() => TogglePanel(equipmentPanel, "Equipment"));
@@ -131,8 +143,8 @@ public class SceneEvent : MonoBehaviour
         if (mapPanel != null)
             mapPanel.SetActive(false);
 
-        if (combatPanel != null)
-            combatPanel.SetActive(false);
+        if (combatMapPanel != null)
+            combatMapPanel.SetActive(false);
 
         if (equipmentPanel != null)
             equipmentPanel.SetActive(false);
@@ -176,7 +188,7 @@ public class SceneEvent : MonoBehaviour
     public void OpenInventory() => OpenPanel(inventoryPanel, "Inventory");
     public void OpenShop() => OpenPanel(shopPanel, "Shop");
     public void OpenMap() => OpenPanel(mapPanel, "Map");
-    public void OpenCombat() => OpenPanel(combatPanel, "Combat");
+    public void OpenCombat() => OpenPanel(combatMapPanel, "Combat");
     public void OpenEquipment() => OpenPanel(equipmentPanel, "Equipment");
 
     void OpenPanel(GameObject panel, string panelName)

@@ -114,7 +114,7 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0.5, y: 0.5}
   m_AnchorMax: {x: 0.5, y: 0.5}
-  m_AnchoredPosition: {x: 100, y: -100}
+  m_AnchoredPosition: {x: 250, y: -100}
   m_SizeDelta: {x: 600, y: 300}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!1 &371303140742492057
@@ -151,7 +151,7 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0.5, y: 0}
   m_AnchorMax: {x: 0.5, y: 0}
-  m_AnchoredPosition: {x: 100, y: 50}
+  m_AnchoredPosition: {x: 250, y: 50}
   m_SizeDelta: {x: 600, y: 100}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!1 &908432479202742122
@@ -799,7 +799,7 @@ RectTransform:
   m_AnchorMin: {x: 0.5, y: 1}
   m_AnchorMax: {x: 0.5, y: 1}
   m_AnchoredPosition: {x: 0, y: -150}
-  m_SizeDelta: {x: 1280.4, y: 300}
+  m_SizeDelta: {x: 1280, y: 300}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!1 &3584759786722855680
 GameObject:
@@ -833,10 +833,10 @@ RectTransform:
   m_Children: []
   m_Father: {fileID: 5840974479577845129}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
-  m_AnchorMin: {x: 1, y: 0.5}
-  m_AnchorMax: {x: 1, y: 0.5}
-  m_AnchoredPosition: {x: -550, y: 0}
-  m_SizeDelta: {x: 750, y: 240}
+  m_AnchorMin: {x: 1, y: 1}
+  m_AnchorMax: {x: 1, y: 1}
+  m_AnchoredPosition: {x: -400, y: -162.5}
+  m_SizeDelta: {x: 800, y: 275}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!222 &588031626939818280
 CanvasRenderer:
@@ -1339,10 +1339,10 @@ RectTransform:
   m_Children: []
   m_Father: {fileID: 5840974479577845129}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
-  m_AnchorMin: {x: 0, y: 0.5}
-  m_AnchorMax: {x: 0, y: 0.5}
-  m_AnchoredPosition: {x: 200, y: 0}
-  m_SizeDelta: {x: 300, y: 200}
+  m_AnchorMin: {x: 0, y: 1}
+  m_AnchorMax: {x: 0, y: 1}
+  m_AnchoredPosition: {x: 250, y: -162.5}
+  m_SizeDelta: {x: 425, y: 275}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!222 &8488248349822068568
 CanvasRenderer:
@@ -1685,21 +1685,96 @@ MonoBehaviour:
   allowNumbers: 0
   allowSpecialCharacters: 0
   randomNames:
-  - Kahraman
-  - "Yi\u011Fit"
-  - Aslan
-  - Ejder
-  - "\u015E\xF6valye"
-  - Cesur
-  - "G\xFC\xE7l\xFC"
-  - "H\u0131zl\u0131"
-  - "Ak\u0131ll\u0131"
-  - Bilge
-  - "Sava\u015F\xE7\u0131"
-  - Koruyucu
-  - "\xD6zg\xFCr"
-  - Zafer
-  - Umut
+  - Raven
+  - Blaze
+  - Shadow
+  - Storm
+  - Ash
+  - Viper
+  - Fang
+  - Drake
+  - Phoenix
+  - Ghost
+  - Onyx
+  - Nova
+  - Reaper
+  - Wolf
+  - Hawk
+  - Valor
+  - Iron
+  - Steel
+  - Crusader
+  - Knightfall
+  - Bulwark
+  - Sentinel
+  - Warden
+  - Paladin
+  - Vanguard
+  - Shade
+  - Night
+  - Blade
+  - Silent
+  - Rift
+  - Specter
+  - Venom
+  - Whisper
+  - Obsidian
+  - Hex
+  - Void
+  - Arcane
+  - Eclipse
+  - Runeblade
+  - Frost
+  - Inferno
+  - Aether
+  - Oracle
+  - Zephyr
+  - Tempest
+  - Titan
+  - Colossus
+  - Juggernaut
+  - Phantom
+  - Mirage
+  - Cipher
+  - NovaStrike
+  - ShadowFang
+  - CrimsonWolf
+  - SilverHawk
+  - GoldenDragon
+  - DarkPhoenix
+  - StormRider
+  - LunarKnight
+  - SolarFlare
+  - ThunderClaw
+  - BlazingArrow
+  - FrostBite
+  - VenomousViper
+  - SilentShadow
+  - ObsidianBlade
+  - ArcaneMage
+  - VoidWalker
+  - NightStalker
+  - RiftRunner
+  - SpectralWraith
+  - CelestialGuardian
+  - GalacticRanger
+  - CosmicSorcerer
+  - StellarWarrior
+  - QuantumAssassin
+  - NeonNinja
+  - CyberSamurai
+  - TechnoMage
+  - DigitalDruid
+  - PixelPaladin
+  - VirtualValkyrie
+  - MatrixMonk
+  - DataDemon
+  - CodeCrusader
+  - ScriptSage
+  - BinaryBerserker
+  - AlgorithmArcher
+  - LogicLancer
+  - SyntaxSwordsman
   confirmSound: {fileID: 0}
   errorSound: {fileID: 0}
   typeSound: {fileID: 0}
@@ -1917,7 +1992,7 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0, y: 0}
   m_AnchorMax: {x: 0, y: 0}
-  m_AnchoredPosition: {x: 200, y: 200}
+  m_AnchoredPosition: {x: 300, y: 200}
   m_SizeDelta: {x: 400, y: 400}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!1 &6695576305784739471
