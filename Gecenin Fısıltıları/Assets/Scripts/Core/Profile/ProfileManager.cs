@@ -32,6 +32,12 @@ public class ProfileManager : MonoBehaviour
         else Destroy(gameObject);
     }
 
+    void Start()
+    {
+        if (SaveSystem.CachedData != null)
+            return;
+    }
+
     public void AddExperience(int amount)
     {
         profile.experience += amount;
@@ -89,5 +95,17 @@ public class ProfileManager : MonoBehaviour
         profile.playerName = name;
         OnProfileChanged?.Invoke();
         SaveSystem.SaveGame();
+    }
+
+    public void ApplySave(PlayerProfile saved)
+    {
+        profile.playerName = saved.playerName;
+        profile.level = saved.level;
+        profile.experience = saved.experience;
+        profile.experienceToNextLevel = saved.experienceToNextLevel;
+        profile.currency = saved.currency;
+        profile.profileIconID = saved.profileIconID;
+        OnCurrencyChanged?.Invoke();
+        OnProfileChanged?.Invoke();
     }
 }

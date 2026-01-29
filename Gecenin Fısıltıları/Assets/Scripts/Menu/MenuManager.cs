@@ -1,12 +1,22 @@
-using UnityEngine;
+﻿using UnityEngine;
 using UnityEngine.UI;
 using UnityEngine.SceneManagement;
 using System.Collections.Generic;
 using System;
+using System.Collections;
 
 public class MenuManager : MonoBehaviour
 {
+    private static readonly WaitForSeconds _waitForSeconds0_5 = new(0.5f);
     public static MenuManager Instance;
+    private readonly Stack<GameObject> menuStack = new();
+    private GameObject currentMenu;
+    private bool isPaused = false;
+    public static event Action<string> OnMenuOpened;
+    public static event Action<string> OnMenuClosed;
+    public static event Action OnGameStarted;
+    public static event Action OnGamePaused;
+    public static event Action OnGameResumed;
 
     [Header("Menus")]
     public GameObject mainMenu;
@@ -34,20 +44,8 @@ public class MenuManager : MonoBehaviour
     public AudioClip menuCloseSound;
 
     [Header("Settings")]
-    public string gameSceneName = "GameScene";
-    public bool pauseOnMenuOpen = true;
+    public string mainMenuSceneName = "MainMenu";
     public KeyCode pauseKey = KeyCode.Escape;
-
-    private Stack<GameObject> menuStack = new();
-    private GameObject currentMenu;
-    private bool isPaused = false;
-
-    // Events
-    public static event Action<string> OnMenuOpened;
-    //public static event Action<string> OnMenuClosed;
-    public static event Action OnGameStarted;
-    public static event Action OnGamePaused;
-    public static event Action OnGameResumed;
 
     void Awake()
     {
@@ -66,36 +64,24 @@ public class MenuManager : MonoBehaviour
     void Start()
     {
         SetupButtons();
+        UpdateContinueButton();
 
-        // Show main menu on start
-        ShowMainMenu();
-
-        // Hide loading screen
         if (loadingScreen != null)
             loadingScreen.SetActive(false);
-
-        // Check if save exists for continue button
-        UpdateContinueButton();
     }
 
     void Update()
     {
-        // Pause menu toggle
-        if (Input.GetKeyDown(pauseKey))
+        if (Input.GetKeyDown(pauseKey) &&
+            SceneManager.GetActiveScene().name != mainMenuSceneName)
         {
-            if (SceneManager.GetActiveScene().name == gameSceneName)
-            {
-                if (isPaused)
-                    ResumeGame();
-                else
-                    PauseGame();
-            }
+            if (isPaused) ResumeGame();
+            else PauseGame();
         }
     }
 
     void SetupButtons()
     {
-        // Main Menu Buttons
         if (newGameButton != null)
             newGameButton.onClick.AddListener(OnNewGameClicked);
 
@@ -108,7 +94,6 @@ public class MenuManager : MonoBehaviour
         if (quitButton != null)
             quitButton.onClick.AddListener(OnQuitClicked);
 
-        // Pause Menu Buttons
         if (resumeButton != null)
             resumeButton.onClick.AddListener(ResumeGame);
 
@@ -116,75 +101,59 @@ public class MenuManager : MonoBehaviour
             mainMenuButton.onClick.AddListener(ReturnToMainMenu);
     }
 
-    public void ShowMainMenu()
-    {
-        HideAllMenus();
-        ShowMenu(mainMenu, "MainMenu");
-    }
-
     public void OnNewGameClicked()
     {
         PlayButtonSound();
 
-        // Confirm dialog if save exists
-        if (HasSaveFile())
+        if (SaveSystem.HasSaveFile() && ConfirmationDialog.Instance != null)
         {
-            ConfirmationDialog.Instance?.Show(
-                "Start New Game?",
-                "This will overwrite your current save. Continue?",
-                () => StartNewGame(),
+            ConfirmationDialog.Instance.Show(
+                "New Game",
+                "This will overwrite your save. Continue?",
+                StartNewGame,
                 null
             );
         }
-        else
-        {
-            StartNewGame();
-        }
+        else StartNewGame();
     }
 
     void StartNewGame()
     {
-        // Reset all game data
-        if (SaveSystem.HasSaveFile())
-        {
-            SaveSystem.DeleteSave();
-        }
-
-        // Reset managers
+        SaveSystem.DeleteSave();
         ResetGameManagers();
-
-        // Load game scene
+        Time.timeScale = 1f;
         OnGameStarted?.Invoke();
-        LoadScene(gameSceneName);
+        StartCoroutine(LoadSceneAsync("GameScene"));
     }
 
     public void OnContinueClicked()
     {
         PlayButtonSound();
 
-        if (HasSaveFile())
+        if (!SaveSystem.HasSaveFile())
         {
-            LoadScene(gameSceneName, () => SaveSystem.LoadGame());
+            Debug.LogWarning("No save file found.");
+            return;
         }
-        else
-        {
-            Debug.LogWarning("No save file found!");
-        }
+
+        Time.timeScale = 1f;
+        SaveSystem.LoadGame();
     }
 
     public void OnSettingsClicked()
     {
         PlayButtonSound();
-        ShowMenu(settingsMenu, "SettingsMenu");
+        ShowMenu(settingsMenu, "Settings");
     }
 
     public void OnQuitClicked()
     {
         PlayButtonSound();
+        if (ConfirmationDialog.Instance == null) return;
 
-        ConfirmationDialog.Instance?.Show(
-            "Quit Game?",
-            "Are you sure you want to quit?",
+        ConfirmationDialog.Instance.Show(
+            "Quit Game",
+            "Are you sure?",
             QuitGame,
             null
         );
@@ -193,214 +162,146 @@ public class MenuManager : MonoBehaviour
     public void PauseGame()
     {
         if (isPaused) return;
-
         isPaused = true;
         Time.timeScale = 0f;
-
-        ShowMenu(pauseMenu, "PauseMenu");
+        ShowMenu(pauseMenu, "Pause");
         OnGamePaused?.Invoke();
-
-        Debug.Log("Game Paused");
     }
 
     public void ResumeGame()
     {
         if (!isPaused) return;
-
         isPaused = false;
         Time.timeScale = 1f;
-
         HideMenu(pauseMenu);
         OnGameResumed?.Invoke();
-
-        Debug.Log("Game Resumed");
     }
 
     public void ReturnToMainMenu()
     {
         PlayButtonSound();
+        if (ConfirmationDialog.Instance == null) return;
 
-        ConfirmationDialog.Instance?.Show(
-            "Return to Main Menu?",
-            "Unsaved progress will be lost. Continue?",
+        ConfirmationDialog.Instance.Show(
+            "Main Menu",
+            "Unsaved progress will be lost.",
             () =>
             {
-                isPaused = false;
                 Time.timeScale = 1f;
-                LoadScene("MainMenu");
+                StartCoroutine(LoadSceneAsync(mainMenuSceneName));
             },
             null
         );
     }
 
-    void ShowMenu(GameObject menu, string menuName)
+    void ShowMenu(GameObject menu, string name)
     {
         if (menu == null) return;
 
-        // Hide current menu
-        if (currentMenu != null && currentMenu != menu)
+        if (currentMenu != null)
         {
             menuStack.Push(currentMenu);
             currentMenu.SetActive(false);
         }
 
-        // Show new menu
         menu.SetActive(true);
         currentMenu = menu;
-
         PlaySound(menuOpenSound);
-        OnMenuOpened?.Invoke(menuName);
-
-        Debug.Log($"Opened menu: {menuName}");
+        OnMenuOpened?.Invoke(name);
     }
 
     void HideMenu(GameObject menu)
     {
         if (menu == null) return;
-
         menu.SetActive(false);
 
-        // Show previous menu if exists
-        if (menuStack.Count > 0)
-        {
-            currentMenu = menuStack.Pop();
+        currentMenu =
+            menuStack.Count > 0 ? menuStack.Pop() : null;
+
+        if (currentMenu != null)
             currentMenu.SetActive(true);
-        }
-        else
-        {
-            currentMenu = null;
-        }
 
         PlaySound(menuCloseSound);
     }
 
     void HideAllMenus()
     {
-        if (mainMenu != null) mainMenu.SetActive(false);
-        if (settingsMenu != null) settingsMenu.SetActive(false);
-        if (pauseMenu != null) pauseMenu.SetActive(false);
+        if (mainMenu == null &&
+            settingsMenu == null &&
+            pauseMenu == null)
+            return;
 
+        mainMenu.SetActive(false);
+        settingsMenu.SetActive(false);
+        pauseMenu.SetActive(false);
         menuStack.Clear();
         currentMenu = null;
     }
 
-    public void GoBack()
+    IEnumerator LoadSceneAsync(string sceneName)
     {
-        PlayButtonSound();
-
-        if (menuStack.Count > 0)
-        {
-            HideMenu(currentMenu);
-        }
-        else
-        {
-            ShowMainMenu();
-        }
-    }
-
-    public void LoadScene(string sceneName, Action onComplete = null)
-    {
-        StartCoroutine(LoadSceneAsync(sceneName, onComplete));
-    }
-
-    System.Collections.IEnumerator LoadSceneAsync(string sceneName, Action onComplete)
-    {
-        // Show loading screen
         if (loadingScreen != null)
             loadingScreen.SetActive(true);
 
         HideAllMenus();
 
-        // Start loading
-        AsyncOperation operation = SceneManager.LoadSceneAsync(sceneName);
-        operation.allowSceneActivation = false;
+        AsyncOperation op =
+            SceneManager.LoadSceneAsync(sceneName);
+        op.allowSceneActivation = false;
 
-        while (!operation.isDone)
+        while (op.progress < 0.9f)
         {
-            float progress = Mathf.Clamp01(operation.progress / 0.9f);
+            float p = Mathf.Clamp01(op.progress / 0.9f);
+            if (loadingBar) loadingBar.value = p;
 
-            // Update loading UI
-            if (loadingBar != null)
-                loadingBar.value = progress;
-
-            if (loadingText != null)
-                loadingText.text = $"Loading... {Mathf.Round(progress * 100)}%";
-
-            // Check if loading is complete
-            if (operation.progress >= 0.9f)
-            {
-                // Wait for input or auto-continue
-                yield return new WaitForSeconds(0.5f);
-                operation.allowSceneActivation = true;
-            }
+            if (loadingText)
+                loadingText.text = $"Loading {Mathf.RoundToInt(p * 100)}%";
 
             yield return null;
         }
 
-        // Hide loading screen
+        yield return _waitForSeconds0_5;
+        op.allowSceneActivation = true;
+        while (!op.isDone) yield return null;
+        
         if (loadingScreen != null)
             loadingScreen.SetActive(false);
-
-        // Callback
-        onComplete?.Invoke();
-
-        Debug.Log($"Loaded scene: {sceneName}");
     }
 
     void UpdateContinueButton()
     {
         if (continueButton != null)
-        {
-            continueButton.interactable = HasSaveFile();
-        }
-    }
-
-    bool HasSaveFile()
-    {
-        return SaveSystem.HasSaveFile();
+            continueButton.interactable =
+                SaveSystem.HasSaveFile();
     }
 
     void ResetGameManagers()
     {
-        // Reset all game managers to initial state
-        if (PlayerStats.Instance != null)
-            PlayerStats.Instance.ResetAllToBase();
+        if (PlayerStats.Instance == null ||
+            InventoryManager.Instance == null)
+            return;
 
-        if (InventoryManager.Instance != null)
-            InventoryManager.Instance.Clear();
-
-        if (QuestManager.Instance != null)
-        {
-            // Clear quests (implementation depends on your QuestManager)
-        }
-
+        PlayerStats.Instance.ResetAllToBase();
+        InventoryManager.Instance.Clear();
         StoryFlags.flags.Clear();
     }
 
     void QuitGame()
     {
-        Debug.Log("Quitting game...");
-
-#if UNITY_EDITOR
-        UnityEditor.EditorApplication.isPlaying = false;
-#else
-            Application.Quit();
-#endif
+        Application.Quit();
     }
 
-    void PlayButtonSound()
-    {
-        PlaySound(buttonClickSound);
-    }
+    void PlayButtonSound() => PlaySound(buttonClickSound);
 
     void PlaySound(AudioClip clip)
     {
-        if (clip != null && Camera.main != null)
-        {
-            AudioSource.PlayClipAtPoint(clip, Camera.main.transform.position, 0.5f);
-        }
+        if (clip && Camera.main)
+            AudioSource.PlayClipAtPoint(
+                clip,
+                Camera.main.transform.position,
+                0.5f
+            );
     }
 
     public bool IsPaused() => isPaused;
-    public GameObject GetCurrentMenu() => currentMenu;
 }

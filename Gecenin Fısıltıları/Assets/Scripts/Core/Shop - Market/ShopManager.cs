@@ -1,4 +1,5 @@
-﻿using System.Collections.Generic;
+﻿using System;
+using System.Collections.Generic;
 using UnityEngine;
 
 public class ShopManager : MonoBehaviour
@@ -19,132 +20,50 @@ public class ShopManager : MonoBehaviour
 
         Instance = this;
         DontDestroyOnLoad(gameObject);
-        InitializeStock();
+        InitializeDefaultStock();
     }
 
-    void InitializeStock()
+    void InitializeDefaultStock()
     {
-        if (!LoadShopStock(out List<ShopStockData> savedStock))
-        {
-            stock.Clear();
+        stock.Clear();
 
-            foreach (var item in shopItems)
-            {
-                if (!item.unlimitedStock)
-                    stock[item.item.itemID] = item.stockAmount;
-            }
-        }
-        else
+        foreach (var item in shopItems)
         {
-            stock.Clear();
+            if (item == null || item.item == null) continue;
 
-            foreach (var s in savedStock)
-                stock[s.itemID] = s.amount;
+            if (!item.unlimitedStock)
+                stock[item.item.itemID] = item.stockAmount;
         }
     }
 
-    public bool CanBuy(ShopItemData shopItem)
+    public void ApplyLoadedStock(
+        List<string> ids,
+        List<int> amounts
+    )
     {
-        if (shopItem == null || shopItem.item == null || ProfileManager.Instance == null)
-            return false;
+        if (ids == null || amounts == null) return;
 
-        var profile = ProfileManager.Instance.profile;
-        bool meetsLevel = profile.level >= shopItem.requiredLevel;
-        bool meetsFlag = !shopItem.requiresFlag || StoryFlags.Has(shopItem.requiredFlag);
-        bool hasCurrency = profile.currency >= shopItem.price;
-        bool hasStock = shopItem.unlimitedStock || GetStock(shopItem.item.itemID) > 0;
-        return meetsLevel && meetsFlag && hasCurrency && hasStock;
-    }
+        stock.Clear();
 
-    public bool BuyItem(ShopItemData shopItem)
-    {
-        if (shopItem == null || shopItem.item == null)
+        for (int i = 0; i < ids.Count && i < amounts.Count; i++)
         {
-            Debug.LogError("ShopItem null!");
-            return false;
+            stock[ids[i]] = amounts[i];
         }
-
-        if (!CanBuy(shopItem))
-            return false;
-
-        if (!shopItem.unlimitedStock && !TryReduceStock(shopItem.item.itemID))
-        {
-            Debug.LogWarning($"Stock yetersiz: {shopItem.item.itemName}");
-            return false;
-        }
-
-        if (!ProfileManager.Instance.SpendCurrency(shopItem.price))
-        {
-            Debug.LogWarning($"Para yetersiz: {shopItem.price} gold gerekli");
-            return false;
-        }
-
-        InventoryManager.Instance.AddItem(shopItem.item, 1);
-        Debug.Log($"Satın alındı: {shopItem.item.itemName}");
-        return true;
-    }
-
-    public bool CanSell(ItemData item, int quantity)
-    {
-        if (InventoryManager.Instance == null || item == null) return false;
-        return InventoryManager.Instance.GetQuantity(item) >= quantity;
-    }
-
-    public bool SellItem(ItemData item, int quantity, float sellRatio)
-    {
-        if (!CanSell(item, quantity) || sellRatio <= 0f) return false;
-        int price = Mathf.RoundToInt(item.basePrice * sellRatio) * quantity;
-        InventoryManager.Instance.RemoveItem(item, quantity);
-        ProfileManager.Instance.AddCurrency(price);
-        Debug.Log($"Satıldı: {item.itemName} x{quantity} = {price} gold");
-        return true;
-    }
-
-    public int GetStock(string itemID)
-    {
-        return stock.TryGetValue(itemID, out int s) ? s : -1;
-    }
-
-    public bool TryReduceStock(string itemID, int amount = 1)
-    {
-        if (!stock.TryGetValue(itemID, out int current) || current < amount)
-            return false;
-
-        stock[itemID] = current - amount;
-        return true;
-    }
-
-    public void SetStock(string itemID, int amount)
-    {
-        if (stock.ContainsKey(itemID))
-            stock[itemID] = amount;
-        else
-            stock.Add(itemID, amount);
-    }
-
-    [System.Serializable]
-    public class ShopStockData
-    {
-        public string itemID;
-        public int amount;
-    }
-
-    public List<ShopStockData> GetStockDataForSave()
-    {
-        List<ShopStockData> list = new();
-
-        foreach (var kvp in stock)
-            list.Add(new ShopStockData { itemID = kvp.Key, amount = kvp.Value });
-
-        return list;
     }
 
     public bool LoadShopStock(out List<ShopStockData> savedStock)
     {
         savedStock = null;
-        if (!SaveSystem.HasSaveFile()) return false;
+
+        if (!SaveSystem.HasSaveFile())
+            return false;
+
         SaveData data = SaveSystem.LoadShopStockData();
-        if (data == null || data.shopStockIDs == null || data.shopStockAmounts == null) return false;
+        if (data == null) return false;
+
+        if (data.shopStockIDs == null || data.shopStockAmounts == null)
+            return false;
+
         savedStock = new List<ShopStockData>();
 
         for (int i = 0; i < data.shopStockIDs.Count && i < data.shopStockAmounts.Count; i++)
@@ -158,4 +77,121 @@ public class ShopManager : MonoBehaviour
 
         return true;
     }
+
+
+    public bool CanBuy(ShopItemData shopItem)
+    {
+        if (shopItem == null || shopItem.item == null ||
+            ProfileManager.Instance == null)
+            return false;
+
+        var profile = ProfileManager.Instance.profile;
+
+        bool meetsLevel = profile.level >= shopItem.requiredLevel;
+        bool meetsFlag =
+            !shopItem.requiresFlag ||
+            StoryFlags.Has(shopItem.requiredFlag);
+
+        bool hasCurrency =
+            profile.currency >= shopItem.price;
+
+        bool hasStock =
+            shopItem.unlimitedStock ||
+            GetStock(shopItem.item.itemID) > 0;
+
+        return meetsLevel && meetsFlag && hasCurrency && hasStock;
+    }
+
+    public bool BuyItem(ShopItemData shopItem)
+    {
+        if (!CanBuy(shopItem)) return false;
+
+        if (!shopItem.unlimitedStock &&
+            !TryReduceStock(shopItem.item.itemID))
+            return false;
+
+        if (!ProfileManager.Instance
+            .SpendCurrency(shopItem.price))
+            return false;
+
+        InventoryManager.Instance
+            .AddItem(shopItem.item, 1);
+
+        SaveSystem.SaveGame();
+        return true;
+    }
+
+    public bool CanSell(ItemData item, int quantity)
+    {
+        return item != null &&
+               InventoryManager.Instance
+                   .GetQuantity(item) >= quantity;
+    }
+
+    public bool SellItem(
+        ItemData item,
+        int quantity,
+        float sellRatio
+    )
+    {
+        if (!CanSell(item, quantity)) return false;
+
+        int price =
+            Mathf.RoundToInt(item.basePrice * sellRatio)
+            * quantity;
+
+        InventoryManager.Instance
+            .RemoveItem(item, quantity);
+
+        ProfileManager.Instance.AddCurrency(price);
+
+        SaveSystem.SaveGame();
+        return true;
+    }
+
+    public int GetStock(string itemID)
+    {
+        return stock.TryGetValue(itemID, out int s)
+            ? s
+            : -1;
+    }
+
+    public bool TryReduceStock(string itemID, int amount = 1)
+    {
+        if (!stock.TryGetValue(itemID, out int current) ||
+            current < amount)
+            return false;
+
+        stock[itemID] = current - amount;
+        return true;
+    }
+
+    public void SetStock(string itemID, int amount)
+    {
+        stock[itemID] = amount;
+    }
+
+    public List<ShopStockData> GetStockDataForSave()
+    {
+        List<ShopStockData> list = new();
+
+        foreach (var kvp in stock)
+        {
+            list.Add(new ShopStockData
+            {
+                itemID = kvp.Key,
+                amount = kvp.Value
+            });
+        }
+
+        return list;
+    }
+}
+
+
+[Serializable]
+public class ShopStockData
+{
+    public string itemID;
+    public int amount;
 }

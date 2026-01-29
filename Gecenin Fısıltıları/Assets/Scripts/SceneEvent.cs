@@ -83,6 +83,9 @@ public class SceneEvent : MonoBehaviour
         mapPanel.SetActive(false);
         combatMapPanel.SetActive(false);
         equipmentPanel.SetActive(false);
+
+        if (SaveSystem.CachedData != null)
+            SaveSystem.ApplyLoadedData(SaveSystem.CachedData);
     }
 
     void SetupIconButtons()

@@ -10,6 +10,7 @@ public class GameStartNameInput : MonoBehaviour
     private static readonly WaitForSeconds _waitForSeconds0_5 = new(0.5f);
     public static GameStartNameInput Instance;
     private bool typewriterFinished = false;
+    private bool hasStarted = false;
 
     [Header("Panels")]
     public GameObject nameInputPanel;
@@ -140,8 +141,6 @@ public class GameStartNameInput : MonoBehaviour
     public bool useTypewriterEffect = true;
     public float typewriterSpeed = 0.05f;
 
-    private bool hasStarted = false;
-
     void Awake()
     {
         if (Instance == null)
@@ -194,29 +193,20 @@ public class GameStartNameInput : MonoBehaviour
 
     void CheckExistingProfile()
     {
-        // Check if player already has a name
-        if (ProfileManager.Instance != null)
+        if (SaveSystem.HasSaveFile())
         {
-            string existingName = ProfileManager.Instance.profile.playerName;
+            if (nameInputPanel != null)
+                nameInputPanel.SetActive(false);
 
-            if (!string.IsNullOrEmpty(existingName) && existingName != "Player")
-            {
-                // Player already has a name, skip name input
-                StartGame(existingName);
-                return;
-            }
+            return;
         }
 
-        // Show name input panel
         if (nameInputPanel != null)
         {
             nameInputPanel.SetActive(true);
 
-            // Focus on input field
             if (nameInputField != null)
-            {
                 StartCoroutine(FocusInputField());
-            }
         }
     }
 

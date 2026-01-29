@@ -6,18 +6,17 @@ using System;
 public class ConfirmationDialog : MonoBehaviour
 {
     public static ConfirmationDialog Instance;
+    private Action onConfirm;
+    private Action onCancel;
 
     [Header("UI Elements")]
-    public GameObject dialogPanel;
+    public GameObject confirmationPanel;
     public TextMeshProUGUI titleText;
     public TextMeshProUGUI messageText;
     public Button confirmButton;
     public Button cancelButton;
     public TextMeshProUGUI confirmButtonText;
     public TextMeshProUGUI cancelButtonText;
-
-    private Action onConfirm;
-    private Action onCancel;
 
     void Awake()
     {
@@ -30,8 +29,8 @@ public class ConfirmationDialog : MonoBehaviour
             Destroy(gameObject);
         }
 
-        if (dialogPanel != null)
-            dialogPanel.SetActive(false);
+        if (confirmationPanel != null)
+            confirmationPanel.SetActive(false);
     }
 
     void Start()
@@ -54,8 +53,8 @@ public class ConfirmationDialog : MonoBehaviour
         onConfirm = confirmAction;
         onCancel = cancelAction;
 
-        if (dialogPanel != null)
-            dialogPanel.SetActive(true);
+        if (confirmationPanel != null)
+            confirmationPanel.SetActive(true);
     }
 
     void OnConfirmClicked()
@@ -72,8 +71,8 @@ public class ConfirmationDialog : MonoBehaviour
 
     void Hide()
     {
-        if (dialogPanel != null)
-            dialogPanel.SetActive(false);
+        if (confirmationPanel != null)
+            confirmationPanel.SetActive(false);
     }
 
     public void SetButtonText(string confirm = "Yes", string cancel = "No")

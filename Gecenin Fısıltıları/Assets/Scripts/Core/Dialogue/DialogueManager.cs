@@ -266,7 +266,8 @@ public class DialogueManager : MonoBehaviour
             btn.onClick.AddListener(() => SelectChoice(localChoice));
         }
 
-        choicesParent.gameObject.SetActive(true);
+        if (choicesParent != null)
+            choicesParent.gameObject.SetActive(true);
     }
 
     bool CanShowChoice(DialogueChoice choice)

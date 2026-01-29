@@ -7,44 +7,51 @@ using UnityEngine.SceneManagement;
 
 public static class SaveSystem
 {
-    private static string Path => Application.persistentDataPath + "/save.json";
+    private static string SavePath =>
+        Path.Combine(Application.persistentDataPath, "save.json");
 
-    public static bool HasSaveFile() => File.Exists(Path);
+    public static SaveData CachedData;
+
+    public static bool HasSaveFile() => File.Exists(SavePath);
 
     public static void DeleteSave()
     {
-        if (File.Exists(Path))
-        {
-            File.Delete(Path);
-            Debug.Log("Save file deleted");
-        }
+        if (!File.Exists(SavePath)) return;
+        File.Delete(SavePath);
+        Debug.Log("Save file deleted");
     }
 
     public static void SaveGame()
     {
         SaveData data = new();
+
+        // Inventory
         data.itemIDs.Clear();
         data.itemCounts.Clear();
-
         foreach (var pair in InventoryManager.Instance.GetItems())
         {
             data.itemIDs.Add(pair.Key);
             data.itemCounts.Add(pair.Value);
         }
 
+        // Scene
         data.currentScene = SceneManager.GetActiveScene().name;
+
+        // Story flags
         data.storyFlags.Clear();
         data.storyFlags.AddRange(StoryFlags.flags);
 
+        // Time
         if (TimePhaseManager.Instance != null)
         {
             data.currentTimePhase = TimePhaseManager.Instance.currentPhase;
-            data.phaseTimer = TimePhaseManager.Instance.GetPhaseProgress() * TimePhaseManager.Instance.phaseDuration;
+            data.phaseProgress = TimePhaseManager.Instance.GetPhaseProgress();
         }
 
         if (TimeUI.Instance != null)
             data.currentDay = TimeUI.Instance.GetCurrentDay();
 
+        // Player stats
         if (PlayerStats.Instance != null)
         {
             data.statTypes.Clear();
@@ -57,15 +64,24 @@ public static class SaveSystem
             }
         }
 
+        // Profile
         if (ProfileManager.Instance != null)
         {
-            data.playerName = ProfileManager.Instance.profile.playerName;
-            data.playerLevel = ProfileManager.Instance.profile.level;
-            data.playerExperience = ProfileManager.Instance.profile.experience;
-            data.playerExperienceToNext = ProfileManager.Instance.profile.experienceToNextLevel;
-            data.playerCurrency = ProfileManager.Instance.profile.currency;
+            if (ProfileManager.Instance != null)
+            {
+                ProfileManager.Instance.ApplySave(new PlayerProfile
+                {
+                    playerName = data.playerName,
+                    level = data.playerLevel,
+                    experience = data.playerExperience,
+                    experienceToNextLevel = data.playerExperienceToNext,
+                    currency = data.playerCurrency,
+                    profileIconID = "default"
+                });
+            }
         }
 
+        // Shop
         if (ShopManager.Instance != null)
         {
             data.shopStockIDs.Clear();
@@ -78,12 +94,12 @@ public static class SaveSystem
             }
         }
 
+        // Equipment
         if (EquipmentManager.Instance != null)
         {
             data.equippedItems.Clear();
-            var equipped = EquipmentManager.Instance.GetAllEquipped();
 
-            foreach (var kvp in equipped)
+            foreach (var kvp in EquipmentManager.Instance.GetAllEquipped())
             {
                 data.equippedItems.Add(new EquippedItemSave
                 {
@@ -93,169 +109,228 @@ public static class SaveSystem
             }
         }
 
+        // Currency
         if (CurrencyManager.Instance != null)
         {
             data.currencyTypes.Clear();
             data.currencyAmounts.Clear();
-            var currencies = CurrencyManager.Instance.GetAllCurrencies();
 
-            foreach (var currency in currencies)
+            foreach (var c in CurrencyManager.Instance.GetAllCurrencies())
             {
-                data.currencyTypes.Add(currency.Key);
-                data.currencyAmounts.Add(currency.Value);
+                data.currencyTypes.Add(c.Key);
+                data.currencyAmounts.Add(c.Value);
             }
         }
 
+        // Scenario
         if (ScenarioManager.Instance != null)
         {
             data.completedScenarios.Clear();
-            data.completedScenarios.AddRange(ScenarioManager.Instance.GetCompletedScenarios());
+            data.completedScenarios.AddRange(
+                ScenarioManager.Instance.GetCompletedScenarios()
+            );
 
             if (ScenarioManager.Instance.IsScenarioActive())
             {
-                data.activeScenarioID = ScenarioManager.Instance.GetCurrentScenario().scenarioID;
-                data.activeScenarioStep = ScenarioManager.Instance.GetCurrentStepIndex();
+                data.activeScenarioID =
+                    ScenarioManager.Instance.GetCurrentScenario().scenarioID;
+                data.activeScenarioStep =
+                    ScenarioManager.Instance.GetCurrentStepIndex();
             }
         }
 
+        // Quests
         if (QuestManager.Instance != null)
         {
             data.activeQuests.Clear();
 
             foreach (var quest in QuestManager.Instance.GetActiveQuests())
             {
-                var questSave = new QuestSaveData { questID = quest.questID };
+                QuestSaveData q = new() { questID = quest.questID };
 
                 foreach (var obj in quest.objectives)
                 {
-                    questSave.objectiveProgress.Add(obj.currentProgress);
-                    questSave.objectiveCompleted.Add(obj.isCompleted);
+                    q.objectiveProgress.Add(obj.currentProgress);
+                    q.objectiveCompleted.Add(obj.isCompleted);
                 }
 
-                data.activeQuests.Add(questSave);
+                data.activeQuests.Add(q);
             }
 
             data.completedQuests.Clear();
-            data.completedQuests.AddRange(QuestManager.Instance.GetCompletedQuests());
+            data.completedQuests.AddRange(
+                QuestManager.Instance.GetCompletedQuests()
+            );
 
             if (QuestTrackerUI.Instance != null)
-                data.trackedQuests = QuestTrackerUI.Instance.GetTrackedQuests();
+                data.trackedQuests =
+                    QuestTrackerUI.Instance.GetTrackedQuests();
         }
 
-        File.WriteAllText(Path, JsonUtility.ToJson(data, true));
+        File.WriteAllText(SavePath, JsonUtility.ToJson(data, true));
+        Debug.Log("Game Saved");
     }
 
     public static void LoadGame()
     {
-        if (!File.Exists(Path)) return;
-        SaveData data = JsonUtility.FromJson<SaveData>(File.ReadAllText(Path));
-        if (data == null) return;
-        InventoryManager.Instance.Clear();
+        if (!HasSaveFile()) return;
 
+        CachedData = JsonUtility.FromJson<SaveData>(
+            File.ReadAllText(SavePath)
+        );
+
+        SceneManager.LoadScene(CachedData.currentScene);
+    }
+
+    public static void ApplyLoadedData(SaveData data)
+    {
+        if (data == null) return;
+
+        // Inventory
+        InventoryManager.Instance.Clear();
         for (int i = 0; i < data.itemIDs.Count; i++)
         {
-            ItemData item = ItemDatabase.Instance.GetByID(data.itemIDs[i]);
-            InventoryManager.Instance.AddItem(item, data.itemCounts[i]);
+            ItemData item =
+                ItemDatabase.Instance.GetByID(data.itemIDs[i]);
+
+            if (item != null)
+                InventoryManager.Instance.AddItem(
+                    item, data.itemCounts[i]
+                );
         }
 
-        StoryFlags.flags = new HashSet<string>(data.storyFlags);
+        StoryFlags.flags =
+            new HashSet<string>(data.storyFlags);
 
+        // Time
         if (TimePhaseManager.Instance != null)
         {
-            TimePhaseManager.Instance.SetPhase(data.currentTimePhase);
-            TimePhaseManager.Instance.SetPhaseTimer(data.phaseTimer);
+            TimePhaseManager.Instance.SetPhase(
+                data.currentTimePhase
+            );
+            TimePhaseManager.Instance.SetPhaseProgress(
+                data.phaseProgress
+            );
             TimePhaseManager.Instance.SetIsFirstMorning(false);
         }
 
         if (TimeUI.Instance != null)
             TimeUI.Instance.SetDay(data.currentDay);
 
+        // Stats
         if (PlayerStats.Instance != null)
         {
             for (int i = 0; i < data.statTypes.Count; i++)
-            {
-                PlayerStats.Instance.Set(data.statTypes[i], data.statValues[i], false);
-            }
+                PlayerStats.Instance.Set(
+                    data.statTypes[i],
+                    data.statValues[i],
+                    false
+                );
         }
 
+        // Profile
         if (ProfileManager.Instance != null)
         {
-            ProfileManager.Instance.profile.playerName = data.playerName;
-            ProfileManager.Instance.profile.level = data.playerLevel;
-            ProfileManager.Instance.profile.experience = data.playerExperience;
-            ProfileManager.Instance.profile.experienceToNextLevel = data.playerExperienceToNext;
-            ProfileManager.Instance.profile.currency = data.playerCurrency;
+            var p = ProfileManager.Instance.profile;
+            p.playerName = data.playerName;
+            p.level = data.playerLevel;
+            p.experience = data.playerExperience;
+            p.experienceToNextLevel =
+                data.playerExperienceToNext;
+            p.currency = data.playerCurrency;
         }
 
+        // Shop
         if (ShopManager.Instance != null)
         {
-            for (int i = 0; i < data.shopStockIDs.Count; i++)
-            {
-                ShopManager.Instance.SetStock(data.shopStockIDs[i], data.shopStockAmounts[i]);
-            }
+            ShopManager.Instance.ApplyLoadedStock(
+                data.shopStockIDs,
+                data.shopStockAmounts
+            );
         }
 
+
+        // Equipment
         if (EquipmentManager.Instance != null)
         {
-            foreach (EquipmentSlot slot in System.Enum.GetValues(typeof(EquipmentSlot)))
+            foreach (EquipmentSlot slot in
+                     System.Enum.GetValues(typeof(EquipmentSlot)))
                 EquipmentManager.Instance.Unequip(slot, false);
 
             foreach (var saved in data.equippedItems)
             {
-                var equipment = ItemDatabase.Instance.GetByID(saved.itemID) as EquipmentData;
+                EquipmentData eq =
+                    ItemDatabase.Instance.GetByID(saved.itemID)
+                    as EquipmentData;
 
-                if (equipment != null)
-                    EquipmentManager.Instance.Equip(equipment);
+                if (eq != null)
+                    EquipmentManager.Instance.Equip(
+                        eq
+                    );
             }
         }
 
+        // Currency
         if (CurrencyManager.Instance != null)
         {
             for (int i = 0; i < data.currencyTypes.Count; i++)
-                CurrencyManager.Instance.Set(data.currencyTypes[i], data.currencyAmounts[i]);
+                CurrencyManager.Instance.Set(
+                    data.currencyTypes[i],
+                    data.currencyAmounts[i]
+                );
         }
 
+        // Scenario
         if (ScenarioManager.Instance != null)
-            ScenarioManager.Instance.SetCompletedScenarios(new HashSet<string>(data.completedScenarios));
+            ScenarioManager.Instance.SetCompletedScenarios(
+                new HashSet<string>(data.completedScenarios)
+            );
 
+        // Quests
         if (QuestManager.Instance != null)
         {
-            foreach (var questSave in data.activeQuests)
+            foreach (var qSave in data.activeQuests)
             {
-                var quest = QuestManager.Instance.allQuests
-                    .FirstOrDefault(q => q.questID == questSave.questID);
+                QuestData quest =
+                    QuestManager.Instance.allQuests
+                        .FirstOrDefault(q =>
+                            q.questID == qSave.questID);
 
-                if (quest != null)
+                if (quest == null) continue;
+
+                QuestManager.Instance.StartQuest(quest);
+
+                for (int i = 0;
+                     i < quest.objectives.Length &&
+                     i < qSave.objectiveProgress.Count;
+                     i++)
                 {
-                    for (int i = 0; i < quest.objectives.Length && i < questSave.objectiveProgress.Count; i++)
-                    {
-                        quest.objectives[i].currentProgress = questSave.objectiveProgress[i];
-                        quest.objectives[i].isCompleted = questSave.objectiveCompleted[i];
-                    }
-
-                    QuestManager.Instance.StartQuest(quest);
+                    quest.objectives[i].currentProgress =
+                        qSave.objectiveProgress[i];
+                    quest.objectives[i].isCompleted =
+                        qSave.objectiveCompleted[i];
                 }
             }
 
             if (QuestTrackerUI.Instance != null)
             {
-                foreach (var questID in data.trackedQuests)
-                    QuestTrackerUI.Instance.TrackQuest(questID);
+                foreach (var id in data.trackedQuests)
+                    QuestTrackerUI.Instance.TrackQuest(id);
             }
         }
 
-        if (!string.IsNullOrEmpty(data.currentScene))
-            SceneManager.LoadScene(data.currentScene);
+        CachedData = null;
+
+        if (ProfileUI.Instance != null)
+            ProfileUI.Instance.Refresh();
     }
 
     public static SaveData LoadShopStockData()
     {
-        if (!HasSaveFile()) return null;
-        return JsonUtility.FromJson<SaveData>(File.ReadAllText(Path));
-    }
+        if (!HasSaveFile())
+            return null;
 
-    public static void SaveShopStockData(SaveData data)
-    {
-        File.WriteAllText(Path, JsonUtility.ToJson(data, true));
+        string json = File.ReadAllText(SavePath);
+        return JsonUtility.FromJson<SaveData>(json);
     }
 }

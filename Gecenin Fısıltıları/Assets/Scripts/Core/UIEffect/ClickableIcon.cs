@@ -76,7 +76,7 @@ public class ClickableIcon : MonoBehaviour, IPointerEnterHandler, IPointerExitHa
 
     public void OnPointerClick(PointerEventData eventData)
     {
-        if (!enableClickEffect) return;
+        if (!enableClickEffect && !gameObject.activeInHierarchy) return;
         StartCoroutine(ClickEffect());
         PlaySound(clickSound);
     }

@@ -5,6 +5,7 @@ using TMPro;
 public class SettingsManager : MonoBehaviour
 {
     public static SettingsManager Instance;
+    private Resolution[] resolutions;
 
     [Header("Audio Settings")]
     public Slider masterVolumeSlider;
@@ -29,8 +30,6 @@ public class SettingsManager : MonoBehaviour
     public Button applyButton;
     public Button resetButton;
     public Button backButton;
-
-    private Resolution[] resolutions;
 
     void Awake()
     {
@@ -107,7 +106,7 @@ public class SettingsManager : MonoBehaviour
             resetButton.onClick.AddListener(ResetSettings);
 
         if (backButton != null)
-            backButton.onClick.AddListener(() => MenuManager.Instance.GoBack());
+            backButton.onClick.AddListener(() => MenuManager.Instance.ResumeGame());
     }
 
     void OnMasterVolumeChanged(float value)
@@ -163,11 +162,9 @@ public class SettingsManager : MonoBehaviour
         if (masterVolumeSlider != null) masterVolumeSlider.value = 1f;
         if (musicVolumeSlider != null) musicVolumeSlider.value = 0.8f;
         if (sfxVolumeSlider != null) sfxVolumeSlider.value = 1f;
-
         if (qualityDropdown != null) qualityDropdown.value = QualitySettings.GetQualityLevel();
         if (fullscreenToggle != null) fullscreenToggle.isOn = true;
         if (vsyncToggle != null) vsyncToggle.isOn = true;
-
         ApplySettings();
     }
 

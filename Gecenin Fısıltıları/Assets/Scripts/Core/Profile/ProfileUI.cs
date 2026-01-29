@@ -1,4 +1,4 @@
-using UnityEngine;
+﻿using UnityEngine;
 using TMPro;
 using UnityEngine.UI;
 
@@ -30,56 +30,78 @@ public class ProfileUI : MonoBehaviour
             profilePanel.SetActive(showProfilePanel);
 
         TrySubscribe();
+        Refresh();
     }
 
     void OnEnable()
     {
         if (ProfileManager.Instance == null)
-        {
             ProfileManager.OnReady += TrySubscribe;
-        }
     }
 
     void OnDisable()
     {
-        if (isSubscribed && ProfileManager.Instance != null)
-        {
-            ProfileManager.Instance.OnProfileChanged -= UpdateProfileUI;
-            isSubscribed = false;
-        }
-
+        Unsubscribe();
         ProfileManager.OnReady -= TrySubscribe;
     }
 
     void Update()
     {
         if (Input.GetKeyDown(toggleKey) && profilePanel != null)
-            profilePanel.SetActive(!profilePanel.activeSelf);
+        {
+            bool active = !profilePanel.activeSelf;
+            profilePanel.SetActive(active);
+
+            if (active)
+                Refresh();
+        }
     }
 
     void TrySubscribe()
     {
-        if (ProfileManager.Instance != null && !isSubscribed)
-        {
-            ProfileManager.Instance.OnProfileChanged += UpdateProfileUI;
-            isSubscribed = true;
-            UpdateProfileUI();
-        }
+        if (ProfileManager.Instance == null || isSubscribed)
+            return;
+
+        ProfileManager.Instance.OnProfileChanged += Refresh;
+        ProfileManager.Instance.OnCurrencyChanged += Refresh;
+        isSubscribed = true;
+        Refresh();
     }
 
-    void UpdateProfileUI()
+    void Unsubscribe()
     {
-        PlayerProfile profile;
+        if (!isSubscribed || ProfileManager.Instance == null)
+            return;
 
-        if (ProfileManager.Instance != null)
-            profile = ProfileManager.Instance.profile;
-        else return;
-        
-        playerNameText.text = profile.playerName;
-        levelText.text = "Level " + profile.level;
-        currencyText.text = profile.currency + " Gold";
-        expBar.maxValue = profile.experienceToNextLevel;
-        expBar.value = profile.experience;
-        expText.text = $"{profile.experience} / {profile.experienceToNextLevel} XP";
+        ProfileManager.Instance.OnProfileChanged -= Refresh;
+        ProfileManager.Instance.OnCurrencyChanged -= Refresh;
+        isSubscribed = false;
+    }
+
+    public void Refresh()
+    {
+        if (ProfileManager.Instance == null)
+            return;
+
+        PlayerProfile profile = ProfileManager.Instance.profile;
+
+        if (playerNameText != null)
+            playerNameText.text = profile.playerName;
+
+        if (levelText != null)
+            levelText.text = $"Level {profile.level}";
+
+        if (currencyText != null)
+            currencyText.text = $"{profile.currency} Gold";
+
+        if (expBar != null)
+        {
+            expBar.maxValue = profile.experienceToNextLevel;
+            expBar.value = profile.experience;
+        }
+
+        if (expText != null)
+            expText.text =
+                $"{profile.experience} / {profile.experienceToNextLevel} XP";
     }
 }
