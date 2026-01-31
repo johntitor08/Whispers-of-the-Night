@@ -63,6 +63,7 @@
   <ItemGroup>
     <Compile Include="Assets\Scripts\Core\Stat\PlayerStats.cs" />
     <Compile Include="Assets\Scripts\Core\Combat\PlayerBuffManager.cs" />
+    <Compile Include="Assets\Scripts\Core\Profile\ProfileIconDatabase.cs" />
     <Compile Include="Assets\TextMesh Pro\Examples &amp; Extras\Scripts\TMP_TextEventHandler.cs" />
     <Compile Include="Assets\Scripts\Core\TimePhase\TimePhaseManager.cs" />
     <Compile Include="Assets\Scripts\Core\TimePhase\TimeDebugPanel.cs" />
@@ -142,7 +143,6 @@
     <Compile Include="Assets\TextMesh Pro\Examples &amp; Extras\Scripts\Benchmark01.cs" />
     <Compile Include="Assets\TextMesh Pro\Examples &amp; Extras\Scripts\TextMeshSpawner.cs" />
     <Compile Include="Assets\Scripts\Core\Save - Load\StoryFlags.cs" />
-    <Compile Include="Assets\Scripts\Core\Stat\StatsUI.cs" />
     <Compile Include="Assets\Scripts\Core\Inventory\ItemSlot.cs" />
     <Compile Include="Assets\Scripts\Core\Shop - Market\ShopItemData.cs" />
     <Compile Include="Assets\Scripts\Core\Equipment\EquipmentItemPanel.cs" />
@@ -1289,12 +1289,12 @@
       <HintPath>Library\ScriptAssemblies\Unity.RenderPipelines.Universal.Editor.dll</HintPath>
       <Private>False</Private>
     </Reference>
-    <Reference Include="Unity.Timeline">
-      <HintPath>Library\ScriptAssemblies\Unity.Timeline.dll</HintPath>
-      <Private>False</Private>
-    </Reference>
     <Reference Include="Unity.2D.Common.Editor">
       <HintPath>Library\ScriptAssemblies\Unity.2D.Common.Editor.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Unity.Timeline">
+      <HintPath>Library\ScriptAssemblies\Unity.Timeline.dll</HintPath>
       <Private>False</Private>
     </Reference>
     <Reference Include="PPv2URPConverters">

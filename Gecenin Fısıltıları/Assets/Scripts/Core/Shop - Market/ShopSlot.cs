@@ -80,7 +80,7 @@ public class ShopSlot : MonoBehaviour
         SetupRequirements(shopItem);
         SetupStats(shopItem.item);
         SetupProperties(shopItem.item);
-        RefreshVisuals();
+        RefreshVisuals(ProfileManager.Instance != null ? ProfileManager.Instance.profile : null);
         UnityEngine.UI.LayoutRebuilder.ForceRebuildLayoutImmediate((RectTransform)transform);
     }
 
@@ -91,9 +91,9 @@ public class ShopSlot : MonoBehaviour
         stockText.text = stockAmount == -1 ? "∞" : $"Stock: {stockAmount}";
     }
 
-    void RefreshVisuals()
+    void RefreshVisuals(PlayerProfile profile)
     {
-        if (currentItem == null || ShopManager.Instance == null || ProfileManager.Instance == null) return;
+        if (currentItem == null || ShopManager.Instance == null || profile == null) return;
         bool canBuy = ShopManager.Instance.CanBuy(currentItem);
         UpdateVisuals(currentItem, canBuy);
     }
@@ -253,7 +253,7 @@ public class ShopSlot : MonoBehaviour
         buyButtonText.text = originalText;
         buyButtonText.color = originalColor;
         UpdateStockDisplay();
-        RefreshVisuals();
+        RefreshVisuals(ProfileManager.Instance != null ? ProfileManager.Instance.profile : null);
         isPurchasing = false;
 
         if (ShopUI.Instance != null)

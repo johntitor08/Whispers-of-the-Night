@@ -29,6 +29,8 @@ public class SaveData
     public List<QuestSaveData> activeQuests = new();
     public List<string> completedQuests = new();
     public List<string> trackedQuests = new();
+    public int sceneProgress;
+    public bool resumeDialogueOnLoad;
 }
 
 [Serializable]

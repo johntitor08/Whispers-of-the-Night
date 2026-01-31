@@ -1,0 +1,78 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 23345ab65be3446448624519f7191c10, type: 3}
+  m_Name: S2D1
+  m_EditorClassIdentifier: Assembly-CSharp::DialogueNode
+  speakerName: Serena
+  speakerPortrait: {fileID: 0}
+  speakerNameColor: {r: 0.9607843, g: 0.87058824, b: 0.7019608, a: 1}
+  lines:
+  - Orcs attack our village once or twice a month. As far as we know, they have four
+    different regions and leaders. We marked these on the map.
+  - We classified them as the green, blue, yellow, and red teams. They also kidnap
+    women from the villages and r*pe them.
+  - Our plan is to raid. Can you accompany us as a knight?
+  choices:
+  - choiceText: I will join.
+    nextNode: {fileID: 11400000, guid: 93b6a0af3fe7b0e41ade90a5066e7cce, type: 2}
+    requiresFlag: 0
+    requiredFlag: 
+    requiresItem: 0
+    requiredItem: {fileID: 0}
+    requiresStat: 0
+    requiredStat: 0
+    requiredStatValue: 0
+    requiresCurrency: 0
+    requiredCurrency: 0
+    requiredCurrencyAmount: 0
+    consumeItem: 0
+    setFlag: 0
+    flagToSet: 
+    giveReward: 0
+    currencyRewards: []
+    itemRewards: []
+    experienceReward: 0
+    choiceColor: {r: 0, g: 0, b: 0, a: 1}
+    isDisabledChoice: 0
+  - choiceText: What will my earnings be?
+    nextNode: {fileID: 11400000, guid: dbfe0275afaf98c44b4a6d84d2719569, type: 2}
+    requiresFlag: 0
+    requiredFlag: 
+    requiresItem: 0
+    requiredItem: {fileID: 0}
+    requiresStat: 0
+    requiredStat: 0
+    requiredStatValue: 0
+    requiresCurrency: 0
+    requiredCurrency: 0
+    requiredCurrencyAmount: 0
+    consumeItem: 0
+    setFlag: 0
+    flagToSet: 
+    giveReward: 0
+    currencyRewards: []
+    itemRewards: []
+    experienceReward: 0
+    choiceColor: {r: 0, g: 0, b: 0, a: 1}
+    isDisabledChoice: 0
+  autoAdvance: 0
+  autoAdvanceDelay: 3
+  onEnter:
+    m_PersistentCalls:
+      m_Calls: []
+  onExit:
+    m_PersistentCalls:
+      m_Calls: []
+  changeCameraOnEnter: 0
+  cameraTargetTag: DialogueCamera
+  backgroundImage: {fileID: 0}
+  fadeToBlack: 0

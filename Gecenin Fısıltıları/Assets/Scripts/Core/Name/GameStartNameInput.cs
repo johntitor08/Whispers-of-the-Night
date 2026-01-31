@@ -36,6 +36,9 @@ public class GameStartNameInput : MonoBehaviour
     public bool allowNumbers = false;
     public bool allowSpecialCharacters = false;
 
+    [Header("Start Dialogue")]
+    public DialogueNode startDialogueNode;
+
     [Header("Random Names")]
     public string[] randomNames = new string[]
     {
@@ -389,8 +392,6 @@ public class GameStartNameInput : MonoBehaviour
 
         confirmButton.gameObject.SetActive(false);
         randomNameButton.gameObject.SetActive(false);
-
-        // Save name and start game
         StartGame(playerName);
         PlaySound(confirmSound);
     }
@@ -412,21 +413,22 @@ public class GameStartNameInput : MonoBehaviour
         if (hasStarted) return;
         hasStarted = true;
 
-        // Save player name
         if (ProfileManager.Instance != null)
         {
             ProfileManager.Instance.SetPlayerName(playerName);
         }
 
-        // Show welcome message
+        if (ProfileUI.Instance != null)
+        {
+            ProfileUI.Instance.RefreshAll();
+        }
+
         if (welcomeText != null)
-        {
             StartCoroutine(ShowWelcomeMessage(playerName));
-        }
         else
-        {
             CompleteStart();
-        }
+
+        PlaySound(confirmSound);
     }
 
     IEnumerator ShowWelcomeMessage(string playerName)
@@ -487,9 +489,9 @@ public class GameStartNameInput : MonoBehaviour
             // Already has starting currency from profile
         }
 
-        if (DialogueManager.Instance != null)
+        if (DialogueManager.Instance != null && startDialogueNode != null)
         {
-            DialogueManager.Instance.StartDialogue(DialogueManager.Instance.startNodeForButton);
+            DialogueManager.Instance.StartDialogue(startDialogueNode);
         }
     }
 

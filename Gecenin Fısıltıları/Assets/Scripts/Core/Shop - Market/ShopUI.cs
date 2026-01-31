@@ -61,7 +61,7 @@ public class ShopUI : MonoBehaviour
             sellPanel.SetActive(false);
 
         OpenShop();
-        UpdateCurrency();
+        UpdateCurrency(ProfileManager.Instance != null ? ProfileManager.Instance.profile : null);
         UpdateMarketStatus();
     }
 
@@ -80,6 +80,7 @@ public class ShopUI : MonoBehaviour
         {
             if (marketClosedPanel != null)
                 marketClosedPanel.SetActive(true);
+
             return;
         }
 
@@ -151,7 +152,7 @@ public class ShopUI : MonoBehaviour
             scrollRect.verticalNormalizedPosition = 1f;
         }
 
-        UpdateCurrency();
+        UpdateCurrency(ProfileManager.Instance != null ? ProfileManager.Instance.profile : null);
     }
 
     public void RefreshSellPanel()
@@ -191,10 +192,10 @@ public class ShopUI : MonoBehaviour
         }
     }
 
-    void UpdateCurrency()
+    void UpdateCurrency(PlayerProfile profile)
     {
-        if (ProfileManager.Instance == null || currencyText == null) return;
-        currencyText.text = $"{ProfileManager.Instance.profile.currency} Gold";
+        if (profile == null || currencyText == null) return;
+        currencyText.text = $"{profile.currency} Gold";
     }
 
     public void UpdateMarketStatus()

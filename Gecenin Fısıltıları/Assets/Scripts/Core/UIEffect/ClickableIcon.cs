@@ -50,8 +50,14 @@ public class ClickableIcon : MonoBehaviour, IPointerEnterHandler, IPointerExitHa
         }
     }
 
+    void OnDisable()
+    {
+        ResetVisual();
+    }
+
     public void OnPointerEnter(PointerEventData eventData)
     {
+        if (!isActiveAndEnabled) return;
         if (!enableHoverEffect) return;
         isHovering = true;
         StopAllCoroutines();
@@ -65,6 +71,7 @@ public class ClickableIcon : MonoBehaviour, IPointerEnterHandler, IPointerExitHa
 
     public void OnPointerExit(PointerEventData eventData)
     {
+        if (!isActiveAndEnabled) return;
         if (!enableHoverEffect) return;
         isHovering = false;
         StopAllCoroutines();
@@ -76,13 +83,16 @@ public class ClickableIcon : MonoBehaviour, IPointerEnterHandler, IPointerExitHa
 
     public void OnPointerClick(PointerEventData eventData)
     {
-        if (!enableClickEffect && !gameObject.activeInHierarchy) return;
+        if (!isActiveAndEnabled) return;
+        if (!enableClickEffect) return;
+        StopAllCoroutines();
         StartCoroutine(ClickEffect());
         PlaySound(clickSound);
     }
 
     System.Collections.IEnumerator ScaleEffect(float targetScale, float duration)
     {
+        if (gameObject == null) yield break;
         Vector3 startScale = transform.localScale;
         Vector3 endScale = originalScale * targetScale;
         float elapsed = 0f;
@@ -133,5 +143,16 @@ public class ClickableIcon : MonoBehaviour, IPointerEnterHandler, IPointerExitHa
         {
             AudioSource.PlayClipAtPoint(clip, Camera.main.transform.position, 0.5f);
         }
+    }
+
+    public void ResetVisual()
+    {
+        StopAllCoroutines();
+        transform.localScale = originalScale;
+
+        if (iconImage != null)
+            iconImage.color = originalColor;
+        
+        isHovering = false;
     }
 }

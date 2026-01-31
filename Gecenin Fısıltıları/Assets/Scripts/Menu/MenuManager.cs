@@ -24,13 +24,14 @@ public class MenuManager : MonoBehaviour
     public GameObject pauseMenu;
     public GameObject loadingScreen;
 
-    [Header("Main Menu Buttons")]
+    [Header("Panels")]
+    public GameObject buttonPanel;
+
+    [Header("Buttons")]
     public Button newGameButton;
     public Button continueButton;
     public Button settingsButton;
     public Button quitButton;
-
-    [Header("Pause Menu Buttons")]
     public Button resumeButton;
     public Button mainMenuButton;
 
@@ -104,21 +105,25 @@ public class MenuManager : MonoBehaviour
     public void OnNewGameClicked()
     {
         PlayButtonSound();
-
+        buttonPanel.SetActive(false);
+        
         if (SaveSystem.HasSaveFile() && ConfirmationDialog.Instance != null)
         {
             ConfirmationDialog.Instance.Show(
                 "New Game",
                 "This will overwrite your save. Continue?",
-                StartNewGame,
-                null
-            );
+                StartNewGame, () =>
+                {
+                    if (buttonPanel != null)
+                        buttonPanel.SetActive(true);
+                });
         }
         else StartNewGame();
     }
 
     void StartNewGame()
     {
+        buttonPanel.SetActive(false);
         SaveSystem.DeleteSave();
         ResetGameManagers();
         Time.timeScale = 1f;
@@ -226,14 +231,15 @@ public class MenuManager : MonoBehaviour
 
     void HideAllMenus()
     {
-        if (mainMenu == null &&
-            settingsMenu == null &&
-            pauseMenu == null)
-            return;
+        if (mainMenu != null)
+            mainMenu.SetActive(false);
 
-        mainMenu.SetActive(false);
-        settingsMenu.SetActive(false);
-        pauseMenu.SetActive(false);
+        if (settingsMenu != null)
+            settingsMenu.SetActive(false);
+
+        if (pauseMenu != null)
+            pauseMenu.SetActive(false);
+
         menuStack.Clear();
         currentMenu = null;
     }

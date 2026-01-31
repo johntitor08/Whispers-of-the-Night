@@ -696,6 +696,10 @@ public class CombatManager : MonoBehaviour
         RestorePlayerEnergy();
         OnCombatEnded?.Invoke();
         OnCombatStateChanged?.Invoke();
+
+        if (ProfileUI.Instance != null)
+            ProfileUI.Instance.RefreshAll();
+
         SaveSystem.SaveGame();
     }
 
