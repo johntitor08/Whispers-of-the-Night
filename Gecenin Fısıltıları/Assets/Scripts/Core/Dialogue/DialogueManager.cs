@@ -183,6 +183,8 @@ public class DialogueManager : MonoBehaviour
         float panelHeight = currentNode.choices.Length * 100f;
         RectTransform panelRect = choicesPanel.GetComponent<RectTransform>();
         panelRect.sizeDelta = new Vector2(panelRect.sizeDelta.x, panelHeight);
+        RectTransform containerRect = choicesContainer.GetComponent<RectTransform>();
+        containerRect.sizeDelta = new Vector2(panelRect.sizeDelta.x, panelHeight);
 
         foreach (var choice in currentNode.choices)
         {

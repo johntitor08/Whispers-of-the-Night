@@ -1,4 +1,5 @@
 ﻿using System.Collections;
+using Unity.VisualScripting;
 using UnityEngine;
 using UnityEngine.UI;
 
@@ -6,7 +7,8 @@ public enum SceneProgress
 {
     Scene1,
     Scene2,
-    Scene3
+    Scene3,
+    Scene4
 }
 
 public class SceneEvent : MonoBehaviour
@@ -255,6 +257,20 @@ public class SceneEvent : MonoBehaviour
         }
     }
 
+    public void TriggerScene4()
+    {
+        if (Progress != SceneProgress.Scene3)
+            return;
+
+        Progress = SceneProgress.Scene4;
+        SetBackground(3);
+
+        if (sceneStartDialogueNodes[2] != null && DialogueManager.Instance != null)
+        {
+            DialogueManager.Instance.StartDialogue(sceneStartDialogueNodes[2]);
+        }
+    }
+
     void OnEnable()
     {
         SubscribeDialogue();
@@ -291,12 +307,16 @@ public class SceneEvent : MonoBehaviour
 
     void HandleDialogueEnd(DialogueNode endedNode)
     {
-        if (endedNode == null || (endedNode.choices != null && endedNode.choices.Length > 0))
+        if (endedNode == null)
             return;
 
-        if (endedNode == sceneStartDialogueNodes[1])
+        if (endedNode.name.Contains("S2") && endedNode.isFinalNode)
         {
             TriggerScene3();
+        }
+        else if (endedNode.name.Contains("S3") && endedNode.isFinalNode)
+        {
+            TriggerScene4();
         }
     }
 

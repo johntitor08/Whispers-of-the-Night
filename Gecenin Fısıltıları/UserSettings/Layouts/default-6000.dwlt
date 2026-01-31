@@ -19,7 +19,7 @@ MonoBehaviour:
     width: 1536
     height: 772.8
   m_ShowMode: 4
-  m_Title: Inspector
+  m_Title: Game
   m_RootView: {fileID: 2}
   m_MinSize: {x: 875, y: 300}
   m_MaxSize: {x: 10000, y: 10000}
@@ -119,7 +119,7 @@ MonoBehaviour:
   m_MinSize: {x: 300, y: 100}
   m_MaxSize: {x: 24288, y: 16192}
   vertical: 0
-  controlID: 283844
+  controlID: 15484
   draggingID: 0
 --- !u!114 &6
 MonoBehaviour:
@@ -145,7 +145,7 @@ MonoBehaviour:
   m_MinSize: {x: 200, y: 100}
   m_MaxSize: {x: 16192, y: 16192}
   vertical: 1
-  controlID: 283798
+  controlID: 15485
   draggingID: 0
 --- !u!114 &7
 MonoBehaviour:
@@ -171,7 +171,7 @@ MonoBehaviour:
   m_MinSize: {x: 200, y: 50}
   m_MaxSize: {x: 16192, y: 8096}
   vertical: 0
-  controlID: 283774
+  controlID: 15486
   draggingID: 0
 --- !u!114 &8
 MonoBehaviour:
@@ -274,8 +274,8 @@ MonoBehaviour:
     y: 0
     width: 331.19995
     height: 716.8
-  m_MinSize: {x: 276, y: 76}
-  m_MaxSize: {x: 4001, y: 4026}
+  m_MinSize: {x: 275, y: 50}
+  m_MaxSize: {x: 4000, y: 4000}
   m_ActualView: {fileID: 19}
   m_Panes:
   - {fileID: 19}
@@ -350,7 +350,7 @@ MonoBehaviour:
     m_HSlider: 0
     m_VSlider: 0
     m_IgnoreScrollWheelUntilClicked: 0
-    m_EnableMouseInput: 1
+    m_EnableMouseInput: 0
     m_EnableSliderZoomHorizontal: 0
     m_EnableSliderZoomVertical: 0
     m_UniformScale: 1
@@ -423,7 +423,7 @@ MonoBehaviour:
       scrollPos: {x: 0, y: 0}
       m_SelectedIDs: 
       m_LastClickedID: 0
-      m_ExpandedIDs: 161af5ff201af5ff2a1af5ffa81ef5ffaa21f5ffa02cf5ff5053f5ffce63f5ffe477f5ffd0ebf5ffeeebf5ff0cecf5ff2aecf5ff48ecf5ff66ecf5ff84ecf5ff8eecf5ff98ecf5ff3ceef5ff48f9f5ff680bf6ffbe16f6ff6653f6ffd494f6fff294f6ff4c95f6ff6a95f6ff9295f6ff9c95f6ff3a98f6ff929bf6fff49ef6ff46edf6ff60edf6ff7aedf6ff94edf6ffaeedf6ffc8edf6ffe2edf6ffecedf6fff6edf6ff5aeff6ffc8fcf6ffe2fcf6fffcfcf6ff16fdf6ff30fdf6ff4afdf6ff64fdf6ff6efdf6ff78fdf6ffd6fff6ff9c00f7ff980bf7ff1a11faff2819faffde39faff7a3ffaff1ee0faffa4e4faffdee4faff9aebfaff50fffaff7600fbff0c08fbffa80afbff3c2afbff482afbffe82afbff88a6fbffceb1fbffdcb6fbff80c1fbff62cafbff6acafbff82cafbffc4cafbff12ccfbff2cccfbff68d3fbff48d6fbffece0fbff24e4fbfff4ebfbff06f0fbff76f9fbfff81afcff961dfcffb028fcffb435fcff1e39fcffe03ffcff6244fcff7a45fcffdc57fcff7c58fcffc05bfcffa0d7fcffeee0fcff00ecfcff02ecfcffe0f5fcff60fbfcff04fcfcff1e1efdffc229fdffe65bfdff6877fdff8a77fdffb679fdffbea7fdff20b1fdff5cb1fdff62b3fdffeebffdff3ac9fdff44c9fdffa8cdfdffe027feff9686feffe496feff9099feff8ea5feffdaf6feff0aacffff36b6ffffb6edffff00f7ffff02fbfffff4ffffff38060100e64a010020520100e6680100888801008a8801004e8a0100608f0100688f0100d8940100a2950100da990100fccd010042f50100168d0300
+      m_ExpandedIDs: b238ffffec38ffffa842ffff3a55ffff3a5effff745efffffc60ffff3e7affff787affff7a7affff5683ffff648bffff9e8bffff148ffffff6a9ffff30aaffffaaafffff64cdffff8ad6ffff78e1ffff62ecfffffef6ffff02fbffff72cf0000a0d30000a2d30000aad80000ccda0000f6dd0000a0e30000
       m_RenameOverlay:
         m_UserAcceptedRename: 0
         m_Name: 
@@ -1111,9 +1111,9 @@ MonoBehaviour:
   m_AudioPlay: 0
   m_DebugDrawModesUseInteractiveLightBakingData: 0
   m_Position:
-    m_Target: {x: 960, y: 540, z: 0}
+    m_Target: {x: 872.17236, y: 683.0002, z: 1.9800754}
     speed: 2
-    m_Value: {x: 960, y: 540, z: 0}
+    m_Value: {x: 872.17236, y: 683.0002, z: 1.9800754}
   m_RenderMode: 0
   m_CameraMode:
     drawMode: 0
@@ -1163,9 +1163,9 @@ MonoBehaviour:
     speed: 2
     m_Value: {x: 0, y: 0, z: 0, w: 1}
   m_Size:
-    m_Target: 1101.4536
+    m_Target: 311.8944
     speed: 2
-    m_Value: 1101.4536
+    m_Value: 311.8944
   m_Ortho:
     m_Target: 1
     speed: 2
@@ -1318,7 +1318,7 @@ MonoBehaviour:
     m_SkipHidden: 1
     m_SearchArea: 1
     m_Folders:
-    - Assets/Dialogues/Day 1
+    - Assets/Prefabs
     m_Globs: []
     m_ProductIds: 
     m_AnyWithAssetOrigin: 0
@@ -1328,17 +1328,17 @@ MonoBehaviour:
   m_ViewMode: 1
   m_StartGridSize: 60
   m_LastFolders:
-  - Assets/Dialogues/Day 1
+  - Assets/Prefabs
   m_LastFoldersGridSize: 60
   m_LastProjectPath: "C:\\Users\\johnt\\Desktop\\Programming\\Project\\C# - .NET
     Framework\\Unity\\Whispers-of-the-Night\\Gecenin F\u0131s\u0131lt\u0131lar\u0131"
   m_LockTracker:
     m_IsLocked: 0
   m_FolderTreeState:
-    scrollPos: {x: 0, y: 0}
-    m_SelectedIDs: c4cc0000
-    m_LastClickedID: 52420
-    m_ExpandedIDs: 00000000acbc0000aebc0000b0bc0000b2bc0000b4bc0000b6bc0000b8bc0000babc0000bcbc000022bd0000
+    scrollPos: {x: 0, y: 91}
+    m_SelectedIDs: 3abd0000
+    m_LastClickedID: 48442
+    m_ExpandedIDs: 00000000b6bc0000b8bc0000babc0000bcbc0000bebc0000c0bc0000c2bc0000c4bc0000c6bc0000
     m_RenameOverlay:
       m_UserAcceptedRename: 0
       m_Name: 
@@ -1367,7 +1367,7 @@ MonoBehaviour:
     scrollPos: {x: 0, y: 0}
     m_SelectedIDs: 
     m_LastClickedID: 0
-    m_ExpandedIDs: 00000000acbc0000aebc0000b0bc0000b2bc0000b4bc0000b6bc0000b8bc0000babc0000bcbc0000
+    m_ExpandedIDs: 00000000b6bc0000b8bc0000babc0000bcbc0000bebc0000c0bc0000c2bc0000c4bc0000c6bc0000
     m_RenameOverlay:
       m_UserAcceptedRename: 0
       m_Name: 
@@ -1413,7 +1413,7 @@ MonoBehaviour:
       m_OriginalEventType: 11
       m_IsRenamingFilename: 1
       m_TrimLeadingAndTrailingWhitespace: 0
-      m_ClientGUIView: {fileID: 0}
+      m_ClientGUIView: {fileID: 10}
     m_CreateAssetUtility:
       m_EndAction: {fileID: 0}
       m_InstanceID: 0
@@ -1447,9 +1447,9 @@ MonoBehaviour:
   m_Pos:
     serializedVersion: 2
     x: 0
-    y: 538.4
+    y: 559.2
     width: 1203.8
-    height: 231.59998
+    height: 210.79999
   m_SerializedDataModeController:
     m_DataMode: 0
     m_PreferredDataMode: 0
