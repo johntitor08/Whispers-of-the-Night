@@ -1,9 +1,9 @@
 [Licensing::Module] Trying to connect to existing licensing client channel...
 Built from '6000.2/respin/6000.2.6f2-cc51a95c03' branch; Version is '6000.2.6f2 (4a4dcaec6541) revision 4869578'; Using compiler version '194234433'; Build Type 'Release'
 OS: 'Windows 11  (10.0.26200) 64bit Core' Language: 'tr' Physical Memory: 15713 MB
-[Licensing::IpcConnector] Successfully connected to: "LicenseClient-johnt" at "2026-02-01T06:29:42.123585Z"
+[Licensing::IpcConnector] Successfully connected to: "LicenseClient-johnt" at "2026-02-02T00:03:41.441449Z"
 BatchMode: 1, IsHumanControllingUs: 0, StartBugReporterOnCrash: 0, Is64bit: 1
-Date: 2026-02-01T06:29:42Z
+Date: 2026-02-02T00:03:41Z
 
 COMMAND LINE ARGUMENTS:
 C:\Program Files\Unity\Hub\Editor\6000.2.6f2\Editor\Unity.exe
@@ -17,7 +17,7 @@ C:/Users/johnt/Desktop/Programming/Project/C# - .NET Framework/Unity/Whispers-of
 -logFile
 Logs/AssetImportWorker1.log
 -srvPort
-62243
+62612
 -licensingIpc
 LicenseClient-johnt
 -job-worker-count
@@ -65,33 +65,33 @@ C:/Users/johnt/Desktop/Programming/Project/C# - .NET Framework/Unity/Whispers-of
     "memorysetup-temp-allocator-size-gi-baking-worker=262144"
     "memorysetup-temp-allocator-size-gi-baking-worker=262144"
     "memorysetup-temp-allocator-size-gfx=262144"
-Player connection [40632]  Target information:
+Player connection [22200]  Target information:
 
-Player connection [40632]  * "[IP] 192.168.56.1 [Port] 0 [Flags] 2 [Guid] 4275178841 [EditorId] 4275178841 [Version] 1048832 [Id] WindowsEditor(7,EREN) [Debug] 1 [PackageName] WindowsEditor [ProjectName] Editor" 
+Player connection [22200]  * "[IP] 192.168.56.1 [Port] 0 [Flags] 2 [Guid] 3432790279 [EditorId] 3432790279 [Version] 1048832 [Id] WindowsEditor(7,EREN) [Debug] 1 [PackageName] WindowsEditor [ProjectName] Editor" 
 
-Player connection [40632]  * "[IP] 172.24.64.1 [Port] 0 [Flags] 2 [Guid] 4275178841 [EditorId] 4275178841 [Version] 1048832 [Id] WindowsEditor(7,EREN) [Debug] 1 [PackageName] WindowsEditor [ProjectName] Editor" 
+Player connection [22200]  * "[IP] 172.24.64.1 [Port] 0 [Flags] 2 [Guid] 3432790279 [EditorId] 3432790279 [Version] 1048832 [Id] WindowsEditor(7,EREN) [Debug] 1 [PackageName] WindowsEditor [ProjectName] Editor" 
 
-Player connection [40632]  * "[IP] 172.16.0.2 [Port] 0 [Flags] 2 [Guid] 4275178841 [EditorId] 4275178841 [Version] 1048832 [Id] WindowsEditor(7,EREN) [Debug] 1 [PackageName] WindowsEditor [ProjectName] Editor" 
+Player connection [22200]  * "[IP] 172.16.0.2 [Port] 0 [Flags] 2 [Guid] 3432790279 [EditorId] 3432790279 [Version] 1048832 [Id] WindowsEditor(7,EREN) [Debug] 1 [PackageName] WindowsEditor [ProjectName] Editor" 
 
-Player connection [40632]  * "[IP] 192.168.1.112 [Port] 0 [Flags] 2 [Guid] 4275178841 [EditorId] 4275178841 [Version] 1048832 [Id] WindowsEditor(7,EREN) [Debug] 1 [PackageName] WindowsEditor [ProjectName] Editor" 
+Player connection [22200]  * "[IP] 192.168.1.113 [Port] 0 [Flags] 2 [Guid] 3432790279 [EditorId] 3432790279 [Version] 1048832 [Id] WindowsEditor(7,EREN) [Debug] 1 [PackageName] WindowsEditor [ProjectName] Editor" 
 
-Player connection [40632] Host joined multi-casting on [225.0.0.222:54997]...
-Player connection [40632] Host joined alternative multi-casting on [225.0.0.222:34997]...
+Player connection [22200] Host joined multi-casting on [225.0.0.222:54997]...
+Player connection [22200] Host joined alternative multi-casting on [225.0.0.222:34997]...
 JobSystem: Creating JobQueue using job-worker-count value 5
 Input System module state changed to: Initialized.
 [Physics::Module] Initialized fallback backend.
 [Physics::Module] Id: 0xdecafbad
-[Licensing::Client] Code 10 while verifying Licensing Client signature (process Id: 47396, path: "C:/Program Files/Unity Hub/UnityLicensingClient_V1/Unity.Licensing.Client.exe")
+[Licensing::Client] Code 10 while verifying Licensing Client signature (process Id: 6460, path: "C:/Program Files/Unity Hub/UnityLicensingClient_V1/Unity.Licensing.Client.exe")
 [Licensing::Module] LicensingClient has failed validation; ignoring
 [Licensing::Client] Handshaking with LicensingClient:
   Version:                 1.17.4+4293ba1
-  Session Id:              c9631a2a71634a7187a67f8a208da40f
-  Correlation Id:          481fc4333d904d56e464b50cf3294d42
-  External correlation Id: 5562382087722588139
+  Session Id:              3b1a9f9ecfb54ed29bd9c71a44388bd5
+  Correlation Id:          2b9d4bd9c68d1a4c6d4ab9f5e60bd548
+  External correlation Id: 6432295125940203305
   Machine Id:              9mTSOqlXAJDPIXAfLuYz5g7U+Qo=
 [Licensing::Module] Successfully connected to LicensingClient on channel: "LicenseClient-johnt" (connect: 0.00s, validation: 0.00s, handshake: 0.14s)
-[Licensing::IpcConnector] Successfully connected to: "LicenseClient-johnt-notifications" at "2026-02-01T06:29:42.2669089Z"
-[Licensing::Module] Licensing Background thread has ended after 0.14s
+[Licensing::IpcConnector] Successfully connected to: "LicenseClient-johnt-notifications" at "2026-02-02T00:03:41.5892882Z"
+[Licensing::Module] Licensing Background thread has ended after 0.15s
 Library Redirect Path: Library/
 [Physics::Module] Selected backend.
 [Physics::Module] Name: PhysX
@@ -99,7 +99,7 @@ Library Redirect Path: Library/
 [Physics::Module] SDK Version: 4.1.2
 [Physics::Module] Integration Version: 1.0.0
 [Physics::Module] Threading Mode: Multi-Threaded
-Refreshing native plugins compatible for Editor in 42.71 ms, found 4 plugins.
+Refreshing native plugins compatible for Editor in 59.11 ms, found 4 plugins.
 Preloading 0 native plugins for Editor in 0.00 ms.
 Initialize engine version: 6000.2.6f2 (4a4dcaec6541)
 [Subsystems] Discovering subsystems at path C:/Program Files/Unity/Hub/Editor/6000.2.6f2/Editor/Data/Resources/UnitySubsystems
@@ -117,7 +117,7 @@ Initialize mono
 Mono path[0] = 'C:/Program Files/Unity/Hub/Editor/6000.2.6f2/Editor/Data/Managed'
 Mono path[1] = 'C:/Program Files/Unity/Hub/Editor/6000.2.6f2/Editor/Data/MonoBleedingEdge/lib/mono/unityjit-win32'
 Mono config path = 'C:/Program Files/Unity/Hub/Editor/6000.2.6f2/Editor/Data/MonoBleedingEdge/etc'
-Using monoOptions --debugger-agent=transport=dt_socket,embedding=1,server=y,suspend=n,address=127.0.0.1:56368
+Using monoOptions --debugger-agent=transport=dt_socket,embedding=1,server=y,suspend=n,address=127.0.0.1:56192
 Begin MonoManager ReloadAssembly
 Registering precompiled unity dll's ...
 Register platform support module: C:/Program Files/Unity/Hub/Editor/6000.2.6f2/Editor/Data/PlaybackEngines/WindowsStandaloneSupport/UnityEditor.WindowsStandalone.Extensions.dll
@@ -128,40 +128,40 @@ Register platform support module: C:/Program Files/Unity/Hub/Editor/6000.2.6f2/E
   Type: Assigned
   Expiration: Unlimited
 Register platform support module: C:/Program Files/Unity/Hub/Editor/6000.2.6f2/Editor/Data/PlaybackEngines/MetroSupport/UnityEditor.UWP.Extensions.dll
-Registered in 0.013627 seconds.
-- Loaded All Assemblies, in  1.182 seconds
+Registered in 0.011170 seconds.
+- Loaded All Assemblies, in  0.911 seconds
 Native extension for UWP target not found
 Native extension for WindowsStandalone target not found
 Mono: successfully reloaded assembly
-- Finished resetting the current domain, in  0.942 seconds
-Domain Reload Profiling: 2118ms
-	BeginReloadAssembly (513ms)
+- Finished resetting the current domain, in  0.668 seconds
+Domain Reload Profiling: 1576ms
+	BeginReloadAssembly (411ms)
 		ExecutionOrderSort (0ms)
 		DisableScriptedObjects (0ms)
 		BackupInstance (0ms)
 		ReleaseScriptingObjects (0ms)
 		CreateAndSetChildDomain (1ms)
-	RebuildCommonClasses (101ms)
-	RebuildNativeTypeToScriptingClass (38ms)
-	initialDomainReloadingComplete (132ms)
-	LoadAllAssembliesAndSetupDomain (391ms)
-		LoadAssemblies (492ms)
+	RebuildCommonClasses (70ms)
+	RebuildNativeTypeToScriptingClass (23ms)
+	initialDomainReloadingComplete (108ms)
+	LoadAllAssembliesAndSetupDomain (295ms)
+		LoadAssemblies (398ms)
 		RebuildTransferFunctionScriptingTraits (0ms)
-		AnalyzeDomain (383ms)
-			TypeCache.Refresh (380ms)
-				TypeCache.ScanAssembly (352ms)
+		AnalyzeDomain (287ms)
+			TypeCache.Refresh (285ms)
+				TypeCache.ScanAssembly (262ms)
 			BuildScriptInfoCaches (0ms)
 			ResolveRequiredComponents (1ms)
-	FinalizeReload (944ms)
+	FinalizeReload (669ms)
 		ReleaseScriptCaches (0ms)
 		RebuildScriptCaches (0ms)
-		SetupLoadedEditorAssemblies (830ms)
+		SetupLoadedEditorAssemblies (607ms)
 			LogAssemblyErrors (0ms)
-			InitializePlatformSupportModulesInManaged (126ms)
-			SetLoadedEditorAssemblies (9ms)
-			BeforeProcessingInitializeOnLoad (175ms)
-			ProcessInitializeOnLoadAttributes (375ms)
-			ProcessInitializeOnLoadMethodAttributes (145ms)
+			InitializePlatformSupportModulesInManaged (99ms)
+			SetLoadedEditorAssemblies (7ms)
+			BeforeProcessingInitializeOnLoad (127ms)
+			ProcessInitializeOnLoadAttributes (268ms)
+			ProcessInitializeOnLoadMethodAttributes (106ms)
 			AfterProcessingInitializeOnLoad (0ms)
 			EditorAssembliesLoaded (0ms)
 		ExecutionOrderSort2 (0ms)
@@ -181,8 +181,8 @@ DirectoryNotFoundException: Could not find a part of the path "C:\Users\johnt\De
   at UnityEditor.AssemblyValidation.LoadAssemblyDefinitions (System.String[] assemblyPaths, System.String[] searchPaths) [0x00048] in <8081513dc2364383b8289d30d2169b2e>:0 
   at UnityEditor.AssemblyValidation.ValidateAssemblies (System.String[] assemblyPaths, System.Boolean enableLogging) [0x00007] in <8081513dc2364383b8289d30d2169b2e>:0 
 
-- Loaded All Assemblies, in  1.832 seconds
-Refreshing native plugins compatible for Editor in 3.14 ms, found 4 plugins.
+- Loaded All Assemblies, in  1.690 seconds
+Refreshing native plugins compatible for Editor in 3.17 ms, found 4 plugins.
 Native extension for UWP target not found
 Native extension for WindowsStandalone target not found
 Package Manager log level set to [2]
@@ -190,84 +190,129 @@ Package Manager log level set to [2]
 [Package Manager] Unable to send message (not connected to server process).
 [Package Manager] Cannot connect to Unity Package Manager local server
 Mono: successfully reloaded assembly
-- Finished resetting the current domain, in  2.298 seconds
-Domain Reload Profiling: 4120ms
-	BeginReloadAssembly (424ms)
+- Finished resetting the current domain, in  2.011 seconds
+Domain Reload Profiling: 3657ms
+	BeginReloadAssembly (361ms)
 		ExecutionOrderSort (0ms)
-		DisableScriptedObjects (17ms)
+		DisableScriptedObjects (15ms)
 		BackupInstance (0ms)
 		ReleaseScriptingObjects (0ms)
-		CreateAndSetChildDomain (69ms)
-	RebuildCommonClasses (98ms)
-	RebuildNativeTypeToScriptingClass (27ms)
-	initialDomainReloadingComplete (87ms)
-	LoadAllAssembliesAndSetupDomain (1187ms)
-		LoadAssemblies (857ms)
+		CreateAndSetChildDomain (60ms)
+	RebuildCommonClasses (70ms)
+	RebuildNativeTypeToScriptingClass (25ms)
+	initialDomainReloadingComplete (82ms)
+	LoadAllAssembliesAndSetupDomain (1107ms)
+		LoadAssemblies (753ms)
 		RebuildTransferFunctionScriptingTraits (0ms)
-		AnalyzeDomain (565ms)
-			TypeCache.Refresh (389ms)
-				TypeCache.ScanAssembly (363ms)
-			BuildScriptInfoCaches (149ms)
-			ResolveRequiredComponents (21ms)
-	FinalizeReload (2298ms)
+		AnalyzeDomain (551ms)
+			TypeCache.Refresh (383ms)
+				TypeCache.ScanAssembly (357ms)
+			BuildScriptInfoCaches (140ms)
+			ResolveRequiredComponents (20ms)
+	FinalizeReload (2011ms)
 		ReleaseScriptCaches (0ms)
 		RebuildScriptCaches (0ms)
-		SetupLoadedEditorAssemblies (1962ms)
+		SetupLoadedEditorAssemblies (1668ms)
 			LogAssemblyErrors (0ms)
 			InitializePlatformSupportModulesInManaged (4ms)
-			SetLoadedEditorAssemblies (11ms)
-			BeforeProcessingInitializeOnLoad (401ms)
-			ProcessInitializeOnLoadAttributes (1232ms)
-			ProcessInitializeOnLoadMethodAttributes (306ms)
-			AfterProcessingInitializeOnLoad (9ms)
+			SetLoadedEditorAssemblies (9ms)
+			BeforeProcessingInitializeOnLoad (289ms)
+			ProcessInitializeOnLoadAttributes (1060ms)
+			ProcessInitializeOnLoadMethodAttributes (292ms)
+			AfterProcessingInitializeOnLoad (13ms)
 			EditorAssembliesLoaded (0ms)
 		ExecutionOrderSort2 (0ms)
 		AwakeInstancesAfterBackupRestoration (12ms)
 Launched and connected shader compiler UnityShaderCompiler.exe after 0.03 seconds
-Refreshing native plugins compatible for Editor in 5.00 ms, found 4 plugins.
+Refreshing native plugins compatible for Editor in 3.48 ms, found 4 plugins.
 Preloading 0 native plugins for Editor in 0.00 ms.
 Unloading 13 Unused Serialized files (Serialized files now loaded: 0)
-Unloading 6912 unused Assets / (5.0 MB). Loaded Objects now: 7641.
-Memory consumption went from 144.0 MB to 139.0 MB.
-Total: 18.022900 ms (FindLiveObjects: 1.546500 ms CreateObjectMapping: 1.358400 ms MarkObjects: 10.582700 ms  DeleteObjects: 4.532500 ms)
+Unloading 6912 unused Assets / (5.4 MB). Loaded Objects now: 7641.
+Memory consumption went from 143.8 MB to 138.4 MB.
+Total: 15.681500 ms (FindLiveObjects: 0.993800 ms CreateObjectMapping: 0.861700 ms MarkObjects: 10.104600 ms  DeleteObjects: 3.719500 ms)
 
 ========================================================================
 Received Import Request.
-  Time since last request: 48083.087543 seconds.
-  path: Assets/Sprites/Scenes/Characters/ComfyUI_01380_-removebg-preview.png
-  artifactKey: Guid(5c58cd813dff6734892911fb099b95a0) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
-Start importing Assets/Sprites/Scenes/Characters/ComfyUI_01380_-removebg-preview.png using Guid(5c58cd813dff6734892911fb099b95a0) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '7ef3d0198bf6e3ed061b0664200d487a') in 0.2504041 seconds
-Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+  Time since last request: 20679.952652 seconds.
+  path: Assets/Enemies
+  artifactKey: Guid(bbc607707f11c8149b10dea0252b654b) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Enemies using Guid(bbc607707f11c8149b10dea0252b654b) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: 'f6b85236acd3149520ea1044ab0a927d') in 0.018303 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 0
 
 ========================================================================
 Received Import Request.
-  Time since last request: 0.000058 seconds.
-  path: Assets/Sprites/Scenes/Characters/ComfyUI_01376_-removebg-preview.png
-  artifactKey: Guid(30e4238c39bebcb448b95dc4050f4827) Importer(2089858483,192608db42251d675da83286b1cce702)
-Start importing Assets/Sprites/Scenes/Characters/ComfyUI_01376_-removebg-preview.png using Guid(30e4238c39bebcb448b95dc4050f4827) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '654c0f820851d75500818aa9ddba09ea') in 0.6565997 seconds
-Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 4
+  Time since last request: 309.299618 seconds.
+  path: Assets/Enemies/Walknut 1.asset
+  artifactKey: Guid(08db7f9f17e6b7e40b0fc83f7ce2a2f9) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Enemies/Walknut 1.asset using Guid(08db7f9f17e6b7e40b0fc83f7ce2a2f9) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '64e7d15d657f7be34a4fa469814864e5') in 0.4472455 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
 
 ========================================================================
 Received Import Request.
-  Time since last request: 0.000047 seconds.
+  Time since last request: 81.419416 seconds.
   path: Assets/Sprites/Scenes/Characters/ComfyUI_01377_-removebg-preview.png
-  artifactKey: Guid(edd4d95c485779849a7698fc3ecc0738) Importer(2089858483,192608db42251d675da83286b1cce702)
-Start importing Assets/Sprites/Scenes/Characters/ComfyUI_01377_-removebg-preview.png using Guid(edd4d95c485779849a7698fc3ecc0738) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: 'a785079599e1cf9db8ad655afef5c9d3') in 0.052561 seconds
+  artifactKey: Guid(edd4d95c485779849a7698fc3ecc0738) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Sprites/Scenes/Characters/ComfyUI_01377_-removebg-preview.png using Guid(edd4d95c485779849a7698fc3ecc0738) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter)[Licensing::Client] Successfully resolved entitlement details
+ -> (artifact id: 'ecc299fe4167c79ab439484750556cd6') in 0.2656622 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000033 seconds.
+  path: Assets/Sprites/Scenes/Characters/ComfyUI_01389_-removebg-preview.png
+  artifactKey: Guid(9344540bd320105479401515beb8cbfa) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Sprites/Scenes/Characters/ComfyUI_01389_-removebg-preview.png using Guid(9344540bd320105479401515beb8cbfa) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: 'af7fda34a190122461c02ea0e1f2cb87') in 0.0451676 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000051 seconds.
+  path: Assets/Sprites/Scenes/Characters/ComfyUI_01379_.png
+  artifactKey: Guid(32d279742d01a5442ad812dcfb392aaf) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Sprites/Scenes/Characters/ComfyUI_01379_.png using Guid(32d279742d01a5442ad812dcfb392aaf) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '980fb9ef5a823dcfbd38a7655eb1aaa6') in 0.0505286 seconds
 Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
 
 ========================================================================
 Received Import Request.
   Time since last request: 0.000036 seconds.
-  path: Assets/Sprites/Scenes/Characters/ComfyUI_01380_-removebg-preview.png
-  artifactKey: Guid(5c58cd813dff6734892911fb099b95a0) Importer(2089858483,192608db42251d675da83286b1cce702)
-Start importing Assets/Sprites/Scenes/Characters/ComfyUI_01380_-removebg-preview.png using Guid(5c58cd813dff6734892911fb099b95a0) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '62220bd407c5be39174450ed056ed209') in 0.0575849 seconds
+  path: Assets/Sprites/Scenes/Characters/ComfyUI_01382_.png
+  artifactKey: Guid(714f0b111b8fd2d45a928289df22bfe9) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Sprites/Scenes/Characters/ComfyUI_01382_.png using Guid(714f0b111b8fd2d45a928289df22bfe9) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '351ad37e0e2666b91bdb4b2864a7e272') in 0.0435552 seconds
 Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
 
 ========================================================================
 Received Import Request.
-  Time since last request: 0.000036 seconds.
+  Time since last request: 0.000039 seconds.
+  path: Assets/Sprites/Scenes/Characters/ComfyUI_01378_.png
+  artifactKey: Guid(ff2da6a899fc4824789a0b4355027a6d) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Sprites/Scenes/Characters/ComfyUI_01378_.png using Guid(ff2da6a899fc4824789a0b4355027a6d) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: 'a242e25c8431d0de4df89c136d154554') in 0.0466944 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000048 seconds.
+  path: Assets/Sprites/Scenes/Characters/ComfyUI_01384_.png
+  artifactKey: Guid(a74ffc9cab8e4a240b88bbf6c4bf1977) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Sprites/Scenes/Characters/ComfyUI_01384_.png using Guid(a74ffc9cab8e4a240b88bbf6c4bf1977) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: 'f721a0a217ac2d2a45243167710bb290') in 0.0493099 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000034 seconds.
+  path: Assets/Sprites/Scenes/Characters/ComfyUI_temp_qprbj_00004_.png
+  artifactKey: Guid(23f5d416e42faf845a5c3060e2488fb0) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Sprites/Scenes/Characters/ComfyUI_temp_qprbj_00004_.png using Guid(23f5d416e42faf845a5c3060e2488fb0) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '0982300cf57fdfd7480fbfa60fe85aff') in 0.0460324 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000037 seconds.
   path: Assets/Sprites/Scenes/Characters/ComfyUI_01379_-removebg-preview.png
   artifactKey: Guid(d52302340bff4d145800a817f31be401) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
-Start importing Assets/Sprites/Scenes/Characters/ComfyUI_01379_-removebg-preview.png using Guid(d52302340bff4d145800a817f31be401) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '004c5eb757286fef9998fe4234695ba2') in 0.0462259 seconds
+Start importing Assets/Sprites/Scenes/Characters/ComfyUI_01379_-removebg-preview.png using Guid(d52302340bff4d145800a817f31be401) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: 'e10c4080de2ead2cf96658194f1d9823') in 0.0426069 seconds
 Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
 
+Editor requested this worker to shutdown with reason: Scaling down because of idle timeout
+AssetImportWorker is now disconnected from the server
+Process exiting
+Exiting without the bug reporter. Application will terminate with return code 0
