@@ -15,8 +15,51 @@ MonoBehaviour:
   speakerName: Serena
   speakerPortrait: {fileID: 0}
   speakerNameColor: {r: 0.9607844, g: 0.8705883, b: 0.7019608, a: 1}
-  lines: []
-  choices: []
+  lines:
+  - Let's go fishing together one day.
+  choices:
+  - choiceText: Sure.
+    nextNode: {fileID: 11400000, guid: 1f6c8760bfe52a54da7c547a1496af2a, type: 2}
+    requiresFlag: 0
+    requiredFlag: 
+    requiresItem: 0
+    requiredItem: {fileID: 0}
+    requiresStat: 0
+    requiredStat: 0
+    requiredStatValue: 0
+    requiresCurrency: 0
+    requiredCurrency: 0
+    requiredCurrencyAmount: 0
+    consumeItem: 0
+    setFlag: 0
+    flagToSet: 
+    giveReward: 0
+    currencyRewards: []
+    itemRewards: []
+    experienceReward: 0
+    choiceColor: {r: 0, g: 0, b: 0, a: 0}
+    isDisabledChoice: 0
+  - choiceText: When?
+    nextNode: {fileID: 11400000, guid: 1f6c8760bfe52a54da7c547a1496af2a, type: 2}
+    requiresFlag: 0
+    requiredFlag: 
+    requiresItem: 0
+    requiredItem: {fileID: 0}
+    requiresStat: 0
+    requiredStat: 0
+    requiredStatValue: 0
+    requiresCurrency: 0
+    requiredCurrency: 0
+    requiredCurrencyAmount: 0
+    consumeItem: 0
+    setFlag: 0
+    flagToSet: 
+    giveReward: 0
+    currencyRewards: []
+    itemRewards: []
+    experienceReward: 0
+    choiceColor: {r: 0, g: 0, b: 0, a: 0}
+    isDisabledChoice: 0
   autoAdvance: 0
   autoAdvanceDelay: 3
   onEnter:
@@ -29,4 +72,4 @@ MonoBehaviour:
   cameraTargetTag: MainCamera
   backgroundImage: {fileID: 0}
   fadeToBlack: 0
-  isFinalNode: 1
+  isFinalNode: 0
