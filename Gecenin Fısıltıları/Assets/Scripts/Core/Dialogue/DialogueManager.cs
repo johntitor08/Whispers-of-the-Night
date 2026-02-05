@@ -137,7 +137,7 @@ public class DialogueManager : MonoBehaviour
         if (continueButton != null)
             continueButton.SetActive(false);
 
-        string line = ParseLineSafe();
+        string line = ParseLine();
 
         if (typewriter != null)
         {
@@ -290,7 +290,7 @@ public class DialogueManager : MonoBehaviour
             Destroy(c.gameObject);
     }
 
-    string ParseLineSafe()
+    string ParseLine()
     {
         string line = currentNode.lines[currentLineIndex];
 

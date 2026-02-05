@@ -14,7 +14,21 @@ public class SceneEvent : MonoBehaviour
 {
     private static readonly WaitForSeconds WAIT_HALF_SEC = new(0.5f);
     public static SceneEvent Instance { get; private set; }
-    public SceneProgress Progress { get; private set; } = SceneProgress.Scene1;
+    private SceneProgress progress = SceneProgress.Scene1;
+
+    public SceneProgress Progress
+    {
+        get => progress;
+        private set
+        {
+            if (progress == value)
+                return;
+
+            progress = value;
+            SaveSceneProgress();
+        }
+    }
+
     public ItemDatabase itemDatabase;
     bool subscribed;
 
@@ -26,6 +40,9 @@ public class SceneEvent : MonoBehaviour
 
     [Header("Characters")]
     public GameObject[] chars;
+
+    [Header("Enemies")]
+    public EnemyData[] enemies;
 
     [Header("UI Icons")]
     public Button profileIcon;
@@ -78,7 +95,7 @@ public class SceneEvent : MonoBehaviour
 
         if (chars.Length > 0 && chars[0] != null)
             chars[0].SetActive(true);
-        
+
         SetupIconButtons();
         HideAllPanels();
 
@@ -270,6 +287,37 @@ public class SceneEvent : MonoBehaviour
         }
     }
 
+    public void SaveSceneProgress()
+    {
+        if (SaveSystem.CachedData != null)
+        {
+            SaveSystem.CachedData.sceneProgress = (int)Progress;
+        }
+    }
+
+    public void ResetSceneProgress()
+    {
+        Progress = SceneProgress.Scene1;
+        SetBackground(0);
+    }
+
+    public void RestartSceneProgress()
+    {
+        Progress = SceneProgress.Scene1;
+        SetBackground(0);
+
+        if (sceneStartDialogueNodes[0] != null && DialogueManager.Instance != null)
+        {
+            DialogueManager.Instance.StartDialogue(sceneStartDialogueNodes[0]);
+        }
+    }
+
+    public void TriggerCombat()
+    {
+        if (CombatManager.Instance != null && Progress == SceneProgress.Scene4)
+            CombatManager.Instance.StartCombat(enemies[0]);
+    }
+
     void OnEnable()
     {
         SubscribeDialogue();
@@ -317,6 +365,10 @@ public class SceneEvent : MonoBehaviour
         {
             TriggerScene4();
         }
+        else if (endedNode.name.Contains("S4") && endedNode.isFinalNode)
+        {
+            TriggerCombat();
+        }
     }
 
     public void ApplySceneProgress(SceneProgress progress)
@@ -335,6 +387,10 @@ public class SceneEvent : MonoBehaviour
 
             case SceneProgress.Scene3:
                 SetBackground(2);
+                break;
+
+            case SceneProgress.Scene4:
+                SetBackground(3);
                 break;
         }
     }
