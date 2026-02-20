@@ -268,7 +268,7 @@ public class DialogueManager : MonoBehaviour
         if (speakerNameText != null)
         {
             speakerNameText.text = currentNode.speakerName ?? "";
-            speakerNameText.color = Color.wheat;
+            speakerNameText.color = Color.yellow;
         }
 
         if (speakerPortrait != null)

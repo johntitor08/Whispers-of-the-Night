@@ -1,9 +1,10 @@
-﻿using UnityEngine;
-using UnityEngine.UI;
-using UnityEngine.SceneManagement;
-using System.Collections.Generic;
-using System;
+﻿using System;
 using System.Collections;
+using System.Collections.Generic;
+using UnityEditor;
+using UnityEngine;
+using UnityEngine.SceneManagement;
+using UnityEngine.UI;
 
 public class MenuManager : MonoBehaviour
 {
@@ -227,6 +228,7 @@ public class MenuManager : MonoBehaviour
             currentMenu.SetActive(true);
 
         PlaySound(menuCloseSound);
+        OnMenuClosed?.Invoke(menu.name);
     }
 
     void HideAllMenus()
