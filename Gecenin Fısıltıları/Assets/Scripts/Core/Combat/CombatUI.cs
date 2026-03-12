@@ -9,9 +9,13 @@ public class CombatUI : MonoBehaviour
     public static CombatUI Instance;
     private readonly List<CombatActionButton> actionButtons = new();
     private readonly List<string> logLines = new();
+    public bool IsInCombat => CombatManager.Instance != null && CombatManager.Instance.inCombat;
+    public bool IsPlayerTurn => CombatManager.Instance != null && CombatManager.Instance.IsPlayerTurn();
+    public EnemyData CurrentEnemy => CombatManager.Instance != null ? CombatManager.Instance.currentEnemy : null;
 
     [Header("Panels")]
     public GameObject combatPanel;
+    public GameObject combatMapPanel;
 
     [Header("Enemy Display")]
     public Image enemySprite;
@@ -223,6 +227,11 @@ public class CombatUI : MonoBehaviour
     {
         if (combatLogText != null)
             combatLogText.text = string.Join("\n", logLines);
+    }
+
+    public void CloseButton()
+    {
+        combatMapPanel.SetActive(false);
     }
 }
 

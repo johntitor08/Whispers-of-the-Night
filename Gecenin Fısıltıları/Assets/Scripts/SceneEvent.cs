@@ -15,6 +15,10 @@ public class SceneEvent : MonoBehaviour
     private static readonly WaitForSeconds WAIT_HALF_SEC = new(0.5f);
     public static SceneEvent Instance { get; private set; }
     private SceneProgress progress = SceneProgress.Scene1;
+    private int currentMapIndex = 0;
+    public ItemDatabase itemDatabase;
+    public bool subscribed;
+    public GameObject hoverEffect;
 
     public SceneProgress Progress
     {
@@ -29,30 +33,39 @@ public class SceneEvent : MonoBehaviour
         }
     }
 
-    public ItemDatabase itemDatabase;
-    bool subscribed;
-
     [Header("Dialogues")]
     public DialogueNode[] sceneStartDialogueNodes;
 
     [Header("Backgrounds")]
-    public GameObject[] bgs;
+    public Image backgroundImage;
+    public Sprite[] bgs;
 
     [Header("Characters")]
-    public GameObject[] chars;
+    public Image charImage;
+    public Sprite[] chars;
 
     [Header("Enemies")]
     public EnemyData[] enemies;
 
     [Header("UI Icons")]
-    public Button profileIcon;
-    public Button inventoryIcon;
-    public Button shopIcon;
-    public Button mapIcon;
-    public Button combatIcon;
-    public Button equipmentIcon;
-    public Button coinButton;
-    public Button closeMapButton;
+    public GameObject saveIcon;
+    public GameObject loadIcon;
+    public GameObject resetIcon;
+    public GameObject profileIcon;
+    public GameObject inventoryIcon;
+    public GameObject mapIcon;
+    public GameObject coinButton;
+    public GameObject combatIcon;
+    public GameObject closeMapButton;
+    public GameObject homeIcon;
+    public GameObject marketIcon;
+    public GameObject gymIcon;
+    public GameObject officeIcon;
+    public GameObject churchIcon;
+    public GameObject libraryIcon;
+    public GameObject dungeonIcon;
+    public GameObject castleIcon;
+    public GameObject arenaIcon;
 
     [Header("UI Panels")]
     public GameObject profilePanel;
@@ -62,6 +75,10 @@ public class SceneEvent : MonoBehaviour
     public GameObject combatMapPanel;
     public GameObject equipmentPanel;
     public GameObject coinPanel;
+
+    [Header("UI Maps")]
+    public Image mapImage;
+    public Sprite[] maps;
 
     [Header("Icon Settings")]
     public bool closeOtherPanelsOnOpen = true;
@@ -85,6 +102,7 @@ public class SceneEvent : MonoBehaviour
     void Start()
     {
         SetBackground(0);
+        SetCharacter(0);
 
         if (SaveSystem.CachedData != null)
         {
@@ -93,41 +111,59 @@ public class SceneEvent : MonoBehaviour
             );
         }
 
-        if (chars.Length > 0 && chars[0] != null)
-            chars[0].SetActive(true);
+        if (SaveSystem.CachedData != null)
+            SaveSystem.ApplyLoadedData(SaveSystem.CachedData);
 
         SetupIconButtons();
         HideAllPanels();
-
-        if (SaveSystem.CachedData != null)
-            SaveSystem.ApplyLoadedData(SaveSystem.CachedData);
     }
 
     void SetupIconButtons()
     {
         if (profileIcon != null)
-            profileIcon.onClick.AddListener(() => TogglePanel(profilePanel, "Profile"));
+            profileIcon.GetComponent<Button>().onClick.AddListener(() => TogglePanel(profilePanel, "Profile"));
 
         if (inventoryIcon != null)
-            inventoryIcon.onClick.AddListener(() => TogglePanel(inventoryPanel, "Inventory"));
-
-        if (shopIcon != null)
-            shopIcon.onClick.AddListener(() => TogglePanel(shopPanel, "Shop"));
+            inventoryIcon.GetComponent<Button>().onClick.AddListener(() => TogglePanel(inventoryPanel, "Inventory"));
 
         if (mapIcon != null)
-            mapIcon.onClick.AddListener(() => TogglePanel(mapPanel, "Map"));
+            mapIcon.GetComponent<Button>().onClick.AddListener(() => TogglePanel(mapPanel, "Map"));
 
         if (combatIcon != null)
-            combatIcon.onClick.AddListener(() => TogglePanel(combatMapPanel, "Combat"));
-
-        if (equipmentIcon != null)
-            equipmentIcon.onClick.AddListener(() => TogglePanel(equipmentPanel, "Equipment"));
+            combatIcon.GetComponent<Button>().onClick.AddListener(() => TogglePanel(combatMapPanel, "Combat"));
 
         if (coinButton != null)
-            coinButton.onClick.AddListener(() => TogglePanel(coinPanel, "Coin"));
+            coinButton.GetComponent<Button>().onClick.AddListener(() => TogglePanel(coinPanel, "Coin"));
 
         if (closeMapButton != null)
-            closeMapButton.onClick.AddListener(() => HideAllPanels());
+            closeMapButton.GetComponent<Button>().onClick.AddListener(() => HideAllPanels());
+
+        if (homeIcon != null)
+            homeIcon.SetActive(false);
+
+        if (marketIcon != null)
+            marketIcon.SetActive(false);
+
+        if (gymIcon != null)
+            gymIcon.SetActive(false);
+
+        if (officeIcon != null)
+            officeIcon.SetActive(false);
+
+        if (churchIcon != null)
+            churchIcon.SetActive(false);
+
+        if (libraryIcon != null)
+            libraryIcon.SetActive(false);
+
+        if (dungeonIcon != null)
+            dungeonIcon.SetActive(false);
+
+        if (castleIcon != null)
+            castleIcon.SetActive(false);
+
+        if (arenaIcon != null)
+            arenaIcon.SetActive(false);
     }
 
     void TogglePanel(GameObject panel, string panelName)
@@ -141,16 +177,12 @@ public class SceneEvent : MonoBehaviour
         bool isActive = panel.activeSelf;
 
         if (closeOtherPanelsOnOpen && !allowMultiplePanels && !isActive)
-        {
             HideAllPanels();
-        }
 
         panel.SetActive(!isActive);
-    }
 
-    public void CloseAllPanels()
-    {
-        HideAllPanels();
+        if (!isActive && panelName == "Map")
+            SetMap(currentMapIndex);
     }
 
     public void OpenProfile()
@@ -299,6 +331,7 @@ public class SceneEvent : MonoBehaviour
     {
         Progress = SceneProgress.Scene1;
         SetBackground(0);
+        SetCharacter(0);
     }
 
     public void RestartSceneProgress()
@@ -395,16 +428,22 @@ public class SceneEvent : MonoBehaviour
         }
     }
 
-    void SetBackground(int index)
+    public void SetCharacter(int index)
     {
-        for (int i = 0; i < bgs.Length; i++)
-        {
-            if (bgs[i] != null)
-                bgs[i].SetActive(i == index);
-        }
+        if (charImage != null && index < chars.Length && chars[index] != null)
+            charImage.sprite = chars[index];
     }
 
-    void HideAllPanels()
+    public void SetBackground(int index)
+    {
+        if (backgroundImage != null && index < bgs.Length && bgs[index] != null)
+            backgroundImage.sprite = bgs[index];
+
+        if (hoverEffect != null)
+            hoverEffect.SetActive(index == 0);
+    }
+
+    public void HideAllPanels()
     {
         if (profilePanel != null)
             profilePanel.SetActive(false);
@@ -426,5 +465,52 @@ public class SceneEvent : MonoBehaviour
 
         if (coinButton != null)
             coinPanel.SetActive(false);
+    }
+
+    public void SetMap(int index)
+    {
+        if (mapImage == null || maps[index] == null) return;
+        mapImage.sprite = maps[index];
+        bool isModern = index == 0;
+        bool isFantasy = index == 1;
+
+        if (homeIcon != null)
+            homeIcon.SetActive(isModern);
+
+        if (marketIcon != null)
+            marketIcon.SetActive(isModern);
+
+        if (gymIcon != null)
+            gymIcon.SetActive(isModern);
+
+        if (officeIcon != null)
+            officeIcon.SetActive(isModern);
+
+        if (churchIcon != null)
+            churchIcon.SetActive(isModern);
+
+        if (libraryIcon != null)
+            libraryIcon.SetActive(isFantasy);
+
+        if (dungeonIcon != null)
+            dungeonIcon.SetActive(isFantasy);
+
+        if (castleIcon != null)
+            castleIcon.SetActive(isFantasy);
+
+        if (arenaIcon != null)
+            arenaIcon.SetActive(isFantasy);
+    }
+
+    public void NextMap()
+    {
+        currentMapIndex = (currentMapIndex + 1) % maps.Length;
+        SetMap(currentMapIndex);
+    }
+
+    public void PreviousMap()
+    {
+        currentMapIndex = (currentMapIndex - 1 + maps.Length) % maps.Length;
+        SetMap(currentMapIndex);
     }
 }
