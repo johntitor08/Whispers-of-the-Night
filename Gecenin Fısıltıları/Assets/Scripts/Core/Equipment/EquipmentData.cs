@@ -31,11 +31,10 @@ public class EquipmentData : ItemData
     [Header("Set Data")]
     public EquipmentSetData setData;
 
-    // Constructor to ensure itemType is always Equipment
     void OnEnable()
     {
         itemType = ItemType.Equipment;
-        stackable = false; // Equipment should not stack
+        stackable = false;
         maxStack = 1;
     }
 
@@ -67,8 +66,8 @@ public class EquipmentData : ItemData
 public enum EquipmentRarity
 {
     Common,
-    Uncommon,
     Rare,
     Epic,
-    Legendary
+    Legendary,
+    Godly
 }

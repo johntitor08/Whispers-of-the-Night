@@ -16,10 +16,10 @@ public class PlayerStats : StatsBase
 
     [Header("Regeneration")]
     public bool enableHealthRegen = true;
-    public float healthRegenRate = 1f;
+    public float healthRegenRate = 0.0667f;
     public float healthRegenDelay = 5f;
     public bool enableEnergyRegen = true;
-    public float energyRegenRate = 2f;
+    public float energyRegenRate = 0.2f;
     public float energyRegenDelay = 2f;
 
     [Header("Combat")]

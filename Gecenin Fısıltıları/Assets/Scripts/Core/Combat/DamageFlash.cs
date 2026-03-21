@@ -30,7 +30,7 @@ public class DamageFlash : MonoBehaviour
     void Awake()
     {
         if (statsTarget == null)
-            statsTarget = FindAnyObjectByType<CombatManager>().GetComponent<PlayerStats>();
+            statsTarget = PlayerStats.Instance;
 
         if (flashImage != null)
             flashImage.color = new Color(0f, 0f, 0f, 0f);
@@ -74,19 +74,23 @@ public class DamageFlash : MonoBehaviour
 
     private void HandleStatChanged(StatType type, int oldValue, int newValue)
     {
-        if (type != StatType.Health) return;
+        if (type != StatType.Health)
+            return;
+
         int delta = newValue - oldValue;
-        if (delta == 0) return;
+
+        if (delta == 0)
+            return;
+
         Color color = delta < 0 ? damageColor : healColor;
-        
-        if (flashRoutine != null) StopCoroutine(flashRoutine);
+
+        if (flashRoutine != null)
+            StopCoroutine(flashRoutine);
         flashRoutine = StartCoroutine(Flash(color));
 
-        // Shake
         if (enableShake && delta < 0)
             StartCoroutine(Shake());
 
-        // Health bar
         if (healthBarFill != null)
         {
             int maxHealth = statsTarget.Get(StatType.MaxHealth);
@@ -96,7 +100,9 @@ public class DamageFlash : MonoBehaviour
 
     IEnumerator Flash(Color color)
     {
-        if (flashImage == null) yield break;
+        if (flashImage == null)
+            yield break;
+
         float t = 0f;
         Color start = color;
         Color end = color;
@@ -114,7 +120,9 @@ public class DamageFlash : MonoBehaviour
 
     IEnumerator Shake()
     {
-        if (shakeTarget == null) yield break;
+        if (shakeTarget == null)
+            yield break;
+
         float elapsed = 0f;
         Vector2 startPos = originalPosition;
 
@@ -122,20 +130,21 @@ public class DamageFlash : MonoBehaviour
         {
             elapsed += Time.deltaTime;
             float progress = elapsed / shakeDuration;
-            float damper = 1f - progress; // linear damping (can also use Mathf.Pow(progress, 2) for stronger easing)
+            float damper = 1f - progress;
             float x = Mathf.Sin(elapsed * 40f) * shakeMagnitude * damper * Random.Range(0.8f, 1.2f);
             float y = Mathf.Sin(elapsed * 50f) * shakeMagnitude * damper * Random.Range(0.8f, 1.2f);
             shakeTarget.anchoredPosition = startPos + new Vector2(x, y);
             yield return null;
         }
 
-        // Restore original position
         shakeTarget.anchoredPosition = startPos;
     }
 
     public void TriggerFlash(Color color)
     {
-        if (flashRoutine != null) StopCoroutine(flashRoutine);
+        if (flashRoutine != null)
+            StopCoroutine(flashRoutine);
+
         flashRoutine = StartCoroutine(Flash(color));
     }
 }

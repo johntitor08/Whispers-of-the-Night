@@ -1,5 +1,6 @@
-using UnityEngine;
 using System;
+using System.Collections.Generic;
+using UnityEngine;
 
 [Serializable]
 public class PlayerProfile
@@ -10,6 +11,8 @@ public class PlayerProfile
     public int experienceToNextLevel = 100;
     public int currency = 100;
     public string profileIconID = "default";
+    public List<string> unlockedIconIDs = new() { "default" };
+    public int statPoints = 0;
 }
 
 public class ProfileManager : MonoBehaviour
@@ -19,6 +22,7 @@ public class ProfileManager : MonoBehaviour
     public event Action<PlayerProfile> OnProfileChanged;
     public event Action<PlayerProfile> OnLevelUp;
     public event Action<PlayerProfile> OnCurrencyChanged;
+    public static event Action OnReady;
 
     void Awake()
     {
@@ -31,6 +35,7 @@ public class ProfileManager : MonoBehaviour
         Instance = this;
         DontDestroyOnLoad(gameObject);
         profile ??= new PlayerProfile();
+        OnReady?.Invoke();
     }
 
     public void CreateNewProfile(string playerName = "Player")
@@ -75,6 +80,7 @@ public class ProfileManager : MonoBehaviour
         profile.experience -= profile.experienceToNextLevel;
         profile.level++;
         profile.experienceToNextLevel = Mathf.RoundToInt(profile.experienceToNextLevel * 1.5f);
+        profile.statPoints += 3;
 
         if (PlayerStats.Instance != null)
         {
@@ -117,4 +123,33 @@ public class ProfileManager : MonoBehaviour
         OnCurrencyChanged?.Invoke(profile);
         OnProfileChanged?.Invoke(profile);
     }
+
+    public bool PurchaseIcon(string iconID, int cost)
+    {
+        if (profile.unlockedIconIDs.Contains(iconID)) return false;
+        if (!SpendCurrency(cost)) return false;
+        profile.unlockedIconIDs.Add(iconID);
+        OnProfileChanged?.Invoke(profile);
+        SaveSystem.SaveGame();
+        return true;
+    }
+
+    public void UnlockIcon(string iconID)
+    {
+        if (profile.unlockedIconIDs.Contains(iconID)) return;
+        profile.unlockedIconIDs.Add(iconID);
+        OnProfileChanged?.Invoke(profile);
+        SaveSystem.SaveGame();
+    }
+
+    public bool SelectIcon(string iconID)
+    {
+        if (!profile.unlockedIconIDs.Contains(iconID)) return false;
+        profile.profileIconID = iconID;
+        OnProfileChanged?.Invoke(profile);
+        SaveSystem.SaveGame();
+        return true;
+    }
+
+    public bool IsIconUnlocked(string iconID) => profile.unlockedIconIDs.Contains(iconID);
 }

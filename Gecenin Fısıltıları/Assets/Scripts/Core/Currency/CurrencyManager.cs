@@ -57,12 +57,6 @@ public class CurrencyManager : MonoBehaviour
         InitializeCurrencies();
     }
 
-    void OnEnable()
-    {
-        if (Instance == this)
-            InitializeCurrencies();
-    }
-
     private void InitializeCurrencies()
     {
         currencyDict.Clear();
@@ -76,9 +70,7 @@ public class CurrencyManager : MonoBehaviour
 
     public int Get(CurrencyType type)
     {
-        return currencyDict.TryGetValue(type, out var currency)
-            ? currency.amount
-            : 0;
+        return currencyDict.TryGetValue(type, out var currency) ? currency.amount : 0;
     }
 
     public bool Has(CurrencyType type, int amount)
@@ -103,13 +95,19 @@ public class CurrencyManager : MonoBehaviour
 
     public void AddMultiple(Dictionary<CurrencyType, int> amounts, bool showNotification = true)
     {
-        if (amounts == null || amounts.Count == 0) return;
+        if (amounts == null || amounts.Count == 0)
+            return;
+
         Dictionary<CurrencyType, int> changes = new();
 
         foreach (var kvp in amounts)
         {
-            if (!currencyDict.TryGetValue(kvp.Key, out var currency)) continue;
-            if (kvp.Value <= 0) continue;
+            if (!currencyDict.TryGetValue(kvp.Key, out var currency))
+                continue;
+
+            if (kvp.Value <= 0)
+                continue;
+
             int old = currency.amount;
             currency.amount = Mathf.Min(currency.amount + kvp.Value, currency.maxAmount);
             int delta = currency.amount - old;
@@ -127,7 +125,8 @@ public class CurrencyManager : MonoBehaviour
 
     public bool SpendMultiple(Dictionary<CurrencyType, int> amounts, bool showNotification = true)
     {
-        if (amounts == null || amounts.Count == 0) return false;
+        if (amounts == null || amounts.Count == 0)
+            return false;
 
         foreach (var kvp in amounts)
         {
@@ -167,7 +166,9 @@ public class CurrencyManager : MonoBehaviour
 
     public void Set(CurrencyType type, int amount)
     {
-        if (!currencyDict.TryGetValue(type, out var currency)) return;
+        if (!currencyDict.TryGetValue(type, out var currency))
+            return;
+
         int old = currency.amount;
         currency.amount = Mathf.Clamp(amount, 0, currency.maxAmount);
 
@@ -189,12 +190,10 @@ public class CurrencyManager : MonoBehaviour
         reward?.GrantAll(true);
     }
 
-    private void FinalizeTransaction(
-        Dictionary<CurrencyType, int> changes,
-        bool isGain,
-        bool showNotification)
+    private void FinalizeTransaction(Dictionary<CurrencyType, int> changes, bool isGain, bool showNotification)
     {
-        if (changes.Count == 0) return;
+        if (changes.Count == 0)
+            return;
 
         if (showNotification && CurrencyNotificationUI.Instance != null)
             CurrencyNotificationUI.Instance.Show(changes);

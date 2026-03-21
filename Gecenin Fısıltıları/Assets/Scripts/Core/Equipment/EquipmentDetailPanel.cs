@@ -6,7 +6,6 @@ public class EquipmentDetailPanel : MonoBehaviour
 {
     public static EquipmentDetailPanel Instance;
     private EquipmentData currentEquipment;
-    private EquipmentSlot currentSlot;
 
     [Header("Panel")]
     public GameObject panel;
@@ -35,13 +34,22 @@ public class EquipmentDetailPanel : MonoBehaviour
     void Start()
     {
         if (equipButton != null)
+        {
+            equipButton.onClick.RemoveAllListeners();
             equipButton.onClick.AddListener(Equip);
+        }
 
         if (unequipButton != null)
+        {
+            unequipButton.onClick.RemoveAllListeners();
             unequipButton.onClick.AddListener(Unequip);
+        }
 
         if (closeButton != null)
+        {
+            closeButton.onClick.RemoveAllListeners();
             closeButton.onClick.AddListener(Close);
+        }
     }
 
     void OnEnable()
@@ -55,13 +63,9 @@ public class EquipmentDetailPanel : MonoBehaviour
         if (EquipmentManager.Instance == null)
             return;
 
-        EquipmentSlot slot = equipment.slot;
-        EquipmentData currentlyEquipped = EquipmentManager.Instance.GetEquipped(slot);
-        bool isEquipped = currentlyEquipped == equipment;
-
         currentEquipment = equipment;
-        currentSlot = slot;
-
+        EquipmentData currentlyEquipped = EquipmentManager.Instance.GetEquipped(equipment.slot);
+        bool isEquipped = currentlyEquipped == equipment;
         DisplayEquipment(equipment);
         ConfigureButtons(isEquipped);
     }
@@ -90,7 +94,6 @@ public class EquipmentDetailPanel : MonoBehaviour
             if (equipment.requiredStatValue > 0)
                 req += $"\n{equipment.requiredStat} {equipment.requiredStatValue} Required";
 
-            // Check if player meets requirements
             bool meetsRequirements = false;
 
             if (EquipmentManager.Instance != null)
@@ -129,34 +132,26 @@ public class EquipmentDetailPanel : MonoBehaviour
 
     public void Equip()
     {
-        if (currentEquipment != null && EquipmentManager.Instance != null)
-        {
-            bool success = EquipmentManager.Instance.Equip(currentEquipment);
+        if (currentEquipment == null || EquipmentManager.Instance == null) return;
+        bool success = EquipmentManager.Instance.Equip(currentEquipment);
+        if (!success) return;
 
-            if (success)
-            {
-                if (InventoryManager.Instance != null)
-                    InventoryManager.Instance.RemoveItem(currentEquipment, 1);
+        if (EquipmentManager.Instance != null)
+            InventoryManager.Instance.RemoveItem(currentEquipment, 1);
 
-                Close();
-            }
-        }
+        Close();
     }
 
     public void Unequip()
     {
-        if (currentEquipment != null && EquipmentManager.Instance != null)
-        {
-            bool success = EquipmentManager.Instance.Unequip(currentSlot);
+        if (currentEquipment == null || EquipmentManager.Instance == null) return;
+        bool success = EquipmentManager.Instance.Unequip(currentEquipment.slot);
+        if (!success) return;
 
-            if (success)
-            {
-                if (InventoryManager.Instance != null)
-                    InventoryManager.Instance.AddItem(currentEquipment, 1);
+        if (EquipmentManager.Instance != null)
+            InventoryManager.Instance.AddItem(currentEquipment, 1);
 
-                Close();
-            }
-        }
+        Close();
     }
 
     public void Close()

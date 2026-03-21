@@ -9,7 +9,7 @@ public class InventoryManager : MonoBehaviour
     public event Action OnInventoryChanged;
     public static event Action OnReady;
 
-    void Awake()
+    private void Start()
     {
         if (Instance != null)
         {

@@ -111,9 +111,6 @@ public class SceneEvent : MonoBehaviour
             );
         }
 
-        if (SaveSystem.CachedData != null)
-            SaveSystem.ApplyLoadedData(SaveSystem.CachedData);
-
         SetupIconButtons();
         HideAllPanels();
     }
@@ -463,7 +460,7 @@ public class SceneEvent : MonoBehaviour
         if (equipmentPanel != null)
             equipmentPanel.SetActive(false);
 
-        if (coinButton != null)
+        if (coinPanel != null)
             coinPanel.SetActive(false);
     }
 
@@ -473,6 +470,7 @@ public class SceneEvent : MonoBehaviour
         mapImage.sprite = maps[index];
         bool isModern = index == 0;
         bool isFantasy = index == 1;
+        bool isCombat = index == 2;
 
         if (homeIcon != null)
             homeIcon.SetActive(isModern);
@@ -500,6 +498,9 @@ public class SceneEvent : MonoBehaviour
 
         if (arenaIcon != null)
             arenaIcon.SetActive(isFantasy);
+
+        if (combatIcon != null)
+            combatIcon.transform.parent.parent.gameObject.SetActive(isCombat);
     }
 
     public void NextMap()

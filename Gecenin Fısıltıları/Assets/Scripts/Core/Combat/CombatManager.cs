@@ -11,6 +11,9 @@ public class CombatManager : MonoBehaviour
     public event Action OnCombatEnded;
     public event Action OnCombatStateChanged;
     public event Action<bool> OnTurnChanged;
+    private PlayerBuffManager PlayerBuffs => PlayerBuffManager.Instance;
+    private PlayerStats PlayerStats => PlayerStats.Instance;
+    private EquipmentManager Equipment => EquipmentManager.Instance;
 
     [Header("Combat State")]
     public bool inCombat;
@@ -44,10 +47,10 @@ public class CombatManager : MonoBehaviour
     public int defenseDecayPerTurn = 2;
 
     [Header("Status Effects")]
-    public StatusEffectData burnEffect;
+    public StatusEffectData stunEffect;
     public StatusEffectData poisonEffect;
     [Range(0f, 1f)]
-    public float burnApplyChance = 0.2f;
+    public float stunApplyChance = 0.2f;
     [Range(0f, 1f)]
     public float poisonApplyChance = 0.3f;
 
@@ -65,10 +68,6 @@ public class CombatManager : MonoBehaviour
         [HideInInspector] public float endTime;
         [HideInInspector] public BuffUI ui;
     }
-
-    private PlayerBuffManager PlayerBuffs => PlayerBuffManager.Instance;
-    private PlayerStats PlayerStats => PlayerStats.Instance;
-    private EquipmentManager Equipment => EquipmentManager.Instance;
 
     void Awake()
     {
@@ -128,7 +127,9 @@ public class CombatManager : MonoBehaviour
 
     void Update()
     {
-        if (!inCombat) return;
+        if (!inCombat)
+            return;
+
         UpdateBuffTimers();
     }
 
@@ -197,6 +198,8 @@ public class CombatManager : MonoBehaviour
 
     private void NotifyCombatStarted()
     {
+        PlayerStats.enableHealthRegen = false;
+        PlayerStats.enableEnergyRegen = true;
         OnCombatStarted?.Invoke();
         OnTurnChanged?.Invoke(true);
         OnCombatStateChanged?.Invoke();
@@ -204,7 +207,9 @@ public class CombatManager : MonoBehaviour
 
     public void ExecutePlayerAction(CombatAction action)
     {
-        if (!CanExecutePlayerAction(action)) return;
+        if (!CanExecutePlayerAction(action))
+            return;
+
         ConsumePlayerEnergy(action.energyCost);
         waitingForInput = false;
 
@@ -244,7 +249,9 @@ public class CombatManager : MonoBehaviour
 
     void StartEnemyTurn()
     {
-        if (!inCombat) return;
+        if (!inCombat)
+            return;
+
         isPlayerTurn = false;
         OnTurnChanged?.Invoke(false);
         Invoke(nameof(ExecuteEnemyAction), enemyActionDelay);
@@ -265,11 +272,7 @@ public class CombatManager : MonoBehaviour
 
     private void ApplyDefenseBonus(int bonus)
     {
-        playerDefenseBonus = Mathf.Clamp(
-            playerDefenseBonus + bonus,
-            0,
-            maxDefenseBonus
-        );
+        playerDefenseBonus = Mathf.Clamp(playerDefenseBonus + bonus, 0, maxDefenseBonus);
     }
 
     private void ApplyHealing(int amount)
@@ -282,9 +285,11 @@ public class CombatManager : MonoBehaviour
 
     private void HandleOffensiveAction(CombatAction action)
     {
-        if (enemyStats == null) return;
+        if (enemyStats == null)
+            return;
+
         int damage = CalculatePlayerDamage(action);
-        ApplyDamageToEnemy(damage, action);
+        ApplyDamageToEnemy(damage);
 
         if (IsEnemyDefeated())
         {
@@ -341,7 +346,7 @@ public class CombatManager : MonoBehaviour
         return damage;
     }
 
-    private void ApplyDamageToEnemy(int damage, CombatAction action)
+    private void ApplyDamageToEnemy(int damage)
     {
         enemyStats.Modify(StatType.Health, -damage);
         TryApplyOnHitEffects(enemyStats);
@@ -362,9 +367,9 @@ public class CombatManager : MonoBehaviour
 
         float roll = UnityEngine.Random.value;
 
-        if (burnEffect != null && roll < burnApplyChance)
+        if (stunEffect != null && roll < stunApplyChance)
         {
-            effects.ApplyEffect(burnEffect);
+            effects.ApplyEffect(stunEffect);
         }
         else if (poisonEffect != null && roll < poisonApplyChance)
         {
@@ -374,7 +379,9 @@ public class CombatManager : MonoBehaviour
 
     private bool CheckCriticalHit(CombatAction action)
     {
-        if (action.guaranteedCrit) return true;
+        if (action.guaranteedCrit)
+            return true;
+
         float critChance = CalculateCritChance(action);
         return UnityEngine.Random.value <= critChance;
     }
@@ -393,7 +400,23 @@ public class CombatManager : MonoBehaviour
 
     void ExecuteEnemyAction()
     {
-        if (!CanExecuteEnemyAction()) return;
+        if (!CanExecuteEnemyAction())
+            return;
+
+        if (enemyStats.TryGetComponent<StatusEffectManager>(out var effects))
+        {
+            effects.OnEnemyTurnStart();
+
+            if (!effects.CanAct())
+            {
+                Log($"{currentEnemy.enemyName} is stunned and cannot act!");
+                DecayDefenseBonuses();
+                OnCombatStateChanged?.Invoke();
+                Invoke(nameof(StartPlayerTurn), turnDelay);
+                return;
+            }
+        }
+
         float enemyHpPercent = GetEnemyHealthPercent();
         float playerHpPercent = GetPlayerHealthPercent();
         ExecuteAIPattern(enemyHpPercent, playerHpPercent);
@@ -422,14 +445,12 @@ public class CombatManager : MonoBehaviour
 
     private float GetEnemyHealthPercent()
     {
-        return (float)enemyStats.Get(StatType.Health) /
-               enemyStats.Get(StatType.MaxHealth);
+        return (float)enemyStats.Get(StatType.Health) / enemyStats.Get(StatType.MaxHealth);
     }
 
     private float GetPlayerHealthPercent()
     {
-        return (float)PlayerStats.Get(StatType.Health) /
-               PlayerStats.Get(StatType.MaxHealth);
+        return (float)PlayerStats.Get(StatType.Health) / PlayerStats.Get(StatType.MaxHealth);
     }
 
     private void ExecuteAIPattern(float enemyHp, float playerHp)
@@ -534,12 +555,7 @@ public class CombatManager : MonoBehaviour
     private void Defend()
     {
         int defenseBonus = Mathf.RoundToInt(currentEnemy.defense * 0.5f);
-        enemyDefenseBonus = Mathf.Clamp(
-            enemyDefenseBonus + defenseBonus,
-            0,
-            maxDefenseBonus
-        );
-
+        enemyDefenseBonus = Mathf.Clamp(enemyDefenseBonus + defenseBonus, 0, maxDefenseBonus);
         Log($"{currentEnemy.enemyName} defends! (Total Defense: {GetEnemyTotalDefense()})");
     }
 
@@ -572,42 +588,27 @@ public class CombatManager : MonoBehaviour
 
     private int CalculateEnemyDamageToPlayer(int baseDamage, int defense)
     {
-        float damageMultiplier = PlayerBuffs?.GetDamageMultiplier() ?? 1f;
-        float damageReduction = PlayerBuffs?.GetDamageReduction() ?? 0f;
+        float damageReduction = 0f;
 
-        int damage = CalculateFinalDamage(
-            baseDamage,
-            defense,
-            false,
-            0f,
-            damageMultiplier
-        );
+        if (PlayerBuffs != null)
+            damageReduction = PlayerBuffs.GetDamageReduction();
 
+        int damage = CalculateFinalDamage(baseDamage, defense, false, 0f, 1f);
         damage = Mathf.RoundToInt(damage * (1f - damageReduction));
         return damage;
     }
 
-    private int CalculateFinalDamage(
-        int baseDamage,
-        int defense,
-        bool ignoreDefense = false,
-        float armorPenetration = 0f,
-        float damageMultiplier = 1f)
+    private int CalculateFinalDamage(int baseDamage, int defense, bool ignoreDefense = false, float armorPenetration = 0f, float damageMultiplier = 1f)
     {
-        int effectiveDefense = ignoreDefense
-            ? 0
-            : Mathf.RoundToInt(defense * (1f - armorPenetration));
-
-        int finalDamage = Mathf.RoundToInt(
-            (baseDamage - effectiveDefense) * damageMultiplier
-        );
-
+        int effectiveDefense = ignoreDefense ? 0 : Mathf.RoundToInt(defense * (1f - armorPenetration));
+        int finalDamage = Mathf.RoundToInt((baseDamage - effectiveDefense) * damageMultiplier);
         return Mathf.Max(1, finalDamage);
     }
 
     private void OnPlayerHealthChanged()
     {
-        if (!inCombat) return;
+        if (!inCombat)
+            return;
 
         if (!PlayerStats.IsAlive())
         {
@@ -637,7 +638,9 @@ public class CombatManager : MonoBehaviour
 
     private void Victory()
     {
-        if (combatResolved) return;
+        if (combatResolved)
+            return;
+
         combatResolved = true;
         GrantVictoryRewards();
         DropEnemyLoot();
@@ -657,15 +660,23 @@ public class CombatManager : MonoBehaviour
 
     private void DropEnemyLoot()
     {
-        if (enemyStats != null && enemyStats.TryGetComponent<EnemyLoot>(out var loot))
+        if (enemyStats != null)
         {
-            loot.DropLoot();
+            if (!enemyStats.TryGetComponent<EnemyLoot>(out var loot))
+                loot = enemyStats.GetComponentInChildren<EnemyLoot>();
+
+            if (loot != null)
+                loot.DropLoot();
+            else
+                Debug.LogWarning("No EnemyLoot component found on enemy!");
         }
     }
 
     private void Defeat()
     {
-        if (combatResolved) return;
+        if (combatResolved)
+            return;
+
         combatResolved = true;
         ApplyDefeatPenalties();
         EndCombat();
@@ -694,6 +705,8 @@ public class CombatManager : MonoBehaviour
         ClearAllBuffs();
         ResetCombatVariables();
         RestorePlayerEnergy();
+        PlayerStats.enableHealthRegen = true;
+        PlayerStats.enableEnergyRegen = true;
         OnCombatEnded?.Invoke();
         OnCombatStateChanged?.Invoke();
 

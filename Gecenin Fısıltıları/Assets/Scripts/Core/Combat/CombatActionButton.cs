@@ -10,8 +10,7 @@ public class CombatActionButton : MonoBehaviour
     public TextMeshProUGUI energyCostText;
     public Image iconImage;
     public GameObject notEnoughEnergyIndicator;
-
-    private CombatAction action;
+    public CombatAction action;
 
     public void Setup(CombatAction combatAction)
     {
@@ -27,7 +26,10 @@ public class CombatActionButton : MonoBehaviour
             iconImage.sprite = action.icon;
 
         if (button != null)
+        {
+            button.onClick.RemoveAllListeners();
             button.onClick.AddListener(OnClick);
+        }
 
         UpdateInteractable(true);
     }
@@ -42,7 +44,7 @@ public class CombatActionButton : MonoBehaviour
 
     public void UpdateInteractable(bool canUse)
     {
-        bool hasEnoughEnergy = PlayerStats.Instance.HasEnoughEnergy(action.energyCost);
+        bool hasEnoughEnergy = PlayerStats.Instance != null && PlayerStats.Instance.HasEnoughEnergy(action.energyCost);
         bool interactable = canUse && hasEnoughEnergy;
 
         if (button != null)

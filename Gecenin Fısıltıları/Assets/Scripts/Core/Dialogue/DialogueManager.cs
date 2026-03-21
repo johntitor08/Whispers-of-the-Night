@@ -60,6 +60,9 @@ public class DialogueManager : MonoBehaviour
 
         Instance = this;
         DontDestroyOnLoad(gameObject);
+
+        if (typewriter != null)
+            typewriter.OnTypingComplete += OnTypingFinished;
     }
 
     void Update()
@@ -88,11 +91,6 @@ public class DialogueManager : MonoBehaviour
     {
         if (startNode == null || State != DialogueState.Idle)
             return;
-
-        if (typewriter != null)
-        {
-            typewriter.OnTypingComplete += OnTypingFinished;
-        }
 
         StopAllCoroutines();
         currentNode = startNode;
@@ -226,11 +224,6 @@ public class DialogueManager : MonoBehaviour
         if (State == DialogueState.Closing)
             return;
 
-        if (typewriter != null)
-        {
-            typewriter.OnTypingComplete -= OnTypingFinished;
-        }
-
         State = DialogueState.Closing;
         DialogueNode endedNode = currentNode;
 
@@ -268,7 +261,7 @@ public class DialogueManager : MonoBehaviour
         if (speakerNameText != null)
         {
             speakerNameText.text = currentNode.speakerName ?? "";
-            speakerNameText.color = Color.yellow;
+            speakerNameText.color = currentNode.speakerNameColor;
         }
 
         if (speakerPortrait != null)

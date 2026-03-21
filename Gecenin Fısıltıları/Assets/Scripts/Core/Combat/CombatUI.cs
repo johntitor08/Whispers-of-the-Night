@@ -115,7 +115,7 @@ public class CombatUI : MonoBehaviour
 
     void UpdateUI()
     {
-        if (!CombatManager.Instance.inCombat)
+        if (CombatManager.Instance == null || !CombatManager.Instance.inCombat)
         {
             combatPanel.SetActive(false);
             return;
@@ -131,7 +131,9 @@ public class CombatUI : MonoBehaviour
     {
         var enemyStats = CombatManager.Instance.enemyStats;
         var enemyData = CombatManager.Instance.currentEnemy;
-        if (enemyStats == null || enemyData == null) return;
+
+        if (enemyStats == null || enemyData == null)
+            return;
 
         if (enemySprite != null)
             enemySprite.sprite = enemyData.sprite;
@@ -151,7 +153,9 @@ public class CombatUI : MonoBehaviour
 
     void UpdatePlayerHealth()
     {
-        if (PlayerStats.Instance == null) return;
+        if (PlayerStats.Instance == null)
+            return;
+
         int currentHealth = PlayerStats.Instance.Get(StatType.Health);
         int maxHealth = PlayerStats.Instance.Get(StatType.MaxHealth);
 
@@ -167,7 +171,9 @@ public class CombatUI : MonoBehaviour
 
     void UpdatePlayerEnergy()
     {
-        if (PlayerStats.Instance == null) return;
+        if (PlayerStats.Instance == null)
+            return;
+
         int currentEnergy = PlayerStats.Instance.Get(StatType.Energy);
         int maxEnergy = PlayerStats.Instance.Get(StatType.MaxEnergy);
 
@@ -179,18 +185,40 @@ public class CombatUI : MonoBehaviour
 
         if (playerEnergyText != null)
             playerEnergyText.text = $"Energy: {currentEnergy} / {maxEnergy}";
+
+        RefreshActionButtonsByEnergy();
+    }
+
+    void RefreshActionButtonsByEnergy()
+    {
+        if (!CombatManager.Instance.IsPlayerTurn())
+            return;
+
+        int currentEnergy = PlayerStats.Instance.Get(StatType.Energy);
+
+        foreach (var btn in actionButtons)
+        {
+            if (btn == null)
+                continue;
+
+            bool hasEnergy = currentEnergy >= btn.action.energyCost;
+            btn.UpdateInteractable(hasEnergy);
+        }
     }
 
     void SetupActionButtons()
     {
-        // Clear existing buttons
         foreach (var btn in actionButtons)
         {
-            if (btn != null) Destroy(btn.gameObject);
+            if (btn != null)
+                Destroy(btn.gameObject);
         }
 
         actionButtons.Clear();
-        if (CombatManager.Instance == null) return;
+
+        if (CombatManager.Instance == null)
+            return;
+
         var actions = CombatManager.Instance.GetAvailableActions();
 
         foreach (var action in actions)
@@ -232,51 +260,5 @@ public class CombatUI : MonoBehaviour
     public void CloseButton()
     {
         combatMapPanel.SetActive(false);
-    }
-}
-
-public class BuffUI : MonoBehaviour, IPointerEnterHandler, IPointerExitHandler
-{
-    public Image icon;
-    public TextMeshProUGUI timerText;
-    public GameObject tooltip;
-    public TextMeshProUGUI tooltipText;
-    private string buffName;
-    private float duration;
-
-    public void Setup(Sprite buffIcon, string name, float duration)
-    {
-        icon.sprite = buffIcon;
-        buffName = name;
-        this.duration = duration;
-        timerText.text = duration.ToString("F1") + "s";
-
-        if (tooltip != null)
-        {
-            tooltip.SetActive(false);
-            tooltipText.text = $"{buffName}\nDuration: {duration:F1}s";
-        }
-    }
-
-    public void UpdateTimer(float timeLeft)
-    {
-        timerText.text = Mathf.Max(0f, timeLeft).ToString("F1") + "s";
-
-        if (tooltip != null)
-        {
-            tooltipText.text = $"{buffName}\nDuration: {Mathf.Max(0f, timeLeft):F1}s";
-        }
-    }
-
-    public void OnPointerEnter(PointerEventData eventData)
-    {
-        if (tooltip != null)
-            tooltip.SetActive(true);
-    }
-
-    public void OnPointerExit(PointerEventData eventData)
-    {
-        if (tooltip != null)
-            tooltip.SetActive(false);
     }
 }

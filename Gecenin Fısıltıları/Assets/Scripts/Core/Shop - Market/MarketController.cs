@@ -18,6 +18,9 @@ public class MarketController : MonoBehaviour
 
     void Start()
     {
+        if (TimePhaseManager.Instance == null)
+            return;
+
         TimePhaseManager.Instance.OnPhaseChanged += OnPhaseChanged;
         OnPhaseChanged(TimePhaseManager.Instance.currentPhase);
     }

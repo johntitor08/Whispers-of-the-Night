@@ -144,7 +144,8 @@ public class TimeUI : MonoBehaviour
 
     void AnimateText()
     {
-        if (phaseText == null) return;
+        if (phaseText == null)
+            return;
 
         if (animationCoroutine != null)
             StopCoroutine(animationCoroutine);
@@ -154,7 +155,9 @@ public class TimeUI : MonoBehaviour
 
     void AnimateIcon()
     {
-        if (phaseIcon == null) return;
+        if (phaseIcon == null)
+            return;
+
         StartCoroutine(IconRotateAnimation());
     }
 
@@ -189,7 +192,7 @@ public class TimeUI : MonoBehaviour
         {
             elapsed += Time.deltaTime;
             float t = elapsed / duration;
-            t = 1f - Mathf.Pow(1f - t, 2f); // Ease out
+            t = 1f - Mathf.Pow(1f - t, 2f);
             float angle = Mathf.Lerp(startAngle, endAngle, t);
             phaseIcon.transform.rotation = Quaternion.Euler(0, 0, angle);
             yield return null;

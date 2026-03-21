@@ -10,6 +10,7 @@ public class EquipmentManager : MonoBehaviour
     public event Action OnEquipmentChanged;
     public event Action<EquipmentData> OnEquipmentEquipped;
     public event Action<EquipmentData> OnEquipmentUnequipped;
+    public static event Action OnReady;
 
     [Header("Equipment Sets")]
     public EquipmentSetBonus[] equipmentSets;
@@ -25,9 +26,14 @@ public class EquipmentManager : MonoBehaviour
         else Destroy(gameObject);
     }
 
+    void Start()
+    {
+        OnReady?.Invoke();
+    }
+
     public bool CanEquip(EquipmentData equipment)
     {
-        if (equipment == null) return false;
+        if (equipment == null || IsEquipped(equipment)) return false;
 
         if (ProfileManager.Instance != null && ProfileManager.Instance.profile.level < equipment.requiredLevel)
         {
@@ -46,7 +52,20 @@ public class EquipmentManager : MonoBehaviour
             }
         }
 
-        return true;
+        return GetEquipped(equipment.slot) == null;
+    }
+
+    public bool IsEquipped(EquipmentData equipment)
+    {
+        if (equipment == null) return false;
+
+        foreach (var kvp in equippedItems)
+        {
+            if (kvp.Value != null && kvp.Value.itemID == equipment.itemID)
+                return true;
+        }
+
+        return false;
     }
 
     public bool Equip(EquipmentData equipment)
@@ -107,7 +126,7 @@ public class EquipmentManager : MonoBehaviour
         
             foreach (var bonus in set.data.bonuses)
             {
-                if (bonus.stat == StatType.Strength && pieces >= bonus.requiredPieces)
+                if (bonus.stat == StatType.Damage && pieces >= bonus.requiredPieces)
                     total += bonus.value;
             }
         }
@@ -164,11 +183,13 @@ public class EquipmentManager : MonoBehaviour
             int currentPieces = GetEquippedSetPieces(set.data.setID);
             if (previousPieces == currentPieces) continue;
 
-            if (previousPieces > 0)
-                set.Apply(previousPieces, false);
+            foreach (var bonus in set.data.bonuses)
+                if (previousPieces >= bonus.requiredPieces)
+                    PlayerStats.Instance.Modify(bonus.stat, -bonus.value, false);
 
-            if (currentPieces > 0)
-                set.Apply(currentPieces, true);
+            foreach (var bonus in set.data.bonuses)
+                if (currentPieces >= bonus.requiredPieces)
+                    PlayerStats.Instance.Modify(bonus.stat, bonus.value, false);
 
             activeSetPieces[set.data.setID] = currentPieces;
         }
@@ -183,12 +204,8 @@ public class EquipmentManager : MonoBehaviour
         {
             int pieces = GetEquippedSetPieces(set.data.setID);
             if (pieces == 0) continue;
-
-            if (pieces > 0)
-            {
-                descriptions.Add($"{set.data.setName} ({pieces}/{set.data.totalPieces})");
-                descriptions.Add(set.GetDescription(pieces));
-            }
+            descriptions.Add($"{set.data.setName} ({pieces}/{set.data.totalPieces})");
+            descriptions.Add(set.GetDescription(pieces));
         }
 
         return descriptions;

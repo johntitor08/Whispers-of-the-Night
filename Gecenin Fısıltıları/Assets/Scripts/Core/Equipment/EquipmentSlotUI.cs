@@ -24,10 +24,14 @@ public class EquipmentSlotUI : MonoBehaviour
 
     private void OnEnable()
     {
+        slotButton.onClick.RemoveAllListeners();
         slotButton.onClick.AddListener(ShowDetailPanel);
 
         if (iconImage.TryGetComponent<Button>(out var iconButton))
+        {
+            iconButton.onClick.RemoveAllListeners();
             iconButton.onClick.AddListener(ShowEquipmentPanel);
+        }
 
         if (EquipmentManager.Instance != null)
             EquipmentManager.Instance.OnEquipmentChanged += Refresh;
@@ -126,9 +130,7 @@ public class EquipmentSlotUI : MonoBehaviour
 
     public void ShowDetailPanel()
     {
-        if (currentEquipment == null || EquipmentUI.Instance == null)
-            return;
-
+        if (currentEquipment == null || EquipmentUI.Instance == null) return;
         EquipmentUI.Instance.OpenDetailPanel(currentEquipment);
         OnDetailClicked?.Invoke(currentEquipment);
     }

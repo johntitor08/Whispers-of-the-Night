@@ -38,16 +38,13 @@ public class EquipmentLootTable : ScriptableObject
     public List<EquipmentData> RollLoot(int playerLuck)
     {
         List<EquipmentData> droppedItems = new();
-
-        // Önce ekipman düþecek mi kontrol et
         float totalDropChance = equipmentDropChance + (playerLuck * luckBonusPerPoint / 100f);
 
         if (Random.value > totalDropChance)
         {
-            return droppedItems; // Ekipman düþmedi
+            return droppedItems;
         }
 
-        // Kaç tane düþecek
         int dropCount = Random.Range(minDrops, maxDrops + 1);
 
         for (int i = 0; i < dropCount; i++)
@@ -65,10 +62,8 @@ public class EquipmentLootTable : ScriptableObject
 
     EquipmentData RollSingleItem(int playerLuck)
     {
-        // Önce rarity belirle
         EquipmentRarity targetRarity = RollRarity(playerLuck);
 
-        // O rarity'deki itemleri filtrele
         var eligibleItems = possibleEquipment
             .Where(e => e.equipment != null &&
                    e.equipment.equipmentRarity == targetRarity &&
@@ -77,7 +72,6 @@ public class EquipmentLootTable : ScriptableObject
 
         if (eligibleItems.Count == 0)
         {
-            // Bu rarity'de item yok, rastgele rarity dene
             eligibleItems = possibleEquipment
                 .Where(e => e.equipment != null && playerLuck >= e.minLuckRequired)
                 .ToList();
@@ -86,7 +80,6 @@ public class EquipmentLootTable : ScriptableObject
         if (eligibleItems.Count == 0)
             return null;
 
-        // Aðýrlýklý rastgele seçim
         float totalWeight = eligibleItems.Sum(e => e.baseDropChance);
         float roll = Random.value * totalWeight;
         float current = 0f;
@@ -101,13 +94,12 @@ public class EquipmentLootTable : ScriptableObject
             }
         }
 
-        // Fallback
         return eligibleItems[Random.Range(0, eligibleItems.Count)].equipment;
     }
 
     EquipmentRarity RollRarity(int playerLuck)
     {
-        float luckBonus = playerLuck * luckBonusPerPoint / 100f;
+        float luckBonus = Mathf.Min(playerLuck * luckBonusPerPoint / 100f, 0.05f);
         float roll = Random.value;
         float cumulative = 0f;
         cumulative += legendaryChance + luckBonus;
@@ -116,8 +108,6 @@ public class EquipmentLootTable : ScriptableObject
         if (roll <= cumulative) return EquipmentRarity.Epic;
         cumulative += rareChance + luckBonus * 0.3f;
         if (roll <= cumulative) return EquipmentRarity.Rare;
-        cumulative += uncommonChance;
-        if (roll <= cumulative) return EquipmentRarity.Uncommon;
         return EquipmentRarity.Common;
     }
 }

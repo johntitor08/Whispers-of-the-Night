@@ -45,9 +45,9 @@ public class EquipmentTooltip : MonoBehaviour
     {
         if (equipment == null) return;
         canvasGroup.alpha = 1f;
-        canvasGroup.blocksRaycasts = true;
+        canvasGroup.blocksRaycasts = false;
         nameText.text = equipment.itemName;
-        rarityText.text = equipment.rarity.ToString();
+        rarityText.text = equipment.equipmentRarity.ToString();
         statsText.text = equipment.GetStatsDescription();
         requirementsText.text = GetRequirementsText(equipment);
         Color rarityColor = equipment.GetRarityColor();
@@ -57,29 +57,36 @@ public class EquipmentTooltip : MonoBehaviour
         if (backgroundImage != null)
             backgroundImage.color = rarityColor * new Color(1f, 1f, 1f, 0.2f);
 
-        // Set bonuslarýný göster
         UpdateSetBonuses(equipment);
     }
 
     void UpdateSetBonuses(EquipmentData equipment)
     {
-        // Temizle
         foreach (var t in activeSetTexts)
         {
             if (t != null) Destroy(t.gameObject);
         }
 
         activeSetTexts.Clear();
-        if (setBonusParent == null || setBonusTextPrefab == null) return;
-        var setBonuses = EquipmentManager.Instance.GetActiveSetBonusDescriptions();
+        if (EquipmentManager.Instance == null || setBonusParent == null || setBonusTextPrefab == null || equipment.setData == null) return;
+        int pieces = EquipmentManager.Instance.GetEquippedSetPieces(equipment.setData.setID);
 
-        foreach (var bonus in setBonuses)
+        foreach (var bonus in equipment.setData.bonuses)
         {
+            string description = $"{bonus.requiredPieces}-Piece: +{bonus.value} {bonus.stat}";
             var text = Instantiate(setBonusTextPrefab, setBonusParent);
-            text.text = bonus;
-            if (bonus.StartsWith("2-Piece")) text.color = Color.green;
-            else if (bonus.StartsWith("3-Piece")) text.color = Color.cyan;
-            else if (bonus.StartsWith("4-Piece")) text.color = new Color(0.8f, 0f, 0.8f); // purple
+            text.text = description;
+            bool isActive = pieces >= bonus.requiredPieces;
+            text.color = isActive
+                ? bonus.requiredPieces switch
+                {
+                    2 => Color.green,
+                    3 => Color.cyan,
+                    4 => new Color(0.8f, 0f, 0.8f),
+                    _ => Color.white
+                }
+                : Color.gray;
+
             activeSetTexts.Add(text);
         }
     }
@@ -89,7 +96,6 @@ public class EquipmentTooltip : MonoBehaviour
         canvasGroup.alpha = 0f;
         canvasGroup.blocksRaycasts = false;
 
-        // Set bonuslarý temizle
         foreach (var t in activeSetTexts)
         {
             if (t != null) Destroy(t.gameObject);

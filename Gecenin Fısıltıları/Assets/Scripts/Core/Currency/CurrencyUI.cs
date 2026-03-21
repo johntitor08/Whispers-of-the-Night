@@ -6,6 +6,8 @@ using System.Collections.Generic;
 public class CurrencyUI : MonoBehaviour
 {
     public static CurrencyUI Instance;
+    private readonly Dictionary<CurrencyType, Coroutine> animationCoroutines = new();
+    private readonly Dictionary<CurrencyType, CurrencyDisplay> displayDict = new();
 
     [Header("Currency Displays")]
     public List<CurrencyDisplay> currencyDisplays = new();
@@ -19,8 +21,6 @@ public class CurrencyUI : MonoBehaviour
         public TextMeshProUGUI amountText;
         public bool animateOnChange = true;
     }
-
-    private readonly Dictionary<CurrencyType, CurrencyDisplay> displayDict = new();
 
     void Awake()
     {
@@ -48,8 +48,15 @@ public class CurrencyUI : MonoBehaviour
     {
         UpdateDisplay(type, newAmount);
 
-        if (displayDict.ContainsKey(type) && displayDict[type].animateOnChange)
-            StartCoroutine(AnimateCountUp(displayDict[type].amountText, oldAmount, newAmount, 0.5f));
+        if (displayDict.TryGetValue(type, out var display) && display.animateOnChange)
+        {
+            if (animationCoroutines.TryGetValue(type, out var existing) && existing != null)
+                StopCoroutine(existing);
+
+            animationCoroutines[type] = StartCoroutine(
+                AnimateCountUp(display.amountText, oldAmount, newAmount, 0.5f)
+            );
+        }
     }
 
     public void UpdateMultiple(Dictionary<CurrencyType, int> newAmounts)
@@ -62,7 +69,9 @@ public class CurrencyUI : MonoBehaviour
 
     void UpdateDisplay(CurrencyType type, int amount)
     {
-        if (!displayDict.ContainsKey(type)) return;
+        if (!displayDict.ContainsKey(type))
+            return;
+
         var display = displayDict[type];
 
         if (display.amountText != null)
@@ -71,6 +80,7 @@ public class CurrencyUI : MonoBehaviour
         if (display.icon != null)
         {
             var currencyInfo = CurrencyManager.Instance.GetCurrencyInfo(type);
+
             if (currencyInfo != null && currencyInfo.icon != null)
                 display.icon.sprite = currencyInfo.icon;
         }

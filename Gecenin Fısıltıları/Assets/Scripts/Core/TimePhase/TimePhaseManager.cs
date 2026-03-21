@@ -63,7 +63,9 @@ public class TimePhaseManager : MonoBehaviour
 
     void Update()
     {
-        if (!autoProgress) return;
+        if (!autoProgress)
+            return;
+
         phaseTimer += Time.deltaTime * timeScale;
 
         if (phaseTimer >= phaseDuration)
@@ -75,7 +77,9 @@ public class TimePhaseManager : MonoBehaviour
 
     public void SetPhase(TimePhase newPhase)
     {
-        if (currentPhase == newPhase) return;
+        if (currentPhase == newPhase)
+            return;
+
         currentPhase = newPhase;
         phaseTimer = 0f;
         OnPhaseChanged?.Invoke(currentPhase);
@@ -111,7 +115,8 @@ public class TimePhaseManager : MonoBehaviour
 
     void UpdateCameraColor(TimePhase phase)
     {
-        if (!changeScreenColor || mainCamera == null) return;
+        if (!changeScreenColor || mainCamera == null)
+            return;
 
         mainCamera.backgroundColor = phase switch
         {
@@ -154,8 +159,7 @@ public class TimePhaseManager : MonoBehaviour
 
     public void GoPreviousPhase()
     {
-        if (TimeUI.Instance != null && TimeUI.Instance.GetCurrentDay() == 1
-            && currentPhase == TimePhase.Morning)
+        if (TimeUI.Instance != null && TimeUI.Instance.GetCurrentDay() == 1 && currentPhase == TimePhase.Morning)
             return;
 
         TimePhase previousPhase = currentPhase;
@@ -189,12 +193,10 @@ public class TimePhaseManager : MonoBehaviour
 
     void UpdatePhaseButtons()
     {
-        if (previousPhaseButton == null) return;
+        if (previousPhaseButton == null)
+            return;
 
-        bool isFirstMorningNow = TimeUI.Instance != null
-            && TimeUI.Instance.GetCurrentDay() == 1
-            && currentPhase == TimePhase.Morning;
-
+        bool isFirstMorningNow = TimeUI.Instance != null && TimeUI.Instance.GetCurrentDay() == 1 && currentPhase == TimePhase.Morning;
         previousPhaseButton.gameObject.SetActive(!isFirstMorningNow);
     }
 }
