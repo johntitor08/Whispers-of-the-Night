@@ -74,8 +74,8 @@ MonoBehaviour:
   m_fontMaterials: []
   m_fontColor32:
     serializedVersion: 2
-    rgba: 4281479730
-  m_fontColor: {r: 0.19607843, g: 0.19607843, b: 0.19607843, a: 1}
+    rgba: 4278190080
+  m_fontColor: {r: 0, g: 0, b: 0, a: 1}
   m_enableVertexGradient: 0
   m_colorMode: 3
   m_fontColorGradient:
@@ -103,6 +103,7 @@ MonoBehaviour:
   m_VerticalAlignment: 512
   m_textAlignment: 65535
   m_characterSpacing: 0
+  m_characterHorizontalScale: 1
   m_wordSpacing: 0
   m_lineSpacing: 0
   m_lineSpacingMax: 0
@@ -243,9 +244,9 @@ RectTransform:
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children:
+  - {fileID: 901180092664569409}
   - {fileID: 6047469514058985014}
   - {fileID: 6638125811823329717}
-  - {fileID: 901180092664569409}
   - {fileID: 24218829482718199}
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
@@ -353,6 +354,21 @@ MonoBehaviour:
   energyCostText: {fileID: 5047933455432590502}
   iconImage: {fileID: 2127684233147893422}
   notEnoughEnergyIndicator: {fileID: 2380044715981054106}
+  action:
+    actionName: Attack
+    description: A basic attack
+    icon: {fileID: 0}
+    baseDamage: 10
+    scalingStat: 5
+    statScaling: 0.5
+    energyCost: 10
+    isDefensive: 0
+    defenseBonus: 10
+    healAmount: 0
+    guaranteedCrit: 0
+    critChanceBonus: 0
+    ignoreDefense: 0
+    armorPenetration: 0
 --- !u!1 &5097289766844457604
 GameObject:
   m_ObjectHideFlags: 0
@@ -531,6 +547,7 @@ MonoBehaviour:
   m_VerticalAlignment: 512
   m_textAlignment: 65535
   m_characterSpacing: 0
+  m_characterHorizontalScale: 1
   m_wordSpacing: 0
   m_lineSpacing: 0
   m_lineSpacingMax: 0

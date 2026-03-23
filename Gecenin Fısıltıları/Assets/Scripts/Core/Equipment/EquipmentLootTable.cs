@@ -63,22 +63,13 @@ public class EquipmentLootTable : ScriptableObject
     EquipmentData RollSingleItem(int playerLuck)
     {
         EquipmentRarity targetRarity = RollRarity(playerLuck);
-
-        var eligibleItems = possibleEquipment
-            .Where(e => e.equipment != null &&
-                   e.equipment.equipmentRarity == targetRarity &&
-                   playerLuck >= e.minLuckRequired)
-            .ToList();
+        var eligibleItems = possibleEquipment.Where(e => e.equipment != null && e.equipment.equipmentRarity == targetRarity && playerLuck >= e.minLuckRequired).ToList();
 
         if (eligibleItems.Count == 0)
         {
-            eligibleItems = possibleEquipment
-                .Where(e => e.equipment != null && playerLuck >= e.minLuckRequired)
-                .ToList();
-        }
-
-        if (eligibleItems.Count == 0)
+            eligibleItems = possibleEquipment.Where(e => e.equipment != null && playerLuck >= e.minLuckRequired).ToList();
             return null;
+        }
 
         float totalWeight = eligibleItems.Sum(e => e.baseDropChance);
         float roll = Random.value * totalWeight;
@@ -103,11 +94,20 @@ public class EquipmentLootTable : ScriptableObject
         float roll = Random.value;
         float cumulative = 0f;
         cumulative += legendaryChance + luckBonus;
-        if (roll <= cumulative) return EquipmentRarity.Legendary;
+
+        if (roll <= cumulative)
+            return EquipmentRarity.Legendary;
+
         cumulative += epicChance + luckBonus * 0.5f;
-        if (roll <= cumulative) return EquipmentRarity.Epic;
+
+        if (roll <= cumulative)
+            return EquipmentRarity.Epic;
+
         cumulative += rareChance + luckBonus * 0.3f;
-        if (roll <= cumulative) return EquipmentRarity.Rare;
+
+        if (roll <= cumulative)
+            return EquipmentRarity.Rare;
+
         return EquipmentRarity.Common;
     }
 }

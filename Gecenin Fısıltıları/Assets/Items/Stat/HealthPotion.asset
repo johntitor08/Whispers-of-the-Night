@@ -15,13 +15,16 @@ MonoBehaviour:
   itemID: health_potion
   itemName: Health Potion
   icon: {fileID: 4704929228616946384, guid: 31ac7ec4de96dec4d9279ffae72284ec, type: 3}
-  description: 
+  description: "50 can y\xFCkseltir."
+  itemType: 0
+  stackable: 1
+  maxStack: 99
   useable: 1
-  affectedStat: 0
-  statAmount: 0
   onUse:
     m_PersistentCalls:
       m_Calls: []
+  basePrice: 10
+  rarity: 0
   targetStat: 0
   modifyAmount: 50
   modifyMaxStat: 0

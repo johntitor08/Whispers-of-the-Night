@@ -1,13 +1,13 @@
 using System.Collections.Generic;
 using TMPro;
 using UnityEngine;
-using UnityEngine.EventSystems;
 using UnityEngine.UI;
 
 public class CombatUI : MonoBehaviour
 {
     public static CombatUI Instance;
     private readonly List<CombatActionButton> actionButtons = new();
+    private bool actionLocked;
     private readonly List<string> logLines = new();
     public bool IsInCombat => CombatManager.Instance != null && CombatManager.Instance.inCombat;
     public bool IsPlayerTurn => CombatManager.Instance != null && CombatManager.Instance.IsPlayerTurn();
@@ -90,6 +90,7 @@ public class CombatUI : MonoBehaviour
         combatPanel.SetActive(true);
         logLines.Clear();
         UpdateUI();
+        SetupActionButtons();
     }
 
     void OnCombatEnded()
@@ -101,6 +102,9 @@ public class CombatUI : MonoBehaviour
 
     void OnTurnChanged(bool isPlayerTurn)
     {
+        if (isPlayerTurn)
+            actionLocked = false;
+
         if (playerTurnIndicator != null)
             playerTurnIndicator.SetActive(isPlayerTurn);
 
@@ -124,7 +128,6 @@ public class CombatUI : MonoBehaviour
         UpdateEnemyDisplay();
         UpdatePlayerHealth();
         UpdatePlayerEnergy();
-        SetupActionButtons();
     }
 
     void UpdateEnemyDisplay()
@@ -156,17 +159,17 @@ public class CombatUI : MonoBehaviour
         if (PlayerStats.Instance == null)
             return;
 
-        int currentHealth = PlayerStats.Instance.Get(StatType.Health);
-        int maxHealth = PlayerStats.Instance.Get(StatType.MaxHealth);
+        int current = PlayerStats.Instance.Get(StatType.Health);
+        int max = PlayerStats.Instance.Get(StatType.MaxHealth);
 
         if (playerHealthBar != null)
         {
-            playerHealthBar.maxValue = maxHealth;
-            playerHealthBar.value = currentHealth;
+            playerHealthBar.maxValue = max;
+            playerHealthBar.value = current;
         }
 
         if (playerHealthText != null)
-            playerHealthText.text = $"HP: {currentHealth} / {maxHealth}";
+            playerHealthText.text = $"HP: {current} / {max}";
     }
 
     void UpdatePlayerEnergy()
@@ -174,24 +177,24 @@ public class CombatUI : MonoBehaviour
         if (PlayerStats.Instance == null)
             return;
 
-        int currentEnergy = PlayerStats.Instance.Get(StatType.Energy);
-        int maxEnergy = PlayerStats.Instance.Get(StatType.MaxEnergy);
+        int current = PlayerStats.Instance.Get(StatType.Energy);
+        int max = PlayerStats.Instance.Get(StatType.MaxEnergy);
 
         if (playerEnergyBar != null)
         {
-            playerEnergyBar.maxValue = maxEnergy;
-            playerEnergyBar.value = currentEnergy;
+            playerEnergyBar.maxValue = max;
+            playerEnergyBar.value = current;
         }
 
         if (playerEnergyText != null)
-            playerEnergyText.text = $"Energy: {currentEnergy} / {maxEnergy}";
+            playerEnergyText.text = $"Energy: {current} / {max}";
 
         RefreshActionButtonsByEnergy();
     }
 
     void RefreshActionButtonsByEnergy()
     {
-        if (!CombatManager.Instance.IsPlayerTurn())
+        if (CombatManager.Instance == null || !CombatManager.Instance.IsPlayerTurn() || actionLocked)
             return;
 
         int currentEnergy = PlayerStats.Instance.Get(StatType.Energy);
@@ -201,27 +204,22 @@ public class CombatUI : MonoBehaviour
             if (btn == null)
                 continue;
 
-            bool hasEnergy = currentEnergy >= btn.action.energyCost;
-            btn.UpdateInteractable(hasEnergy);
+            btn.UpdateInteractable(currentEnergy >= btn.action.energyCost);
         }
     }
 
     void SetupActionButtons()
     {
         foreach (var btn in actionButtons)
-        {
             if (btn != null)
                 Destroy(btn.gameObject);
-        }
 
         actionButtons.Clear();
 
         if (CombatManager.Instance == null)
             return;
 
-        var actions = CombatManager.Instance.GetAvailableActions();
-
-        foreach (var action in actions)
+        foreach (var action in CombatManager.Instance.GetAvailableActions())
         {
             var btn = Instantiate(actionButtonPrefab, actionsParent);
             btn.Setup(action);
@@ -231,12 +229,26 @@ public class CombatUI : MonoBehaviour
         UpdateActionButtons(CombatManager.Instance.IsPlayerTurn());
     }
 
-    void UpdateActionButtons(bool interactable)
+    public void DisableAllActionButtons()
     {
+        actionLocked = true;
+
         foreach (var btn in actionButtons)
-        {
             if (btn != null)
-                btn.UpdateInteractable(interactable);
+                btn.UpdateInteractable(false);
+    }
+
+    void UpdateActionButtons(bool isPlayerTurn)
+    {
+        if (!isPlayerTurn)
+        {
+            foreach (var btn in actionButtons)
+                if (btn != null)
+                    btn.UpdateInteractable(false);
+        }
+        else
+        {
+            RefreshActionButtonsByEnergy();
         }
     }
 
@@ -244,7 +256,6 @@ public class CombatUI : MonoBehaviour
     {
         logLines.Add(message);
 
-        // Keep only last N lines
         while (logLines.Count > maxLogLines)
             logLines.RemoveAt(0);
 

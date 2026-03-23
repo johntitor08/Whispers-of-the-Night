@@ -105,11 +105,7 @@ public class SceneEvent : MonoBehaviour
         SetCharacter(0);
 
         if (SaveSystem.CachedData != null)
-        {
-            ApplySceneProgress(
-                (SceneProgress)SaveSystem.CachedData.sceneProgress
-            );
-        }
+            ApplySceneProgress((SceneProgress)SaveSystem.CachedData.sceneProgress);
 
         SetupIconButtons();
         HideAllPanels();
@@ -466,7 +462,9 @@ public class SceneEvent : MonoBehaviour
 
     public void SetMap(int index)
     {
-        if (mapImage == null || maps[index] == null) return;
+        if (mapImage == null || maps[index] == null)
+            return;
+
         mapImage.sprite = maps[index];
         bool isModern = index == 0;
         bool isFantasy = index == 1;

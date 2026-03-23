@@ -36,19 +36,24 @@ public class CombatActionButton : MonoBehaviour
 
     void OnClick()
     {
-        if (CombatManager.Instance != null)
-        {
-            CombatManager.Instance.ExecutePlayerAction(action);
-        }
+        if (CombatManager.Instance == null)
+            return;
+
+        if (button != null)
+            button.interactable = false;
+
+        if (CombatUI.Instance != null)
+            CombatUI.Instance.DisableAllActionButtons();
+
+        CombatManager.Instance.ExecutePlayerAction(action);
     }
 
     public void UpdateInteractable(bool canUse)
     {
         bool hasEnoughEnergy = PlayerStats.Instance != null && PlayerStats.Instance.HasEnoughEnergy(action.energyCost);
-        bool interactable = canUse && hasEnoughEnergy;
 
         if (button != null)
-            button.interactable = interactable;
+            button.interactable = canUse && hasEnoughEnergy;
 
         if (notEnoughEnergyIndicator != null)
             notEnoughEnergyIndicator.SetActive(!hasEnoughEnergy);

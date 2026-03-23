@@ -21,8 +21,6 @@ MonoBehaviour:
   stackable: 0
   maxStack: 1
   useable: 1
-  affectedStat: 1
-  statAmount: 20
   onUse:
     m_PersistentCalls:
       m_Calls: []
@@ -31,14 +29,12 @@ MonoBehaviour:
   slot: 3
   damageBonus: 0
   defenseBonus: 0
-  primaryStat: 0
-  primaryStatBonus: 0
+  primaryStat: 1
+  primaryStatBonus: 20
   secondaryStat: 0
-  secondaryStatBonus: 0
+  secondaryStatBonus: 5
   requiredLevel: 1
   requiredStat: 0
   requiredStatValue: 0
   equipmentRarity: 0
-  setName: 
-  setID: 0
   setData: {fileID: 0}

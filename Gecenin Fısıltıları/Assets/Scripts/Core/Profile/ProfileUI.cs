@@ -66,21 +66,13 @@ public class ProfileUI : MonoBehaviour
     public Sprite incrementButtonDefault;
     public Sprite incrementButtonAvailable;
 
-    [Header("Equipment Display")]
-    public Image equipmentSlot1;
-    public Image equipmentSlot2;
-    public Image equipmentSlot3;
-    public Image equipmentSlot4;
-    public Image equipmentSlot5;
-    public Image equipmentSlot6;
-
-    [Header("Equipment Icon Images")]
-    public Image equipmentIcon1;
-    public Image equipmentIcon2;
-    public Image equipmentIcon3;
-    public Image equipmentIcon4;
-    public Image equipmentIcon5;
-    public Image equipmentIcon6;
+    [Header("Equipment Slots")]
+    public Button slot1; public Image slot1Icon;
+    public Button slot2; public Image slot2Icon;
+    public Button slot3; public Image slot3Icon;
+    public Button slot4; public Image slot4Icon;
+    public Button slot5; public Image slot5Icon;
+    public Button slot6; public Image slot6Icon;
 
     [Header("Rarity Border Sprites")]
     public Sprite commonBorder;
@@ -102,8 +94,8 @@ public class ProfileUI : MonoBehaviour
         {
             Destroy(gameObject);
             return;
-        }
 
+        }
         Instance = this;
     }
 
@@ -130,7 +122,7 @@ public class ProfileUI : MonoBehaviour
         else
             EquipmentManager.OnReady += OnEquipmentManagerReady;
 
-        RefreshAll();
+        SetupEquipmentSlots();
 
         if (PlayerStats.Instance != null)
             SubscribeToStats();
@@ -138,6 +130,7 @@ public class ProfileUI : MonoBehaviour
             PlayerStats.OnReady += SubscribeToStats;
 
         WireStatButtons();
+        RefreshAll();
     }
 
     private void OnDisable()
@@ -166,17 +159,19 @@ public class ProfileUI : MonoBehaviour
         PlayerStats.OnReady -= SubscribeToStats;
 
         foreach (var kvp in _pulseCoroutines)
-        {
-            if (kvp.Value != null) StopCoroutine(kvp.Value);
-        }
+            if (kvp.Value != null)
+                StopCoroutine(kvp.Value);
 
         foreach (var kvp in _originalTextScales)
         {
             var text = GetTextForStat(kvp.Key);
-            if (text != null) text.transform.localScale = kvp.Value;
+
+            if (text != null)
+                text.transform.localScale = kvp.Value;
         }
 
         _pulseCoroutines.Clear();
+        System.Array.Clear(pendingStatIncreases, 0, pendingStatIncreases.Length);
     }
 
     private void Update()
@@ -189,6 +184,108 @@ public class ProfileUI : MonoBehaviour
                 RefreshAll();
         }
     }
+
+    private void SetupEquipmentSlots()
+    {
+        (Button slot, Image icon, EquipmentSlot slotType)[] defs =
+        {
+            (slot1, slot1Icon, EquipmentSlot.Weapon),
+            (slot2, slot2Icon, EquipmentSlot.Armor),
+            (slot3, slot3Icon, EquipmentSlot.Helmet),
+            (slot4, slot4Icon, EquipmentSlot.Accessory),
+            (slot5, slot5Icon, EquipmentSlot.Shield),
+            (slot6, slot6Icon, EquipmentSlot.Boots),
+        };
+
+        foreach (var (slot, _, slotType) in defs)
+        {
+            if (slot == null)
+                continue;
+
+            EquipmentSlot captured = slotType;
+            slot.onClick.RemoveAllListeners();
+            slot.onClick.AddListener(() => OnSlotClicked(captured));
+        }
+
+        RefreshEquipmentSlots();
+    }
+
+    private void OnSlotClicked(EquipmentSlot slotType)
+    {
+        if (EquipmentManager.Instance == null)
+            return;
+
+        EquipmentData eq = EquipmentManager.Instance.GetEquipped(slotType);
+
+        if (eq == null)
+            return;
+
+        if (EquipmentInfoPanel.Instance != null)
+            EquipmentInfoPanel.Instance.ShowPanel(eq, EquipmentInfoPanel.PanelMode.Detail);
+    }
+
+    public void RefreshEquipmentSlots()
+    {
+        if (EquipmentManager.Instance == null)
+            return;
+
+        (Button slot, Image icon, EquipmentSlot slotType)[] defs =
+        {
+            (slot1, slot1Icon, EquipmentSlot.Weapon),
+            (slot2, slot2Icon, EquipmentSlot.Armor),
+            (slot3, slot3Icon, EquipmentSlot.Helmet),
+            (slot4, slot4Icon, EquipmentSlot.Accessory),
+            (slot5, slot5Icon, EquipmentSlot.Shield),
+            (slot6, slot6Icon, EquipmentSlot.Boots),
+        };
+
+        foreach (var (slot, icon, slotType) in defs)
+        {
+            if (slot == null) continue;
+
+            EquipmentData eq = EquipmentManager.Instance.GetEquipped(slotType);
+            bool filled = eq != null;
+
+            if (icon != null)
+            {
+                icon.sprite = filled ? eq.icon : null;
+                icon.enabled = filled;
+            }
+
+            if (slot.TryGetComponent<Image>(out var slotImg))
+            {
+                slotImg.sprite = filled ? GetRarityBorder(eq.equipmentRarity) : emptyBorder;
+                slotImg.color = Color.white;
+            }
+
+            var clickable = slot.GetComponent<ClickableIcon>();
+
+            if (filled)
+            {
+                if (clickable == null)
+                    clickable = slot.gameObject.AddComponent<ClickableIcon>();
+            }
+            else
+            {
+                if (clickable != null)
+                    Destroy(clickable);
+            }
+
+            slot.interactable = filled;
+        }
+
+        UpdateHealthBar();
+    }
+
+    private Sprite GetRarityBorder(EquipmentRarity rarity) => rarity switch
+    {
+        EquipmentRarity.Common => commonBorder,
+        EquipmentRarity.Rare => rareBorder,
+        EquipmentRarity.Epic => epicBorder,
+        EquipmentRarity.Legendary => legendaryBorder,
+        EquipmentRarity.Godly => godlyBorder,
+        _ => emptyBorder
+    };
 
     private void SubscribeToStats()
     {
@@ -212,95 +309,51 @@ public class ProfileUI : MonoBehaviour
         RefreshAll();
     }
 
+    private void OnEquipmentManagerReady()
+    {
+        EquipmentManager.Instance.OnEquipmentChanged -= RefreshEquipmentSlots;
+        EquipmentManager.Instance.OnEquipmentChanged += RefreshEquipmentSlots;
+        SetupEquipmentSlots();
+        EquipmentManager.OnReady -= OnEquipmentManagerReady;
+    }
+
     private void WireStatButtons()
     {
-        if (strengthIncrementButton != null)
-        {
-            strengthIncrementButton.onClick.RemoveAllListeners();
-            strengthIncrementButton.onClick.AddListener(() => IncrementStat(StatType.Strength, 0));
-        }
-
-        if (strengthDecrementButton != null)
-        {
-            strengthDecrementButton.onClick.RemoveAllListeners();
-            strengthDecrementButton.onClick.AddListener(() => DecrementStat(StatType.Strength, 0));
-        }
-
-        if (intelligenceIncrementButton != null)
-        {
-            intelligenceIncrementButton.onClick.RemoveAllListeners();
-            intelligenceIncrementButton.onClick.AddListener(() => IncrementStat(StatType.Intelligence, 1));
-        }
-
-        if (intelligenceDecrementButton != null)
-        {
-            intelligenceDecrementButton.onClick.RemoveAllListeners();
-            intelligenceDecrementButton.onClick.AddListener(() => DecrementStat(StatType.Intelligence, 1));
-        }
-
-        if (charismaIncrementButton != null)
-        {
-            charismaIncrementButton.onClick.RemoveAllListeners();
-            charismaIncrementButton.onClick.AddListener(() => IncrementStat(StatType.Charisma, 2));
-        }
-
-        if (charismaDecrementButton != null)
-        {
-            charismaDecrementButton.onClick.RemoveAllListeners();
-            charismaDecrementButton.onClick.AddListener(() => DecrementStat(StatType.Charisma, 2));
-        }
-
-        if (defenseIncrementButton != null)
-        {
-            defenseIncrementButton.onClick.RemoveAllListeners();
-            defenseIncrementButton.onClick.AddListener(() => IncrementStat(StatType.Defense, 3));
-        }
-
-        if (defenseDecrementButton != null)
-        {
-            defenseDecrementButton.onClick.RemoveAllListeners();
-            defenseDecrementButton.onClick.AddListener(() => DecrementStat(StatType.Defense, 3));
-        }
-
-        if (speedIncrementButton != null)
-        {
-            speedIncrementButton.onClick.RemoveAllListeners();
-            speedIncrementButton.onClick.AddListener(() => IncrementStat(StatType.Speed, 4));
-        }
-
-        if (speedDecrementButton != null)
-        {
-            speedDecrementButton.onClick.RemoveAllListeners();
-            speedDecrementButton.onClick.AddListener(() => DecrementStat(StatType.Speed, 4));
-        }
-
-        if (luckIncrementButton != null)
-        {
-            luckIncrementButton.onClick.RemoveAllListeners();
-            luckIncrementButton.onClick.AddListener(() => IncrementStat(StatType.Luck, 5));
-        }
-
-        if (luckDecrementButton != null)
-        {
-            luckDecrementButton.onClick.RemoveAllListeners();
-            luckDecrementButton.onClick.AddListener(() => DecrementStat(StatType.Luck, 5));
-        }
-
+        WireIncrDec(strengthIncrementButton, strengthDecrementButton, StatType.Strength, 0);
+        WireIncrDec(intelligenceIncrementButton, intelligenceDecrementButton, StatType.Intelligence, 1);
+        WireIncrDec(charismaIncrementButton, charismaDecrementButton, StatType.Charisma, 2);
+        WireIncrDec(defenseIncrementButton, defenseDecrementButton, StatType.Defense, 3);
+        WireIncrDec(speedIncrementButton, speedDecrementButton, StatType.Speed, 4);
+        WireIncrDec(luckIncrementButton, luckDecrementButton, StatType.Luck, 5);
         RefreshStatButtons();
+    }
+
+    private void WireIncrDec(Button incr, Button decr, StatType type, int index)
+    {
+        if (incr != null)
+        {
+            incr.onClick.RemoveAllListeners();
+            incr.onClick.AddListener(() => IncrementStat(type, index));
+        }
+
+        if (decr != null)
+        {
+            decr.onClick.RemoveAllListeners();
+            decr.onClick.AddListener(() => DecrementStat(type, index));
+        }
     }
 
     private void IncrementStat(StatType type, int index)
     {
-        var profile = null as PlayerProfile;
+        if (ProfileManager.Instance == null)
+            return;
 
-        if (ProfileManager.Instance != null)
-            profile = ProfileManager.Instance.profile;
+        var profile = ProfileManager.Instance.profile;
 
-        if (profile == null || profile.statPoints <= 0) return;
+        if (profile == null || profile.statPoints <= 0 || PlayerStats.Instance == null)
+            return;
 
-        if (PlayerStats.Instance != null)
-            PlayerStats.Instance.Modify(type, 1);
-
+        PlayerStats.Instance.Modify(type, 1);
         profile.statPoints--;
         pendingStatIncreases[index]++;
         RefreshStatButtons();
@@ -310,10 +363,10 @@ public class ProfileUI : MonoBehaviour
 
     private void DecrementStat(StatType type, int index)
     {
-        if (pendingStatIncreases[index] <= 0) return;
+        if (pendingStatIncreases[index] <= 0 || PlayerStats.Instance == null)
+            return;
 
-        if (PlayerStats.Instance != null)
-            PlayerStats.Instance.Modify(type, -1);
+        PlayerStats.Instance.Modify(type, -1);
 
         if (ProfileManager.Instance != null)
             ProfileManager.Instance.profile.statPoints++;
@@ -326,11 +379,10 @@ public class ProfileUI : MonoBehaviour
 
     private void RefreshStatButtons()
     {
-        int availablePoints = 0;
+        if (ProfileManager.Instance == null)
+            return;
 
-        if (ProfileManager.Instance != null)
-            availablePoints = ProfileManager.Instance.profile?.statPoints ?? 0;
-
+        int availablePoints = ProfileManager.Instance.profile?.statPoints ?? 0;
         bool canIncrement = availablePoints > 0;
         SetIncrementButton(strengthIncrementButton, canIncrement);
         SetIncrementButton(intelligenceIncrementButton, canIncrement);
@@ -348,126 +400,46 @@ public class ProfileUI : MonoBehaviour
 
     private void SetIncrementButton(Button btn, bool canIncrement)
     {
-        if (btn == null) return;
-        btn.interactable = canIncrement;
-        if (!btn.TryGetComponent<Image>(out var img)) return;
+        if (btn == null)
+            return;
 
-        img.sprite = canIncrement
-            ? (incrementButtonAvailable != null ? incrementButtonAvailable : incrementButtonDefault)
-            : incrementButtonDefault;
+        btn.interactable = canIncrement;
+
+        if (!btn.TryGetComponent<Image>(out var img))
+            return;
+
+        img.sprite = canIncrement && incrementButtonAvailable != null ? incrementButtonAvailable : incrementButtonDefault;
     }
 
     private static void SetButtonInteractable(Button btn, bool state)
     {
-        if (btn != null) btn.interactable = state;
+        if (btn != null)
+            btn.interactable = state;
     }
 
-    private void OnEquipmentManagerReady()
+    public void RefreshAll()
     {
-        EquipmentManager.Instance.OnEquipmentChanged -= RefreshEquipmentSlots;
-        EquipmentManager.Instance.OnEquipmentChanged += RefreshEquipmentSlots;
+        RefreshProfile();
+        UpdateHealthBar();
+        UpdateEnergyBar();
+        RefreshAllStats();
         RefreshEquipmentSlots();
-        EquipmentManager.OnReady -= OnEquipmentManagerReady;
     }
-
-    public void RefreshEquipmentSlots()
-    {
-        if (EquipmentManager.Instance == null) return;
-
-        var slots = new[]
-        {
-            EquipmentSlot.Weapon,
-            EquipmentSlot.Armor,
-            EquipmentSlot.Helmet,
-            EquipmentSlot.Accessory,
-            EquipmentSlot.Shield,
-            EquipmentSlot.Boots
-        };
-
-        for (int i = 0; i < 6; i++)
-            SetEquipmentSlot(i, EquipmentManager.Instance.GetEquipped(slots[i]));
-    }
-
-    public void SetEquipmentSlot(int slotIndex, EquipmentData equipment)
-    {
-        Image borderImage = GetEquipmentSlotImage(slotIndex);
-        Image iconImage = GetEquipmentIconImage(slotIndex);
-        if (borderImage == null) return;
-        borderImage.color = Color.white;
-
-        borderImage.sprite = equipment != null
-            ? GetRaritySprite(equipment.equipmentRarity)
-            : emptyBorder;
-
-        if (iconImage != null)
-        {
-            iconImage.sprite = equipment != null ? equipment.icon : null;
-            iconImage.enabled = equipment != null;
-        }
-
-        if (!borderImage.TryGetComponent<Button>(out var btn))
-        {
-            btn = borderImage.gameObject.AddComponent<Button>();
-            btn.transition = Selectable.Transition.None;
-        }
-
-        btn.onClick.RemoveAllListeners();
-
-        if (equipment != null)
-        {
-            EquipmentData captured = equipment;
-
-            btn.onClick.AddListener(() =>
-            {
-                if (EquipmentItemPanel.Instance != null)
-                {
-                    EquipmentItemPanel.Instance.panel.SetActive(true);
-                    EquipmentItemPanel.Instance.ShowItemPanel(captured);
-                }
-            });
-        }
-    }
-
-    private Image GetEquipmentSlotImage(int index) => index switch
-    {
-        0 => equipmentSlot1,
-        1 => equipmentSlot2,
-        2 => equipmentSlot3,
-        3 => equipmentSlot4,
-        4 => equipmentSlot5,
-        5 => equipmentSlot6,
-        _ => null
-    };
-
-    private Image GetEquipmentIconImage(int index) => index switch
-    {
-        0 => equipmentIcon1,
-        1 => equipmentIcon2,
-        2 => equipmentIcon3,
-        3 => equipmentIcon4,
-        4 => equipmentIcon5,
-        5 => equipmentIcon6,
-        _ => null
-    };
-
-    private Sprite GetRaritySprite(EquipmentRarity rarity) => rarity switch
-    {
-        EquipmentRarity.Common => commonBorder,
-        EquipmentRarity.Rare => rareBorder,
-        EquipmentRarity.Epic => epicBorder,
-        EquipmentRarity.Legendary => legendaryBorder,
-        EquipmentRarity.Godly => godlyBorder,
-        _ => emptyBorder
-    };
 
     public void RefreshProfile(PlayerProfile profile = null)
     {
-        profile ??= ProfileManager.Instance != null ? ProfileManager.Instance.profile : null;
-        if (profile == null) return;
+        if (ProfileManager.Instance == null)
+            return;
+
+        profile ??= ProfileManager.Instance.profile;
+
+        if (profile == null)
+            return;
+
         playerNameText.text = profile.playerName;
         levelText.text = $"Level {profile.level}";
-        currencyText.text = $"{profile.currency} Gold";
-        expBar.maxValue = Mathf.Max(1, profile.experienceToNextLevel);
+        int gold = CurrencyManager.Instance != null ? CurrencyManager.Instance.Get(CurrencyType.Gold) : 0;
+        currencyText.text = $"{gold} Gold"; expBar.maxValue = Mathf.Max(1, profile.experienceToNextLevel);
         expBar.value = Mathf.Clamp(profile.experience, 0, profile.experienceToNextLevel);
         expText.text = $"{profile.experience} / {profile.experienceToNextLevel} XP";
 
@@ -485,28 +457,19 @@ public class ProfileUI : MonoBehaviour
 
     private void RefreshStatPointsText()
     {
-        if (statPointsText == null) return;
-        int pts = 0;
+        if (statPointsText == null || ProfileManager.Instance == null)
+            return;
 
-        if (ProfileManager.Instance != null)
-            pts = ProfileManager.Instance.profile?.statPoints ?? 0;
-
+        int pts = ProfileManager.Instance.profile?.statPoints ?? 0;
         statPointsText.text = pts > 0 ? $"Stat Points: {pts}" : "Stat Points: 0";
         statPointsText.color = pts > 0 ? Color.yellow : Color.white;
     }
 
-    public void RefreshAll()
-    {
-        RefreshProfile();
-        UpdateHealthBar();
-        UpdateEnergyBar();
-        RefreshAllStats();
-        RefreshEquipmentSlots();
-    }
-
     private void RefreshAllStats()
     {
-        if (PlayerStats.Instance == null) return;
+        if (PlayerStats.Instance == null)
+            return;
+
         strengthText.text = $"Strength: {PlayerStats.Instance.Get(StatType.Strength)}";
         intelligenceText.text = $"Intelligence: {PlayerStats.Instance.Get(StatType.Intelligence)}";
         charismaText.text = $"Charisma: {PlayerStats.Instance.Get(StatType.Charisma)}";
@@ -517,16 +480,33 @@ public class ProfileUI : MonoBehaviour
 
     private void OnStatChanged(StatType type, int oldValue, int newValue)
     {
-        int displayValue = PlayerStats.Instance != null ? PlayerStats.Instance.Get(type) : 0;
+        int displayValue = PlayerStats.Instance?.Get(type) ?? 0;
 
         switch (type)
         {
-            case StatType.Strength: strengthText.text = $"Strength: {displayValue}"; break;
-            case StatType.Intelligence: intelligenceText.text = $"Intelligence: {displayValue}"; break;
-            case StatType.Charisma: charismaText.text = $"Charisma: {displayValue}"; break;
-            case StatType.Defense: defenseText.text = $"Defense: {displayValue}"; break;
-            case StatType.Speed: speedText.text = $"Speed: {displayValue}"; break;
-            case StatType.Luck: luckText.text = $"Luck: {displayValue}"; break;
+            case StatType.Strength:
+                strengthText.text = $"Strength: {displayValue}";
+                break;
+
+            case StatType.Intelligence:
+                intelligenceText.text = $"Intelligence: {displayValue}";
+                break;
+
+            case StatType.Charisma:
+                charismaText.text = $"Charisma: {displayValue}";
+                break;
+
+            case StatType.Defense:
+                defenseText.text = $"Defense: {displayValue}";
+                break;
+
+            case StatType.Speed:
+                speedText.text = $"Speed: {displayValue}";
+                break;
+
+            case StatType.Luck:
+                luckText.text = $"Luck: {displayValue}";
+                break;
         }
 
         if (type != StatType.Health && type != StatType.Energy)
@@ -549,37 +529,53 @@ public class ProfileUI : MonoBehaviour
         _ => null
     };
 
-
     private void UpdateHealthBar()
     {
-        if (PlayerStats.Instance == null) return;
+        if (PlayerStats.Instance == null)
+            return;
+
         int currentHealth = PlayerStats.Instance.Get(StatType.Health);
         int maxHealth = PlayerStats.Instance.Get(StatType.MaxHealth);
         float percentage = PlayerStats.Instance.GetHealthPercentage();
-        if (healthBar != null) { healthBar.maxValue = maxHealth; healthBar.value = currentHealth; }
-        if (healthText != null) healthText.text = $"Health: {currentHealth} / {maxHealth}";
+
+        if (healthBar != null)
+        {
+            healthBar.maxValue = maxHealth;
+            healthBar.value = currentHealth;
+        }
+
+        if (healthText != null)
+            healthText.text = $"Health: {currentHealth} / {maxHealth}";
 
         if (healthFillImage != null)
-        {
-            if (percentage > 0.6f) healthFillImage.color = healthHighColor;
-            else if (percentage > 0.3f) healthFillImage.color = healthMediumColor;
-            else healthFillImage.color = healthLowColor;
-        }
+            healthFillImage.color = percentage > 0.6f ? healthHighColor : percentage > 0.3f ? healthMediumColor : healthLowColor;
     }
 
     private void UpdateEnergyBar()
     {
-        if (PlayerStats.Instance == null) return;
+        if (PlayerStats.Instance == null)
+            return;
+
         int currentEnergy = PlayerStats.Instance.Get(StatType.Energy);
         int maxEnergy = PlayerStats.Instance.Get(StatType.MaxEnergy);
-        if (energyBar != null) { energyBar.maxValue = maxEnergy; energyBar.value = currentEnergy; }
-        if (energyText != null) energyText.text = $"Energy: {currentEnergy} / {maxEnergy}";
-        if (energyFillImage != null) energyFillImage.color = energyColor;
+
+        if (energyBar != null)
+        {
+            energyBar.maxValue = maxEnergy;
+            energyBar.value = currentEnergy;
+        }
+
+        if (energyText != null)
+            energyText.text = $"Energy: {currentEnergy} / {maxEnergy}";
+
+        if (energyFillImage != null)
+            energyFillImage.color = energyColor;
     }
 
     private IEnumerator PulseText(StatType type, TextMeshProUGUI text)
     {
-        if (text == null) yield break;
+        if (text == null)
+            yield break;
 
         if (!_originalTextScales.ContainsKey(type))
             _originalTextScales[type] = text.transform.localScale;

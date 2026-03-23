@@ -72,7 +72,6 @@ public static class SaveSystem
             data.playerLevel = p.level;
             data.playerExperience = p.experience;
             data.playerExperienceToNext = p.experienceToNextLevel;
-            data.playerCurrency = p.currency;
         }
 
         if (ShopManager.Instance != null)
@@ -241,7 +240,6 @@ public static class SaveSystem
                 level = data.playerLevel,
                 experience = data.playerExperience,
                 experienceToNextLevel = data.playerExperienceToNext,
-                currency = data.playerCurrency,
                 profileIconID = "default"
             });
         }

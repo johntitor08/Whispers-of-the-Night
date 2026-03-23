@@ -6,7 +6,20 @@ using UnityEngine.UI;
 public class DamageFlash : MonoBehaviour
 {
     [Header("Target Stats")]
-    public StatsBase statsTarget;
+    [SerializeField] private StatsBase _statsTarget;
+    public StatsBase StatsTarget
+    {
+        get => _statsTarget;
+        set
+        {
+            if (_statsTarget != null)
+                _statsTarget.OnStatChanged -= HandleStatChanged;
+
+            _statsTarget = value;
+            isSubscribed = false;
+            TrySubscribe();
+        }
+    }
 
     [Header("Flash Settings")]
     public Image flashImage;
@@ -26,11 +39,15 @@ public class DamageFlash : MonoBehaviour
     private Coroutine flashRoutine;
     private Vector2 originalPosition;
     private bool isSubscribed = false;
+    private StatsBase subscribedTarget;
 
     void Awake()
     {
-        if (statsTarget == null)
-            statsTarget = PlayerStats.Instance;
+        if (_statsTarget == null)
+        {
+            StatsBase localStats = GetComponentInParent<StatsBase>();
+            _statsTarget = localStats != null ? localStats : PlayerStats.Instance;
+        }
 
         if (flashImage != null)
             flashImage.color = new Color(0f, 0f, 0f, 0f);
@@ -49,24 +66,42 @@ public class DamageFlash : MonoBehaviour
 
     void OnDisable()
     {
-        if (isSubscribed && statsTarget != null)
+        if (isSubscribed && subscribedTarget != null)
         {
-            statsTarget.OnStatChanged -= HandleStatChanged;
+            subscribedTarget.OnStatChanged -= HandleStatChanged;
             isSubscribed = false;
+            subscribedTarget = null;
         }
+
+        if (flashRoutine != null)
+        {
+            StopCoroutine(flashRoutine);
+            flashRoutine = null;
+        }
+
+        if (flashImage != null)
+            flashImage.color = new Color(0f, 0f, 0f, 0f);
     }
 
     void TrySubscribe()
     {
-        if (statsTarget != null && !isSubscribed)
+        if (subscribedTarget != null && subscribedTarget != _statsTarget)
         {
-            statsTarget.OnStatChanged += HandleStatChanged;
+            subscribedTarget.OnStatChanged -= HandleStatChanged;
+            isSubscribed = false;
+            subscribedTarget = null;
+        }
+
+        if (_statsTarget != null && !isSubscribed)
+        {
+            _statsTarget.OnStatChanged += HandleStatChanged;
             isSubscribed = true;
+            subscribedTarget = _statsTarget;
 
             if (healthBarFill != null)
             {
-                int health = statsTarget.Get(StatType.Health);
-                int maxHealth = statsTarget.Get(StatType.MaxHealth);
+                int health = _statsTarget.Get(StatType.Health);
+                int maxHealth = _statsTarget.Get(StatType.MaxHealth);
                 healthBarFill.fillAmount = Mathf.Clamp01((float)health / maxHealth);
             }
         }
@@ -86,6 +121,7 @@ public class DamageFlash : MonoBehaviour
 
         if (flashRoutine != null)
             StopCoroutine(flashRoutine);
+
         flashRoutine = StartCoroutine(Flash(color));
 
         if (enableShake && delta < 0)
@@ -93,7 +129,7 @@ public class DamageFlash : MonoBehaviour
 
         if (healthBarFill != null)
         {
-            int maxHealth = statsTarget.Get(StatType.MaxHealth);
+            int maxHealth = _statsTarget.Get(StatType.MaxHealth);
             healthBarFill.fillAmount = Mathf.Clamp01((float)newValue / maxHealth);
         }
     }

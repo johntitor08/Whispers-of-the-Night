@@ -65,7 +65,6 @@
     <Compile Include="Assets\Scripts\Core\Combat\StatusEffect\StatusEffectIcon.cs" />
     <Compile Include="Assets\Scripts\Core\Quest\QuestObjectiveUI.cs" />
     <Compile Include="Assets\Scripts\Core\Dialogue\DialogueTrigger.cs" />
-    <Compile Include="Assets\Scripts\Core\Minigames\Puzzle\PuzzleImageSelector.cs" />
     <Compile Include="Assets\Scripts\Core\Inventory\LootNotification.cs" />
     <Compile Include="Assets\Scripts\Core\Inventory\ItemData.cs" />
     <Compile Include="Assets\Scripts\Core\Stat\EnemyStats.cs" />
@@ -82,15 +81,15 @@
     <Compile Include="Assets\Scripts\Core\Equipment\EquipmentLootTable.cs" />
     <Compile Include="Assets\Scripts\Core\Equipment\EquipmentUI.cs" />
     <Compile Include="Assets\Scripts\Core\Stat\StatModifier.cs" />
+    <Compile Include="Assets\Scripts\Core\Minigame\Puzzle\PuzzleMainMenu.cs" />
     <Compile Include="Assets\Scripts\Core\Combat\CombatActionButton.cs" />
     <Compile Include="Assets\Scripts\Core\TimePhase\PhaseLockedObject.cs" />
     <Compile Include="Assets\Scripts\Menu\SettingsManager.cs" />
-    <Compile Include="Assets\Scripts\Core\Minigames\Puzzle\PuzzleMainMenu.cs" />
     <Compile Include="Assets\Scripts\Core\Currency\CurrencyShop.cs" />
     <Compile Include="Assets\TextMesh Pro\Examples &amp; Extras\Scripts\TMP_ExampleScript_01.cs" />
     <Compile Include="Assets\TextMesh Pro\Examples &amp; Extras\Scripts\TMPro_InstructionOverlay.cs" />
     <Compile Include="Assets\TextMesh Pro\Examples &amp; Extras\Scripts\VertexShakeB.cs" />
-    <Compile Include="Assets\Scripts\Core\Minigames\Puzzle\PuzzleManager.cs" />
+    <Compile Include="Assets\Scripts\Core\Minigame\Puzzle\PuzzleImageSelector.cs" />
     <Compile Include="Assets\Scripts\Menu\ConfirmationDialog.cs" />
     <Compile Include="Assets\Scripts\Core\Combat\StatusEffect\ActiveStatusEffect.cs" />
     <Compile Include="Assets\Scripts\Core\Profile\IconSelectionUI.cs" />
@@ -99,17 +98,16 @@
     <Compile Include="Assets\Scripts\Core\Scenario\ScenarioManager.cs" />
     <Compile Include="Assets\TextMesh Pro\Examples &amp; Extras\Scripts\TMP_UiFrameRateCounter.cs" />
     <Compile Include="Assets\TextMesh Pro\Examples &amp; Extras\Scripts\VertexZoom.cs" />
-    <Compile Include="Assets\Scripts\Core\Minigames\Puzzle\PuzzlePiece.cs" />
     <Compile Include="Assets\Scripts\Core\Equipment\EquipmentData.cs" />
     <Compile Include="Assets\TextMesh Pro\Examples &amp; Extras\Scripts\TMP_TextSelector_B.cs" />
     <Compile Include="Assets\Scripts\Core\Equipment\EquipmentSlot.cs" />
     <Compile Include="Assets\TextMesh Pro\Examples &amp; Extras\Scripts\SkewTextExample.cs" />
     <Compile Include="Assets\TextMesh Pro\Examples &amp; Extras\Scripts\WarpTextExample.cs" />
+    <Compile Include="Assets\Scripts\Core\Minigame\Puzzle\PuzzlePiece.cs" />
     <Compile Include="Assets\Scripts\Core\Quest\QuestUI.cs" />
     <Compile Include="Assets\TextMesh Pro\Examples &amp; Extras\Scripts\ShaderPropAnimator.cs" />
     <Compile Include="Assets\Scripts\Core\Quest\RewardItemUI.cs" />
     <Compile Include="Assets\Scripts\Core\Quest\QuestTrackerEntry.cs" />
-    <Compile Include="Assets\Scripts\Core\Equipment\CharacterEquipmentUI.cs" />
     <Compile Include="Assets\Scripts\Core\Combat\StatusEffect\StatusEffectType.cs" />
     <Compile Include="Assets\Scripts\Core\Currency\CurrencyManager.cs" />
     <Compile Include="Assets\Scripts\Core\Currency\CurrencyType.cs" />
@@ -125,7 +123,6 @@
     <Compile Include="Assets\Scripts\Core\Equipment\Fusion\FusionRecipe.cs" />
     <Compile Include="Assets\TextMesh Pro\Examples &amp; Extras\Scripts\VertexShakeA.cs" />
     <Compile Include="Assets\Scripts\Core\Combat\CombatAction.cs" />
-    <Compile Include="Assets\Scripts\Core\Minigames\Puzzle\GameUI.cs" />
     <Compile Include="Assets\Scripts\Core\Equipment\Fusion\FusionUI.cs" />
     <Compile Include="Assets\Scripts\Core\UIEffect\HighlightOnHover.cs" />
     <Compile Include="Assets\Scripts\Core\Inventory\InventoryManager.cs" />
@@ -143,16 +140,15 @@
     <Compile Include="Assets\Scripts\Core\Save - Load\StoryFlags.cs" />
     <Compile Include="Assets\Scripts\Core\Inventory\ItemSlot.cs" />
     <Compile Include="Assets\Scripts\Core\Shop - Market\ShopItemData.cs" />
-    <Compile Include="Assets\Scripts\Core\Equipment\EquipmentItemPanel.cs" />
     <Compile Include="Assets\Scripts\Core\Combat\EnemyData.cs" />
     <Compile Include="Assets\TextMesh Pro\Examples &amp; Extras\Scripts\CameraController.cs" />
     <Compile Include="Assets\Scripts\Core\Quest\QuestSlotUI.cs" />
     <Compile Include="Assets\Scripts\Core\Equipment\EquipmentSlotUI.cs" />
     <Compile Include="Assets\TextMesh Pro\Examples &amp; Extras\Scripts\Benchmark03.cs" />
+    <Compile Include="Assets\Scripts\Core\Minigame\Puzzle\GameUI.cs" />
     <Compile Include="Assets\Scripts\Core\Currency\CurrencyPickup.cs" />
     <Compile Include="Assets\Scripts\Core\Equipment\EquipmentTooltip.cs" />
     <Compile Include="Assets\Scripts\Core\Quest\QuestData.cs" />
-    <Compile Include="Assets\Scripts\Core\Equipment\EquipmentDetailPanel.cs" />
     <Compile Include="Assets\Scripts\Core\Quest\QuestManager.cs" />
     <Compile Include="Assets\Scripts\Core\UIEffect\ClickableIcon.cs" />
     <Compile Include="Assets\TextMesh Pro\Examples &amp; Extras\Scripts\DropdownSample.cs" />
@@ -170,6 +166,7 @@
     <Compile Include="Assets\Scripts\Core\Combat\BuffUI.cs" />
     <Compile Include="Assets\TextMesh Pro\Examples &amp; Extras\Scripts\ObjectSpin.cs" />
     <Compile Include="Assets\TextMesh Pro\Examples &amp; Extras\Scripts\TMP_PhoneNumberValidator.cs" />
+    <Compile Include="Assets\Scripts\Core\Minigame\Puzzle\PuzzleManager.cs" />
     <Compile Include="Assets\Scripts\Core\Shop - Market\ShopUI.cs" />
     <Compile Include="Assets\Scripts\Core\Equipment\EquipmentSetData.cs" />
     <Compile Include="Assets\Scripts\Core\Combat\StatusEffect\StatusEffectUI.cs" />
@@ -196,6 +193,7 @@
     <Compile Include="Assets\Scripts\Core\TimePhase\TimeUI.cs" />
     <Compile Include="Assets\Scripts\Core\Dialogue\DialogueManager.cs" />
     <Compile Include="Assets\Scripts\Core\Currency\CurrencyReward.cs" />
+    <Compile Include="Assets\Scripts\Core\Equipment\EquipmentInfoPanel.cs" />
     <Compile Include="Assets\Scripts\Core\Inventory\ItemDetailPanel.cs" />
     <Compile Include="Assets\Scripts\Core\TimePhase\PhaseMusic.cs" />
   </ItemGroup>

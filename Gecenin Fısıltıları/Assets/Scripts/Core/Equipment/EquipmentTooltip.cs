@@ -3,9 +3,12 @@ using TMPro;
 using UnityEngine.UI;
 using System.Collections.Generic;
 
+[RequireComponent(typeof(CanvasGroup))]
 public class EquipmentTooltip : MonoBehaviour
 {
     public static EquipmentTooltip Instance;
+    private CanvasGroup canvasGroup;
+    private readonly List<TextMeshProUGUI> activeSetTexts = new();
 
     [Header("UI References")]
     public TextMeshProUGUI nameText;
@@ -16,9 +19,6 @@ public class EquipmentTooltip : MonoBehaviour
     public TextMeshProUGUI setBonusTextPrefab;
     public Image backgroundImage;
     public RectTransform backgroundRect;
-
-    private CanvasGroup canvasGroup;
-    private readonly List<TextMeshProUGUI> activeSetTexts = new();
 
     void Awake()
     {
@@ -31,19 +31,16 @@ public class EquipmentTooltip : MonoBehaviour
     {
         if (canvasGroup.alpha > 0)
         {
-            RectTransformUtility.ScreenPointToLocalPointInRectangle(
-                transform.parent as RectTransform,
-                Input.mousePosition,
-                null,
-                out Vector2 position
-            );
+            RectTransformUtility.ScreenPointToLocalPointInRectangle(transform.parent as RectTransform, Input.mousePosition, null, out Vector2 position);
             backgroundRect.anchoredPosition = position + new Vector2(10, -10);
         }
     }
 
     public void Show(EquipmentData equipment)
     {
-        if (equipment == null) return;
+        if (equipment == null)
+            return;
+
         canvasGroup.alpha = 1f;
         canvasGroup.blocksRaycasts = false;
         nameText.text = equipment.itemName;
@@ -63,12 +60,14 @@ public class EquipmentTooltip : MonoBehaviour
     void UpdateSetBonuses(EquipmentData equipment)
     {
         foreach (var t in activeSetTexts)
-        {
-            if (t != null) Destroy(t.gameObject);
-        }
+            if (t != null)
+                Destroy(t.gameObject);
 
         activeSetTexts.Clear();
-        if (EquipmentManager.Instance == null || setBonusParent == null || setBonusTextPrefab == null || equipment.setData == null) return;
+
+        if (EquipmentManager.Instance == null || setBonusParent == null || setBonusTextPrefab == null || equipment.setData == null)
+            return;
+
         int pieces = EquipmentManager.Instance.GetEquippedSetPieces(equipment.setData.setID);
 
         foreach (var bonus in equipment.setData.bonuses)
@@ -77,15 +76,14 @@ public class EquipmentTooltip : MonoBehaviour
             var text = Instantiate(setBonusTextPrefab, setBonusParent);
             text.text = description;
             bool isActive = pieces >= bonus.requiredPieces;
-            text.color = isActive
-                ? bonus.requiredPieces switch
-                {
-                    2 => Color.green,
-                    3 => Color.cyan,
-                    4 => new Color(0.8f, 0f, 0.8f),
-                    _ => Color.white
-                }
-                : Color.gray;
+            text.color = isActive ? bonus.requiredPieces switch
+            {
+                2 => Color.green,
+                3 => Color.cyan,
+                4 => new Color(0.8f, 0f, 0.8f),
+                _ => Color.white
+            }
+            : Color.gray;
 
             activeSetTexts.Add(text);
         }
@@ -98,7 +96,8 @@ public class EquipmentTooltip : MonoBehaviour
 
         foreach (var t in activeSetTexts)
         {
-            if (t != null) Destroy(t.gameObject);
+            if (t != null)
+                Destroy(t.gameObject);
         }
 
         activeSetTexts.Clear();

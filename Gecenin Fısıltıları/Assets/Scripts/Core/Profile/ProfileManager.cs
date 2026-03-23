@@ -9,7 +9,6 @@ public class PlayerProfile
     public int level = 1;
     public int experience = 0;
     public int experienceToNextLevel = 100;
-    public int currency = 100;
     public string profileIconID = "default";
     public List<string> unlockedIconIDs = new() { "default" };
     public int statPoints = 0;
@@ -51,7 +50,9 @@ public class ProfileManager : MonoBehaviour
 
     public void SetPlayerName(string name)
     {
-        if (string.IsNullOrWhiteSpace(name)) return;
+        if (string.IsNullOrWhiteSpace(name))
+            return;
+
         profile.playerName = name;
         OnProfileChanged?.Invoke(profile);
         SaveSystem.SaveGame();
@@ -59,7 +60,9 @@ public class ProfileManager : MonoBehaviour
 
     public void AddExperience(int amount)
     {
-        if (amount <= 0) return;
+        if (amount <= 0)
+            return;
+
         profile.experience += amount;
         bool leveledUp = false;
 
@@ -95,39 +98,41 @@ public class ProfileManager : MonoBehaviour
 
     public void AddCurrency(int amount)
     {
-        profile.currency += amount;
-        OnCurrencyChanged?.Invoke(profile);
+        CurrencyManager.Instance.Add(CurrencyType.Gold, amount);
         OnProfileChanged?.Invoke(profile);
-        SaveSystem.SaveGame();
     }
 
     public bool SpendCurrency(int amount)
     {
-        if (profile.currency < amount) return false;
-        profile.currency -= amount;
-        OnCurrencyChanged?.Invoke(profile);
-        OnProfileChanged?.Invoke(profile);
-        SaveSystem.SaveGame();
-        return true;
+        bool success = CurrencyManager.Instance.Spend(CurrencyType.Gold, amount);
+
+        if (success)
+            OnProfileChanged?.Invoke(profile);
+
+        return success;
     }
 
     public void ApplyLoadedProfile(PlayerProfile saved)
     {
-        if (saved == null) return;
         profile.playerName = saved.playerName;
         profile.level = saved.level;
         profile.experience = saved.experience;
         profile.experienceToNextLevel = saved.experienceToNextLevel;
-        profile.currency = saved.currency;
         profile.profileIconID = saved.profileIconID;
+        profile.statPoints = saved.statPoints;
+        profile.unlockedIconIDs = saved.unlockedIconIDs;
         OnCurrencyChanged?.Invoke(profile);
         OnProfileChanged?.Invoke(profile);
     }
 
     public bool PurchaseIcon(string iconID, int cost)
     {
-        if (profile.unlockedIconIDs.Contains(iconID)) return false;
-        if (!SpendCurrency(cost)) return false;
+        if (profile.unlockedIconIDs.Contains(iconID))
+            return false;
+
+        if (!CurrencyManager.Instance.Spend(CurrencyType.Gold, cost))
+            return false;
+
         profile.unlockedIconIDs.Add(iconID);
         OnProfileChanged?.Invoke(profile);
         SaveSystem.SaveGame();
@@ -136,7 +141,9 @@ public class ProfileManager : MonoBehaviour
 
     public void UnlockIcon(string iconID)
     {
-        if (profile.unlockedIconIDs.Contains(iconID)) return;
+        if (profile.unlockedIconIDs.Contains(iconID))
+            return;
+
         profile.unlockedIconIDs.Add(iconID);
         OnProfileChanged?.Invoke(profile);
         SaveSystem.SaveGame();
@@ -144,7 +151,9 @@ public class ProfileManager : MonoBehaviour
 
     public bool SelectIcon(string iconID)
     {
-        if (!profile.unlockedIconIDs.Contains(iconID)) return false;
+        if (!profile.unlockedIconIDs.Contains(iconID))
+            return false;
+
         profile.profileIconID = iconID;
         OnProfileChanged?.Invoke(profile);
         SaveSystem.SaveGame();

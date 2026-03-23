@@ -58,7 +58,7 @@ public class ShopManager : MonoBehaviour
         var profile = ProfileManager.Instance.profile;
         bool meetsLevel = profile.level >= shopItem.requiredLevel;
         bool meetsFlag = !shopItem.requiresFlag || StoryFlags.Has(shopItem.requiredFlag);
-        bool hasCurrency = profile.currency >= shopItem.price;
+        bool hasCurrency = CurrencyManager.Instance != null && CurrencyManager.Instance.Has(CurrencyType.Gold, shopItem.price);
         bool hasStock = shopItem.unlimitedStock || GetStock(shopItem.item.itemID) > 0;
         return meetsLevel && meetsFlag && hasCurrency && hasStock;
     }
@@ -71,8 +71,7 @@ public class ShopManager : MonoBehaviour
         if (!shopItem.unlimitedStock && !TryReduceStock(shopItem.item.itemID))
             return false;
 
-        if (!ProfileManager.Instance
-            .SpendCurrency(shopItem.price))
+        if (!CurrencyManager.Instance.Spend(CurrencyType.Gold, shopItem.price))
             return false;
 
         InventoryManager.Instance.AddItem(shopItem.item, 1);

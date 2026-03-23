@@ -20,8 +20,6 @@ public class ItemData : ScriptableObject
 
     [Header("Usage")]
     public bool useable;
-    public StatType affectedStat;
-    public int statAmount;
     public UnityEvent onUse;
 
     [Header("Economy")]

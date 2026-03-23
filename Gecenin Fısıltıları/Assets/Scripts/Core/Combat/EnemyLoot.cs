@@ -24,11 +24,21 @@ public class EnemyLoot : MonoBehaviour
 
     private static readonly Dictionary<EquipmentRarity, string> RarityColors = new()
     {
-        { EquipmentRarity.Common, "#CCCCCC" },
-        { EquipmentRarity.Rare, "#3399FF" },
-        { EquipmentRarity.Epic, "#CC33FF" },
-        { EquipmentRarity.Legendary, "#FF9933" },
-        { EquipmentRarity.Godly, "#CC2200" }
+        {
+            EquipmentRarity.Common, "#CCCCCC"
+        },
+        {
+            EquipmentRarity.Rare, "#3399FF"
+        },
+        {
+            EquipmentRarity.Epic, "#CC33FF"
+        },
+        {
+            EquipmentRarity.Legendary, "#FF9933"
+        },
+        {
+            EquipmentRarity.Godly, "#CC2200"
+        }
     };
 
     private void OnValidate()

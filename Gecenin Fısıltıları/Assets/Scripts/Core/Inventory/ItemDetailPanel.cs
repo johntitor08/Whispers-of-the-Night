@@ -125,12 +125,13 @@ public class ItemDetailPanel : MonoBehaviour
             else
                 Debug.LogError($"{currentItem.itemID} is flagged as Equipment but is not EquipmentData");
 
+            isProcessingUse = false;
             RefreshQuantity();
             return;
         }
 
-        if (currentItem.statAmount > 0 && PlayerStats.Instance != null)
-            PlayerStats.Instance.Modify(currentItem.affectedStat, currentItem.statAmount);
+        if (currentItem is StatModifierItem statMod)
+            statMod.Use();
 
         bool removed = InventoryManager.Instance.RemoveItem(currentItem, 1);
 
@@ -145,7 +146,9 @@ public class ItemDetailPanel : MonoBehaviour
 
     void RefreshQuantity()
     {
-        if (currentItem == null || InventoryManager.Instance == null) return;
+        if (currentItem == null || InventoryManager.Instance == null)
+            return;
+
         int qty = InventoryManager.Instance.GetQuantity(currentItem);
 
         if (quantityText != null)

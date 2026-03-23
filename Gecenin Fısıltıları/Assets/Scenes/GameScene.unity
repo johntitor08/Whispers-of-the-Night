@@ -583,6 +583,7 @@ MonoBehaviour:
     energyCost: 10
     isDefensive: 0
     defenseBonus: 0
+    defenseStatScaling: 0.5
     healAmount: 0
     guaranteedCrit: 0
     critChanceBonus: 0
@@ -597,6 +598,7 @@ MonoBehaviour:
     energyCost: 25
     isDefensive: 0
     defenseBonus: 0
+    defenseStatScaling: 0.5
     healAmount: 0
     guaranteedCrit: 0
     critChanceBonus: 0
@@ -611,6 +613,7 @@ MonoBehaviour:
     energyCost: 5
     isDefensive: 1
     defenseBonus: 15
+    defenseStatScaling: 0.5
     healAmount: 0
     guaranteedCrit: 0
     critChanceBonus: 0
@@ -622,6 +625,8 @@ MonoBehaviour:
   critDamageMultiplier: 1.5
   maxDefenseBonus: 50
   defenseDecayPerTurn: 2
+  defenseSoftcap: 50
+  maxDamageReduction: 0.75
   stunEffect: {fileID: 11400000, guid: 487877dea690b9245af0eccf73f35ded, type: 2}
   poisonEffect: {fileID: 11400000, guid: 16e0ce3a04a49ff4c93bc5af2a4805dc, type: 2}
   stunApplyChance: 0.2
@@ -724,7 +729,6 @@ MonoBehaviour:
     level: 1
     experience: 0
     experienceToNextLevel: 100
-    currency: 100
     profileIconID: default
     unlockedIconIDs:
     - default
@@ -1579,7 +1583,7 @@ MonoBehaviour:
   - type: 0
     amount: 100
     maxAmount: 999999
-    icon: {fileID: 0}
+    icon: {fileID: 7675826601332790545, guid: b20fdafd96129964aa4ec1292df60727, type: 3}
     displayColor: {r: 1, g: 0.92156863, b: 0.015686275, a: 1}
   - type: 1
     amount: 0
