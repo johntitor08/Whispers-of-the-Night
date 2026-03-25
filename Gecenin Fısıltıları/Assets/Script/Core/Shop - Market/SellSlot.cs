@@ -7,6 +7,7 @@ public class SellSlot : MonoBehaviour
     [Header("Visual")]
     public Image icon;
     public TextMeshProUGUI nameText;
+    public TextMeshProUGUI descText;
     public TextMeshProUGUI quantityText;
     public TextMeshProUGUI priceText;
     public Button sellButton;
@@ -54,13 +55,16 @@ public class SellSlot : MonoBehaviour
         if (nameText != null)
             nameText.text = (isEquipment && upgradeLevel > 0) ? $"{item.itemName} +{upgradeLevel}" : item.itemName;
 
+        if (descText != null)
+            descText.text = item.description;
+
         if (quantityText != null)
             quantityText.text = $"x{quantity}";
 
         if (priceText != null)
         {
             int price = Mathf.RoundToInt(item.basePrice * item.GetRarityMultiplier() * sellRatio);
-            priceText.text = $"{price} Gold";
+            priceText.text = $"{price}";
         }
 
         if (sellButton != null)
