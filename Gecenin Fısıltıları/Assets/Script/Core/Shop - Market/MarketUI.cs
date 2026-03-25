@@ -13,6 +13,17 @@ public class MarketUI : MonoBehaviour
             Destroy(gameObject);
     }
 
+    private void Update()
+    {
+        if (Input.GetKeyDown(KeyCode.S))
+        {
+            if (marketPanel.activeSelf)
+                CloseAll();
+            else
+                OpenMarket();
+        }
+    }
+
     public void OpenMarket()
     {
         marketPanel.SetActive(true);
