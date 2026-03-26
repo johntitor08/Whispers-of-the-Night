@@ -36,6 +36,9 @@ MonoBehaviour:
     onStepComplete:
       m_PersistentCalls:
         m_Calls: []
+    onCustomStepEvent:
+      m_PersistentCalls:
+        m_Calls: []
   - stepName: Defeat the Goblins
     stepDescription: Fight off the goblin attackers
     type: 1
@@ -51,10 +54,13 @@ MonoBehaviour:
     onStepComplete:
       m_PersistentCalls:
         m_Calls: []
+    onCustomStepEvent:
+      m_PersistentCalls:
+        m_Calls: []
   - stepName: Collect Goblin Ears
     stepDescription: Collect 3 goblin ears as proof
     type: 2
-    enemy: {fileID: 11400000, guid: b74446eb8e0535e4d89142a5d15123e3, type: 2}
+    enemy: {fileID: 0}
     dialogue: {fileID: 0}
     requiredItem: {fileID: 0}
     requiredQuantity: 3
@@ -66,19 +72,7 @@ MonoBehaviour:
     onStepComplete:
       m_PersistentCalls:
         m_Calls: []
-  - stepName: Collect Goblin Ears
-    stepDescription: Collect 3 goblin ears as proof
-    type: 2
-    enemy: {fileID: 11400000, guid: b74446eb8e0535e4d89142a5d15123e3, type: 2}
-    dialogue: {fileID: 0}
-    requiredItem: {fileID: 0}
-    requiredQuantity: 3
-    targetLocationTag: 
-    waitDuration: 0
-    onStepStart:
-      m_PersistentCalls:
-        m_Calls: []
-    onStepComplete:
+    onCustomStepEvent:
       m_PersistentCalls:
         m_Calls: []
   outroDialogue: {fileID: 0}
