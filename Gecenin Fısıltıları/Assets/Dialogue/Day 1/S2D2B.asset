@@ -10,20 +10,15 @@ MonoBehaviour:
   m_Enabled: 1
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: 23345ab65be3446448624519f7191c10, type: 3}
-  m_Name: S3D4
+  m_Name: S2D2B
   m_EditorClassIdentifier: Assembly-CSharp::DialogueNode
   speakerName: Serena
-  speakerPortrait: {fileID: 0}
-  speakerNameColor: {r: 0.9607844, g: 0.8705883, b: 0.7019608, a: 1}
+  speakerPortrait: {fileID: 4637311792522910052, guid: 2ea562271e1428e4cb64a83cc25a5dd7, type: 3}
+  speakerNameColor: {r: 0.9607843, g: 0.87058824, b: 0.7019608, a: 1}
   lines:
-  - Nah.., it is my desire.
-  - Let's join hands.
+  - We can come to an agreement regarding the money.
   choices:
-  - choiceText: Oh, yes.
-    nextNode: {fileID: 0}
-    requiresFlag: 0
-    requiredFlag: 
-    requiresItem: 0
+  - requiresItem: 0
     requiredItem: {fileID: 0}
     requiresStat: 0
     requiredStat: 0
@@ -31,13 +26,38 @@ MonoBehaviour:
     requiresCurrency: 0
     requiredCurrency: 0
     requiredCurrencyAmount: 0
-    consumeItem: 0
-    setFlag: 0
-    flagToSet: 
     giveReward: 0
     currencyRewards: []
     itemRewards: []
     experienceReward: 0
+    choiceText: It doesn't have to be money.
+    nextNode: {fileID: 11400000, guid: df6b7df391b05964f91dc0f369140d7c, type: 2}
+    requiresFlag: 0
+    requiredFlag: 
+    consumeItem: 0
+    setFlag: 0
+    flagToSet: 
+    choiceColor: {r: 0, g: 0, b: 0, a: 0}
+    isDisabledChoice: 0
+  - requiresItem: 0
+    requiredItem: {fileID: 0}
+    requiresStat: 0
+    requiredStat: 0
+    requiredStatValue: 0
+    requiresCurrency: 0
+    requiredCurrency: 0
+    requiredCurrencyAmount: 0
+    giveReward: 0
+    currencyRewards: []
+    itemRewards: []
+    experienceReward: 0
+    choiceText: Alright then.
+    nextNode: {fileID: 0}
+    requiresFlag: 0
+    requiredFlag: 
+    consumeItem: 0
+    setFlag: 0
+    flagToSet: 
     choiceColor: {r: 0, g: 0, b: 0, a: 0}
     isDisabledChoice: 0
   autoAdvance: 0
@@ -49,7 +69,7 @@ MonoBehaviour:
     m_PersistentCalls:
       m_Calls: []
   changeCameraOnEnter: 0
-  cameraTargetTag: MainCamera
+  cameraTargetTag: DialogueCamera
   backgroundImage: {fileID: 0}
   fadeToBlack: 0
   isFinalNode: 1

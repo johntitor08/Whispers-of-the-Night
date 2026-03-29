@@ -10,19 +10,18 @@ MonoBehaviour:
   m_Enabled: 1
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: 23345ab65be3446448624519f7191c10, type: 3}
-  m_Name: S3D1
+  m_Name: S1D1
   m_EditorClassIdentifier: Assembly-CSharp::DialogueNode
   speakerName: Serena
-  speakerPortrait: {fileID: 0}
-  speakerNameColor: {r: 0.9607844, g: 0.8705883, b: 0.7019608, a: 1}
+  speakerPortrait: {fileID: 4637311792522910052, guid: 2ea562271e1428e4cb64a83cc25a5dd7, type: 3}
+  speakerNameColor: {r: 0.9607843, g: 0.87058824, b: 0.7019608, a: 1}
   lines:
-  - This is one of the most peaceful places in town.
+  - Hi, {playerName}!
+  - We need to develop a defense strategy against the creatures to keep the town
+    safe.
+  - If you're free, come over to my place.
   choices:
-  - choiceText: Yeah.
-    nextNode: {fileID: 11400000, guid: d3a6bcf2c6019fe4fb6bd8d7755e037f, type: 2}
-    requiresFlag: 0
-    requiredFlag: 
-    requiresItem: 0
+  - requiresItem: 0
     requiredItem: {fileID: 0}
     requiresStat: 0
     requiredStat: 0
@@ -30,20 +29,20 @@ MonoBehaviour:
     requiresCurrency: 0
     requiredCurrency: 0
     requiredCurrencyAmount: 0
-    consumeItem: 0
-    setFlag: 0
-    flagToSet: 
     giveReward: 0
     currencyRewards: []
     itemRewards: []
     experienceReward: 0
-    choiceColor: {r: 0, g: 0, b: 0, a: 0}
+    choiceText: Sure.
+    nextNode: {fileID: 11400000, guid: f3fd501290c1b0149a330d1eb6157b2c, type: 2}
+    requiresFlag: 0
+    requiredFlag: 
+    consumeItem: 0
+    setFlag: 0
+    flagToSet: 
+    choiceColor: {r: 0, g: 0, b: 0, a: 1}
     isDisabledChoice: 0
-  - choiceText: Everywhere is beautiful with you.
-    nextNode: {fileID: 11400000, guid: df523d5ee72caa247a0d49f67fc2083a, type: 2}
-    requiresFlag: 0
-    requiredFlag: 
-    requiresItem: 0
+  - requiresItem: 0
     requiredItem: {fileID: 0}
     requiresStat: 0
     requiredStat: 0
@@ -51,14 +50,18 @@ MonoBehaviour:
     requiresCurrency: 0
     requiredCurrency: 0
     requiredCurrencyAmount: 0
-    consumeItem: 0
-    setFlag: 0
-    flagToSet: 
     giveReward: 0
     currencyRewards: []
     itemRewards: []
     experienceReward: 0
-    choiceColor: {r: 0, g: 0, b: 0, a: 0}
+    choiceText: Gotta go.
+    nextNode: {fileID: 0}
+    requiresFlag: 0
+    requiredFlag: 
+    consumeItem: 0
+    setFlag: 0
+    flagToSet: 
+    choiceColor: {r: 0, g: 0, b: 0, a: 1}
     isDisabledChoice: 0
   autoAdvance: 0
   autoAdvanceDelay: 3
@@ -69,7 +72,7 @@ MonoBehaviour:
     m_PersistentCalls:
       m_Calls: []
   changeCameraOnEnter: 0
-  cameraTargetTag: MainCamera
+  cameraTargetTag: DialogueCamera
   backgroundImage: {fileID: 0}
   fadeToBlack: 0
   isFinalNode: 0

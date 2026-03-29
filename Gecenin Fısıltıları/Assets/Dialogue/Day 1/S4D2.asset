@@ -10,19 +10,15 @@ MonoBehaviour:
   m_Enabled: 1
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: 23345ab65be3446448624519f7191c10, type: 3}
-  m_Name: S4D1
+  m_Name: S4D2
   m_EditorClassIdentifier: Assembly-CSharp::DialogueNode
   speakerName: Serena
-  speakerPortrait: {fileID: 0}
+  speakerPortrait: {fileID: 4637311792522910052, guid: 2ea562271e1428e4cb64a83cc25a5dd7, type: 3}
   speakerNameColor: {r: 0.9607844, g: 0.8705883, b: 0.7019608, a: 1}
   lines:
-  - Your hands are warm.
+  - Are you ready to fight the orcs?
   choices:
-  - choiceText: It feels so good.
-    nextNode: {fileID: 11400000, guid: 156c21cae02fd6c4991bc07bf5035b5c, type: 2}
-    requiresFlag: 0
-    requiredFlag: 
-    requiresItem: 0
+  - requiresItem: 0
     requiredItem: {fileID: 0}
     requiresStat: 0
     requiredStat: 0
@@ -30,20 +26,20 @@ MonoBehaviour:
     requiresCurrency: 0
     requiredCurrency: 0
     requiredCurrencyAmount: 0
-    consumeItem: 0
-    setFlag: 0
-    flagToSet: 
     giveReward: 0
     currencyRewards: []
     itemRewards: []
     experienceReward: 0
+    choiceText: Yes, woof!
+    nextNode: {fileID: 11400000, guid: 117ac2f4b86519e498f89d54bb6562ae, type: 2}
+    requiresFlag: 0
+    requiredFlag: 
+    consumeItem: 0
+    setFlag: 0
+    flagToSet: 
     choiceColor: {r: 0, g: 0, b: 0, a: 0}
     isDisabledChoice: 0
-  - choiceText: I need more...
-    nextNode: {fileID: 11400000, guid: 156c21cae02fd6c4991bc07bf5035b5c, type: 2}
-    requiresFlag: 0
-    requiredFlag: 
-    requiresItem: 0
+  - requiresItem: 0
     requiredItem: {fileID: 0}
     requiresStat: 0
     requiredStat: 0
@@ -51,13 +47,17 @@ MonoBehaviour:
     requiresCurrency: 0
     requiredCurrency: 0
     requiredCurrencyAmount: 0
-    consumeItem: 0
-    setFlag: 0
-    flagToSet: 
     giveReward: 0
     currencyRewards: []
     itemRewards: []
     experienceReward: 0
+    choiceText: I'm scared...
+    nextNode: {fileID: 11400000, guid: 117ac2f4b86519e498f89d54bb6562ae, type: 2}
+    requiresFlag: 0
+    requiredFlag: 
+    consumeItem: 0
+    setFlag: 0
+    flagToSet: 
     choiceColor: {r: 0, g: 0, b: 0, a: 0}
     isDisabledChoice: 0
   autoAdvance: 0

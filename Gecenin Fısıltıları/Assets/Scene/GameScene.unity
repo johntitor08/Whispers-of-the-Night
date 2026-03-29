@@ -590,6 +590,14 @@ MonoBehaviour:
     ignoreDefense: 0
     armorPenetration: 0
     isFlee: 0
+    applyBuff: 0
+    buffId: 
+    buffDisplayName: 
+    buffType: 0
+    buffDamageMultiplier: 1
+    buffDamageReduction: 0
+    buffDuration: 5
+    buffIcon: {fileID: 0}
   - actionName: Heavy Strike
     description: 
     icon: {fileID: 6947320822860488607, guid: 2488c65b2bb4dd243af5b79bd2f1e73c, type: 3}
@@ -606,6 +614,14 @@ MonoBehaviour:
     ignoreDefense: 0
     armorPenetration: 0
     isFlee: 0
+    applyBuff: 0
+    buffId: 
+    buffDisplayName: 
+    buffType: 0
+    buffDamageMultiplier: 1
+    buffDamageReduction: 0
+    buffDuration: 5
+    buffIcon: {fileID: 0}
   - actionName: Defend
     description: 
     icon: {fileID: -23935749777935817, guid: b885e63efdaad5949970e4f23f412f03, type: 3}
@@ -622,6 +638,14 @@ MonoBehaviour:
     ignoreDefense: 0
     armorPenetration: 0
     isFlee: 0
+    applyBuff: 0
+    buffId: 
+    buffDisplayName: 
+    buffType: 0
+    buffDamageMultiplier: 1
+    buffDamageReduction: 0
+    buffDuration: 5
+    buffIcon: {fileID: 0}
   - actionName: Flee
     description: 
     icon: {fileID: 0}
@@ -638,6 +662,14 @@ MonoBehaviour:
     ignoreDefense: 0
     armorPenetration: 0
     isFlee: 1
+    applyBuff: 0
+    buffId: 
+    buffDisplayName: 
+    buffType: 0
+    buffDamageMultiplier: 1
+    buffDamageReduction: 0
+    buffDuration: 5
+    buffIcon: {fileID: 0}
   turnDelay: 1
   enemyActionDelay: 1.5
   baseCritChance: 0.1
@@ -717,6 +749,8 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 9f30d45649476384fa6d60aa243b7239, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::PlayerBuffManager
+  buffUIParent: {fileID: 0}
+  buffUIPrefab: {fileID: 0}
 --- !u!1 &493575396
 GameObject:
   m_ObjectHideFlags: 0
@@ -4571,6 +4605,7 @@ SceneRoots:
   - {fileID: 619394802}
   - {fileID: 1803872504}
   - {fileID: 2186542413836712490}
+  - {fileID: 838707759554968647}
   - {fileID: 3520099691911388754}
   - {fileID: 864109660}
   - {fileID: 6325985728856098003}
@@ -4579,16 +4614,15 @@ SceneRoots:
   - {fileID: 6951560192318252923}
   - {fileID: 2406450613633862525}
   - {fileID: 6961252706512682383}
-  - {fileID: 3118180884494587116}
   - {fileID: 4314447815532699381}
-  - {fileID: 838707759554968647}
+  - {fileID: 3118180884494587116}
   - {fileID: 2024474133}
-  - {fileID: 493575398}
   - {fileID: 145724836}
   - {fileID: 48826267}
+  - {fileID: 493575398}
   - {fileID: 671618061}
-  - {fileID: 480454457}
   - {fileID: 2030456464}
   - {fileID: 1839332249}
   - {fileID: 1961050458}
+  - {fileID: 480454457}
   - {fileID: 1268302801}
