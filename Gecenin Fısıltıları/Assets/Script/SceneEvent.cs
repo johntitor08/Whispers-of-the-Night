@@ -68,6 +68,14 @@ public class SceneEvent : MonoBehaviour
     public GameObject castleIcon;
     public GameObject arenaIcon;
 
+    [Header("House Icons")]
+    public GameObject livingRoomIcon;
+    public GameObject bedroomIcon;
+    public GameObject tvRoomIcon;
+    public GameObject kitchenIcon;
+    public GameObject bathroomIcon;
+    public GameObject gardenIcon;
+
     [Header("UI Panels")]
     public GameObject profilePanel;
     public GameObject inventoryPanel;
@@ -76,6 +84,7 @@ public class SceneEvent : MonoBehaviour
     public GameObject combatMapPanel;
     public GameObject equipmentPanel;
     public GameObject coinPanel;
+    public GameObject houseIconsPanel;
 
     [Header("UI Maps")]
     public Image mapImage;
@@ -116,6 +125,16 @@ public class SceneEvent : MonoBehaviour
     {
         if (Input.GetKeyDown(KeyCode.M))
             TogglePanel(mapPanel, "Map");
+    }
+
+    void OnEnable()
+    {
+        SubscribeDialogue();
+    }
+
+    void OnDisable()
+    {
+        UnsubscribeDialogue();
     }
 
     void SetupIconButtons()
@@ -163,6 +182,24 @@ public class SceneEvent : MonoBehaviour
 
         if (townIcon != null)
             townIcon.SetActive(false);
+
+        if (livingRoomIcon != null)
+            livingRoomIcon.SetActive(false);
+
+        if (bedroomIcon != null)
+            bedroomIcon.SetActive(false);
+
+        if (tvRoomIcon != null)
+            tvRoomIcon.SetActive(false);
+
+        if (kitchenIcon != null)
+            kitchenIcon.SetActive(false);
+
+        if (bathroomIcon != null)
+            bathroomIcon.SetActive(false);
+
+        if (gardenIcon != null)
+            gardenIcon.SetActive(false);
 
         if (libraryIcon != null)
             libraryIcon.SetActive(false);
@@ -280,6 +317,124 @@ public class SceneEvent : MonoBehaviour
         panel.SetActive(true);
     }
 
+    public void HideAllPanels()
+    {
+        if (profilePanel != null)
+            profilePanel.SetActive(false);
+
+        if (inventoryPanel != null)
+            inventoryPanel.SetActive(false);
+
+        if (MarketUI.Instance != null)
+            MarketUI.Instance.CloseAll();
+        else if (shopPanel != null)
+            shopPanel.SetActive(false);
+
+        if (mapPanel != null)
+            mapPanel.SetActive(false);
+
+        if (combatMapPanel != null)
+            combatMapPanel.SetActive(false);
+
+        if (equipmentPanel != null)
+            equipmentPanel.SetActive(false);
+
+        if (coinPanel != null)
+            coinPanel.SetActive(false);
+    }
+
+    public void SetCharacter(int index)
+    {
+        if (charImage != null && index < chars.Length && chars[index] != null)
+            charImage.sprite = chars[index];
+    }
+
+    public void SetBackground(int index)
+    {
+        if (backgroundImage != null && index < bgs.Length && bgs[index] != null)
+            backgroundImage.sprite = bgs[index];
+
+        if (hoverEffect != null)
+            hoverEffect.SetActive(index == 0);
+
+        if (houseIconsPanel != null)
+            houseIconsPanel.SetActive(index == 11);
+
+        if (livingRoomIcon != null)
+            livingRoomIcon.SetActive(index == 11);
+
+        if (bedroomIcon != null)
+            bedroomIcon.SetActive(index == 11);
+
+        if (tvRoomIcon != null)
+            tvRoomIcon.SetActive(index == 11);
+
+        if (kitchenIcon != null)
+            kitchenIcon.SetActive(index == 11);
+
+        if (bathroomIcon != null)
+            bathroomIcon.SetActive(index == 11);
+
+        if (gardenIcon != null)
+            gardenIcon.SetActive(index == 11);
+    }
+
+    public void SetMap(int index)
+    {
+        if (mapImage == null || maps[index] == null)
+            return;
+
+        mapImage.sprite = maps[index];
+        bool isModern = index == 0;
+        bool isFantasy = index == 1;
+        bool isCombat = index == 2;
+
+        if (homeIcon != null)
+            homeIcon.SetActive(isModern);
+
+        if (marketIcon.transform.parent.parent != null)
+            marketIcon.transform.parent.parent.gameObject.SetActive(isModern);
+
+        if (gymIcon != null)
+            gymIcon.SetActive(isModern);
+
+        if (officeIcon != null)
+            officeIcon.SetActive(isModern);
+
+        if (churchIcon != null)
+            churchIcon.SetActive(isModern);
+
+        if (townIcon != null)
+            townIcon.SetActive(isFantasy);
+
+        if (libraryIcon != null)
+            libraryIcon.SetActive(isFantasy);
+
+        if (dungeonIcon != null)
+            dungeonIcon.SetActive(isFantasy);
+
+        if (castleIcon != null)
+            castleIcon.SetActive(isFantasy);
+
+        if (arenaIcon != null)
+            arenaIcon.SetActive(isFantasy);
+
+        if (combatIcon != null)
+            combatIcon.transform.parent.parent.gameObject.SetActive(isCombat);
+    }
+
+    public void NextMap()
+    {
+        currentMapIndex = (currentMapIndex + 1) % maps.Length;
+        SetMap(currentMapIndex);
+    }
+
+    public void PreviousMap()
+    {
+        currentMapIndex = (currentMapIndex - 1 + maps.Length) % maps.Length;
+        SetMap(currentMapIndex);
+    }
+
     public void TriggerScene2()
     {
         if (Progress != SceneProgress.Scene1)
@@ -350,16 +505,6 @@ public class SceneEvent : MonoBehaviour
             CombatManager.Instance.StartCombat(enemies[0]);
     }
 
-    void OnEnable()
-    {
-        SubscribeDialogue();
-    }
-
-    void OnDisable()
-    {
-        UnsubscribeDialogue();
-    }
-
     void SubscribeDialogue()
     {
         if (subscribed)
@@ -403,114 +548,21 @@ public class SceneEvent : MonoBehaviour
 
         switch (Progress)
         {
-            case SceneProgress.Scene1: SetBackground(0);
+            case SceneProgress.Scene1:
+                SetBackground(0);
                 break;
 
-            case SceneProgress.Scene2: SetBackground(1);
+            case SceneProgress.Scene2:
+                SetBackground(1);
                 break;
 
-            case SceneProgress.Scene3: SetBackground(2);
+            case SceneProgress.Scene3:
+                SetBackground(2);
                 break;
 
-            case SceneProgress.Scene4: SetBackground(3);
+            case SceneProgress.Scene4:
+                SetBackground(3);
                 break;
         }
-    }
-
-    public void SetCharacter(int index)
-    {
-        if (charImage != null && index < chars.Length && chars[index] != null)
-            charImage.sprite = chars[index];
-    }
-
-    public void SetBackground(int index)
-    {
-        if (backgroundImage != null && index < bgs.Length && bgs[index] != null)
-            backgroundImage.sprite = bgs[index];
-
-        if (hoverEffect != null)
-            hoverEffect.SetActive(index == 0);
-    }
-
-    public void HideAllPanels()
-    {
-        if (profilePanel != null)
-            profilePanel.SetActive(false);
-
-        if (inventoryPanel != null)
-            inventoryPanel.SetActive(false);
-
-        if (MarketUI.Instance != null)
-            MarketUI.Instance.CloseAll();
-        else if (shopPanel != null)
-            shopPanel.SetActive(false);
-
-        if (mapPanel != null)
-            mapPanel.SetActive(false);
-
-        if (combatMapPanel != null)
-            combatMapPanel.SetActive(false);
-
-        if (equipmentPanel != null)
-            equipmentPanel.SetActive(false);
-
-        if (coinPanel != null)
-            coinPanel.SetActive(false);
-    }
-
-    public void SetMap(int index)
-    {
-        if (mapImage == null || maps[index] == null)
-            return;
-
-        mapImage.sprite = maps[index];
-        bool isModern = index == 0;
-        bool isFantasy = index == 1;
-        bool isCombat = index == 2;
-
-        if (homeIcon != null)
-            homeIcon.SetActive(isModern);
-
-        if (marketIcon.transform.parent.parent != null)
-            marketIcon.transform.parent.parent.gameObject.SetActive(isModern);
-
-        if (gymIcon != null)
-            gymIcon.SetActive(isModern);
-
-        if (officeIcon != null)
-            officeIcon.SetActive(isModern);
-
-        if (churchIcon != null)
-            churchIcon.SetActive(isModern);
-
-        if (townIcon != null)
-            townIcon.SetActive(isFantasy);
-
-        if (libraryIcon != null)
-            libraryIcon.SetActive(isFantasy);
-
-        if (dungeonIcon != null)
-            dungeonIcon.SetActive(isFantasy);
-
-        if (castleIcon != null)
-            castleIcon.SetActive(isFantasy);
-
-        if (arenaIcon != null)
-            arenaIcon.SetActive(isFantasy);
-
-        if (combatIcon != null)
-            combatIcon.transform.parent.parent.gameObject.SetActive(isCombat);
-    }
-
-    public void NextMap()
-    {
-        currentMapIndex = (currentMapIndex + 1) % maps.Length;
-        SetMap(currentMapIndex);
-    }
-
-    public void PreviousMap()
-    {
-        currentMapIndex = (currentMapIndex - 1 + maps.Length) % maps.Length;
-        SetMap(currentMapIndex);
     }
 }
