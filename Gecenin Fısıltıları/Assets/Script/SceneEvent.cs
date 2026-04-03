@@ -358,25 +358,25 @@ public class SceneEvent : MonoBehaviour
             hoverEffect.SetActive(index == 0);
 
         if (houseIconsPanel != null)
-            houseIconsPanel.SetActive(index == 11);
+            houseIconsPanel.SetActive(index == 11 || index == 13 || index == 14 || index == 15);
 
         if (livingRoomIcon != null)
-            livingRoomIcon.SetActive(index == 11);
+            livingRoomIcon.SetActive(index == 11 || index == 13 || index == 14 || index == 15);
 
         if (bedroomIcon != null)
-            bedroomIcon.SetActive(index == 11);
+            bedroomIcon.SetActive(index == 11 || index == 13 || index == 14 || index == 15);
 
         if (tvRoomIcon != null)
-            tvRoomIcon.SetActive(index == 11);
+            tvRoomIcon.SetActive(index == 11 || index == 13 || index == 14 || index == 15);
 
         if (kitchenIcon != null)
-            kitchenIcon.SetActive(index == 11);
+            kitchenIcon.SetActive(index == 11 || index == 13 || index == 14 || index == 15);
 
         if (bathroomIcon != null)
-            bathroomIcon.SetActive(index == 11);
+            bathroomIcon.SetActive(index == 11 || index == 13 || index == 14 || index == 15);
 
         if (gardenIcon != null)
-            gardenIcon.SetActive(index == 11);
+            gardenIcon.SetActive(index == 11 || index == 13 || index == 14 || index == 15);
     }
 
     public void SetMap(int index)
