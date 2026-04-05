@@ -22,7 +22,9 @@ MonoBehaviour:
     women from the villages and r*pe them.
   - Our plan is to raid. Can you accompany us as a knight?
   choices:
-  - requiresItem: 0
+  - choiceText: I will join.
+    nextNode: {fileID: 11400000, guid: 93b6a0af3fe7b0e41ade90a5066e7cce, type: 2}
+    requiresItem: 0
     requiredItem: {fileID: 0}
     requiresStat: 0
     requiredStat: 0
@@ -30,20 +32,20 @@ MonoBehaviour:
     requiresCurrency: 0
     requiredCurrency: 0
     requiredCurrencyAmount: 0
-    giveReward: 0
-    currencyRewards: []
-    itemRewards: []
-    experienceReward: 0
-    choiceText: I will join.
-    nextNode: {fileID: 11400000, guid: 93b6a0af3fe7b0e41ade90a5066e7cce, type: 2}
     requiresFlag: 0
     requiredFlag: 
     consumeItem: 0
     setFlag: 0
     flagToSet: 
+    giveReward: 0
+    currencyRewards: []
+    itemRewards: []
+    experienceReward: 0
     choiceColor: {r: 0, g: 0, b: 0, a: 1}
     isDisabledChoice: 0
-  - requiresItem: 0
+  - choiceText: What will my earnings be?
+    nextNode: {fileID: 11400000, guid: dbfe0275afaf98c44b4a6d84d2719569, type: 2}
+    requiresItem: 0
     requiredItem: {fileID: 0}
     requiresStat: 0
     requiredStat: 0
@@ -51,17 +53,15 @@ MonoBehaviour:
     requiresCurrency: 0
     requiredCurrency: 0
     requiredCurrencyAmount: 0
-    giveReward: 0
-    currencyRewards: []
-    itemRewards: []
-    experienceReward: 0
-    choiceText: What will my earnings be?
-    nextNode: {fileID: 11400000, guid: dbfe0275afaf98c44b4a6d84d2719569, type: 2}
     requiresFlag: 0
     requiredFlag: 
     consumeItem: 0
     setFlag: 0
     flagToSet: 
+    giveReward: 0
+    currencyRewards: []
+    itemRewards: []
+    experienceReward: 0
     choiceColor: {r: 0, g: 0, b: 0, a: 1}
     isDisabledChoice: 0
   autoAdvance: 0
@@ -73,7 +73,8 @@ MonoBehaviour:
     m_PersistentCalls:
       m_Calls: []
   changeCameraOnEnter: 0
-  cameraTargetTag: DialogueCamera
+  cameraTargetTag: MainCamera
   backgroundImage: {fileID: 0}
   fadeToBlack: 0
   isFinalNode: 0
+  sceneContext: 1

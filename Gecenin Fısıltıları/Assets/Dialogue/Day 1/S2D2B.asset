@@ -18,7 +18,9 @@ MonoBehaviour:
   lines:
   - We can come to an agreement regarding the money.
   choices:
-  - requiresItem: 0
+  - choiceText: It doesn't have to be money.
+    nextNode: {fileID: 11400000, guid: df6b7df391b05964f91dc0f369140d7c, type: 2}
+    requiresItem: 0
     requiredItem: {fileID: 0}
     requiresStat: 0
     requiredStat: 0
@@ -26,20 +28,20 @@ MonoBehaviour:
     requiresCurrency: 0
     requiredCurrency: 0
     requiredCurrencyAmount: 0
-    giveReward: 0
-    currencyRewards: []
-    itemRewards: []
-    experienceReward: 0
-    choiceText: It doesn't have to be money.
-    nextNode: {fileID: 11400000, guid: df6b7df391b05964f91dc0f369140d7c, type: 2}
     requiresFlag: 0
     requiredFlag: 
     consumeItem: 0
     setFlag: 0
     flagToSet: 
+    giveReward: 0
+    currencyRewards: []
+    itemRewards: []
+    experienceReward: 0
     choiceColor: {r: 0, g: 0, b: 0, a: 0}
     isDisabledChoice: 0
-  - requiresItem: 0
+  - choiceText: Alright then.
+    nextNode: {fileID: 0}
+    requiresItem: 0
     requiredItem: {fileID: 0}
     requiresStat: 0
     requiredStat: 0
@@ -47,17 +49,15 @@ MonoBehaviour:
     requiresCurrency: 0
     requiredCurrency: 0
     requiredCurrencyAmount: 0
-    giveReward: 0
-    currencyRewards: []
-    itemRewards: []
-    experienceReward: 0
-    choiceText: Alright then.
-    nextNode: {fileID: 0}
     requiresFlag: 0
     requiredFlag: 
     consumeItem: 0
     setFlag: 0
     flagToSet: 
+    giveReward: 0
+    currencyRewards: []
+    itemRewards: []
+    experienceReward: 0
     choiceColor: {r: 0, g: 0, b: 0, a: 0}
     isDisabledChoice: 0
   autoAdvance: 0
@@ -69,7 +69,8 @@ MonoBehaviour:
     m_PersistentCalls:
       m_Calls: []
   changeCameraOnEnter: 0
-  cameraTargetTag: DialogueCamera
+  cameraTargetTag: MainCamera
   backgroundImage: {fileID: 0}
   fadeToBlack: 0
   isFinalNode: 1
+  sceneContext: 1

@@ -19,7 +19,9 @@ MonoBehaviour:
   - YOU'RE SO SWEET.
   - Let's join hands.
   choices:
-  - requiresItem: 0
+  - choiceText: Oh...
+    nextNode: {fileID: 0}
+    requiresItem: 0
     requiredItem: {fileID: 0}
     requiresStat: 0
     requiredStat: 0
@@ -27,17 +29,15 @@ MonoBehaviour:
     requiresCurrency: 0
     requiredCurrency: 0
     requiredCurrencyAmount: 0
-    giveReward: 0
-    currencyRewards: []
-    itemRewards: []
-    experienceReward: 0
-    choiceText: Oh...
-    nextNode: {fileID: 0}
     requiresFlag: 0
     requiredFlag: 
     consumeItem: 0
     setFlag: 0
     flagToSet: 
+    giveReward: 0
+    currencyRewards: []
+    itemRewards: []
+    experienceReward: 0
     choiceColor: {r: 0, g: 0, b: 0, a: 0}
     isDisabledChoice: 0
   autoAdvance: 0
@@ -53,3 +53,4 @@ MonoBehaviour:
   backgroundImage: {fileID: 0}
   fadeToBlack: 0
   isFinalNode: 1
+  sceneContext: 2

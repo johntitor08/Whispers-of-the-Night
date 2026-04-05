@@ -21,7 +21,9 @@ MonoBehaviour:
     safe.
   - If you're free, come over to my place.
   choices:
-  - requiresItem: 0
+  - choiceText: Sure.
+    nextNode: {fileID: 11400000, guid: f3fd501290c1b0149a330d1eb6157b2c, type: 2}
+    requiresItem: 0
     requiredItem: {fileID: 0}
     requiresStat: 0
     requiredStat: 0
@@ -29,20 +31,20 @@ MonoBehaviour:
     requiresCurrency: 0
     requiredCurrency: 0
     requiredCurrencyAmount: 0
-    giveReward: 0
-    currencyRewards: []
-    itemRewards: []
-    experienceReward: 0
-    choiceText: Sure.
-    nextNode: {fileID: 11400000, guid: f3fd501290c1b0149a330d1eb6157b2c, type: 2}
     requiresFlag: 0
     requiredFlag: 
     consumeItem: 0
     setFlag: 0
     flagToSet: 
+    giveReward: 0
+    currencyRewards: []
+    itemRewards: []
+    experienceReward: 0
     choiceColor: {r: 0, g: 0, b: 0, a: 1}
     isDisabledChoice: 0
-  - requiresItem: 0
+  - choiceText: Gotta go.
+    nextNode: {fileID: 0}
+    requiresItem: 0
     requiredItem: {fileID: 0}
     requiresStat: 0
     requiredStat: 0
@@ -50,17 +52,15 @@ MonoBehaviour:
     requiresCurrency: 0
     requiredCurrency: 0
     requiredCurrencyAmount: 0
-    giveReward: 0
-    currencyRewards: []
-    itemRewards: []
-    experienceReward: 0
-    choiceText: Gotta go.
-    nextNode: {fileID: 0}
     requiresFlag: 0
     requiredFlag: 
     consumeItem: 0
     setFlag: 0
     flagToSet: 
+    giveReward: 0
+    currencyRewards: []
+    itemRewards: []
+    experienceReward: 0
     choiceColor: {r: 0, g: 0, b: 0, a: 1}
     isDisabledChoice: 0
   autoAdvance: 0
@@ -72,7 +72,8 @@ MonoBehaviour:
     m_PersistentCalls:
       m_Calls: []
   changeCameraOnEnter: 0
-  cameraTargetTag: DialogueCamera
+  cameraTargetTag: MainCamera
   backgroundImage: {fileID: 0}
   fadeToBlack: 0
   isFinalNode: 0
+  sceneContext: 0
