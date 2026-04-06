@@ -32,10 +32,10 @@ public class DialogueNode : ScriptableObject
     public Sprite backgroundImage;
     public bool fadeToBlack = false;
 
-    public bool isFinalNode;
-
     [Header("Scene")]
     public SceneProgress sceneContext = SceneProgress.Scene1;
+
+    public bool isFinalNode;
 }
 
 [System.Serializable]

@@ -7,7 +7,9 @@ public enum SceneProgress
     Scene1,
     Scene2,
     Scene3,
-    Scene4
+    Scene4,
+    Scene5,
+    Scene6,
 }
 
 public class SceneEvent : MonoBehaviour

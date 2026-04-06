@@ -92,6 +92,33 @@ public class DialogueManager : MonoBehaviour
         }
     }
 
+    void SetupVisuals()
+    {
+        if (currentNode == null)
+        {
+            Debug.LogError("[DialogueManager] SetupVisuals: currentNode is null.");
+            return;
+        }
+
+        if (speakerNameText != null)
+        {
+            speakerNameText.text = currentNode.speakerName ?? "";
+            speakerNameText.color = currentNode.speakerNameColor;
+        }
+
+        if (speakerPortrait != null)
+        {
+            speakerPortrait.sprite = currentNode.speakerPortrait;
+            speakerPortrait.enabled = currentNode.speakerPortrait != null;
+        }
+
+        if (backgroundImage != null)
+        {
+            backgroundImage.sprite = currentNode.backgroundImage;
+            backgroundImage.enabled = currentNode.backgroundImage != null;
+        }
+    }
+
     public void StartDialogue(DialogueNode startNode, Action callback = null)
     {
         if (startNode == null || State != DialogueState.Idle)
@@ -99,11 +126,9 @@ public class DialogueManager : MonoBehaviour
 
         StopAllCoroutines();
         autoAdvanceCoroutine = null;
-
         currentNode = startNode;
         currentLineIndex = 0;
         onDialogueEnd = callback;
-
         dialoguePanel.SetActive(true);
 
         if (dialoguePanelAnimator != null)
@@ -224,8 +249,8 @@ public class DialogueManager : MonoBehaviour
 
             if (panelRect != null && containerRect != null)
             {
-                float buttonHeight = choiceButtonPrefab != null ? ((RectTransform)choiceButtonPrefab.transform).rect.height : 100f;
-                float panelHeight = currentNode.choices.Length * buttonHeight;
+                int buttonHeight = (int)(choiceButtonPrefab != null ? ((RectTransform)choiceButtonPrefab.transform).rect.height : 100);
+                int panelHeight = currentNode.choices.Length * (buttonHeight + 25);
                 panelRect.sizeDelta = new Vector2(panelRect.sizeDelta.x, panelHeight);
                 containerRect.sizeDelta = new Vector2(panelRect.sizeDelta.x, panelHeight);
             }
@@ -322,33 +347,6 @@ public class DialogueManager : MonoBehaviour
         State = DialogueState.Idle;
         OnDialogueEnd?.Invoke(endedNode);
         onDialogueEnd?.Invoke();
-    }
-
-    void SetupVisuals()
-    {
-        if (currentNode == null)
-        {
-            Debug.LogError("[DialogueManager] SetupVisuals: currentNode is null.");
-            return;
-        }
-
-        if (speakerNameText != null)
-        {
-            speakerNameText.text = currentNode.speakerName ?? "";
-            speakerNameText.color = currentNode.speakerNameColor;
-        }
-
-        if (speakerPortrait != null)
-        {
-            speakerPortrait.sprite = currentNode.speakerPortrait;
-            speakerPortrait.enabled = currentNode.speakerPortrait != null;
-        }
-
-        if (backgroundImage != null)
-        {
-            backgroundImage.sprite = currentNode.backgroundImage;
-            backgroundImage.enabled = currentNode.backgroundImage != null;
-        }
     }
 
     void ClearChoices()
