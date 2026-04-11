@@ -244,10 +244,6 @@ MonoBehaviour:
   choicesContainer: {fileID: 4036045380851768746}
   choiceButtonPrefab: {fileID: 6355517971261457138, guid: 13f6bf16ae515404f94de68f17a2d56f, type: 3}
   typewriter: {fileID: 145724835}
-  dialoguePanelAnimator: {fileID: 3897305062265729076}
-  openTrigger: Open
-  closeTrigger: Close
-  closeFallbackDuration: 0.25
   dialogueOpenSound: {fileID: 0}
   dialogueCloseSound: {fileID: 0}
   choiceSelectSound: {fileID: 0}
@@ -1051,7 +1047,10 @@ PrefabInstance:
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
-    m_AddedComponents: []
+    m_AddedComponents:
+    - targetCorrespondingSourceObject: {fileID: 6704929957682598069, guid: 59759a9e445880947a0b1e13d327aafa, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 770706466}
   m_SourcePrefab: {fileID: 100100000, guid: 59759a9e445880947a0b1e13d327aafa, type: 3}
 --- !u!114 &770706463 stripped
 MonoBehaviour:
@@ -1075,6 +1074,33 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 4e29b1a8efbd4b44bb3f3716e73f07ff, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
+--- !u!1 &770706465 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 6704929957682598069, guid: 59759a9e445880947a0b1e13d327aafa, type: 3}
+  m_PrefabInstance: {fileID: 770706462}
+  m_PrefabAsset: {fileID: 0}
+--- !u!95 &770706466
+Animator:
+  serializedVersion: 7
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 770706465}
+  m_Enabled: 1
+  m_Avatar: {fileID: 0}
+  m_Controller: {fileID: 9100000, guid: 8e7931e629d676c4d8c42213d8af829f, type: 2}
+  m_CullingMode: 0
+  m_UpdateMode: 0
+  m_ApplyRootMotion: 0
+  m_LinearVelocityBlending: 0
+  m_StabilizeFeet: 0
+  m_AnimatePhysics: 0
+  m_WarningMessage: 
+  m_HasTransformHierarchy: 1
+  m_AllowConstantClipSamplingOptimization: 1
+  m_KeepAnimatorStateOnDisable: 0
+  m_WriteDefaultValuesOnDisable: 0
 --- !u!224 &842478721 stripped
 RectTransform:
   m_CorrespondingSourceObject: {fileID: 6024782750393204309, guid: ebe8eff41740043459f0c4f95df38c77, type: 3}
@@ -1383,8 +1409,38 @@ PrefabInstance:
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
-    m_AddedComponents: []
+    m_AddedComponents:
+    - targetCorrespondingSourceObject: {fileID: 1152655437247080537, guid: f0a1f10dab26d9745915d588d0af4675, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 864109662}
   m_SourcePrefab: {fileID: 100100000, guid: f0a1f10dab26d9745915d588d0af4675, type: 3}
+--- !u!1 &864109661 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 1152655437247080537, guid: f0a1f10dab26d9745915d588d0af4675, type: 3}
+  m_PrefabInstance: {fileID: 864109660}
+  m_PrefabAsset: {fileID: 0}
+--- !u!95 &864109662
+Animator:
+  serializedVersion: 7
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 864109661}
+  m_Enabled: 1
+  m_Avatar: {fileID: 0}
+  m_Controller: {fileID: 9100000, guid: f2f3a7cc57e2bef4fb0e90b3416bb900, type: 2}
+  m_CullingMode: 0
+  m_UpdateMode: 0
+  m_ApplyRootMotion: 0
+  m_LinearVelocityBlending: 0
+  m_StabilizeFeet: 0
+  m_AnimatePhysics: 0
+  m_WarningMessage: 
+  m_HasTransformHierarchy: 1
+  m_AllowConstantClipSamplingOptimization: 1
+  m_KeepAnimatorStateOnDisable: 0
+  m_WriteDefaultValuesOnDisable: 0
 --- !u!1 &918308923 stripped
 GameObject:
   m_CorrespondingSourceObject: {fileID: 5012407306004608797, guid: c17ce82cd133ef94a9fc4fab844c0c13, type: 3}
@@ -1749,12 +1805,6 @@ MonoBehaviour:
   itemDatabase: {fileID: 11400000, guid: 53a60a66be53f644aa6e1326c525fcc5, type: 2}
   subscribed: 0
   hoverEffect: {fileID: 345870455}
-  sceneStartDialogueNodes:
-  - {fileID: 11400000, guid: cd41f428ab56e5848bd387e39ed15f52, type: 2}
-  - {fileID: 11400000, guid: ce5e662665972c94db36dfb4e8267602, type: 2}
-  - {fileID: 11400000, guid: 1d63b14c50ffa3c4ea2f3c574fdce54f, type: 2}
-  - {fileID: 11400000, guid: 7a053407a2377034ba1b68c9573aa3f0, type: 2}
-  - {fileID: 11400000, guid: 9bb38330dff594947bc145b512e69942, type: 2}
   backgroundImage: {fileID: 2010130981}
   bgs:
   - {fileID: 21300000, guid: 1cb522ba25ef2b44e82d20a73a3f94e0, type: 3}
@@ -1790,8 +1840,29 @@ MonoBehaviour:
   - {fileID: 7576755074013536202, guid: 52c1907a41ea9ac4face2262b85632de, type: 3}
   - {fileID: -2848190667134294372, guid: 11dbc6875f07dcc439e7ece89f3f742c, type: 3}
   - {fileID: -5844973320307227362, guid: eb4be2e7c8a776a47a36b53fc50297f5, type: 3}
+  sceneStartDialogueNodes:
+  - {fileID: 11400000, guid: cd41f428ab56e5848bd387e39ed15f52, type: 2}
+  - {fileID: 11400000, guid: ce5e662665972c94db36dfb4e8267602, type: 2}
+  - {fileID: 11400000, guid: 1d63b14c50ffa3c4ea2f3c574fdce54f, type: 2}
+  - {fileID: 11400000, guid: 7a053407a2377034ba1b68c9573aa3f0, type: 2}
+  - {fileID: 11400000, guid: 9bb38330dff594947bc145b512e69942, type: 2}
   enemies:
   - {fileID: 11400000, guid: b74446eb8e0535e4d89142a5d15123e3, type: 2}
+  timePanel: {fileID: 770706465}
+  iconPanel: {fileID: 864109661}
+  profilePanel: {fileID: 2388009510677104835}
+  inventoryPanel: {fileID: 6951560192318252924}
+  shopPanel: {fileID: 2406450613633862526}
+  mapPanel: {fileID: 4873696018651848880}
+  combatMapPanel: {fileID: 3118180884494587117}
+  equipmentPanel: {fileID: 6961252706512682384}
+  coinPanel: {fileID: 4314447815532699382}
+  houseIconsPanel: {fileID: 248846264}
+  mapImage: {fileID: 6325985728856098005}
+  maps:
+  - {fileID: -7836336369737235806, guid: 8164fae46bb48334ab4a5ff0ae6c5c2f, type: 3}
+  - {fileID: 5878771464007286296, guid: 0bf8855c4d8ec2f4a94c6e67b7c01874, type: 3}
+  - {fileID: 4668224094433091291, guid: 1034746459eb47240ae4c3e2f1746dcd, type: 3}
   saveIcon: {fileID: 0}
   loadIcon: {fileID: 0}
   resetIcon: {fileID: 0}
@@ -1817,19 +1888,16 @@ MonoBehaviour:
   kitchenIcon: {fileID: 2186542413836712493}
   bathroomIcon: {fileID: 2186542413836712492}
   gardenIcon: {fileID: 2186542413836712491}
-  profilePanel: {fileID: 2388009510677104835}
-  inventoryPanel: {fileID: 6951560192318252924}
-  shopPanel: {fileID: 2406450613633862526}
-  mapPanel: {fileID: 4873696018651848880}
-  combatMapPanel: {fileID: 3118180884494587117}
-  equipmentPanel: {fileID: 6961252706512682384}
-  coinPanel: {fileID: 4314447815532699382}
-  houseIconsPanel: {fileID: 248846264}
-  mapImage: {fileID: 6325985728856098005}
-  maps:
-  - {fileID: -7836336369737235806, guid: 8164fae46bb48334ab4a5ff0ae6c5c2f, type: 3}
-  - {fileID: 5878771464007286296, guid: 0bf8855c4d8ec2f4a94c6e67b7c01874, type: 3}
-  - {fileID: 4668224094433091291, guid: 1034746459eb47240ae4c3e2f1746dcd, type: 3}
+  timePanelAnimator: {fileID: 770706466}
+  iconPanelAnimator: {fileID: 864109662}
+  dialoguePanelAnimator: {fileID: 3897305062265729076}
+  timePanelOpenTrigger: TimePanelOpened
+  timePanelCloseTrigger: TimePanelClosed
+  iconPanelOpenTrigger: IconPanelOpened
+  iconPanelCloseTrigger: IconPanelClosed
+  dialoguePanelOpenTrigger: DialoguePanelOpened
+  dialoguePanelCloseTrigger: DialoguePanelClosed
+  dialogueCloseFallbackDuration: 0.25
   closeOtherPanelsOnOpen: 1
   allowMultiplePanels: 0
 --- !u!4 &2024474133
