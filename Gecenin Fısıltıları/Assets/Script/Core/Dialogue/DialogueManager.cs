@@ -2,7 +2,6 @@
 using System.Collections;
 using TMPro;
 using UnityEngine;
-using UnityEngine.EventSystems;
 using UnityEngine.UI;
 
 public enum DialogueState
@@ -74,8 +73,7 @@ public class DialogueManager : MonoBehaviour
         if (State != DialogueState.Typing && State != DialogueState.WaitingInput)
             return;
 
-        bool overUI = EventSystem.current != null && EventSystem.current.IsPointerOverGameObject();
-        bool advance = Input.GetKeyDown(KeyCode.Space) || (Input.GetMouseButtonDown(0) && !overUI);
+        bool advance = Input.GetKeyDown(KeyCode.Space) || Input.GetMouseButtonDown(0);
 
         if (!advance)
             return;

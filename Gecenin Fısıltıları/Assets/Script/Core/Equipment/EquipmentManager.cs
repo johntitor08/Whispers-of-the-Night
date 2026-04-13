@@ -67,10 +67,7 @@ public class EquipmentManager : MonoBehaviour
 
     public bool CanEquip(EquipmentInstance instance)
     {
-        if (instance == null || instance.baseData == null)
-            return false;
-
-        if (IsEquipped(instance.baseData))
+        if (instance == null || instance.baseData == null || IsEquipped(instance.baseData))
             return false;
 
         if (ProfileManager.Instance != null && ProfileManager.Instance.profile.level < instance.baseData.requiredLevel)

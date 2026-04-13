@@ -4,6 +4,7 @@ public class MarketUI : MonoBehaviour
 {
     public static MarketUI Instance;
     public GameObject marketPanel;
+    private bool gameStarted = false;
 
     void Awake()
     {
@@ -15,6 +16,9 @@ public class MarketUI : MonoBehaviour
 
     private void Update()
     {
+        if (!gameStarted)
+            return;
+
         if (Input.GetKeyDown(KeyCode.S))
         {
             if (marketPanel.activeSelf)
@@ -22,6 +26,11 @@ public class MarketUI : MonoBehaviour
             else
                 OpenMarket();
         }
+    }
+
+    public void OnGameStarted()
+    {
+        gameStarted = true;
     }
 
     public void OpenMarket()
