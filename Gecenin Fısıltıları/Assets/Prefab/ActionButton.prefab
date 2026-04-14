@@ -225,6 +225,7 @@ GameObject:
   - component: {fileID: 225759446700665933}
   - component: {fileID: 900419109922178502}
   - component: {fileID: 8695295950602212484}
+  - component: {fileID: -3023901761777850374}
   m_Layer: 5
   m_Name: ActionButton
   m_TagString: Untagged
@@ -364,11 +365,46 @@ MonoBehaviour:
     energyCost: 10
     isDefensive: 0
     defenseBonus: 10
+    defenseStatScaling: 0.5
     healAmount: 0
     guaranteedCrit: 0
     critChanceBonus: 0
     ignoreDefense: 0
     armorPenetration: 0
+    isFlee: 0
+    isDisabled: 0
+    applyBuff: 0
+    buffId: 
+    buffDisplayName: 
+    buffType: 0
+    buffDamageMultiplier: 1
+    buffDamageReduction: 0
+    buffDuration: 5
+    buffIcon: {fileID: 0}
+--- !u!114 &-3023901761777850374
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 4349783228239408615}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: d3f96de4e0d76d943a230a0721212bec, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::ClickableIcon
+  enableHoverEffect: 1
+  enableClickEffect: 1
+  enablePulseEffect: 0
+  hoverScale: 1.15
+  hoverDuration: 0.2
+  hoverTintColor: {r: 1, g: 1, b: 0.8, a: 1}
+  clickScale: 0.9
+  clickDuration: 0.1
+  pulseSpeed: 2
+  pulseAmount: 0.1
+  hoverSound: {fileID: 0}
+  clickSound: {fileID: 0}
 --- !u!1 &5097289766844457604
 GameObject:
   m_ObjectHideFlags: 0
