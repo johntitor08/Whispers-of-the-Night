@@ -485,8 +485,13 @@ public class SceneEvent : MonoBehaviour, IDialoguePanelAnimator
             iconPanelAnimator.SetTrigger(iconPanelOpenTrigger);
 
         if (charImage != null)
-            charImage.gameObject.SetActive(false);
+            StartCoroutine(FadeOutCharacter(0.5f, endedNode));
+        else
+            HandleSceneTransition(endedNode);
+    }
 
+    void HandleSceneTransition(DialogueNode endedNode)
+    {
         switch (endedNode.sceneContext)
         {
             case SceneProgress.Scene2:
@@ -610,6 +615,30 @@ public class SceneEvent : MonoBehaviour, IDialoguePanelAnimator
     {
         if (go != null)
             go.SetActive(active);
+    }
+
+    IEnumerator FadeOutCharacter(float duration, DialogueNode endedNode = null)
+    {
+        if (charImage == null)
+            yield break;
+
+        Color startColor = charImage.color;
+        float elapsed = 0f;
+
+        while (elapsed < duration)
+        {
+            elapsed += Time.deltaTime;
+            float alpha = Mathf.Lerp(startColor.a, 0f, elapsed / duration);
+            charImage.color = new Color(startColor.r, startColor.g, startColor.b, alpha);
+            yield return null;
+        }
+
+        charImage.color = new Color(startColor.r, startColor.g, startColor.b, 0f);
+        charImage.gameObject.SetActive(false);
+        charImage.color = new Color(startColor.r, startColor.g, startColor.b, 1f);
+
+        if (endedNode != null)
+            HandleSceneTransition(endedNode);
     }
 
     public void TriggerScene2()
