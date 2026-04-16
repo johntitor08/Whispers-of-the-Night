@@ -348,7 +348,7 @@ public class SceneEvent : MonoBehaviour, IDialoguePanelAnimator
         if (backgroundImage != null && index >= 0 && index < bgs.Length && bgs[index] != null)
             backgroundImage.sprite = bgs[index];
 
-        SetActive(hoverEffect, index == 0);
+        SetActive(hoverEffect, index == 0 && Progress == SceneProgress.Scene1);
         bool isHouse = index == 11 || index == 13 || index == 14 || index == 15;
         SetActive(houseIconsPanel, isHouse);
         SetActive(livingRoomIcon, isHouse);
@@ -357,6 +357,20 @@ public class SceneEvent : MonoBehaviour, IDialoguePanelAnimator
         SetActive(kitchenIcon, isHouse);
         SetActive(bathroomIcon, isHouse);
         SetActive(gardenIcon, isHouse);
+
+        if (index == 8 || index == 9 || index == 10 || index == 11 || index == 12)
+            SetActive(charImage.gameObject, true);
+
+        if (index == 8)
+            SetCharacter(21);
+        else if (index == 9)
+            SetCharacter(23);
+        else if (index == 10)
+            SetCharacter(25);
+        else if (index == 11)
+            SetCharacter(20);
+        else if (index == 12)
+            SetCharacter(28);
     }
 
     public void SetMap(int index)
