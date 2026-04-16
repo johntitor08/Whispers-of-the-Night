@@ -357,20 +357,50 @@ public class SceneEvent : MonoBehaviour, IDialoguePanelAnimator
         SetActive(kitchenIcon, isHouse);
         SetActive(bathroomIcon, isHouse);
         SetActive(gardenIcon, isHouse);
+        bool showChar = (index >= 8 && index <= 12);
+        SetActive(charImage.gameObject, showChar);
 
-        if (index == 8 || index == 9 || index == 10 || index == 11 || index == 12)
-            SetActive(charImage.gameObject, true);
+        if (showChar)
+        {
+            RectTransform charRt = charImage.rectTransform;
 
-        if (index == 8)
-            SetCharacter(21);
-        else if (index == 9)
-            SetCharacter(23);
-        else if (index == 10)
-            SetCharacter(25);
-        else if (index == 11)
-            SetCharacter(20);
-        else if (index == 12)
-            SetCharacter(28);
+            if (index == 8)
+            {
+                charRt.anchorMin = new Vector2(0.5f, 0);
+                charRt.anchorMax = new Vector2(0.5f, 0);
+                charRt.pivot = new Vector2(0.5f, 0.5f);
+                charRt.anchoredPosition = new Vector2(375f, 375f);
+                charRt.sizeDelta = new Vector2(75f, 75f);
+                charRt.localScale = new Vector3(10f, 10f, 10f);
+                SetCharacter(21);
+            }
+            else if (index == 9)
+            {
+                charRt.anchorMin = new Vector2(1, 0);
+                charRt.anchorMax = new Vector2(1, 0);
+                charRt.pivot = new Vector2(0.5f, 0.5f);
+                charRt.anchoredPosition = new Vector2(-260f, 450f);
+                charRt.sizeDelta = new Vector2(700f, 1200f);
+                charRt.localScale = new Vector3(0.75f, 0.75f, 0.75f);
+                SetCharacter(23);
+            }
+            else
+            {
+                charRt.anchorMin = new Vector2(0.5f, 0);
+                charRt.anchorMax = new Vector2(0.5f, 0);
+                charRt.pivot = new Vector2(0.5f, 0.5f);
+                charRt.anchoredPosition = new Vector2(0, 375f);
+                charRt.sizeDelta = new Vector2(75f, 75f);
+                charRt.localScale = new Vector3(10f, 10f, 10f);
+
+                if (index == 10)
+                    SetCharacter(25);
+                else if (index == 11)
+                    SetCharacter(20);
+                else if (index == 12)
+                    SetCharacter(28);
+            }
+        }
     }
 
     public void SetMap(int index)
