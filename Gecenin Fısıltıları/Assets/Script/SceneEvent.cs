@@ -746,7 +746,7 @@ public class SceneEvent : MonoBehaviour, IDialoguePanelAnimator
 
     public void StartCashierDialogue()
     {
-        OpenShop();
+        MarketUI.Instance.OpenMarket();
     }
 
     public void TriggerScene2()
