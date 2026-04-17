@@ -183,27 +183,15 @@ public class SceneEvent : MonoBehaviour, IDialoguePanelAnimator
         if (mapIcon != null)
             mapIcon.GetComponent<Button>().onClick.AddListener(() => TogglePanel(mapPanel, "Map"));
 
-        if (combatIcon != null)
-            combatIcon.GetComponent<Button>().onClick.AddListener(() => TogglePanel(combatMapPanel, "Combat"));
-
         if (coinButton != null)
             coinButton.GetComponent<Button>().onClick.AddListener(() => TogglePanel(coinPanel, "Coin"));
 
         if (closeMapButton != null)
             closeMapButton.GetComponent<Button>().onClick.AddListener(HideAllPanels);
 
-        if (marketIcon != null)
-        {
-            marketIcon.GetComponent<Button>().onClick.AddListener(() =>
-            {
-                if (MarketUI.Instance != null)
-                    MarketUI.Instance.OpenMarket();
-            });
-
-            marketIcon.transform.parent.parent.gameObject.SetActive(false);
-        }
-
         SetActive(homeIcon, false);
+        SetActive(combatIcon, false);
+        SetActive(marketIcon, false);
         SetActive(gymIcon, false);
         SetActive(officeIcon, false);
         SetActive(churchIcon, false);
@@ -422,21 +410,16 @@ public class SceneEvent : MonoBehaviour, IDialoguePanelAnimator
         bool isFantasy = index == 1;
         bool isCombat = index == 2;
         SetActive(homeIcon, isModern);
+        SetActive(marketIcon, isModern);
         SetActive(gymIcon, isModern);
         SetActive(officeIcon, isModern);
         SetActive(churchIcon, isModern);
-
-        if (marketIcon != null)
-            marketIcon.transform.parent.parent.gameObject.SetActive(isModern);
-
         SetActive(townIcon, isFantasy);
         SetActive(libraryIcon, isFantasy);
         SetActive(dungeonIcon, isFantasy);
         SetActive(castleIcon, isFantasy);
         SetActive(arenaIcon, isFantasy);
-
-        if (combatIcon != null)
-            combatIcon.transform.parent.parent.gameObject.SetActive(isCombat);
+        SetActive(combatIcon, isCombat);
     }
 
     public void NextMap()

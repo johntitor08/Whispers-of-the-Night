@@ -171,6 +171,11 @@ MonoBehaviour:
   mainCamera: {fileID: 2128820643}
   nextPhaseButton: {fileID: 770706464}
   previousPhaseButton: {fileID: 770706463}
+--- !u!1 &118747621 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 3981948439651841797, guid: c17ce82cd133ef94a9fc4fab844c0c13, type: 3}
+  m_PrefabInstance: {fileID: 6325985728856098003}
+  m_PrefabAsset: {fileID: 0}
 --- !u!1 &145724834
 GameObject:
   m_ObjectHideFlags: 0
@@ -1416,11 +1421,6 @@ GameObject:
   m_CorrespondingSourceObject: {fileID: 5012407306004608797, guid: c17ce82cd133ef94a9fc4fab844c0c13, type: 3}
   m_PrefabInstance: {fileID: 6325985728856098003}
   m_PrefabAsset: {fileID: 0}
---- !u!1 &985206237 stripped
-GameObject:
-  m_CorrespondingSourceObject: {fileID: 2800208259897170273, guid: c17ce82cd133ef94a9fc4fab844c0c13, type: 3}
-  m_PrefabInstance: {fileID: 6325985728856098003}
-  m_PrefabAsset: {fileID: 0}
 --- !u!1 &1034322810 stripped
 GameObject:
   m_CorrespondingSourceObject: {fileID: 4962441879582129568, guid: f0a1f10dab26d9745915d588d0af4675, type: 3}
@@ -1473,11 +1473,6 @@ Transform:
   m_Children: []
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
---- !u!1 &1274717733 stripped
-GameObject:
-  m_CorrespondingSourceObject: {fileID: 3137100243229214691, guid: c17ce82cd133ef94a9fc4fab844c0c13, type: 3}
-  m_PrefabInstance: {fileID: 6325985728856098003}
-  m_PrefabAsset: {fileID: 0}
 --- !u!114 &1499985085 stripped
 MonoBehaviour:
   m_CorrespondingSourceObject: {fileID: 3880723362622358243, guid: a8b92d82e978fae488f4a6e62e46ca1b, type: 3}
@@ -1649,6 +1644,11 @@ MonoBehaviour:
 GameObject:
   m_CorrespondingSourceObject: {fileID: 173884433776372764, guid: da04960a4b70f1440a69ad331b3daea8, type: 3}
   m_PrefabInstance: {fileID: 2406450613633862525}
+  m_PrefabAsset: {fileID: 0}
+--- !u!1 &1897106774 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 4018336293904278396, guid: c17ce82cd133ef94a9fc4fab844c0c13, type: 3}
+  m_PrefabInstance: {fileID: 6325985728856098003}
   m_PrefabAsset: {fileID: 0}
 --- !u!1 &1961050456
 GameObject:
@@ -1860,10 +1860,10 @@ MonoBehaviour:
   inventoryIcon: {fileID: 1641234117}
   mapIcon: {fileID: 220189795}
   coinButton: {fileID: 1034322810}
-  combatIcon: {fileID: 1274717733}
+  combatIcon: {fileID: 1897106774}
   closeMapButton: {fileID: 2049417264}
   homeIcon: {fileID: 918308923}
-  marketIcon: {fileID: 985206237}
+  marketIcon: {fileID: 118747621}
   gymIcon: {fileID: 372166016}
   officeIcon: {fileID: 586937384}
   churchIcon: {fileID: 1691194800}
@@ -4556,6 +4556,14 @@ PrefabInstance:
       value: 
       objectReference: {fileID: 2024474132}
     - target: {fileID: 7468329964382392521, guid: c17ce82cd133ef94a9fc4fab844c0c13, type: 3}
+      propertyPath: m_OnClick.m_PersistentCalls.m_Calls.Array.data[1].m_Target
+      value: 
+      objectReference: {fileID: 2024474132}
+    - target: {fileID: 8725464203665709824, guid: c17ce82cd133ef94a9fc4fab844c0c13, type: 3}
+      propertyPath: m_OnClick.m_PersistentCalls.m_Calls.Array.data[0].m_Target
+      value: 
+      objectReference: {fileID: 2024474132}
+    - target: {fileID: 8725464203665709824, guid: c17ce82cd133ef94a9fc4fab844c0c13, type: 3}
       propertyPath: m_OnClick.m_PersistentCalls.m_Calls.Array.data[1].m_Target
       value: 
       objectReference: {fileID: 2024474132}
