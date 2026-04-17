@@ -12,7 +12,12 @@ public enum SceneProgress
     Scene5,
     Scene6,
     Scene7,
-    Scene8
+    Scene8,
+    SceneMarket,
+    SceneHome,
+    SceneGym,
+    SceneOffice,
+    SceneChurch
 }
 
 public class SceneEvent : MonoBehaviour, IDialoguePanelAnimator
@@ -536,6 +541,9 @@ public class SceneEvent : MonoBehaviour, IDialoguePanelAnimator
             StartCoroutine(FadeOutCharacter(0.5f, endedNode));
         else
             HandleSceneTransition(endedNode);
+
+        if (Progress == SceneProgress.SceneMarket && sceneStartDialogueNodes[8] != null && endedNode == sceneStartDialogueNodes[8])
+            MarketUI.Instance.OpenMarket();
     }
 
     void HandleSceneTransition(DialogueNode endedNode)
@@ -746,7 +754,7 @@ public class SceneEvent : MonoBehaviour, IDialoguePanelAnimator
 
     public void StartCashierDialogue()
     {
-        MarketUI.Instance.OpenMarket();
+        TriggerMarketScene();
     }
 
     public void TriggerScene2()
@@ -872,5 +880,11 @@ public class SceneEvent : MonoBehaviour, IDialoguePanelAnimator
         SetBackground(6);
         SetCharacter(15);
         TryStartDialogue(7);
+    }
+
+    public void TriggerMarketScene()
+    {
+        Progress = SceneProgress.SceneMarket;
+        TryStartDialogue(8);
     }
 }
