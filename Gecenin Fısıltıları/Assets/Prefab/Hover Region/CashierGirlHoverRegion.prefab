@@ -83,7 +83,7 @@ SpriteShapeRenderer:
   m_SortingLayer: 0
   m_SortingOrder: 3
   m_MaskInteraction: 0
-  m_Color: {r: 0, g: 0.54901963, b: 0.40000004, a: 0.11764706}
+  m_Color: {r: 1, g: 1, b: 1, a: 0.11764706}
   m_ShapeTexture: {fileID: 2800000, guid: b281b91a70a624a0da1c43adc1c30c7b, type: 3}
   m_Sprites:
   - {fileID: 21300000, guid: 0ae2b74b1edd14bb18dd7b65ae916a54, type: 3}
@@ -1031,7 +1031,6 @@ GameObject:
   - component: {fileID: 7897017388954697760}
   - component: {fileID: 7292469602358300937}
   - component: {fileID: 6421891460659346926}
-  - component: {fileID: 2103070514717980810}
   m_Layer: 0
   m_Name: CashierGirlHoverRegion
   m_TagString: Untagged
@@ -2362,56 +2361,4 @@ PolygonCollider2D:
       - {x: 31.213665, y: 150.49593}
       - {x: 30.531172, y: 172.56284}
       - {x: 26.903297, y: 190.99112}
-  m_UseDelaunayMesh: 1
---- !u!60 &2103070514717980810
-PolygonCollider2D:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 575387796746837204}
-  m_Enabled: 1
-  serializedVersion: 3
-  m_Density: 1
-  m_Material: {fileID: 0}
-  m_IncludeLayers:
-    serializedVersion: 2
-    m_Bits: 0
-  m_ExcludeLayers:
-    serializedVersion: 2
-    m_Bits: 0
-  m_LayerOverridePriority: 0
-  m_ForceSendLayers:
-    serializedVersion: 2
-    m_Bits: 4294967295
-  m_ForceReceiveLayers:
-    serializedVersion: 2
-    m_Bits: 4294967295
-  m_ContactCaptureLayers:
-    serializedVersion: 2
-    m_Bits: 4294967295
-  m_CallbackLayers:
-    serializedVersion: 2
-    m_Bits: 4294967295
-  m_IsTrigger: 0
-  m_UsedByEffector: 0
-  m_CompositeOperation: 0
-  m_CompositeOrder: 0
-  m_Offset: {x: 0, y: 0}
-  m_SpriteTilingProperty:
-    border: {x: 0, y: 0, z: 0, w: 0}
-    pivot: {x: 0, y: 0}
-    oldSize: {x: 0, y: 0}
-    newSize: {x: 0, y: 0}
-    adaptiveTilingThreshold: 0
-    drawMode: 0
-    adaptiveTiling: 0
-  m_AutoTiling: 0
-  m_Points:
-    m_Paths:
-    - - {x: -18.477694, y: 218.96855}
-      - {x: -354.252, y: -24.985779}
-      - {x: -225.9976, y: -419.71216}
-      - {x: 189.0423, y: -419.71216}
-      - {x: 317.29663, y: -24.985725}
   m_UseDelaunayMesh: 1
