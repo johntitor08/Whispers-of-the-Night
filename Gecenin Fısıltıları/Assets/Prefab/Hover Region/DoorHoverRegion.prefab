@@ -14,8 +14,9 @@ GameObject:
   - component: {fileID: 1777706297689919895}
   - component: {fileID: 1341827912306116922}
   - component: {fileID: 384554246877988139}
+  - component: {fileID: 2715547479922124668}
   m_Layer: 0
-  m_Name: HoverRegion
+  m_Name: DoorHoverRegion
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -34,7 +35,6 @@ RectTransform:
   m_ConstrainProportionsScale: 0
   m_Children:
   - {fileID: 6940421611135550801}
-  - {fileID: 2853363414220114894}
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0.5, y: 0.5}
@@ -44,6 +44,7 @@ RectTransform:
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!1971053207 &8150348034508714053
 SpriteShapeRenderer:
+  serializedVersion: 2
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}
   m_PrefabInstance: {fileID: 0}
@@ -62,6 +63,8 @@ SpriteShapeRenderer:
   m_RayTracingAccelStructBuildFlagsOverride: 0
   m_RayTracingAccelStructBuildFlags: 1
   m_SmallMeshCulling: 1
+  m_ForceMeshLod: -1
+  m_MeshLodSelectionBias: 0
   m_RenderingLayerMask: 1
   m_RendererPriority: 0
   m_Materials:
@@ -84,11 +87,12 @@ SpriteShapeRenderer:
   m_AutoUVMaxDistance: 0.5
   m_AutoUVMaxAngle: 89
   m_LightmapParameters: {fileID: 0}
+  m_GlobalIlluminationMeshLod: 0
   m_SortingLayerID: 0
   m_SortingLayer: 0
   m_SortingOrder: 2
-  m_Color: {r: 1, g: 1, b: 1, a: 0}
   m_MaskInteraction: 0
+  m_Color: {r: 1, g: 1, b: 1, a: 0}
   m_ShapeTexture: {fileID: 2800000, guid: b281b91a70a624a0da1c43adc1c30c7b, type: 3}
   m_Sprites:
   - {fileID: 21300000, guid: 0ae2b74b1edd14bb18dd7b65ae916a54, type: 3}
@@ -185,16 +189,31 @@ MonoBehaviour:
   m_ShadowDetail: 16
   m_ShadowOffset: 0.5
   m_BoundsScale: 2
+  m_UpdateGeometry: 1
   m_Creator: {fileID: 0}
   m_Modifiers: []
   m_ColliderSegment:
-  - {x: 80.84708, y: 225.84796}
-  - {x: -46.327656, y: 202.58868}
-  - {x: -52.63902, y: -131.50934}
-  - {x: 35.802288, y: -161.88858}
-  - {x: 57.273205, y: -135.64629}
-  - {x: 91.03499, y: -126.05118}
-  - {x: 80.84708, y: 225.84796}
+  - {x: 79.7201, y: 219.64755}
+  - {x: 21.166258, y: 207.16667}
+  - {x: -50.313892, y: 191.93036}
+  - {x: -50.510723, y: 191.88843}
+  - {x: -51.46662, y: 46.679703}
+  - {x: -52.08541, y: -47.325195}
+  - {x: -52.639523, y: -131.50974}
+  - {x: -13.152849, y: -145.07307}
+  - {x: 35.80246, y: -161.88916}
+  - {x: 57.273342, y: -135.64677}
+  - {x: 91.03551, y: -126.05156}
+  - {x: 89.86655, y: -90.33483}
+  - {x: 88.1144, y: -36.80313}
+  - {x: 87.066376, y: -4.7842717}
+  - {x: 85.95286, y: 29.235859}
+  - {x: 84.822914, y: 63.75641}
+  - {x: 83.70937, y: 97.77656}
+  - {x: 82.66132, y: 129.79549}
+  - {x: 81.7279, y: 158.31197}
+  - {x: 80.28677, y: 202.33815}
+  - {x: 79.7201, y: 219.64755}
   m_ShadowSegment: []
 --- !u!222 &1777706297689919895
 CanvasRenderer:
@@ -216,13 +235,9 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 1c4af63698c9f054a877f800effa05c3, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::UIHoverRegion
-  rect: {fileID: 6024782750393204309}
   hoverShape: {fileID: 6377796598548742899}
-  outline: {fileID: 0}
-  uiCamera: {fileID: 0}
   maxAlpha: 0.4
   fadeSpeed: 8
-  drawSpeed: 2
 --- !u!114 &384554246877988139
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -253,81 +268,74 @@ MonoBehaviour:
   m_FillOrigin: 0
   m_UseSpriteMesh: 0
   m_PixelsPerUnitMultiplier: 1
---- !u!1 &5306871702185957239
-GameObject:
+--- !u!60 &2715547479922124668
+PolygonCollider2D:
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
-  serializedVersion: 6
-  m_Component:
-  - component: {fileID: 2853363414220114894}
-  - component: {fileID: 3948423586746271486}
-  - component: {fileID: 7940473028676106943}
-  m_Layer: 0
-  m_Name: RaycastSurface
-  m_TagString: Untagged
-  m_Icon: {fileID: 0}
-  m_NavMeshLayer: 0
-  m_StaticEditorFlags: 0
-  m_IsActive: 1
---- !u!224 &2853363414220114894
-RectTransform:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 5306871702185957239}
-  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: 0, y: 0, z: 0}
-  m_LocalScale: {x: 1, y: 1, z: 1}
-  m_ConstrainProportionsScale: 0
-  m_Children: []
-  m_Father: {fileID: 6024782750393204309}
-  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
-  m_AnchorMin: {x: 0.5, y: 0.5}
-  m_AnchorMax: {x: 0.5, y: 0.5}
-  m_AnchoredPosition: {x: 0, y: 0}
-  m_SizeDelta: {x: 100, y: 100}
-  m_Pivot: {x: 0.5, y: 0.5}
---- !u!222 &3948423586746271486
-CanvasRenderer:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 5306871702185957239}
-  m_CullTransparentMesh: 1
---- !u!114 &7940473028676106943
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 5306871702185957239}
+  m_GameObject: {fileID: 772473964434244610}
   m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: fe87c0e1cc204ed48ad3b37840f39efc, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: UnityEngine.UI::UnityEngine.UI.Image
+  serializedVersion: 3
+  m_Density: 1
   m_Material: {fileID: 0}
-  m_Color: {r: 1, g: 1, b: 1, a: 0}
-  m_RaycastTarget: 1
-  m_RaycastPadding: {x: 0, y: 0, z: 0, w: 0}
-  m_Maskable: 1
-  m_OnCullStateChanged:
-    m_PersistentCalls:
-      m_Calls: []
-  m_Sprite: {fileID: 0}
-  m_Type: 0
-  m_PreserveAspect: 0
-  m_FillCenter: 1
-  m_FillMethod: 4
-  m_FillAmount: 1
-  m_FillClockwise: 1
-  m_FillOrigin: 0
-  m_UseSpriteMesh: 0
-  m_PixelsPerUnitMultiplier: 1
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_ForceSendLayers:
+    serializedVersion: 2
+    m_Bits: 4294967295
+  m_ForceReceiveLayers:
+    serializedVersion: 2
+    m_Bits: 4294967295
+  m_ContactCaptureLayers:
+    serializedVersion: 2
+    m_Bits: 4294967295
+  m_CallbackLayers:
+    serializedVersion: 2
+    m_Bits: 4294967295
+  m_IsTrigger: 0
+  m_UsedByEffector: 0
+  m_CompositeOperation: 0
+  m_CompositeOrder: 0
+  m_Offset: {x: 0, y: 0}
+  m_SpriteTilingProperty:
+    border: {x: 0, y: 0, z: 0, w: 0}
+    pivot: {x: 0, y: 0}
+    oldSize: {x: 0, y: 0}
+    newSize: {x: 0, y: 0}
+    adaptiveTilingThreshold: 0
+    drawMode: 0
+    adaptiveTiling: 0
+  m_AutoTiling: 0
+  m_Points:
+    m_Paths:
+    - - {x: 79.7201, y: 219.64755}
+      - {x: 21.166258, y: 207.16667}
+      - {x: -50.313892, y: 191.93036}
+      - {x: -50.510723, y: 191.88843}
+      - {x: -51.46662, y: 46.679703}
+      - {x: -52.08541, y: -47.325195}
+      - {x: -52.639523, y: -131.50974}
+      - {x: -13.152849, y: -145.07307}
+      - {x: 35.80246, y: -161.88916}
+      - {x: 57.273342, y: -135.64677}
+      - {x: 91.03551, y: -126.05156}
+      - {x: 89.86655, y: -90.33483}
+      - {x: 88.1144, y: -36.80313}
+      - {x: 87.066376, y: -4.7842717}
+      - {x: 85.95286, y: 29.235859}
+      - {x: 84.822914, y: 63.75641}
+      - {x: 83.70937, y: 97.77656}
+      - {x: 82.66132, y: 129.79549}
+      - {x: 81.7279, y: 158.31197}
+      - {x: 80.28677, y: 202.33815}
+      - {x: 79.7201, y: 219.64755}
+  m_UseDelaunayMesh: 1
 --- !u!1 &7307672575113031577
 GameObject:
   m_ObjectHideFlags: 0
@@ -363,6 +371,7 @@ Transform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1971053207 &6377796598548742899
 SpriteShapeRenderer:
+  serializedVersion: 2
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}
   m_PrefabInstance: {fileID: 0}
@@ -381,6 +390,8 @@ SpriteShapeRenderer:
   m_RayTracingAccelStructBuildFlagsOverride: 0
   m_RayTracingAccelStructBuildFlags: 1
   m_SmallMeshCulling: 1
+  m_ForceMeshLod: -1
+  m_MeshLodSelectionBias: 0
   m_RenderingLayerMask: 1
   m_RendererPriority: 0
   m_Materials:
@@ -403,11 +414,12 @@ SpriteShapeRenderer:
   m_AutoUVMaxDistance: 0.5
   m_AutoUVMaxAngle: 89
   m_LightmapParameters: {fileID: 0}
+  m_GlobalIlluminationMeshLod: 0
   m_SortingLayerID: 0
   m_SortingLayer: 0
   m_SortingOrder: 3
-  m_Color: {r: 0.91764706, g: 0.6039216, b: 0.3647059, a: 0.11764706}
   m_MaskInteraction: 0
+  m_Color: {r: 0.91764706, g: 0.6039216, b: 0.3647059, a: 0.11764706}
   m_ShapeTexture: {fileID: 2800000, guid: b281b91a70a624a0da1c43adc1c30c7b, type: 3}
   m_Sprites:
   - {fileID: 21300000, guid: 0ae2b74b1edd14bb18dd7b65ae916a54, type: 3}
@@ -504,6 +516,7 @@ MonoBehaviour:
   m_ShadowDetail: 16
   m_ShadowOffset: 0.5
   m_BoundsScale: 2
+  m_UpdateGeometry: 1
   m_Creator: {fileID: 0}
   m_Modifiers: []
   m_ColliderSegment:

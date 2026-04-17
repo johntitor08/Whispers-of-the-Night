@@ -1,4 +1,5 @@
 ﻿using System.Collections;
+using System.Collections.Generic;
 using UnityEngine;
 using UnityEngine.UI;
 
@@ -20,8 +21,10 @@ public class SceneEvent : MonoBehaviour, IDialoguePanelAnimator
     private SceneProgress progress = SceneProgress.Scene1;
     private int currentMapIndex = 0;
     public ItemDatabase itemDatabase;
-    public bool subscribed;
-    public GameObject hoverEffect;
+    private bool isDialogueSubscribed;
+    private bool isHoverEffectsSubscribed;
+    public GameObject[] hoverEffects;
+    private List<System.Action> _hoverHideActions = new();
 
     public SceneProgress Progress
     {
@@ -140,9 +143,7 @@ public class SceneEvent : MonoBehaviour, IDialoguePanelAnimator
         SetupIconButtons();
         HideAllPanels();
         SubscribeDialogue();
-
-        if (hoverEffect != null)
-            hoverEffect.GetComponent<UIHoverRegion>().OnRegionClicked += TriggerScene2;
+        SubscribeHoverEffects();
 
         if (charImage != null)
             charImage.gameObject.SetActive(false);
@@ -157,11 +158,13 @@ public class SceneEvent : MonoBehaviour, IDialoguePanelAnimator
     void OnEnable()
     {
         SubscribeDialogue();
+        SubscribeHoverEffects();
     }
 
     void OnDisable()
     {
         UnsubscribeDialogue();
+        UnsubscribeHoverEffects();
     }
 
     void SetupIconButtons()
@@ -348,7 +351,8 @@ public class SceneEvent : MonoBehaviour, IDialoguePanelAnimator
         if (backgroundImage != null && index >= 0 && index < bgs.Length && bgs[index] != null)
             backgroundImage.sprite = bgs[index];
 
-        SetActive(hoverEffect, index == 0 && Progress == SceneProgress.Scene1);
+        SetActive(hoverEffects[0], index == 0 && Progress == SceneProgress.Scene1);
+        SetActive(hoverEffects[1], index == 12);
         bool isHouse = index == 11 || index == 13 || index == 14 || index == 15;
         SetActive(houseIconsPanel, isHouse);
         SetActive(livingRoomIcon, isHouse);
@@ -444,24 +448,24 @@ public class SceneEvent : MonoBehaviour, IDialoguePanelAnimator
 
     public void SubscribeDialogue()
     {
-        if (subscribed || DialogueManager.Instance == null)
+        if (isDialogueSubscribed || DialogueManager.Instance == null)
             return;
 
         DialogueManager.Instance.OnDialogueStart += HandleDialogueStart;
         DialogueManager.Instance.OnDialogueEnd += HandleDialogueEnd;
         DialogueManager.Instance.OnLineShown += HandleLineShown;
-        subscribed = true;
+        isDialogueSubscribed = true;
     }
 
     public void UnsubscribeDialogue()
     {
-        if (!subscribed || DialogueManager.Instance == null)
+        if (!isDialogueSubscribed || DialogueManager.Instance == null)
             return;
 
         DialogueManager.Instance.OnDialogueStart -= HandleDialogueStart;
         DialogueManager.Instance.OnDialogueEnd -= HandleDialogueEnd;
         DialogueManager.Instance.OnLineShown -= HandleLineShown;
-        subscribed = false;
+        isDialogueSubscribed = false;
     }
 
     void TryStartDialogue(int nodeIndex)
@@ -655,6 +659,61 @@ public class SceneEvent : MonoBehaviour, IDialoguePanelAnimator
         TryStartDialogue(0);
     }
 
+    private void SubscribeHoverEffects()
+    {
+        if (hoverEffects == null || hoverEffects.Length == 0 || isHoverEffectsSubscribed)
+            return;
+
+        _hoverHideActions.Clear();
+
+        foreach (var effect in hoverEffects)
+        {
+            if (effect == null)
+                continue;
+
+            if (effect.TryGetComponent<UIHoverRegion>(out var hover))
+            {
+                var captured = effect;
+                void hideAction() => SetActive(captured, false);
+                _hoverHideActions.Add(hideAction);
+                hover.OnRegionClicked += hideAction;
+            }
+        }
+
+        if (hoverEffects[0] != null)
+            hoverEffects[0].GetComponent<UIHoverRegion>().OnRegionClicked += TriggerScene2;
+
+        if (hoverEffects[1] != null)
+            hoverEffects[1].GetComponent<UIHoverRegion>().OnRegionClicked += StartCashierDialogue;
+
+        isHoverEffectsSubscribed = true;
+    }
+
+    public void UnsubscribeHoverEffects()
+    {
+        if (hoverEffects == null || hoverEffects.Length == 0 || !isHoverEffectsSubscribed)
+            return;
+
+        for (int i = 0; i < hoverEffects.Length && i < _hoverHideActions.Count; i++)
+        {
+            if (hoverEffects[i] == null)
+                continue;
+
+            if (hoverEffects[i].TryGetComponent<UIHoverRegion>(out var hover))
+                hover.OnRegionClicked -= _hoverHideActions[i];
+        }
+
+        _hoverHideActions.Clear();
+
+        if (hoverEffects[0] != null)
+            hoverEffects[0].GetComponent<UIHoverRegion>().OnRegionClicked -= TriggerScene2;
+
+        if (hoverEffects[1] != null)
+            hoverEffects[1].GetComponent<UIHoverRegion>().OnRegionClicked -= StartCashierDialogue;
+
+        isHoverEffectsSubscribed = false;
+    }
+
     static void SetActive(GameObject go, bool active)
     {
         if (go != null)
@@ -683,6 +742,11 @@ public class SceneEvent : MonoBehaviour, IDialoguePanelAnimator
 
         if (endedNode != null)
             HandleSceneTransition(endedNode);
+    }
+
+    public void StartCashierDialogue()
+    {
+        OpenShop();
     }
 
     public void TriggerScene2()
@@ -739,6 +803,8 @@ public class SceneEvent : MonoBehaviour, IDialoguePanelAnimator
             return;
 
         SetFleeDisabled(true);
+        CombatManager.Instance.OnCombatVictory -= HandleScene4CombatVictory;
+        CombatManager.Instance.OnCombatDefeat -= HandleScene4CombatDefeat;
         CombatManager.Instance.OnCombatVictory += HandleScene4CombatVictory;
         CombatManager.Instance.OnCombatDefeat += HandleScene4CombatDefeat;
         CombatManager.Instance.StartCombat(enemies[0]);
