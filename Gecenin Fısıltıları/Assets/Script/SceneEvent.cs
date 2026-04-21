@@ -29,7 +29,7 @@ public class SceneEvent : MonoBehaviour, IDialoguePanelAnimator
     private bool isDialogueSubscribed;
     private bool isHoverEffectsSubscribed;
     public GameObject[] hoverEffects;
-    private List<System.Action> _hoverHideActions = new();
+    private readonly List<System.Action> _hoverHideActions = new();
 
     public SceneProgress Progress
     {
@@ -354,7 +354,7 @@ public class SceneEvent : MonoBehaviour, IDialoguePanelAnimator
             SetActive(hoverEffects[5], index == 8);
         }
 
-        bool isHouse = index == 11 || index == 13 || index == 14 || index == 15;
+        bool isHouse = index == 11 || index == 13 || index == 14 || index == 15 || index == 16 || index == 17 || index == 20;
         SetActive(houseIconsPanel, isHouse);
         SetActive(livingRoomIcon, isHouse);
         SetActive(bedroomIcon, isHouse);
