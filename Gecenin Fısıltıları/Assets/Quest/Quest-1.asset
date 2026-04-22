@@ -1,0 +1,48 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 58f98df4132a651478f92f99bce5a33a, type: 3}
+  m_Name: Quest-1
+  m_EditorClassIdentifier: Assembly-CSharp::QuestData
+  questID: 
+  questName: 
+  description: 
+  icon: {fileID: 0}
+  questType: 0
+  difficulty: 1
+  requiredLevel: 1
+  requiredFlags: []
+  prerequisiteQuests: []
+  objectives: []
+  startDialogue: {fileID: 0}
+  progressDialogue: {fileID: 0}
+  completeDialogue: {fileID: 0}
+  experienceReward: 100
+  currencyRewards: []
+  itemRewards: []
+  itemRewardQuantities: 
+  optionalRewards: []
+  trackObjectives: 1
+  showOnMap: 1
+  questMarkerPosition: {x: 0, y: 0, z: 0}
+  hasTimeLimit: 0
+  timeLimitSeconds: 300
+  onQuestStart:
+    m_PersistentCalls:
+      m_Calls: []
+  onQuestComplete:
+    m_PersistentCalls:
+      m_Calls: []
+  onQuestFail:
+    m_PersistentCalls:
+      m_Calls: []
+  flagsToSetOnStart: []
+  flagsToSetOnComplete: []
