@@ -328,11 +328,15 @@ MonoBehaviour:
   icon: {fileID: 3748032556356119930}
   nameText: {fileID: 7705901823762140767}
   descText: {fileID: 4521487260260065110}
-  rarityBorder: {fileID: 1899656628224008695}
-  rarityText: {fileID: 786240630325969275}
   quantityText: {fileID: 977863273142392700}
   priceText: {fileID: 7850512735479316964}
+  rarityBorder: {fileID: 1899656628224008695}
+  rarityText: {fileID: 786240630325969275}
   sellButton: {fileID: 4445798571439012168}
+  commonColor: {r: 0.6, g: 0.6, b: 0.6, a: 1}
+  rareColor: {r: 0.2, g: 0.5, b: 1, a: 1}
+  epicColor: {r: 0.6, g: 0.2, b: 1, a: 1}
+  legendaryColor: {r: 1, g: 0.6, b: 0, a: 1}
 --- !u!1 &3340419811832331970
 GameObject:
   m_ObjectHideFlags: 0
@@ -1289,7 +1293,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: UnityEngine.UI::UnityEngine.UI.Image
   m_Material: {fileID: 0}
-  m_Color: {r: 0.23529413, g: 0.23529413, b: 0.23529413, a: 0.5882353}
+  m_Color: {r: 0, g: 0, b: 0, a: 0.5882353}
   m_RaycastTarget: 1
   m_RaycastPadding: {x: 0, y: 0, z: 0, w: 0}
   m_Maskable: 1
