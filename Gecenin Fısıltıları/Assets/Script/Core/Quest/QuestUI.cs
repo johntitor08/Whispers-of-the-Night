@@ -134,7 +134,7 @@ public class QuestUI : MonoBehaviour
         foreach (var quest in QuestManager.Instance.GetAvailableQuests())
         {
             var slot = Instantiate(questSlotPrefab, availableQuestsParent);
-            slot.Setup(quest);
+            slot.Setup(quest, isNew: true);
             questSlots.Add(slot);
         }
 

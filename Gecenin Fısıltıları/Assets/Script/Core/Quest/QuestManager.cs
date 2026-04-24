@@ -253,6 +253,9 @@ public class QuestManager : MonoBehaviour
         if (!IsQuestActive(quest.questID))
             return;
 
+        if (!quest.canFail)
+            return;
+
         activeQuests.Remove(quest);
         activeQuestIDs.Remove(quest.questID);
 
