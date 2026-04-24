@@ -6,6 +6,7 @@ using System.Collections;
 public class QuestRewardUI : MonoBehaviour
 {
     public static QuestRewardUI Instance { get; private set; }
+    private Coroutine autoCloseCoroutine;
 
     [Header("Reward Panel")]
     public GameObject rewardPanel;
@@ -17,8 +18,6 @@ public class QuestRewardUI : MonoBehaviour
 
     [Header("Animation")]
     public float displayDuration = 5f;
-
-    private Coroutine autoCloseCoroutine;
 
     void Awake()
     {
