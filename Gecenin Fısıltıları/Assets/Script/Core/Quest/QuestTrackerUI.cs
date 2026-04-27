@@ -1,11 +1,14 @@
 using UnityEngine;
 using System.Collections.Generic;
+using System.Linq;
+using UnityEngine.UI;
 
 public class QuestTrackerUI : MonoBehaviour
 {
     public static QuestTrackerUI Instance;
-    private List<string> trackedQuestIDs = new();
+    private HashSet<string> trackedQuestIDs = new();
     private readonly Dictionary<string, QuestTrackerEntry> trackerEntries = new();
+    private readonly List<string> toRemove = new();
     private bool isSubscribed = false;
 
     [Header("Tracker")]
@@ -13,9 +16,11 @@ public class QuestTrackerUI : MonoBehaviour
     public Transform trackedQuestsParent;
     public QuestTrackerEntry trackerEntryPrefab;
     public int maxTrackedQuests = 3;
+    public Button closeButton;
 
     [Header("Settings")]
     public bool autoTrackNewQuests = true;
+    public bool persistAcrossScenes = false;
 
     void Awake()
     {
@@ -26,18 +31,31 @@ public class QuestTrackerUI : MonoBehaviour
         }
 
         Instance = this;
+
+        if (persistAcrossScenes)
+            DontDestroyOnLoad(gameObject);
     }
 
     void Start()
     {
-        TrySubscribe();
-        UpdateTracker();
+        if (closeButton != null)
+            closeButton.onClick.AddListener(() =>
+            {
+                if (trackerPanel != null)
+                    trackerPanel.SetActive(false);
+            });
+    }
+
+    void OnDestroy()
+    {
+        if (Instance == this)
+            Instance = null;
     }
 
     void OnEnable()
     {
-        if (QuestManager.Instance == null)
-            QuestManager.OnReady += TrySubscribe;
+        QuestManager.OnReady += TrySubscribe;
+        TrySubscribe();
     }
 
     void OnDisable()
@@ -78,9 +96,9 @@ public class QuestTrackerUI : MonoBehaviour
         UntrackQuest(quest.questID);
     }
 
-    void OnObjectiveUpdated(QuestData quest, QuestObjective objective) => UpdateTracker();
+    void OnObjectiveUpdated(QuestData quest, QuestObjective objective) => RefreshEntries();
 
-    void OnObjectiveCompleted(QuestData quest, QuestObjective objective) => UpdateTracker();
+    void OnObjectiveCompleted(QuestData quest, QuestObjective objective) => RefreshEntries();
 
     public bool IsTracked(string questID) => trackedQuestIDs.Contains(questID);
 
@@ -92,24 +110,31 @@ public class QuestTrackerUI : MonoBehaviour
             TrackQuest(quest.questID);
     }
 
-    public void TrackQuest(string questID)
+    public bool TrackQuest(string questID)
     {
-        if (trackedQuestIDs.Contains(questID) || trackedQuestIDs.Count >= maxTrackedQuests)
-            return;
+        if (trackedQuestIDs.Count >= maxTrackedQuests)
+            return false;
 
-        trackedQuestIDs.Add(questID);
+        var qm = QuestManager.Instance;
+
+        if (qm == null || qm.GetActiveQuest(questID) == null || !trackedQuestIDs.Add(questID))
+            return false;
+
         UpdateTracker();
+        return true;
     }
 
     public void UntrackQuest(string questID)
     {
-        trackedQuestIDs.Remove(questID);
+        if (!trackedQuestIDs.Remove(questID))
+            return;
+
         UpdateTracker();
     }
 
-    public void UpdateTracker()
+    void UpdateTracker()
     {
-        var toRemove = new List<string>();
+        toRemove.Clear();
 
         foreach (var questID in trackerEntries.Keys)
             if (!trackedQuestIDs.Contains(questID))
@@ -135,6 +160,12 @@ public class QuestTrackerUI : MonoBehaviour
 
             if (!trackerEntries.ContainsKey(questID))
             {
+                if (trackerEntryPrefab == null)
+                {
+                    Debug.LogError("[QuestTrackerUI] trackerEntryPrefab is not assigned.", this);
+                    continue;
+                }
+
                 var entry = Instantiate(trackerEntryPrefab, trackedQuestsParent);
                 trackerEntries[questID] = entry;
             }
@@ -146,11 +177,36 @@ public class QuestTrackerUI : MonoBehaviour
             trackerPanel.SetActive(trackedQuestIDs.Count > 0);
     }
 
+    void RefreshEntries()
+    {
+        List<string> orphaned = null;
+        var qm = QuestManager.Instance;
+
+        foreach (var (questID, entry) in trackerEntries)
+        {
+            var quest = qm != null ? qm.GetActiveQuest(questID) : null;
+
+            if (quest != null)
+                entry.Setup(quest);
+            else
+                (orphaned ??= new()).Add(questID);
+        }
+
+        if (orphaned != null)
+        {
+            foreach (var id in orphaned)
+                trackedQuestIDs.Remove(id);
+
+            UpdateTracker();
+        }
+    }
+
     public List<string> GetTrackedQuests() => new(trackedQuestIDs);
 
     public void SetTrackedQuests(List<string> questIDs)
     {
-        trackedQuestIDs = questIDs.Count <= maxTrackedQuests ? new List<string>(questIDs) : questIDs.GetRange(0, maxTrackedQuests);
+        var qm = QuestManager.Instance;
+        trackedQuestIDs = new HashSet<string>(questIDs.Where(id => qm != null && qm.GetActiveQuest(id) != null).Take(maxTrackedQuests));
         UpdateTracker();
     }
 }

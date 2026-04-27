@@ -48,8 +48,11 @@ public class QuestUI : MonoBehaviour
 
     void Start()
     {
-        questLogPanel.SetActive(false);
-        questDetailsPanel.SetActive(false);
+        if (questLogPanel != null)
+            questLogPanel.SetActive(false);
+
+        if (questDetailsPanel != null)
+            questDetailsPanel.SetActive(false);
 
         if (acceptButton != null)
         {
@@ -68,14 +71,18 @@ public class QuestUI : MonoBehaviour
             trackButton.onClick.AddListener(OnTrackClicked);
             trackButton.gameObject.SetActive(false);
         }
+    }
 
-        TrySubscribe();
+    void OnDestroy()
+    {
+        if (Instance == this)
+            Instance = null;
     }
 
     void OnEnable()
     {
-        if (QuestManager.Instance == null)
-            QuestManager.OnReady += TrySubscribe;
+        QuestManager.OnReady += TrySubscribe;
+        TrySubscribe();
     }
 
     void OnDisable()
@@ -109,15 +116,21 @@ public class QuestUI : MonoBehaviour
     {
         if (Input.GetKeyDown(toggleKey))
         {
-            questLogPanel.SetActive(!questLogPanel.activeSelf);
+            if (questLogPanel != null)
+            {
+                questLogPanel.SetActive(!questLogPanel.activeSelf);
 
-            if (questLogPanel.activeSelf)
-                RefreshQuestLog();
+                if (questLogPanel.activeSelf)
+                    RefreshQuestLog();
+            }
         }
     }
 
     void RefreshQuestLog()
     {
+        if (QuestManager.Instance == null)
+            return;
+
         foreach (var slot in questSlots)
             if (slot != null)
                 Destroy(slot.gameObject);
@@ -148,8 +161,16 @@ public class QuestUI : MonoBehaviour
 
     public void ShowQuestDetails(QuestData quest)
     {
+        var qm = QuestManager.Instance;
+
+        if (qm == null)
+            return;
+
         selectedQuest = quest;
-        questDetailsPanel.SetActive(true);
+
+        if (questDetailsPanel != null)
+            questDetailsPanel.SetActive(true);
+
         questTitleText.text = quest.questName;
         questDescriptionText.text = quest.description;
         questTypeText.text = $"{quest.questType} - {quest.difficulty}";
@@ -163,12 +184,12 @@ public class QuestUI : MonoBehaviour
         foreach (var objective in quest.objectives)
         {
             var objUI = Instantiate(objectivePrefab, objectivesParent);
-            var state = QuestManager.Instance.GetObjectiveState(quest.questID, objective.objectiveID);
+            var state = qm.GetObjectiveState(quest.questID, objective.objectiveID);
             objUI.Setup(objective, state);
         }
 
-        bool isActive = QuestManager.Instance.IsQuestActive(quest.questID);
-        bool isCompleted = QuestManager.Instance.IsQuestCompleted(quest.questID);
+        bool isActive = qm.IsQuestActive(quest.questID);
+        bool isCompleted = qm.IsQuestCompleted(quest.questID);
         bool isTracked = QuestTrackerUI.Instance != null && QuestTrackerUI.Instance.IsTracked(quest.questID);
 
         if (acceptButton != null && abandonButton != null)
@@ -180,7 +201,6 @@ public class QuestUI : MonoBehaviour
         if (trackButton != null)
         {
             trackButton.gameObject.SetActive(isActive);
-
             var label = trackButton.GetComponentInChildren<TextMeshProUGUI>();
 
             if (label != null)
@@ -195,7 +215,9 @@ public class QuestUI : MonoBehaviour
 
         QuestManager.Instance.StartQuest(selectedQuest);
         RefreshQuestLog();
-        questDetailsPanel.SetActive(false);
+
+        if (questDetailsPanel != null)
+            questDetailsPanel.SetActive(false);
     }
 
     void OnAbandonClicked()
@@ -205,7 +227,9 @@ public class QuestUI : MonoBehaviour
 
         QuestManager.Instance.AbandonQuest(selectedQuest);
         RefreshQuestLog();
-        questDetailsPanel.SetActive(false);
+
+        if (questDetailsPanel != null)
+            questDetailsPanel.SetActive(false);
     }
 
     void OnTrackClicked()
@@ -229,8 +253,5 @@ public class QuestUI : MonoBehaviour
     {
         if (selectedQuest != null && selectedQuest.questID == quest.questID)
             ShowQuestDetails(selectedQuest);
-
-        if (QuestTrackerUI.Instance != null)
-            QuestTrackerUI.Instance.UpdateTracker();
     }
 }
