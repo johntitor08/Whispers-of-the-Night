@@ -142,7 +142,8 @@ public class QuestTrackerUI : MonoBehaviour
             trackerEntries[questID].Setup(quest);
         }
 
-        trackerPanel?.SetActive(trackedQuestIDs.Count > 0);
+        if (trackerPanel != null)
+            trackerPanel.SetActive(trackedQuestIDs.Count > 0);
     }
 
     public List<string> GetTrackedQuests() => new(trackedQuestIDs);
