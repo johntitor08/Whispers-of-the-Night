@@ -22,6 +22,9 @@ public class QuestTrackerUI : MonoBehaviour
     public bool autoTrackNewQuests = true;
     public bool persistAcrossScenes = false;
 
+    [Header("Visibility")]
+    [SerializeField] private bool isPanelHiddenByUser = false;
+
     void Awake()
     {
         if (Instance != null && Instance != this)
@@ -39,11 +42,7 @@ public class QuestTrackerUI : MonoBehaviour
     void Start()
     {
         if (closeButton != null)
-            closeButton.onClick.AddListener(() =>
-            {
-                if (trackerPanel != null)
-                    trackerPanel.SetActive(false);
-            });
+            closeButton.onClick.AddListener(OnCloseClicked);
     }
 
     void OnDestroy()
@@ -69,6 +68,7 @@ public class QuestTrackerUI : MonoBehaviour
             QuestManager.Instance.OnTrackingToggleRequested -= OnTrackingToggleRequested;
             QuestManager.Instance.OnSaveDataRequested -= OnSaveDataRequested;
             QuestManager.Instance.OnTrackedQuestsLoaded -= OnTrackedQuestsLoaded;
+            QuestManager.Instance.OnQuestAbandoned -= OnQuestAbandoned;
             isSubscribed = false;
         }
 
@@ -86,6 +86,7 @@ public class QuestTrackerUI : MonoBehaviour
             QuestManager.Instance.OnTrackingToggleRequested += OnTrackingToggleRequested;
             QuestManager.Instance.OnSaveDataRequested += OnSaveDataRequested;
             QuestManager.Instance.OnTrackedQuestsLoaded += OnTrackedQuestsLoaded;
+            QuestManager.Instance.OnQuestAbandoned += OnQuestAbandoned;
             isSubscribed = true;
             UpdateTracker();
         }
@@ -94,13 +95,15 @@ public class QuestTrackerUI : MonoBehaviour
     void OnQuestStarted(QuestData quest)
     {
         if (autoTrackNewQuests && quest.trackObjectives)
-            TrackQuest(quest.questID);
+        {
+            if (!TrackQuest(quest.questID))
+                Debug.Log($"[QuestTrackerUI] Max limit ({maxTrackedQuests}) dolu, '{quest.questName}' takibe alınamadı.");
+        }
     }
 
-    void OnQuestCompleted(QuestData quest)
-    {
-        UntrackQuest(quest.questID);
-    }
+    void OnQuestCompleted(QuestData quest) => UntrackQuest(quest.questID);
+
+    void OnQuestAbandoned(QuestData quest) => UntrackQuest(quest.questID);
 
     void OnObjectiveUpdated(QuestData quest, QuestObjective objective) => RefreshEntries();
 
@@ -119,7 +122,8 @@ public class QuestTrackerUI : MonoBehaviour
             return;
 
         var qm = QuestManager.Instance;
-        trackedQuestIDs = new HashSet<string>(questIDs.Where(id => qm != null && qm.GetActiveQuest(id) != null).Take(maxTrackedQuests));
+        var validIDs = questIDs.Where(id => qm != null && qm.GetActiveQuest(id) != null).Take(maxTrackedQuests);
+        trackedQuestIDs = new HashSet<string>(validIDs);
         UpdateTracker();
     }
 
@@ -143,6 +147,8 @@ public class QuestTrackerUI : MonoBehaviour
         if (qm == null || qm.GetActiveQuest(questID) == null || !trackedQuestIDs.Add(questID))
             return false;
 
+        isPanelHiddenByUser = false;
+
         UpdateTracker();
         return true;
     }
@@ -153,6 +159,14 @@ public class QuestTrackerUI : MonoBehaviour
             return;
 
         UpdateTracker();
+    }
+
+    void OnCloseClicked()
+    {
+        isPanelHiddenByUser = true;
+
+        if (trackerPanel != null)
+            trackerPanel.SetActive(false);
     }
 
     void UpdateTracker()
@@ -185,7 +199,7 @@ public class QuestTrackerUI : MonoBehaviour
             {
                 if (trackerEntryPrefab == null)
                 {
-                    Debug.LogError("[QuestTrackerUI] trackerEntryPrefab is not assigned.", this);
+                    Debug.LogError("[QuestTrackerUI] trackerEntryPrefab atanmamış.", this);
                     continue;
                 }
 
@@ -197,7 +211,7 @@ public class QuestTrackerUI : MonoBehaviour
         }
 
         if (trackerPanel != null)
-            trackerPanel.SetActive(trackedQuestIDs.Count > 0);
+            trackerPanel.SetActive(!isPanelHiddenByUser && trackedQuestIDs.Count > 0);
     }
 
     void RefreshEntries()
@@ -207,6 +221,12 @@ public class QuestTrackerUI : MonoBehaviour
 
         foreach (var (questID, entry) in trackerEntries)
         {
+            if (entry == null)
+            {
+                (orphaned ??= new()).Add(questID);
+                continue;
+            }
+
             var quest = qm != null ? qm.GetActiveQuest(questID) : null;
 
             if (quest != null)

@@ -91,6 +91,7 @@ public class QuestUI : MonoBehaviour
         {
             QuestManager.Instance.OnQuestStarted -= OnQuestStarted;
             QuestManager.Instance.OnQuestCompleted -= OnQuestCompleted;
+            QuestManager.Instance.OnQuestAbandoned -= OnQuestAbandoned;
             QuestManager.Instance.OnObjectiveUpdated -= OnObjectiveUpdated;
             QuestManager.Instance.OnObjectiveCompleted -= OnObjectiveCompleted;
             isSubscribed = false;
@@ -105,6 +106,7 @@ public class QuestUI : MonoBehaviour
         {
             QuestManager.Instance.OnQuestStarted += OnQuestStarted;
             QuestManager.Instance.OnQuestCompleted += OnQuestCompleted;
+            QuestManager.Instance.OnQuestAbandoned += OnQuestAbandoned;
             QuestManager.Instance.OnObjectiveUpdated += OnObjectiveUpdated;
             QuestManager.Instance.OnObjectiveCompleted += OnObjectiveCompleted;
             isSubscribed = true;
@@ -118,9 +120,10 @@ public class QuestUI : MonoBehaviour
         {
             if (questLogPanel != null)
             {
-                questLogPanel.SetActive(!questLogPanel.activeSelf);
+                bool nowActive = !questLogPanel.activeSelf;
+                questLogPanel.SetActive(nowActive);
 
-                if (questLogPanel.activeSelf)
+                if (nowActive)
                     RefreshQuestLog();
             }
         }
@@ -131,30 +134,32 @@ public class QuestUI : MonoBehaviour
         if (QuestManager.Instance == null)
             return;
 
+        if (questSlotPrefab == null)
+        {
+            Debug.LogError("QuestUI: questSlotPrefab atanmamış.");
+            return;
+        }
+
         foreach (var slot in questSlots)
             if (slot != null)
                 Destroy(slot.gameObject);
 
         questSlots.Clear();
 
-        foreach (var quest in QuestManager.Instance.GetActiveQuests())
-        {
-            var slot = Instantiate(questSlotPrefab, activeQuestsParent);
-            slot.Setup(quest);
-            questSlots.Add(slot);
-        }
+        SpawnSlots(QuestManager.Instance.GetActiveQuests(), activeQuestsParent, isCompleted: false);
+        SpawnSlots(QuestManager.Instance.GetAvailableQuests(), availableQuestsParent, isCompleted: false);
+        SpawnSlots(QuestManager.Instance.GetCompletedQuests(), completedQuestsParent, isCompleted: true);
+    }
 
-        foreach (var quest in QuestManager.Instance.GetAvailableQuests())
-        {
-            var slot = Instantiate(questSlotPrefab, availableQuestsParent);
-            slot.Setup(quest, isNew: true);
-            questSlots.Add(slot);
-        }
+    private void SpawnSlots(IEnumerable<QuestData> quests, Transform parent, bool isCompleted)
+    {
+        if (parent == null || quests == null)
+            return;
 
-        foreach (var quest in QuestManager.Instance.GetCompletedQuests())
+        foreach (var quest in quests)
         {
-            var slot = Instantiate(questSlotPrefab, completedQuestsParent);
-            slot.Setup(quest, true);
+            var slot = Instantiate(questSlotPrefab, parent);
+            slot.Setup(quest, isCompleted);
             questSlots.Add(slot);
         }
     }
@@ -163,7 +168,7 @@ public class QuestUI : MonoBehaviour
     {
         var qm = QuestManager.Instance;
 
-        if (qm == null)
+        if (qm == null || quest == null)
             return;
 
         selectedQuest = quest;
@@ -171,21 +176,29 @@ public class QuestUI : MonoBehaviour
         if (questDetailsPanel != null)
             questDetailsPanel.SetActive(true);
 
-        questTitleText.text = quest.questName;
-        questDescriptionText.text = quest.description;
-        questTypeText.text = $"{quest.questType} - {quest.difficulty}";
+        if (questTitleText != null)
+            questTitleText.text = quest.questName;
+
+        if (questDescriptionText != null)
+            questDescriptionText.text = quest.description;
+
+        if (questTypeText != null)
+            questTypeText.text = $"{quest.questType} - {quest.difficulty}";
 
         if (questIcon != null)
             questIcon.sprite = quest.icon;
 
-        foreach (Transform child in objectivesParent)
-            Destroy(child.gameObject);
-
-        foreach (var objective in quest.objectives)
+        if (objectivesParent != null && objectivePrefab != null)
         {
-            var objUI = Instantiate(objectivePrefab, objectivesParent);
-            var state = qm.GetObjectiveState(quest.questID, objective.objectiveID);
-            objUI.Setup(objective, state);
+            foreach (Transform child in objectivesParent)
+                Destroy(child.gameObject);
+
+            foreach (var objective in quest.objectives)
+            {
+                var objUI = Instantiate(objectivePrefab, objectivesParent);
+                var state = qm.GetObjectiveState(quest.questID, objective.objectiveID);
+                objUI.Setup(objective, state);
+            }
         }
 
         bool isActive = qm.IsQuestActive(quest.questID);
@@ -226,6 +239,8 @@ public class QuestUI : MonoBehaviour
             return;
 
         QuestManager.Instance.AbandonQuest(selectedQuest);
+
+        selectedQuest = null;
         RefreshQuestLog();
 
         if (questDetailsPanel != null)
@@ -244,6 +259,8 @@ public class QuestUI : MonoBehaviour
     void OnQuestStarted(QuestData quest) => RefreshQuestLog();
 
     void OnQuestCompleted(QuestData quest) => RefreshQuestLog();
+
+    void OnQuestAbandoned(QuestData quest) => RefreshQuestLog();
 
     void OnObjectiveUpdated(QuestData quest, QuestObjective objective) => RefreshDetails(quest);
 

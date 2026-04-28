@@ -9,6 +9,7 @@ public class QuestManager : MonoBehaviour
     public event Action<QuestData> OnQuestStarted;
     public event Action<QuestData> OnQuestCompleted;
     public event Action<QuestData> OnQuestFailed;
+    public event Action<QuestData> OnQuestAbandoned;
     public event Action<QuestData, QuestObjective> OnObjectiveUpdated;
     public event Action<QuestData, QuestObjective> OnObjectiveCompleted;
     public event Action<QuestData> OnTrackingToggleRequested;
@@ -22,6 +23,7 @@ public class QuestManager : MonoBehaviour
     private readonly Dictionary<string, float> questTimers = new();
     private readonly List<string> expiredQuests = new();
     private readonly List<string> timerKeys = new();
+    private readonly List<QuestData> activeQuestBuffer = new();
 
     [Header("Available Quests")]
     public QuestData[] allQuests;
@@ -41,12 +43,12 @@ public class QuestManager : MonoBehaviour
             Destroy(gameObject);
             return;
         }
+
+        OnReady?.Invoke();
     }
 
     void Start()
     {
-        OnReady?.Invoke();
-
         if (CombatManager.Instance != null)
             CombatManager.Instance.OnCombatVictory += OnCombatVictory;
 
@@ -123,6 +125,12 @@ public class QuestManager : MonoBehaviour
             if (quest != null)
                 FailQuest(quest);
         }
+    }
+
+    void RefreshActiveQuestBuffer()
+    {
+        activeQuestBuffer.Clear();
+        activeQuestBuffer.AddRange(activeQuestsByID.Values);
     }
 
     public bool CanStartQuest(QuestData quest)
@@ -203,9 +211,8 @@ public class QuestManager : MonoBehaviour
         else
         {
             OnObjectiveUpdated?.Invoke(quest, objective);
+            SaveSystem.SaveGame();
         }
-
-        SaveSystem.SaveGame();
     }
 
     void CompleteObjective(QuestData quest, QuestObjective objective, ObjectiveRuntimeState objState)
@@ -220,6 +227,8 @@ public class QuestManager : MonoBehaviour
 
         if (allComplete)
             CompleteQuest(quest);
+        else
+            SaveSystem.SaveGame();
     }
 
     public void CompleteQuest(QuestData quest)
@@ -295,6 +304,7 @@ public class QuestManager : MonoBehaviour
         activeQuestsByID.Remove(quest.questID);
         questTimers.Remove(quest.questID);
         runtimeStates.Remove(quest.questID);
+        OnQuestAbandoned?.Invoke(quest);
         Debug.Log($"Quest abandoned: {quest.questName}");
         SaveSystem.SaveGame();
     }
@@ -304,7 +314,9 @@ public class QuestManager : MonoBehaviour
         if (killedEnemy == null)
             return;
 
-        foreach (var quest in activeQuestsByID.Values.ToList())
+        RefreshActiveQuestBuffer();
+
+        foreach (var quest in activeQuestBuffer)
         {
             foreach (var objective in quest.objectives)
             {
@@ -322,8 +334,9 @@ public class QuestManager : MonoBehaviour
     void CheckCollectObjectives()
     {
         bool dirty = false;
+        RefreshActiveQuestBuffer();
 
-        foreach (var quest in activeQuestsByID.Values.ToList())
+        foreach (var quest in activeQuestBuffer)
         {
             foreach (var objective in quest.objectives)
             {
@@ -368,7 +381,9 @@ public class QuestManager : MonoBehaviour
 
     void CheckSpendObjectives(CurrencyType type, int amount)
     {
-        foreach (var quest in activeQuestsByID.Values.ToList())
+        RefreshActiveQuestBuffer();
+
+        foreach (var quest in activeQuestBuffer)
         {
             foreach (var objective in quest.objectives)
             {
@@ -389,7 +404,9 @@ public class QuestManager : MonoBehaviour
         {
             activeQuestIDs = activeQuestsByID.Keys.ToList(),
             completedQuestIDs = completedQuestIDs.ToList(),
-            runtimeStates = runtimeStates.Values.ToList()
+            runtimeStates = runtimeStates.Values.ToList(),
+            questTimerKeys = new List<string>(),
+            questTimerValues = new List<float>()
         };
 
         foreach (var kvp in questTimers)
@@ -406,6 +423,12 @@ public class QuestManager : MonoBehaviour
     {
         if (data == null)
             return;
+
+        if (allQuests == null || allQuests.Length == 0)
+        {
+            Debug.LogError("[QuestManager] allQuests atanmamış, save data yüklenemedi.");
+            return;
+        }
 
         activeQuestsByID.Clear();
         completedQuests.Clear();
@@ -434,8 +457,9 @@ public class QuestManager : MonoBehaviour
                 runtimeStates[state.questID] = state;
             }
 
-        for (int i = 0; i < data.questTimerKeys.Count; i++)
-            questTimers[data.questTimerKeys[i]] = data.questTimerValues[i];
+        if (data.questTimerKeys != null && data.questTimerValues != null)
+            for (int i = 0; i < data.questTimerKeys.Count; i++)
+                questTimers[data.questTimerKeys[i]] = data.questTimerValues[i];
 
         OnTrackedQuestsLoaded?.Invoke(data.trackedQuestIDs);
     }
@@ -452,7 +476,7 @@ public class QuestManager : MonoBehaviour
 
     public List<QuestData> GetCompletedQuests() => new(completedQuests);
 
-    public List<QuestData> GetAvailableQuests() => allQuests.Where(CanStartQuest).ToList();
+    public List<QuestData> GetAvailableQuests() => allQuests?.Where(CanStartQuest).ToList() ?? new();
 
     public float GetQuestTimeRemaining(string questID) => questTimers.TryGetValue(questID, out float t) ? t : 0f;
 
