@@ -66,6 +66,9 @@ public class QuestTrackerUI : MonoBehaviour
             QuestManager.Instance.OnQuestCompleted -= OnQuestCompleted;
             QuestManager.Instance.OnObjectiveUpdated -= OnObjectiveUpdated;
             QuestManager.Instance.OnObjectiveCompleted -= OnObjectiveCompleted;
+            QuestManager.Instance.OnTrackingToggleRequested -= OnTrackingToggleRequested;
+            QuestManager.Instance.OnSaveDataRequested -= OnSaveDataRequested;
+            QuestManager.Instance.OnTrackedQuestsLoaded -= OnTrackedQuestsLoaded;
             isSubscribed = false;
         }
 
@@ -80,6 +83,9 @@ public class QuestTrackerUI : MonoBehaviour
             QuestManager.Instance.OnQuestCompleted += OnQuestCompleted;
             QuestManager.Instance.OnObjectiveUpdated += OnObjectiveUpdated;
             QuestManager.Instance.OnObjectiveCompleted += OnObjectiveCompleted;
+            QuestManager.Instance.OnTrackingToggleRequested += OnTrackingToggleRequested;
+            QuestManager.Instance.OnSaveDataRequested += OnSaveDataRequested;
+            QuestManager.Instance.OnTrackedQuestsLoaded += OnTrackedQuestsLoaded;
             isSubscribed = true;
             UpdateTracker();
         }
@@ -99,6 +105,23 @@ public class QuestTrackerUI : MonoBehaviour
     void OnObjectiveUpdated(QuestData quest, QuestObjective objective) => RefreshEntries();
 
     void OnObjectiveCompleted(QuestData quest, QuestObjective objective) => RefreshEntries();
+
+    void OnTrackingToggleRequested(QuestData quest) => ToggleQuest(quest);
+
+    void OnSaveDataRequested(QuestSaveData data)
+    {
+        data.trackedQuestIDs = new List<string>(trackedQuestIDs);
+    }
+
+    void OnTrackedQuestsLoaded(List<string> questIDs)
+    {
+        if (questIDs == null)
+            return;
+
+        var qm = QuestManager.Instance;
+        trackedQuestIDs = new HashSet<string>(questIDs.Where(id => qm != null && qm.GetActiveQuest(id) != null).Take(maxTrackedQuests));
+        UpdateTracker();
+    }
 
     public bool IsTracked(string questID) => trackedQuestIDs.Contains(questID);
 
@@ -202,11 +225,4 @@ public class QuestTrackerUI : MonoBehaviour
     }
 
     public List<string> GetTrackedQuests() => new(trackedQuestIDs);
-
-    public void SetTrackedQuests(List<string> questIDs)
-    {
-        var qm = QuestManager.Instance;
-        trackedQuestIDs = new HashSet<string>(questIDs.Where(id => qm != null && qm.GetActiveQuest(id) != null).Take(maxTrackedQuests));
-        UpdateTracker();
-    }
 }
