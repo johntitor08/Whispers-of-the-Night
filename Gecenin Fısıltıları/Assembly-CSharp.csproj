@@ -82,7 +82,6 @@
     <Compile Include="Assets\Script\Core\Dialogue\DialogueTrigger.cs" />
     <Compile Include="Assets\Script\Core\TimePhase\PhaseVisuals.cs" />
     <Compile Include="Assets\Script\Core\Equipment\Fusion\FusionManager.cs" />
-    <Compile Include="Assets\Script\Menu\SettingsManager.cs" />
     <Compile Include="Assets\Script\Core\Quest\RewardItemUI.cs" />
     <Compile Include="Assets\Script\Core\Stat\IStatOwner.cs" />
     <Compile Include="Assets\Script\Core\Equipment\EquipmentUI.cs" />
@@ -100,10 +99,12 @@
     <Compile Include="Assets\TextMesh Pro\Examples &amp; Extras\Scripts\TMP_ExampleScript_01.cs" />
     <Compile Include="Assets\TextMesh Pro\Examples &amp; Extras\Scripts\TMPro_InstructionOverlay.cs" />
     <Compile Include="Assets\Script\Core\Quest\QuestTrackerUI.cs" />
+    <Compile Include="Assets\Script\Core\Save - Load\SaveUI.cs" />
     <Compile Include="Assets\TextMesh Pro\Examples &amp; Extras\Scripts\VertexShakeB.cs" />
     <Compile Include="Assets\Script\Core\Quest\QuestTrackerEntry.cs" />
     <Compile Include="Assets\TextMesh Pro\Examples &amp; Extras\Scripts\VertexJitter.cs" />
     <Compile Include="Assets\Script\Core\TimePhase\TimeUI.cs" />
+    <Compile Include="Assets\Script\Core\Menu\GameMenuManager.cs" />
     <Compile Include="Assets\Script\Core\Equipment\EquipmentData.cs" />
     <Compile Include="Assets\TextMesh Pro\Examples &amp; Extras\Scripts\TMP_UiFrameRateCounter.cs" />
     <Compile Include="Assets\Script\Core\Minigame\Puzzle\PuzzleImageSelector.cs" />
@@ -116,7 +117,6 @@
     <Compile Include="Assets\Script\Core\Stat\StatsBase.cs" />
     <Compile Include="Assets\TextMesh Pro\Examples &amp; Extras\Scripts\TMP_TextSelector_B.cs" />
     <Compile Include="Assets\Script\Core\Inventory\WorldItem.cs" />
-    <Compile Include="Assets\Script\Menu\ConfirmationDialog.cs" />
     <Compile Include="Assets\TextMesh Pro\Examples &amp; Extras\Scripts\SkewTextExample.cs" />
     <Compile Include="Assets\Script\Core\Inventory\ItemDetailPanel.cs" />
     <Compile Include="Assets\TextMesh Pro\Examples &amp; Extras\Scripts\WarpTextExample.cs" />
@@ -129,9 +129,11 @@
     <Compile Include="Assets\Script\Core\TimePhase\PhaseMusic.cs" />
     <Compile Include="Assets\Script\Core\Quest\QuestMarker.cs" />
     <Compile Include="Assets\Script\Core\Currency\CurrencyUI.cs" />
+    <Compile Include="Assets\Script\Core\Save - Load\SaveSlotUI.cs" />
     <Compile Include="Assets\Script\Core\Inventory\ItemTooltip.cs" />
     <Compile Include="Assets\Script\Core\Inventory\LootNotification.cs" />
     <Compile Include="Assets\TextMesh Pro\Examples &amp; Extras\Scripts\TMP_TextInfoDebugTool.cs" />
+    <Compile Include="Assets\Script\Core\Menu\MainMenuManager.cs" />
     <Compile Include="Assets\Script\Core\Save - Load\SaveData.cs" />
     <Compile Include="Assets\Script\Core\Name\NameValidator.cs" />
     <Compile Include="Assets\TextMesh Pro\Examples &amp; Extras\Scripts\VertexShakeA.cs" />
@@ -155,6 +157,7 @@
     <Compile Include="Assets\Script\Core\Equipment\Fusion\FusionUI.cs" />
     <Compile Include="Assets\Script\Core\Stat\EnemyStats.cs" />
     <Compile Include="Assets\Script\Core\UIEffect\CircleOutlineOnHit.cs" />
+    <Compile Include="Assets\Script\Core\Menu\SettingsManager.cs" />
     <Compile Include="Assets\Script\Core\Name\GameStartNameInput.cs" />
     <Compile Include="Assets\Script\Core\Currency\CurrencyConverter.cs" />
     <Compile Include="Assets\TextMesh Pro\Examples &amp; Extras\Scripts\TMP_DigitValidator.cs" />
@@ -170,7 +173,7 @@
     <Compile Include="Assets\TextMesh Pro\Examples &amp; Extras\Scripts\Benchmark03.cs" />
     <Compile Include="Assets\Script\Core\Combat\StatusEffect\StatusEffectManager.cs" />
     <Compile Include="Assets\Script\Core\Profile\ProfileManager.cs" />
-    <Compile Include="Assets\Script\Menu\MenuManager.cs" />
+    <Compile Include="Assets\Script\Core\Menu\ConfirmationDialog.cs" />
     <Compile Include="Assets\Script\Core\Currency\CurrencyReward.cs" />
     <Compile Include="Assets\Script\Core\Shop - Market\SellUI.cs" />
     <Compile Include="Assets\Script\Core\Currency\CurrencyNotificationUI.cs" />
