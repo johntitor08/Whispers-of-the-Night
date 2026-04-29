@@ -64,15 +64,19 @@
     <Compile Include="Assets\Script\Core\Combat\StatusEffect\StatusEffectIcon.cs" />
     <Compile Include="Assets\Script\Core\Combat\StatusEffect\StatusEffectType.cs" />
     <Compile Include="Assets\Script\Core\Dialogue\DialogueManager.cs" />
+    <Compile Include="Assets\Script\Core\Minigame\Puzzle Game\PuzzleMainMenu.cs" />
+    <Compile Include="Assets\Script\Core\Minigame\Drawing App\Scripts\Core\BrushSettings.cs" />
     <Compile Include="Assets\Script\Core\Quest\QuestGiver.cs" />
     <Compile Include="Assets\Script\Core\TimePhase\TimePhaseManager.cs" />
-    <Compile Include="Assets\Script\Core\Minigame\Puzzle\GameUI.cs" />
     <Compile Include="Assets\Script\SceneEvent.cs" />
+    <Compile Include="Assets\Script\Core\Minigame\Drawing App\Scripts\IO\SaveManager.cs" />
+    <Compile Include="Assets\Script\Core\Minigame\Puzzle Game\PuzzleManager.cs" />
     <Compile Include="Assets\Script\Core\Inventory\LootNotificationUI.cs" />
     <Compile Include="Assets\Script\Core\Quest\QuestObjective.cs" />
     <Compile Include="Assets\Script\Core\Equipment\EquipmentSetBonus.cs" />
     <Compile Include="Assets\Script\Core\Quest\QuestManager.cs" />
     <Compile Include="Assets\Script\Core\Currency\CurrencyManager.cs" />
+    <Compile Include="Assets\Script\Core\Minigame\Drawing App\Scripts\UI\LayerPanelUI.cs" />
     <Compile Include="Assets\Script\Core\Currency\CurrencyPickup.cs" />
     <Compile Include="Assets\Script\Core\Scenario\ScenarioManager.cs" />
     <Compile Include="Assets\Script\Core\TimePhase\PhaseLockedObject.cs" />
@@ -86,8 +90,10 @@
     <Compile Include="Assets\Script\Core\Stat\IStatOwner.cs" />
     <Compile Include="Assets\Script\Core\Equipment\EquipmentUI.cs" />
     <Compile Include="Assets\Script\Core\Shop - Market\MarketUI.cs" />
+    <Compile Include="Assets\Script\Core\Minigame\Drawing App\Scripts\Tools\FillTool.cs" />
     <Compile Include="Assets\Script\Core\Currency\CurrencyShop.cs" />
     <Compile Include="Assets\Script\Core\UIEffect\UIHoverRegion.cs" />
+    <Compile Include="Assets\Script\Core\Minigame\Drawing App\Scripts\Core\LayerManager.cs" />
     <Compile Include="Assets\Script\Core\Combat\CombatActionButton.cs" />
     <Compile Include="Assets\Script\Core\Quest\QuestSlotUI.cs" />
     <Compile Include="Assets\Script\Core\Combat\CombatManager.cs" />
@@ -101,16 +107,15 @@
     <Compile Include="Assets\Script\Core\Quest\QuestTrackerUI.cs" />
     <Compile Include="Assets\Script\Core\Save - Load\SaveUI.cs" />
     <Compile Include="Assets\TextMesh Pro\Examples &amp; Extras\Scripts\VertexShakeB.cs" />
+    <Compile Include="Assets\Script\Core\Minigame\Drawing App\Scripts\Tools\EyedropperTool.cs" />
     <Compile Include="Assets\Script\Core\Quest\QuestTrackerEntry.cs" />
     <Compile Include="Assets\TextMesh Pro\Examples &amp; Extras\Scripts\VertexJitter.cs" />
     <Compile Include="Assets\Script\Core\TimePhase\TimeUI.cs" />
     <Compile Include="Assets\Script\Core\Menu\GameMenuManager.cs" />
     <Compile Include="Assets\Script\Core\Equipment\EquipmentData.cs" />
     <Compile Include="Assets\TextMesh Pro\Examples &amp; Extras\Scripts\TMP_UiFrameRateCounter.cs" />
-    <Compile Include="Assets\Script\Core\Minigame\Puzzle\PuzzleImageSelector.cs" />
     <Compile Include="Assets\Script\Core\TimePhase\PhaseDebug.cs" />
     <Compile Include="Assets\Script\Core\Save - Load\StoryFlags.cs" />
-    <Compile Include="Assets\Script\Core\Minigame\Puzzle\PuzzleMainMenu.cs" />
     <Compile Include="Assets\TextMesh Pro\Examples &amp; Extras\Scripts\VertexZoom.cs" />
     <Compile Include="Assets\Script\Core\Currency\CurrencyType.cs" />
     <Compile Include="Assets\Script\Core\Equipment\Fusion\FusionRecipe.cs" />
@@ -127,13 +132,16 @@
     <Compile Include="Assets\Script\Core\Combat\CombatTrigger.cs" />
     <Compile Include="Assets\Script\Core\Currency\CurrencyShopItem.cs" />
     <Compile Include="Assets\Script\Core\TimePhase\PhaseMusic.cs" />
+    <Compile Include="Assets\Script\Core\Minigame\Drawing App\Scripts\UI\UIManager.cs" />
     <Compile Include="Assets\Script\Core\Quest\QuestMarker.cs" />
     <Compile Include="Assets\Script\Core\Currency\CurrencyUI.cs" />
     <Compile Include="Assets\Script\Core\Save - Load\SaveSlotUI.cs" />
+    <Compile Include="Assets\Script\Core\Minigame\Drawing App\Scripts\Audio\AudioManager.cs" />
     <Compile Include="Assets\Script\Core\Inventory\ItemTooltip.cs" />
     <Compile Include="Assets\Script\Core\Inventory\LootNotification.cs" />
     <Compile Include="Assets\TextMesh Pro\Examples &amp; Extras\Scripts\TMP_TextInfoDebugTool.cs" />
     <Compile Include="Assets\Script\Core\Menu\MainMenuManager.cs" />
+    <Compile Include="Assets\Script\Core\Minigame\Drawing App\Scripts\Core\DrawingCanvas.cs" />
     <Compile Include="Assets\Script\Core\Save - Load\SaveData.cs" />
     <Compile Include="Assets\Script\Core\Name\NameValidator.cs" />
     <Compile Include="Assets\TextMesh Pro\Examples &amp; Extras\Scripts\VertexShakeA.cs" />
@@ -149,7 +157,6 @@
     <Compile Include="Assets\Script\Core\Shop - Market\ShopItemData.cs" />
     <Compile Include="Assets\TextMesh Pro\Examples &amp; Extras\Scripts\Benchmark01_UGUI.cs" />
     <Compile Include="Assets\TextMesh Pro\Examples &amp; Extras\Scripts\SimpleScript.cs" />
-    <Compile Include="Assets\Script\Core\Minigame\Puzzle\PuzzlePiece.cs" />
     <Compile Include="Assets\TextMesh Pro\Examples &amp; Extras\Scripts\Benchmark04.cs" />
     <Compile Include="Assets\Script\Core\TimePhase\TimeDebugPanel.cs" />
     <Compile Include="Assets\Script\Core\Inventory\ItemType.cs" />
@@ -157,6 +164,7 @@
     <Compile Include="Assets\Script\Core\Equipment\Fusion\FusionUI.cs" />
     <Compile Include="Assets\Script\Core\Stat\EnemyStats.cs" />
     <Compile Include="Assets\Script\Core\UIEffect\CircleOutlineOnHit.cs" />
+    <Compile Include="Assets\Script\Core\Minigame\Drawing App\Scripts\Tools\ShapeTool.cs" />
     <Compile Include="Assets\Script\Core\Menu\SettingsManager.cs" />
     <Compile Include="Assets\Script\Core\Name\GameStartNameInput.cs" />
     <Compile Include="Assets\Script\Core\Currency\CurrencyConverter.cs" />
@@ -164,6 +172,7 @@
     <Compile Include="Assets\TextMesh Pro\Examples &amp; Extras\Scripts\TMP_FrameRateCounter.cs" />
     <Compile Include="Assets\TextMesh Pro\Examples &amp; Extras\Scripts\Benchmark01.cs" />
     <Compile Include="Assets\TextMesh Pro\Examples &amp; Extras\Scripts\TextMeshSpawner.cs" />
+    <Compile Include="Assets\Script\Core\Minigame\Drawing App\Scripts\Tools\BrushTool.cs" />
     <Compile Include="Assets\Script\Core\Equipment\EquipmentSlotUI.cs" />
     <Compile Include="Assets\Script\Core\UIEffect\RegionHighlighter.cs" />
     <Compile Include="Assets\Script\Core\Equipment\EquipmentSlot.cs" />
@@ -176,6 +185,7 @@
     <Compile Include="Assets\Script\Core\Menu\ConfirmationDialog.cs" />
     <Compile Include="Assets\Script\Core\Currency\CurrencyReward.cs" />
     <Compile Include="Assets\Script\Core\Shop - Market\SellUI.cs" />
+    <Compile Include="Assets\Script\Core\Minigame\Puzzle Game\GameUI.cs" />
     <Compile Include="Assets\Script\Core\Currency\CurrencyNotificationUI.cs" />
     <Compile Include="Assets\Script\NPCRoutine.cs" />
     <Compile Include="Assets\Script\Core\Equipment\EquipmentSetData.cs" />
@@ -190,12 +200,14 @@
     <Compile Include="Assets\Script\Core\Equipment\EquipmentInfoPanel.cs" />
     <Compile Include="Assets\TextMesh Pro\Examples &amp; Extras\Scripts\ObjectSpin.cs" />
     <Compile Include="Assets\TextMesh Pro\Examples &amp; Extras\Scripts\TMP_PhoneNumberValidator.cs" />
-    <Compile Include="Assets\Script\Core\Minigame\Puzzle\PuzzleManager.cs" />
+    <Compile Include="Assets\Script\Core\Minigame\Drawing App\Scripts\UI\ColorWheelUI.cs" />
     <Compile Include="Assets\Script\Core\Currency\DailyCurrencyReward.cs" />
     <Compile Include="Assets\TextMesh Pro\Examples &amp; Extras\Scripts\TextConsoleSimulator.cs" />
     <Compile Include="Assets\TextMesh Pro\Examples &amp; Extras\Scripts\TeleType.cs" />
     <Compile Include="Assets\TextMesh Pro\Examples &amp; Extras\Scripts\TMP_TextEventCheck.cs" />
     <Compile Include="Assets\Script\Core\Profile\ProfileUI.cs" />
+    <Compile Include="Assets\Script\Core\Minigame\Puzzle Game\PuzzleImageSelector.cs" />
+    <Compile Include="Assets\Script\Core\Minigame\Puzzle Game\PuzzlePiece.cs" />
     <Compile Include="Assets\Script\Core\UIEffect\ClickableIcon.cs" />
     <Compile Include="Assets\Script\Core\Shop - Market\ShopUI.cs" />
     <Compile Include="Assets\TextMesh Pro\Examples &amp; Extras\Scripts\TextMeshProFloatingText.cs" />
@@ -203,6 +215,7 @@
     <Compile Include="Assets\Script\Core\Combat\EnemyData.cs" />
     <Compile Include="Assets\Script\Core\Inventory\ItemData.cs" />
     <Compile Include="Assets\Script\Core\Profile\ProfileIconDatabase.cs" />
+    <Compile Include="Assets\Script\Core\Minigame\Drawing App\Scripts\IO\UndoRedoManager.cs" />
     <Compile Include="Assets\Script\Core\Quest\QuestUI.cs" />
   </ItemGroup>
   <ItemGroup>
@@ -1395,10 +1408,6 @@
     </Reference>
     <Reference Include="Unity.Services.Authentication">
       <HintPath>Library\ScriptAssemblies\Unity.Services.Authentication.dll</HintPath>
-      <Private>False</Private>
-    </Reference>
-    <Reference Include="Unity.Rider.Editor">
-      <HintPath>Library\ScriptAssemblies\Unity.Rider.Editor.dll</HintPath>
       <Private>False</Private>
     </Reference>
     <Reference Include="Unity.Toolchain.Linux-x86_64-Linux">
