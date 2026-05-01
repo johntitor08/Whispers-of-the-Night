@@ -171,6 +171,8 @@ MonoBehaviour:
   mainCamera: {fileID: 2128820643}
   nextPhaseButton: {fileID: 770706464}
   previousPhaseButton: {fileID: 770706463}
+  previousPhaseCostType: 0
+  previousPhaseCost: 50
 --- !u!1 &118747621 stripped
 GameObject:
   m_CorrespondingSourceObject: {fileID: 3981948439651841797, guid: c17ce82cd133ef94a9fc4fab844c0c13, type: 3}
@@ -1520,6 +1522,11 @@ Transform:
   m_Children: []
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!1 &1445289262 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 4013998661488613451, guid: 2ecee2062a0a3114584f7e28206efdb9, type: 3}
+  m_PrefabInstance: {fileID: 5597903074607904219}
+  m_PrefabAsset: {fileID: 0}
 --- !u!114 &1499985085 stripped
 MonoBehaviour:
   m_CorrespondingSourceObject: {fileID: 3880723362622358243, guid: a8b92d82e978fae488f4a6e62e46ca1b, type: 3}
@@ -1993,7 +2000,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::GameMenuManager
   pauseMenu: {fileID: 0}
-  settingsMenu: {fileID: 0}
+  settingsMenu: {fileID: 1445289262}
   resumeButton: {fileID: 0}
   settingsButton: {fileID: 0}
   mainMenuButton: {fileID: 0}
