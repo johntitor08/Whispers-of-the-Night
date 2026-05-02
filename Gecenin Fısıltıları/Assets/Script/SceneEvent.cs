@@ -368,6 +368,11 @@ public class SceneEvent : MonoBehaviour, IDialoguePanelAnimator
         bool showChar = index >= 8 && index <= 12;
         SetActive(charImage.gameObject, showChar);
 
+        if (index == 13)
+            hoverEffects[6].SetActive(true);
+        else
+            hoverEffects[6].SetActive(false);
+
         if (showChar)
         {
             RectTransform charRt = charImage.rectTransform;
@@ -725,6 +730,9 @@ public class SceneEvent : MonoBehaviour, IDialoguePanelAnimator
         if (hoverEffects[5] != null)
             hoverEffects[5].GetComponent<UIHoverRegion>().OnRegionClicked += StartCoachDialogue;
 
+        if (hoverEffects[6] != null)
+            hoverEffects[6].GetComponent<UIHoverRegion>().OnRegionClicked += SkipToNextDay;
+
         isHoverEffectsSubscribed = true;
     }
 
@@ -761,6 +769,9 @@ public class SceneEvent : MonoBehaviour, IDialoguePanelAnimator
 
         if (hoverEffects[5] != null)
             hoverEffects[5].GetComponent<UIHoverRegion>().OnRegionClicked -= StartCoachDialogue;
+
+        if (hoverEffects[6] != null)
+            hoverEffects[6].GetComponent<UIHoverRegion>().OnRegionClicked -= SkipToNextDay;
 
         isHoverEffectsSubscribed = false;
     }
@@ -875,6 +886,22 @@ public class SceneEvent : MonoBehaviour, IDialoguePanelAnimator
                 SetCharacter(8);
             }
         );
+    }
+
+    public void SkipToNextDay()
+    {
+        if (TimePhaseManager.Instance == null)
+            return;
+
+        while (TimePhaseManager.Instance.currentPhase != TimePhase.Night)
+        {
+            TimePhaseManager.Instance.NextPhase();
+        }
+
+        TimePhaseManager.Instance.NextPhase();
+
+        if (PlayerStats.Instance != null)
+            PlayerStats.Instance.FullRestore();
     }
 
     public void StartCashierDialogue()
