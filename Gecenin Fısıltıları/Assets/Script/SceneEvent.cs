@@ -167,12 +167,18 @@ public class SceneEvent : MonoBehaviour, IDialoguePanelAnimator
     {
         SubscribeDialogue();
         SubscribeHoverEffects();
+
+        if (TimePhaseManager.Instance != null)
+            TimePhaseManager.Instance.OnPhaseChanged += OnPhaseChanged;
     }
 
     void OnDisable()
     {
         UnsubscribeDialogue();
         UnsubscribeHoverEffects();
+
+        if (TimePhaseManager.Instance != null)
+            TimePhaseManager.Instance.OnPhaseChanged -= OnPhaseChanged;
     }
 
     void SetupIconButtons()
@@ -418,13 +424,18 @@ public class SceneEvent : MonoBehaviour, IDialoguePanelAnimator
 
     public void SetMap(int index)
     {
-        if (mapImage == null || index < 0 || index >= maps.Length || maps[index] == null)
+        if (mapImage == null)
             return;
 
-        mapImage.sprite = maps[index];
-        bool isModern = index == 0;
-        bool isFantasy = index == 1;
-        bool isCombat = index == 2;
+        int resolvedIndex = ResolveMapIndex(index);
+
+        if (resolvedIndex < 0 || resolvedIndex >= maps.Length || maps[resolvedIndex] == null)
+            return;
+
+        mapImage.sprite = maps[resolvedIndex];
+        bool isModern = resolvedIndex == 8 || resolvedIndex == 9 || resolvedIndex == 10;
+        bool isFantasy = resolvedIndex == 6 || resolvedIndex == 7 || resolvedIndex == 11;
+        bool isCombat = resolvedIndex == 13 || resolvedIndex == 19 || resolvedIndex == 20;
         SetActive(homeIcon, isModern);
         SetActive(marketIcon, isModern);
         SetActive(gymIcon, isModern);
@@ -436,6 +447,43 @@ public class SceneEvent : MonoBehaviour, IDialoguePanelAnimator
         SetActive(castleIcon, isFantasy);
         SetActive(arenaIcon, isFantasy);
         SetActive(combatIcon, isCombat);
+    }
+
+    private int ResolveMapIndex(int index)
+    {
+        TimePhase phase = TimePhaseManager.Instance != null ? TimePhaseManager.Instance.currentPhase : TimePhase.Morning;
+
+        if (index == 8 || index == 9 || index == 10)
+            return phase switch
+            {
+                TimePhase.Morning => 9,
+                TimePhase.Noon => 8,
+                TimePhase.Evening => 8,
+                TimePhase.Night => 10,
+                _ => 9
+            };
+
+        if (index == 6 || index == 7 || index == 11)
+            return phase switch
+            {
+                TimePhase.Morning => 6,
+                TimePhase.Noon => 7,
+                TimePhase.Evening => 7,
+                TimePhase.Night => 11,
+                _ => 6
+            };
+
+        if (index == 13 || index == 19 || index == 20)
+            return phase switch
+            {
+                TimePhase.Morning => 13,
+                TimePhase.Noon => 19,
+                TimePhase.Evening => 19,
+                TimePhase.Night => 20,
+                _ => 13
+            };
+
+        return index;
     }
 
     public void NextMap()
@@ -780,6 +828,12 @@ public class SceneEvent : MonoBehaviour, IDialoguePanelAnimator
     {
         if (go != null)
             go.SetActive(active);
+    }
+
+    private void OnPhaseChanged(TimePhase _)
+    {
+        if (mapPanel != null && mapPanel.activeSelf)
+            SetMap(currentMapIndex);
     }
 
     IEnumerator FadeOutCharacter(float duration, DialogueNode endedNode = null)
