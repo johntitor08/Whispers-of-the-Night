@@ -24,7 +24,7 @@ MonoBehaviour:
   m_MinSize: {x: 300, y: 112}
   m_MaxSize: {x: 24288, y: 16192}
   vertical: 0
-  controlID: 73
+  controlID: 4618
   draggingID: 0
 --- !u!114 &2
 MonoBehaviour:
@@ -47,9 +47,9 @@ MonoBehaviour:
     m_TextWithWhitespace: "Game\u200B"
   m_Pos:
     serializedVersion: 2
-    x: 320
+    x: 319
     y: 79
-    width: 1182
+    width: 1183
     height: 533
   m_SerializedDataModeController:
     m_DataMode: 0
@@ -97,7 +97,7 @@ MonoBehaviour:
     m_HSlider: 0
     m_VSlider: 0
     m_IgnoreScrollWheelUntilClicked: 0
-    m_EnableMouseInput: 1
+    m_EnableMouseInput: 0
     m_EnableSliderZoomHorizontal: 0
     m_EnableSliderZoomVertical: 0
     m_UniformScale: 1
@@ -106,23 +106,23 @@ MonoBehaviour:
       serializedVersion: 2
       x: 0
       y: 21
-      width: 1182
+      width: 1183
       height: 512
     m_Scale: {x: 0.47407407, y: 0.47407407}
-    m_Translation: {x: 591, y: 256}
+    m_Translation: {x: 591.5, y: 256}
     m_MarginLeft: 0
     m_MarginRight: 0
     m_MarginTop: 0
     m_MarginBottom: 0
     m_LastShownAreaInsideMargins:
       serializedVersion: 2
-      x: -1246.6406
+      x: -1247.6953
       y: -540
-      width: 2493.2812
+      width: 2495.3906
       height: 1080
     m_MinimalGUI: 1
   m_defaultScale: 0.47407407
-  m_LastWindowPixelSize: {x: 1182, y: 533}
+  m_LastWindowPixelSize: {x: 1183, y: 533}
   m_ClearInEditMode: 1
   m_NoCameraWarning: 1
   m_LowResolutionForAspectRatios: 01000000000000000000
@@ -153,7 +153,7 @@ MonoBehaviour:
   m_MinSize: {x: 200, y: 112}
   m_MaxSize: {x: 16192, y: 16192}
   vertical: 1
-  controlID: 74
+  controlID: 4619
   draggingID: 0
 --- !u!114 &4
 MonoBehaviour:
@@ -179,7 +179,7 @@ MonoBehaviour:
   m_MinSize: {x: 200, y: 56}
   m_MaxSize: {x: 16192, y: 8096}
   vertical: 0
-  controlID: 75
+  controlID: 4620
   draggingID: 0
 --- !u!114 &5
 MonoBehaviour:
@@ -198,10 +198,10 @@ MonoBehaviour:
     serializedVersion: 2
     x: 0
     y: 0
-    width: 320
+    width: 319
     height: 559
-  m_MinSize: {x: 201, y: 226}
-  m_MaxSize: {x: 4001, y: 4026}
+  m_MinSize: {x: 200, y: 200}
+  m_MaxSize: {x: 4000, y: 4000}
   m_ActualView: {fileID: 6}
   m_Panes:
   - {fileID: 6}
@@ -230,7 +230,7 @@ MonoBehaviour:
     serializedVersion: 2
     x: 0
     y: 79
-    width: 319
+    width: 318
     height: 533
   m_SerializedDataModeController:
     m_DataMode: 0
@@ -252,7 +252,16 @@ MonoBehaviour:
       m_LastClickedID:
         m_Data: 0
       m_ExpandedIDs:
+      - m_Data: -36494
+      - m_Data: -35462
+      - m_Data: -35336
+      - m_Data: -30052
+      - m_Data: -29032
+      - m_Data: -23706
+      - m_Data: -14698
+      - m_Data: -8592
       - m_Data: -1622
+      - m_Data: 69338
       m_RenameOverlay:
         m_UserAcceptedRename: 0
         m_Name: 
@@ -294,9 +303,9 @@ MonoBehaviour:
   m_Children: []
   m_Position:
     serializedVersion: 2
-    x: 320
+    x: 319
     y: 0
-    width: 1184
+    width: 1185
     height: 559
   m_MinSize: {x: 202, y: 226}
   m_MaxSize: {x: 4002, y: 4026}
@@ -328,9 +337,9 @@ MonoBehaviour:
     m_TextWithWhitespace: "Scene\u200B"
   m_Pos:
     serializedVersion: 2
-    x: 320
+    x: 319
     y: 79
-    width: 1182
+    width: 1183
     height: 533
   m_SerializedDataModeController:
     m_DataMode: 0
@@ -1000,9 +1009,9 @@ MonoBehaviour:
   m_AudioPlay: 0
   m_DebugDrawModesUseInteractiveLightBakingData: 0
   m_Position:
-    m_Target: {x: 0.5436098, y: -1.6312155, z: -2.1930687}
+    m_Target: {x: 811.81934, y: 500.81366, z: 5.0904264}
     speed: 2
-    m_Value: {x: 0.5436098, y: -1.6312155, z: -2.1930687}
+    m_Value: {x: 811.81934, y: 500.81366, z: 5.0904264}
   m_RenderMode: 0
   m_CameraMode:
     drawMode: 0
@@ -1053,9 +1062,9 @@ MonoBehaviour:
     speed: 2
     m_Value: {x: 0, y: 0, z: 0, w: 1}
   m_Size:
-    m_Target: 4.189235
+    m_Target: 612.8516
     speed: 2
-    m_Value: 4.189235
+    m_Value: 612.8516
   m_Ortho:
     m_Target: 1
     speed: 2
@@ -1207,7 +1216,7 @@ MonoBehaviour:
   m_Enabled: 1
   m_EditorHideFlags: 1
   m_Script: {fileID: 12006, guid: 0000000000000000e000000000000000, type: 0}
-  m_Name: ProjectBrowser
+  m_Name: UVCSWindow
   m_EditorClassIdentifier: 
   m_Children: []
   m_Position:
@@ -1216,15 +1225,15 @@ MonoBehaviour:
     y: 559
     width: 1504
     height: 374
-  m_MinSize: {x: 231, y: 276}
-  m_MaxSize: {x: 10001, y: 10026}
-  m_ActualView: {fileID: 11}
+  m_MinSize: {x: 601, y: 376}
+  m_MaxSize: {x: 4001, y: 4026}
+  m_ActualView: {fileID: 13}
   m_Panes:
   - {fileID: 11}
   - {fileID: 12}
   - {fileID: 13}
-  m_Selected: 0
-  m_LastSelected: 2
+  m_Selected: 2
+  m_LastSelected: 0
 --- !u!114 &11
 MonoBehaviour:
   m_ObjectHideFlags: 52
@@ -1274,7 +1283,7 @@ MonoBehaviour:
     m_SkipHidden: 1
     m_SearchArea: 1
     m_Folders:
-    - Assets
+    - Assets/Sprite/Map
     m_Globs: []
     m_ProductIds: 
     m_AnyWithAssetOrigin: 0
@@ -1284,21 +1293,22 @@ MonoBehaviour:
   m_ViewMode: 1
   m_StartGridSize: 60
   m_LastFolders:
-  - Assets
+  - Assets/Sprite/Map
   m_LastFoldersGridSize: 60
   m_LastProjectPath: "C:\\main\\Unity\\Whispers-of-the-Night\\Gecenin F\u0131s\u0131lt\u0131lar\u0131"
   m_LockTracker:
     m_IsLocked: 0
   m_LastLocalAssetsSearchArea: 1
   m_FolderTreeState:
-    scrollPos: {x: 0, y: 79}
+    scrollPos: {x: 0, y: 312}
     m_SelectedIDs:
-    - m_Data: 67212
+    - m_Data: 67360
     m_LastClickedID:
-      m_Data: 67212
+      m_Data: 67360
     m_ExpandedIDs:
     - m_Data: 0
-    - m_Data: 67212
+    - m_Data: 67256
+    - m_Data: 67336
     - m_Data: 1000000000
     - m_Data: 2147483647
     m_RenameOverlay:
@@ -1334,7 +1344,9 @@ MonoBehaviour:
       m_Data: 0
     m_ExpandedIDs:
     - m_Data: 0
-    - m_Data: 67212
+    - m_Data: 67256
+    - m_Data: 1000000000
+    - m_Data: 2147483647
     m_RenameOverlay:
       m_UserAcceptedRename: 0
       m_Name: 
@@ -1503,6 +1515,7 @@ MonoBehaviour:
     - m_Data: 60682
     - m_Data: 60680
     - m_Data: 60678
+    - m_Data: 68478
     m_RenameOverlay:
       m_UserAcceptedRename: 0
       m_Name: 
@@ -1629,8 +1642,8 @@ MonoBehaviour:
     y: 0
     width: 416
     height: 933
-  m_MinSize: {x: 276, y: 76}
-  m_MaxSize: {x: 4001, y: 4026}
+  m_MinSize: {x: 275, y: 50}
+  m_MaxSize: {x: 4000, y: 4000}
   m_ActualView: {fileID: 15}
   m_Panes:
   - {fileID: 15}
