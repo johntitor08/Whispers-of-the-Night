@@ -26,6 +26,8 @@ public class SceneEvent : MonoBehaviour, IDialoguePanelAnimator
     public static SceneEvent Instance { get; private set; }
     private SceneProgress progress = SceneProgress.Scene1;
     private int currentMapIndex = 0;
+    private int _validMapCursor = 0;
+    private static readonly int[] validMapIndices = { 6, 8, 13 };
     public ItemDatabase itemDatabase;
     private bool isDialogueSubscribed;
     private bool isHoverEffectsSubscribed;
@@ -147,6 +149,8 @@ public class SceneEvent : MonoBehaviour, IDialoguePanelAnimator
             SetBackground(0);
             SetCharacter(0);
         }
+
+        currentMapIndex = validMapIndices[0];
 
         SetupIconButtons();
         HideAllPanels();
@@ -371,6 +375,7 @@ public class SceneEvent : MonoBehaviour, IDialoguePanelAnimator
         SetActive(kitchenIcon, isHouse);
         SetActive(bathroomIcon, isHouse);
         SetActive(gardenIcon, isHouse);
+
         bool showChar = index >= 8 && index <= 12;
         SetActive(charImage.gameObject, showChar);
 
@@ -488,14 +493,22 @@ public class SceneEvent : MonoBehaviour, IDialoguePanelAnimator
 
     public void NextMap()
     {
-        currentMapIndex = (currentMapIndex + 1) % maps.Length;
+        _validMapCursor = (_validMapCursor + 1) % validMapIndices.Length;
+        currentMapIndex = validMapIndices[_validMapCursor];
         SetMap(currentMapIndex);
     }
 
     public void PreviousMap()
     {
-        currentMapIndex = (currentMapIndex - 1 + maps.Length) % maps.Length;
+        _validMapCursor = (_validMapCursor - 1 + validMapIndices.Length) % validMapIndices.Length;
+        currentMapIndex = validMapIndices[_validMapCursor];
         SetMap(currentMapIndex);
+    }
+
+    private void OnPhaseChanged(TimePhase _)
+    {
+        if (mapPanel != null && mapPanel.activeSelf)
+            SetMap(currentMapIndex);
     }
 
     public void SubscribeDialogue()
@@ -612,7 +625,6 @@ public class SceneEvent : MonoBehaviour, IDialoguePanelAnimator
             case SceneProgress.Scene5:
                 if (endedNode == sceneStartDialogueNodes[4])
                     TriggerScene6();
-
                 break;
 
             case SceneProgress.Scene6:
@@ -830,12 +842,6 @@ public class SceneEvent : MonoBehaviour, IDialoguePanelAnimator
             go.SetActive(active);
     }
 
-    private void OnPhaseChanged(TimePhase _)
-    {
-        if (mapPanel != null && mapPanel.activeSelf)
-            SetMap(currentMapIndex);
-    }
-
     IEnumerator FadeOutCharacter(float duration, DialogueNode endedNode = null)
     {
         if (charImage == null)
@@ -948,9 +954,7 @@ public class SceneEvent : MonoBehaviour, IDialoguePanelAnimator
             return;
 
         while (TimePhaseManager.Instance.currentPhase != TimePhase.Night)
-        {
             TimePhaseManager.Instance.NextPhase();
-        }
 
         TimePhaseManager.Instance.NextPhase();
 
@@ -958,30 +962,15 @@ public class SceneEvent : MonoBehaviour, IDialoguePanelAnimator
             PlayerStats.Instance.FullRestore();
     }
 
-    public void StartCashierDialogue()
-    {
-        TriggerMarketScene();
-    }
+    public void StartCashierDialogue() => TriggerMarketScene();
 
-    public void StartNunDialogue()
-    {
-        TriggerChurchScene();
-    }
+    public void StartNunDialogue() => TriggerChurchScene();
 
-    public void StartCoachDialogue()
-    {
-        TriggerGymScene();
-    }
+    public void StartCoachDialogue() => TriggerGymScene();
 
-    public void StartStepSisterDialogue()
-    {
-        TriggerHomeScene();
-    }
+    public void StartStepSisterDialogue() => TriggerHomeScene();
 
-    public void StartOfficerDialogue()
-    {
-        TriggerOfficeScene();
-    }
+    public void StartOfficerDialogue() => TriggerOfficeScene();
 
     public void TriggerHomeScene()
     {
