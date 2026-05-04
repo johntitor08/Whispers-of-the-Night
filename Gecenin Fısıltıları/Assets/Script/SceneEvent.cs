@@ -35,6 +35,7 @@ public class SceneEvent : MonoBehaviour, IDialoguePanelAnimator
     private readonly List<System.Action> _hoverHideActions = new();
     private Action<EnemyData> _currentVictoryHandler;
     private Action _currentDefeatHandler;
+    private Vector2 _officeIconDefaultPos;
 
     public SceneProgress Progress
     {
@@ -137,12 +138,18 @@ public class SceneEvent : MonoBehaviour, IDialoguePanelAnimator
 
         if (itemDatabase != null)
             itemDatabase.SetInstance();
+
+        if (officeIcon != null)
+            _officeIconDefaultPos = officeIcon.GetComponent<RectTransform>().anchoredPosition;
     }
 
     void Start()
     {
         if (DialogueManager.Instance != null)
             DialogueManager.Instance.PanelAnimator = this;
+
+        if (TimePhaseManager.Instance != null)
+            TimePhaseManager.Instance.OnPhaseChanged += OnPhaseChanged;
 
         if (!SaveSystem.IsLoading)
         {
@@ -151,7 +158,6 @@ public class SceneEvent : MonoBehaviour, IDialoguePanelAnimator
         }
 
         currentMapIndex = validMapIndices[0];
-
         SetupIconButtons();
         HideAllPanels();
         SubscribeDialogue();
@@ -375,7 +381,6 @@ public class SceneEvent : MonoBehaviour, IDialoguePanelAnimator
         SetActive(kitchenIcon, isHouse);
         SetActive(bathroomIcon, isHouse);
         SetActive(gardenIcon, isHouse);
-
         bool showChar = index >= 8 && index <= 12;
         SetActive(charImage.gameObject, showChar);
 
@@ -452,6 +457,27 @@ public class SceneEvent : MonoBehaviour, IDialoguePanelAnimator
         SetActive(castleIcon, isFantasy);
         SetActive(arenaIcon, isFantasy);
         SetActive(combatIcon, isCombat);
+
+        if (isModern)
+        {
+            TimePhase phase = TimePhaseManager.Instance != null ? TimePhaseManager.Instance.currentPhase : TimePhase.Morning;
+            UpdateModernIconStates(phase);
+        }
+    }
+
+    private void UpdateModernIconStates(TimePhase phase)
+    {
+        SetInteractable(homeIcon, true);
+        SetInteractable(marketIcon, phase == TimePhase.Morning || phase == TimePhase.Noon || phase == TimePhase.Evening);
+        SetInteractable(gymIcon, phase == TimePhase.Morning || phase == TimePhase.Noon || phase == TimePhase.Evening);
+        SetInteractable(officeIcon, phase == TimePhase.Noon || phase == TimePhase.Evening);
+        SetInteractable(churchIcon, phase == TimePhase.Morning || phase == TimePhase.Noon);
+
+        if (officeIcon != null && officeIcon.TryGetComponent<RectTransform>(out var rt))
+        {
+            bool isShifted = phase == TimePhase.Noon || phase == TimePhase.Evening;
+            rt.anchoredPosition = isShifted ? new Vector2(_officeIconDefaultPos.x - 75f, _officeIconDefaultPos.y) : _officeIconDefaultPos;
+        }
     }
 
     private int ResolveMapIndex(int index)
@@ -625,6 +651,7 @@ public class SceneEvent : MonoBehaviour, IDialoguePanelAnimator
             case SceneProgress.Scene5:
                 if (endedNode == sceneStartDialogueNodes[4])
                     TriggerScene6();
+
                 break;
 
             case SceneProgress.Scene6:
@@ -840,6 +867,17 @@ public class SceneEvent : MonoBehaviour, IDialoguePanelAnimator
     {
         if (go != null)
             go.SetActive(active);
+    }
+
+    static void SetInteractable(GameObject go, bool interactable)
+    {
+        if (go == null)
+            return;
+
+        Button btn = go.GetComponentInChildren<Button>();
+
+        if (btn != null)
+            btn.interactable = interactable;
     }
 
     IEnumerator FadeOutCharacter(float duration, DialogueNode endedNode = null)

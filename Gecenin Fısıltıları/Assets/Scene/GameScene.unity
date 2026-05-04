@@ -1874,6 +1874,12 @@ MonoBehaviour:
   - {fileID: 3525736853194771814, guid: 027f5eb42fa1648488f27bab4f8813f0, type: 3}
   - {fileID: -4110106714745966977, guid: 0b2ce50ec66469c4cb400d0621805c6b, type: 3}
   - {fileID: 8855186065855130246, guid: 2125c0ed2bfb0964ea6d03578d5dc3a5, type: 3}
+  - {fileID: -1221309880026041994, guid: a6d6ca9bc015f47408f361580781bffe, type: 3}
+  - {fileID: 6188817453537775699, guid: 20d1a53e0d0ab4144a54b3af50fc2c17, type: 3}
+  - {fileID: 8589839057727177171, guid: 64d6842f2dfbb054d8399c2ba46aaf7f, type: 3}
+  - {fileID: 8714479157904731521, guid: e0ec52c1ac7f3f74a9cc93d34ab3dbec, type: 3}
+  - {fileID: 7305971558320673734, guid: eaacf478217262e488c9628563cf0296, type: 3}
+  - {fileID: 8249181692344835557, guid: bd5d5ae037c26db40921a795814972ae, type: 3}
   charImage: {fileID: 1499985085}
   chars:
   - {fileID: 21300000, guid: 45b7eb0975c0f8b43ac8ec5f58c8ed9e, type: 3}
@@ -1931,7 +1937,7 @@ MonoBehaviour:
   inventoryPanel: {fileID: 6951560192318252924}
   shopPanel: {fileID: 2406450613633862526}
   mapPanel: {fileID: 4873696018651848880}
-  combatMapPanel: {fileID: 3118180884494587117}
+  combatMapPanel: {fileID: 0}
   equipmentPanel: {fileID: 6961252706512682384}
   coinPanel: {fileID: 4314447815532699382}
   houseIconsPanel: {fileID: 248846264}
@@ -4211,11 +4217,6 @@ PrefabInstance:
     m_AddedGameObjects: []
     m_AddedComponents: []
   m_SourcePrefab: {fileID: 100100000, guid: e0fb2df507f1b6f4cb3691baa627ac8a, type: 3}
---- !u!1 &3118180884494587117 stripped
-GameObject:
-  m_CorrespondingSourceObject: {fileID: 2578845211972289147, guid: e0fb2df507f1b6f4cb3691baa627ac8a, type: 3}
-  m_PrefabInstance: {fileID: 3118180884494587116}
-  m_PrefabAsset: {fileID: 0}
 --- !u!114 &3283747529055661323 stripped
 MonoBehaviour:
   m_CorrespondingSourceObject: {fileID: 8934332025946654872, guid: bc2436bd8d9a7904dae27d699b586547, type: 3}
@@ -4926,6 +4927,22 @@ PrefabInstance:
       propertyPath: m_Name
       value: MapCanvas
       objectReference: {fileID: 0}
+    - target: {fileID: 2565791549400953070, guid: c17ce82cd133ef94a9fc4fab844c0c13, type: 3}
+      propertyPath: m_OnClick.m_PersistentCalls.m_Calls.Array.data[0].m_Target
+      value: 
+      objectReference: {fileID: 2024474132}
+    - target: {fileID: 2565791549400953070, guid: c17ce82cd133ef94a9fc4fab844c0c13, type: 3}
+      propertyPath: m_OnClick.m_PersistentCalls.m_Calls.Array.data[1].m_Target
+      value: 
+      objectReference: {fileID: 2024474132}
+    - target: {fileID: 2565791549400953070, guid: c17ce82cd133ef94a9fc4fab844c0c13, type: 3}
+      propertyPath: m_OnClick.m_PersistentCalls.m_Calls.Array.data[0].m_MethodName
+      value: SetBackground
+      objectReference: {fileID: 0}
+    - target: {fileID: 2565791549400953070, guid: c17ce82cd133ef94a9fc4fab844c0c13, type: 3}
+      propertyPath: m_OnClick.m_PersistentCalls.m_Calls.Array.data[1].m_MethodName
+      value: HideAllPanels
+      objectReference: {fileID: 0}
     - target: {fileID: 2937287620810776142, guid: c17ce82cd133ef94a9fc4fab844c0c13, type: 3}
       propertyPath: m_OnClick.m_PersistentCalls.m_Calls.Array.size
       value: 1
@@ -5050,6 +5067,22 @@ PrefabInstance:
       propertyPath: m_OnClick.m_PersistentCalls.m_Calls.Array.data[2].m_Arguments.m_ObjectArgumentAssemblyTypeName
       value: UnityEngine.Object, UnityEngine
       objectReference: {fileID: 0}
+    - target: {fileID: 4765852697451036606, guid: c17ce82cd133ef94a9fc4fab844c0c13, type: 3}
+      propertyPath: m_OnClick.m_PersistentCalls.m_Calls.Array.data[0].m_Target
+      value: 
+      objectReference: {fileID: 2024474132}
+    - target: {fileID: 4765852697451036606, guid: c17ce82cd133ef94a9fc4fab844c0c13, type: 3}
+      propertyPath: m_OnClick.m_PersistentCalls.m_Calls.Array.data[1].m_Target
+      value: 
+      objectReference: {fileID: 2024474132}
+    - target: {fileID: 4765852697451036606, guid: c17ce82cd133ef94a9fc4fab844c0c13, type: 3}
+      propertyPath: m_OnClick.m_PersistentCalls.m_Calls.Array.data[0].m_MethodName
+      value: SetBackground
+      objectReference: {fileID: 0}
+    - target: {fileID: 4765852697451036606, guid: c17ce82cd133ef94a9fc4fab844c0c13, type: 3}
+      propertyPath: m_OnClick.m_PersistentCalls.m_Calls.Array.data[1].m_MethodName
+      value: HideAllPanels
+      objectReference: {fileID: 0}
     - target: {fileID: 5012281886084753389, guid: c17ce82cd133ef94a9fc4fab844c0c13, type: 3}
       propertyPath: m_OnClick.m_PersistentCalls.m_Calls.Array.data[0].m_Target
       value: 
@@ -5058,6 +5091,22 @@ PrefabInstance:
       propertyPath: m_OnClick.m_PersistentCalls.m_Calls.Array.data[1].m_Target
       value: 
       objectReference: {fileID: 2024474132}
+    - target: {fileID: 5064013190055755815, guid: c17ce82cd133ef94a9fc4fab844c0c13, type: 3}
+      propertyPath: m_OnClick.m_PersistentCalls.m_Calls.Array.data[0].m_Target
+      value: 
+      objectReference: {fileID: 2024474132}
+    - target: {fileID: 5064013190055755815, guid: c17ce82cd133ef94a9fc4fab844c0c13, type: 3}
+      propertyPath: m_OnClick.m_PersistentCalls.m_Calls.Array.data[1].m_Target
+      value: 
+      objectReference: {fileID: 2024474132}
+    - target: {fileID: 5064013190055755815, guid: c17ce82cd133ef94a9fc4fab844c0c13, type: 3}
+      propertyPath: m_OnClick.m_PersistentCalls.m_Calls.Array.data[0].m_MethodName
+      value: SetBackground
+      objectReference: {fileID: 0}
+    - target: {fileID: 5064013190055755815, guid: c17ce82cd133ef94a9fc4fab844c0c13, type: 3}
+      propertyPath: m_OnClick.m_PersistentCalls.m_Calls.Array.data[1].m_MethodName
+      value: HideAllPanels
+      objectReference: {fileID: 0}
     - target: {fileID: 5392412874593402118, guid: c17ce82cd133ef94a9fc4fab844c0c13, type: 3}
       propertyPath: m_OnClick.m_PersistentCalls.m_Calls.Array.size
       value: 1
@@ -5338,6 +5387,22 @@ PrefabInstance:
       propertyPath: m_OnClick.m_PersistentCalls.m_Calls.Array.data[2].m_Arguments.m_ObjectArgumentAssemblyTypeName
       value: UnityEngine.Object, UnityEngine
       objectReference: {fileID: 0}
+    - target: {fileID: 6146072171904023308, guid: c17ce82cd133ef94a9fc4fab844c0c13, type: 3}
+      propertyPath: m_OnClick.m_PersistentCalls.m_Calls.Array.data[0].m_Target
+      value: 
+      objectReference: {fileID: 2024474132}
+    - target: {fileID: 6146072171904023308, guid: c17ce82cd133ef94a9fc4fab844c0c13, type: 3}
+      propertyPath: m_OnClick.m_PersistentCalls.m_Calls.Array.data[1].m_Target
+      value: 
+      objectReference: {fileID: 2024474132}
+    - target: {fileID: 6146072171904023308, guid: c17ce82cd133ef94a9fc4fab844c0c13, type: 3}
+      propertyPath: m_OnClick.m_PersistentCalls.m_Calls.Array.data[0].m_MethodName
+      value: SetBackground
+      objectReference: {fileID: 0}
+    - target: {fileID: 6146072171904023308, guid: c17ce82cd133ef94a9fc4fab844c0c13, type: 3}
+      propertyPath: m_OnClick.m_PersistentCalls.m_Calls.Array.data[1].m_MethodName
+      value: HideAllPanels
+      objectReference: {fileID: 0}
     - target: {fileID: 6602123510224837005, guid: c17ce82cd133ef94a9fc4fab844c0c13, type: 3}
       propertyPath: m_OnClick.m_PersistentCalls.m_Calls.Array.size
       value: 3
@@ -5422,6 +5487,46 @@ PrefabInstance:
       propertyPath: m_OnClick.m_PersistentCalls.m_Calls.Array.data[2].m_Arguments.m_ObjectArgumentAssemblyTypeName
       value: UnityEngine.Object, UnityEngine
       objectReference: {fileID: 0}
+    - target: {fileID: 6822948389413309737, guid: c17ce82cd133ef94a9fc4fab844c0c13, type: 3}
+      propertyPath: m_OnClick.m_PersistentCalls.m_Calls.Array.data[0].m_Target
+      value: 
+      objectReference: {fileID: 2024474132}
+    - target: {fileID: 6822948389413309737, guid: c17ce82cd133ef94a9fc4fab844c0c13, type: 3}
+      propertyPath: m_OnClick.m_PersistentCalls.m_Calls.Array.data[1].m_Target
+      value: 
+      objectReference: {fileID: 2024474132}
+    - target: {fileID: 6822948389413309737, guid: c17ce82cd133ef94a9fc4fab844c0c13, type: 3}
+      propertyPath: m_OnClick.m_PersistentCalls.m_Calls.Array.data[0].m_MethodName
+      value: SetBackground
+      objectReference: {fileID: 0}
+    - target: {fileID: 6822948389413309737, guid: c17ce82cd133ef94a9fc4fab844c0c13, type: 3}
+      propertyPath: m_OnClick.m_PersistentCalls.m_Calls.Array.data[1].m_MethodName
+      value: HideAllPanels
+      objectReference: {fileID: 0}
+    - target: {fileID: 7156665505025410932, guid: c17ce82cd133ef94a9fc4fab844c0c13, type: 3}
+      propertyPath: m_OnClick.m_PersistentCalls.m_Calls.Array.data[0].m_Mode
+      value: 3
+      objectReference: {fileID: 0}
+    - target: {fileID: 7156665505025410932, guid: c17ce82cd133ef94a9fc4fab844c0c13, type: 3}
+      propertyPath: m_OnClick.m_PersistentCalls.m_Calls.Array.data[0].m_Target
+      value: 
+      objectReference: {fileID: 2024474132}
+    - target: {fileID: 7156665505025410932, guid: c17ce82cd133ef94a9fc4fab844c0c13, type: 3}
+      propertyPath: m_OnClick.m_PersistentCalls.m_Calls.Array.data[1].m_Target
+      value: 
+      objectReference: {fileID: 2024474132}
+    - target: {fileID: 7156665505025410932, guid: c17ce82cd133ef94a9fc4fab844c0c13, type: 3}
+      propertyPath: m_OnClick.m_PersistentCalls.m_Calls.Array.data[0].m_MethodName
+      value: SetBackground
+      objectReference: {fileID: 0}
+    - target: {fileID: 7156665505025410932, guid: c17ce82cd133ef94a9fc4fab844c0c13, type: 3}
+      propertyPath: m_OnClick.m_PersistentCalls.m_Calls.Array.data[1].m_MethodName
+      value: HideAllPanels
+      objectReference: {fileID: 0}
+    - target: {fileID: 7156665505025410932, guid: c17ce82cd133ef94a9fc4fab844c0c13, type: 3}
+      propertyPath: m_OnClick.m_PersistentCalls.m_Calls.Array.data[0].m_Arguments.m_IntArgument
+      value: 36
+      objectReference: {fileID: 0}
     - target: {fileID: 7272564416606173466, guid: c17ce82cd133ef94a9fc4fab844c0c13, type: 3}
       propertyPath: m_OnClick.m_PersistentCalls.m_Calls.Array.data[0].m_Target
       value: 
@@ -5430,6 +5535,22 @@ PrefabInstance:
       propertyPath: m_OnClick.m_PersistentCalls.m_Calls.Array.data[1].m_Target
       value: 
       objectReference: {fileID: 2024474132}
+    - target: {fileID: 7309010647672737752, guid: c17ce82cd133ef94a9fc4fab844c0c13, type: 3}
+      propertyPath: m_OnClick.m_PersistentCalls.m_Calls.Array.data[0].m_Target
+      value: 
+      objectReference: {fileID: 2024474132}
+    - target: {fileID: 7309010647672737752, guid: c17ce82cd133ef94a9fc4fab844c0c13, type: 3}
+      propertyPath: m_OnClick.m_PersistentCalls.m_Calls.Array.data[1].m_Target
+      value: 
+      objectReference: {fileID: 2024474132}
+    - target: {fileID: 7309010647672737752, guid: c17ce82cd133ef94a9fc4fab844c0c13, type: 3}
+      propertyPath: m_OnClick.m_PersistentCalls.m_Calls.Array.data[0].m_MethodName
+      value: SetBackground
+      objectReference: {fileID: 0}
+    - target: {fileID: 7309010647672737752, guid: c17ce82cd133ef94a9fc4fab844c0c13, type: 3}
+      propertyPath: m_OnClick.m_PersistentCalls.m_Calls.Array.data[1].m_MethodName
+      value: HideAllPanels
+      objectReference: {fileID: 0}
     - target: {fileID: 7468329964382392521, guid: c17ce82cd133ef94a9fc4fab844c0c13, type: 3}
       propertyPath: m_OnClick.m_PersistentCalls.m_Calls.Array.data[0].m_Target
       value: 
