@@ -95,13 +95,6 @@ public abstract class StatsBase : MonoBehaviour, IStatOwner
             return;
 
         int oldValue = stat.currentValue;
-
-        if (amount < 0 && type == StatType.Health && statusEffectManager != null)
-        {
-            float reduction = statusEffectManager.GetDamageReduction();
-            amount = Mathf.RoundToInt(amount * (1f - reduction));
-        }
-
         int maxValue = GetMaxValue(type, stat);
         stat.currentValue = Mathf.Clamp(stat.currentValue + amount, stat.minValue, maxValue);
 

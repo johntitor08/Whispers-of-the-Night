@@ -218,7 +218,7 @@ public class CombatManager : MonoBehaviour
             HandleOffensiveAction(action);
 
         OnCombatStateChanged?.Invoke();
-        Invoke(nameof(StartEnemyTurn), turnDelay);
+        StartCoroutine(DelayedCall(turnDelay, StartEnemyTurn));
     }
 
     private bool CanExecutePlayerAction(CombatAction action)
@@ -257,7 +257,7 @@ public class CombatManager : MonoBehaviour
 
         isPlayerTurn = false;
         OnTurnChanged?.Invoke(false);
-        Invoke(nameof(ExecuteEnemyAction), enemyActionDelay);
+        StartCoroutine(DelayedCall(enemyActionDelay, ExecuteEnemyAction));
     }
 
     private void HandleDefensiveAction(CombatAction action)
@@ -338,14 +338,21 @@ public class CombatManager : MonoBehaviour
         {
             Log($"Failed to flee! ({Mathf.RoundToInt(fleeChance * 100)}% chance)");
             OnCombatStateChanged?.Invoke();
-            Invoke(nameof(StartEnemyTurn), turnDelay);
+            StartCoroutine(DelayedCall(turnDelay, StartEnemyTurn));
         }
     }
 
     public float GetFleeChance()
     {
         int speed = PlayerStats != null ? PlayerStats.Get(StatType.Speed) : 0;
-        return Mathf.Clamp01(baseFleeChance + speed * fleeSpeedScaling);
+        float speedMultiplier = 1f;
+
+        if (PlayerBuffManager.Instance != null)
+            foreach (var buff in PlayerBuffManager.Instance.GetActiveBuffs())
+                if (buff.type == PlayerBuffManager.BuffType.Speed)
+                    speedMultiplier += buff.multiplier;
+
+        return Mathf.Clamp01(baseFleeChance + speed * fleeSpeedScaling * speedMultiplier);
     }
 
     private void FleeCombat()
@@ -421,11 +428,10 @@ public class CombatManager : MonoBehaviour
         if (!target.TryGetComponent<StatusEffectManager>(out var effects))
             return;
 
-        float roll = UnityEngine.Random.value;
-
-        if (stunEffect != null && roll < stunApplyChance)
+        if (stunEffect != null && UnityEngine.Random.value < stunApplyChance)
             effects.ApplyEffect(stunEffect);
-        else if (poisonEffect != null && roll < poisonApplyChance)
+
+        if (poisonEffect != null && UnityEngine.Random.value < poisonApplyChance)
             effects.ApplyEffect(poisonEffect);
     }
 
@@ -476,7 +482,7 @@ public class CombatManager : MonoBehaviour
                 Log($"{currentEnemy.enemyName} is stunned and cannot act!");
                 DecayDefenseBonuses();
                 OnCombatStateChanged?.Invoke();
-                Invoke(nameof(StartPlayerTurn), turnDelay);
+                StartCoroutine(DelayedCall(turnDelay, StartPlayerTurn));
                 return;
             }
         }
@@ -495,7 +501,7 @@ public class CombatManager : MonoBehaviour
             return;
         }
 
-        Invoke(nameof(StartPlayerTurn), turnDelay);
+        StartCoroutine(DelayedCall(turnDelay, StartPlayerTurn));
     }
 
     private bool CanExecuteEnemyAction()
@@ -645,7 +651,22 @@ public class CombatManager : MonoBehaviour
         if (PlayerBuffs != null)
             damageReduction = PlayerBuffs.GetDamageReduction();
 
-        int damage = CalculateFinalDamage(baseDamage, defense, false, 0f, 1f);
+        float difficultyMultiplier = 1f;
+
+        if (SettingsManager.Instance != null)
+        {
+            float d = SettingsManager.Instance.GetDifficulty();
+
+            difficultyMultiplier = d switch
+            {
+                0 => 0.7f,
+                1 => 1.0f,
+                2 => 1.3f,
+                _ => 1.6f
+            };
+        }
+
+        int damage = CalculateFinalDamage(baseDamage, defense, false, 0f, difficultyMultiplier);
         damage = Mathf.RoundToInt(damage * (1f - damageReduction));
         return damage;
     }
@@ -879,6 +900,14 @@ public class CombatManager : MonoBehaviour
 
         if (!unlockedActions.Contains(action))
             unlockedActions.Add(action);
+    }
+
+    private IEnumerator DelayedCall(float delay, System.Action action)
+    {
+        yield return new WaitForSeconds(delay);
+
+        if (inCombat && !combatResolved)
+            action?.Invoke();
     }
 
     private void Log(string message)

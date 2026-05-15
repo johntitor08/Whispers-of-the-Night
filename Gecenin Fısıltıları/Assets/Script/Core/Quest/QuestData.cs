@@ -24,6 +24,7 @@ public class QuestData : ScriptableObject
     [Header("Dialogue")]
     public DialogueNode startDialogue;
     public DialogueNode progressDialogue;
+    public DialogueNode completionDialogue;
     public DialogueNode completeDialogue;
     public DialogueNode failureDialogue;
 

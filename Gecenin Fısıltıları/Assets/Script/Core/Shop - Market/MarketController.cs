@@ -5,7 +5,16 @@ public class MarketController : MonoBehaviour
     public GameObject marketClosedPanel;
     public static MarketController Instance;
 
-    void Awake() => Instance = this;
+    void Awake()
+    {
+        if (Instance != null && Instance != this)
+        {
+            Destroy(gameObject);
+            return;
+        }
+
+        Instance = this;
+    }
 
     void Start()
     {

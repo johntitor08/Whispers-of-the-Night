@@ -92,7 +92,7 @@ public class EquipmentInfoPanel : MonoBehaviour
         panel.SetActive(true);
         DisplayEquipment(instance);
         EquipmentInstance slotInst = EquipmentManager.Instance.GetEquipped(instance.baseData.slot);
-        bool isEquipped = slotInst != null && slotInst.baseData.itemID == instance.baseData.itemID;
+        bool isEquipped = slotInst != null && slotInst.baseData.itemID == instance.baseData.itemID && slotInst.upgradeLevel == instance.upgradeLevel;
         ConfigureButtons(isEquipped, instance);
         DisplayRequirements(instance.baseData);
         DisplayComparison(instance);
@@ -200,10 +200,9 @@ public class EquipmentInfoPanel : MonoBehaviour
 
     public void Equip()
     {
-        if (currentInstance == null || EquipmentManager.Instance == null || InventoryManager.Instance == null || !EquipmentManager.Instance.Equip(currentInstance))
+        if (currentInstance == null || EquipmentManager.Instance == null || !EquipmentManager.Instance.Equip(currentInstance))
             return;
 
-        InventoryManager.Instance.RemoveInstance(currentInstance, 1);
         Close();
     }
 

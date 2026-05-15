@@ -56,8 +56,13 @@ public class CombatTrigger : MonoBehaviour, IPointerClickHandler
         if (CombatManager.Instance == null || CombatManager.Instance.inCombat)
             return;
 
-        CombatManager.Instance.StartCombat(enemy);
         hasTriggered = true;
+        playerInRange = false;
+
+        if (interactionPrompt != null)
+            interactionPrompt.SetActive(false);
+
+        CombatManager.Instance.StartCombat(enemy);
         gameObject.SetActive(false);
     }
 }

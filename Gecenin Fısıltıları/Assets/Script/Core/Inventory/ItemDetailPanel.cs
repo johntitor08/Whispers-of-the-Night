@@ -160,7 +160,6 @@ public class ItemDetailPanel : MonoBehaviour
             else
                 Debug.LogError($"{currentItem.itemID} IsEquipment() true ama EquipmentData değil");
 
-            isProcessingUse = false;
             RefreshQuantity();
             return;
         }

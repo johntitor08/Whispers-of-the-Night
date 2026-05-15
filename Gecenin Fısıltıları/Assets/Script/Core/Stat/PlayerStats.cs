@@ -22,6 +22,11 @@ public class PlayerStats : StatsBase
     public float energyRegenRate = 0.2f;
     public float energyRegenDelay = 2f;
 
+    [Header("Save Debounce")]
+    public float regenSaveDebounceSeconds = 5f;
+    private float pendingSaveTime = -1f;
+    private bool hasPendingRegenSave = false;
+
     [Header("Combat")]
     public int baseDamage = 10;
     public float attackCooldown = 1f;
@@ -65,6 +70,12 @@ public class PlayerStats : StatsBase
     void Update()
     {
         HandleRegeneration();
+
+        if (hasPendingRegenSave && Time.time >= pendingSaveTime)
+        {
+            hasPendingRegenSave = false;
+            SaveSystem.SaveGame();
+        }
     }
 
     public override void Modify(StatType type, int amount, bool save = true)
@@ -181,8 +192,9 @@ public class PlayerStats : StatsBase
                 if (healthRemainder >= 1f)
                 {
                     int regen = Mathf.FloorToInt(healthRemainder);
-                    Modify(StatType.Health, regen, true);
+                    Modify(StatType.Health, regen, false);
                     healthRemainder -= regen;
+                    ScheduleRegenSave();
                 }
             }
         }
@@ -199,8 +211,9 @@ public class PlayerStats : StatsBase
                 if (energyRemainder >= 1f)
                 {
                     int regen = Mathf.FloorToInt(energyRemainder);
-                    Modify(StatType.Energy, regen, true);
+                    Modify(StatType.Energy, regen, false);
                     energyRemainder -= regen;
+                    ScheduleRegenSave();
                 }
             }
         }
@@ -237,6 +250,29 @@ public class PlayerStats : StatsBase
     public float GetHealthPercentage() => Get(StatType.MaxHealth) <= 0 ? 0f : (float)Get(StatType.Health) / Get(StatType.MaxHealth);
 
     public float GetEnergyPercentage() => Get(StatType.MaxEnergy) <= 0 ? 0f : (float)Get(StatType.Energy) / Get(StatType.MaxEnergy);
+
+    public float GetPowerScore()
+    {
+        float score = 0f;
+        score += Get(StatType.Strength) * 2.0f;
+        score += Get(StatType.Intelligence) * 1.8f;
+        score += Get(StatType.Defense) * 1.5f;
+        score += Get(StatType.MaxHealth) * 0.5f;
+        score += Get(StatType.Speed) * 1.2f;
+        score += Get(StatType.Luck) * 1.0f;
+        score += Get(StatType.Charisma) * 0.8f;
+
+        if (ProfileManager.Instance != null)
+            score += ProfileManager.Instance.profile.level * 5f;
+
+        return Mathf.Round(score);
+    }
+
+    void ScheduleRegenSave()
+    {
+        pendingSaveTime = Time.time + regenSaveDebounceSeconds;
+        hasPendingRegenSave = true;
+    }
 
     protected override void SaveStats()
     {

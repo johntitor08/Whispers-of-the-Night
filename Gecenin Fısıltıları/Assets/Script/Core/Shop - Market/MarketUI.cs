@@ -16,7 +16,7 @@ public class MarketUI : MonoBehaviour
 
     private void Update()
     {
-        if (!gameStarted)
+        if (!gameStarted || SaveSystem.IsLoading)
             return;
 
         if (Input.GetKeyDown(KeyCode.S))

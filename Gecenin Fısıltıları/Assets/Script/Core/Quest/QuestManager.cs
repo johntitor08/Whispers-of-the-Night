@@ -315,15 +315,18 @@ public class QuestManager : MonoBehaviour
                     continue;
 
                 int currentCount = InventoryManager.Instance.GetQuantity(objective.targetItem);
-                int delta = currentCount - state.currentProgress;
+                int required = objective.GetRequiredCount();
+                int newProgress = Mathf.Min(currentCount, required);
 
-                if (delta > 0)
+                if (newProgress > state.currentProgress)
+                {
+                    int delta = newProgress - state.currentProgress;
                     UpdateObjectiveProgress(quest.questID, objective.objectiveID, delta);
+                    var updatedState = GetObjectiveState(quest.questID, objective.objectiveID);
 
-                var updatedState = GetObjectiveState(quest.questID, objective.objectiveID);
-
-                if (updatedState.isCompleted && objective.consumeItems)
-                    InventoryManager.Instance.RemoveItem(objective.targetItem, objective.itemCount);
+                    if (updatedState.isCompleted && objective.consumeItems)
+                        InventoryManager.Instance.RemoveItem(objective.targetItem, objective.itemCount);
+                }
             }
         }
     }
@@ -361,7 +364,6 @@ public class QuestManager : MonoBehaviour
         }
 
         OnSaveDataRequested?.Invoke(data);
-
         return data;
     }
 
@@ -374,7 +376,6 @@ public class QuestManager : MonoBehaviour
         completedQuests.Clear();
         runtimeStates.Clear();
         questTimers.Clear();
-
         var questLookup = allQuests.ToDictionary(q => q.questID);
 
         foreach (var id in data.activeQuestIDs)

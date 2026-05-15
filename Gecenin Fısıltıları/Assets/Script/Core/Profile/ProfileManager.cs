@@ -129,10 +129,7 @@ public class ProfileManager : MonoBehaviour
 
     public bool PurchaseIcon(string iconID, int cost)
     {
-        if (profile.unlockedIconIDs.Contains(iconID))
-            return false;
-
-        if (!CurrencyManager.Instance.Spend(CurrencyType.Gold, cost))
+        if (profile.unlockedIconIDs.Contains(iconID) || !CurrencyManager.Instance.Spend(CurrencyType.Gold, cost))
             return false;
 
         profile.unlockedIconIDs.Add(iconID);

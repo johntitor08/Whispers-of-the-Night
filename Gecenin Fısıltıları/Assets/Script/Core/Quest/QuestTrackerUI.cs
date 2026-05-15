@@ -8,7 +8,6 @@ public class QuestTrackerUI : MonoBehaviour
     public static QuestTrackerUI Instance;
     private HashSet<string> trackedQuestIDs = new();
     private readonly Dictionary<string, QuestTrackerEntry> trackerEntries = new();
-    private readonly List<string> toRemove = new();
     private bool isSubscribed = false;
 
     [Header("Tracker")]
@@ -177,7 +176,7 @@ public class QuestTrackerUI : MonoBehaviour
 
     void UpdateTracker()
     {
-        toRemove.Clear();
+        var toRemove = new List<string>();
 
         foreach (var questID in trackerEntries.Keys)
             if (!trackedQuestIDs.Contains(questID))

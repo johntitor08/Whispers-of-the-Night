@@ -182,7 +182,7 @@ public class TimePhaseManager : MonoBehaviour
         }
 
         if (nextPhaseButton != null)
-            nextPhaseButton.interactable = currentPhase != TimePhase.Night;
+            nextPhaseButton.interactable = true;
     }
 
     public float GetPhaseProgress() => Mathf.Clamp01(phaseTimer / phaseDuration);

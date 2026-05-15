@@ -7,7 +7,6 @@ public static class SaveSystem
     public static SaveData CachedData;
     public static bool IsLoading { get; private set; }
     private static int activeSlot = 0;
-
     private static string SavePath => GetSavePath(activeSlot);
 
     private static string GetSavePath(int slotIndex)
@@ -53,7 +52,7 @@ public static class SaveSystem
     public static void SaveGame(int slotIndex)
     {
         SetActiveSlot(slotIndex);
-        SaveGame();
+        SaveGame(isManual: true);
     }
 
     public static void LoadGame(int slotIndex)
@@ -70,9 +69,9 @@ public static class SaveSystem
             File.Delete(SavePath);
     }
 
-    public static void SaveGame()
+    public static void SaveGame(bool isManual = false)
     {
-        if (IsLoading)
+        if (IsLoading || (!isManual && SettingsManager.Instance != null && !SettingsManager.Instance.IsAutosaveEnabled()))
             return;
 
         SaveData data = new()
@@ -202,9 +201,6 @@ public static class SaveSystem
         IsLoading = true;
         SceneManager.sceneLoaded += OnSceneLoaded;
         SceneManager.LoadScene(CachedData.currentScene);
-
-        if (ProfileUI.Instance != null)
-            ProfileUI.Instance.StartCoroutine(UpdateUIAfterLoad());
     }
 
     static System.Collections.IEnumerator UpdateUIAfterLoad()
@@ -248,6 +244,7 @@ public static class SaveSystem
                 profileIconID = "default"
             });
 
+        StoryFlags.Reset();
         StoryFlags.Load(data.storyFlags);
 
         if (SceneEvent.Instance != null)
@@ -360,12 +357,20 @@ public static class SaveSystem
 
         int sceneDialogueIndex = data.sceneProgress;
 
-        if (DialogueManager.Instance != null)
-            DialogueManager.Instance.StartCoroutine(ClearAndStartDialogue(sceneDialogueIndex));
-        else if (SceneEvent.Instance != null)
-            SceneEvent.Instance.StartCoroutine(ClearAndStartDialogue(sceneDialogueIndex));
-        else
+        try
+        {
+            if (DialogueManager.Instance != null)
+                DialogueManager.Instance.StartCoroutine(ClearAndStartDialogue(sceneDialogueIndex));
+            else if (SceneEvent.Instance != null)
+                SceneEvent.Instance.StartCoroutine(ClearAndStartDialogue(sceneDialogueIndex));
+            else
+                IsLoading = false;
+        }
+        catch
+        {
             IsLoading = false;
+            throw;
+        }
     }
 
     static System.Collections.IEnumerator ClearAndStartDialogue(int sceneDialogueIndex)

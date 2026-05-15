@@ -48,6 +48,7 @@ public class ProfileUI : MonoBehaviour
     public TextMeshProUGUI defenseText;
     public TextMeshProUGUI speedText;
     public TextMeshProUGUI luckText;
+    public TextMeshProUGUI powerScoreText;
 
     [Header("Stats Buttons")]
     public Button strengthIncrementButton;
@@ -133,6 +134,8 @@ public class ProfileUI : MonoBehaviour
         {
             EquipmentManager.Instance.OnEquipmentChanged -= RefreshEquipmentSlots;
             EquipmentManager.Instance.OnEquipmentChanged += RefreshEquipmentSlots;
+            EquipmentManager.Instance.OnEquipmentChanged -= RefreshPowerScore;
+            EquipmentManager.Instance.OnEquipmentChanged += RefreshPowerScore;
         }
         else
             EquipmentManager.OnReady += OnEquipmentManagerReady;
@@ -159,7 +162,10 @@ public class ProfileUI : MonoBehaviour
         ProfileManager.OnReady -= OnProfileManagerReady;
 
         if (EquipmentManager.Instance != null)
+        {
             EquipmentManager.Instance.OnEquipmentChanged -= RefreshEquipmentSlots;
+            EquipmentManager.Instance.OnEquipmentChanged -= RefreshPowerScore;
+        }
 
         EquipmentManager.OnReady -= OnEquipmentManagerReady;
 
@@ -314,6 +320,8 @@ public class ProfileUI : MonoBehaviour
         EquipmentManager.OnReady -= OnEquipmentManagerReady;
         EquipmentManager.Instance.OnEquipmentChanged -= RefreshEquipmentSlots;
         EquipmentManager.Instance.OnEquipmentChanged += RefreshEquipmentSlots;
+        EquipmentManager.Instance.OnEquipmentChanged -= RefreshPowerScore;
+        EquipmentManager.Instance.OnEquipmentChanged += RefreshPowerScore;
         SetupEquipmentSlots();
     }
 
@@ -421,6 +429,7 @@ public class ProfileUI : MonoBehaviour
         UpdateEnergyBar();
         RefreshAllStats();
         RefreshEquipmentSlots();
+        RefreshPowerScore();
     }
 
     public void RefreshProfile(PlayerProfile profile = null)
@@ -517,6 +526,7 @@ public class ProfileUI : MonoBehaviour
             StopCoroutine(existing);
 
         _pulseCoroutines[type] = StartCoroutine(PulseText(type, GetTextForStat(type)));
+        RefreshPowerScore();
     }
 
     TextMeshProUGUI GetTextForStat(StatType type) => type switch
@@ -571,6 +581,15 @@ public class ProfileUI : MonoBehaviour
 
         if (energyFillImage != null)
             energyFillImage.color = energyColor;
+    }
+
+    void RefreshPowerScore()
+    {
+        if (powerScoreText == null || PlayerStats.Instance == null)
+            return;
+
+        int score = (int)PlayerStats.Instance.GetPowerScore();
+        powerScoreText.text = $"Güç: {score}";
     }
 
     IEnumerator PulseText(StatType type, TextMeshProUGUI text)

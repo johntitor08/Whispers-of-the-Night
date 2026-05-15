@@ -65,8 +65,14 @@ public class ShopManager : MonoBehaviour
 
     public bool BuyItem(ShopItemData shopItem)
     {
-        if (!CanBuy(shopItem) || !shopItem.unlimitedStock && !TryReduceStock(shopItem.item.itemID) || !CurrencyManager.Instance.Spend(CurrencyType.Gold, shopItem.price))
+        if (!CanBuy(shopItem) || !CurrencyManager.Instance.Spend(CurrencyType.Gold, shopItem.price))
             return false;
+
+        if (!shopItem.unlimitedStock && !TryReduceStock(shopItem.item.itemID))
+        {
+            CurrencyManager.Instance.Add(CurrencyType.Gold, shopItem.price, false);
+            return false;
+        }
 
         InventoryManager.Instance.AddItem(shopItem.item, 1);
         SaveSystem.SaveGame();

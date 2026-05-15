@@ -26,7 +26,6 @@ public class SaveData
     public List<int> shopStockAmounts = new();
     public List<StatType> statTypes = new();
     public List<int> statValues = new();
-    public List<string> activeQuestIDs = new();
     public List<QuestRuntimeState> activeQuests = new();
     public List<string> completedQuests = new();
     public List<string> trackedQuests = new();

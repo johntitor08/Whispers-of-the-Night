@@ -142,25 +142,45 @@ public class QuestUI : MonoBehaviour
 
         foreach (var slot in questSlots)
             if (slot != null)
-                Destroy(slot.gameObject);
+                slot.gameObject.SetActive(false);
 
-        questSlots.Clear();
-        SpawnSlots(QuestManager.Instance.GetActiveQuests(), activeQuestsParent, isCompleted: false);
-        SpawnSlots(QuestManager.Instance.GetAvailableQuests(), availableQuestsParent, isCompleted: false);
-        SpawnSlots(QuestManager.Instance.GetCompletedQuests(), completedQuestsParent, isCompleted: true);
+        int index = 0;
+        index = RefreshSlots(QuestManager.Instance.GetActiveQuests(), activeQuestsParent, false, index);
+        index = RefreshSlots(QuestManager.Instance.GetAvailableQuests(), availableQuestsParent, false, index);
+        RefreshSlots(QuestManager.Instance.GetCompletedQuests(), completedQuestsParent, true, index);
+
+        if (selectedQuest != null && questDetailsPanel != null && questDetailsPanel.activeSelf)
+            ShowQuestDetails(selectedQuest);
     }
 
-    private void SpawnSlots(IEnumerable<QuestData> quests, Transform parent, bool isCompleted)
+    private int RefreshSlots(IEnumerable<QuestData> quests, Transform parent, bool isCompleted, int startIndex)
     {
         if (parent == null || quests == null)
-            return;
+            return startIndex;
+
+        int index = startIndex;
 
         foreach (var quest in quests)
         {
-            var slot = Instantiate(questSlotPrefab, parent);
+            QuestSlotUI slot;
+
+            if (index < questSlots.Count)
+            {
+                slot = questSlots[index];
+                slot.transform.SetParent(parent, false);
+            }
+            else
+            {
+                slot = Instantiate(questSlotPrefab, parent);
+                questSlots.Add(slot);
+            }
+
+            slot.gameObject.SetActive(true);
             slot.Setup(quest, isCompleted);
-            questSlots.Add(slot);
+            index++;
         }
+
+        return index;
     }
 
     public void ShowQuestDetails(QuestData quest)
@@ -226,6 +246,7 @@ public class QuestUI : MonoBehaviour
             return;
 
         QuestManager.Instance.StartQuest(selectedQuest);
+        selectedQuest = null;
         RefreshQuestLog();
 
         if (questDetailsPanel != null)

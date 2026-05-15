@@ -1,5 +1,6 @@
 using UnityEngine;
 using TMPro;
+using System.Collections.Generic;
 
 public class QuestTrackerEntry : MonoBehaviour
 {
@@ -7,6 +8,8 @@ public class QuestTrackerEntry : MonoBehaviour
     public TextMeshProUGUI questNameText;
     public Transform objectivesParent;
     public TextMeshProUGUI objectiveTextPrefab;
+
+    private readonly List<TextMeshProUGUI> objectiveTexts = new();
 
     public void Setup(QuestData quest)
     {
@@ -16,18 +19,34 @@ public class QuestTrackerEntry : MonoBehaviour
         if (questNameText != null)
             questNameText.text = quest.questName;
 
-        foreach (Transform child in objectivesParent)
-            Destroy(child.gameObject);
+        var incompleteObjectives = new List<(QuestObjective obj, ObjectiveRuntimeState state)>();
 
         foreach (var objective in quest.objectives)
         {
             var state = QuestManager.Instance.GetObjectiveState(quest.questID, objective.objectiveID);
 
-            if (state.isCompleted)
-                continue;
+            if (!state.isCompleted)
+                incompleteObjectives.Add((objective, state));
+        }
 
-            var objText = Instantiate(objectiveTextPrefab, objectivesParent);
-            objText.text = $"• {objective.description} ({state.currentProgress}/{objective.GetRequiredCount()})";
+        while (objectiveTexts.Count < incompleteObjectives.Count)
+        {
+            var t = Instantiate(objectiveTextPrefab, objectivesParent);
+            objectiveTexts.Add(t);
+        }
+
+        for (int i = 0; i < objectiveTexts.Count; i++)
+        {
+            if (i < incompleteObjectives.Count)
+            {
+                var (obj, state) = incompleteObjectives[i];
+                objectiveTexts[i].text = $"• {obj.description} ({state.currentProgress}/{obj.GetRequiredCount()})";
+                objectiveTexts[i].gameObject.SetActive(true);
+            }
+            else
+            {
+                objectiveTexts[i].gameObject.SetActive(false);
+            }
         }
     }
 }

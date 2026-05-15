@@ -144,10 +144,7 @@ public class EquipmentManager : MonoBehaviour
 
     public bool UpgradeEquipped(EquipmentSlot slot)
     {
-        if (!equippedItems.TryGetValue(slot, out var instance))
-            return false;
-
-        if (!instance.CanUpgrade())
+        if (!equippedItems.TryGetValue(slot, out var instance) || !instance.CanUpgrade())
             return false;
 
         ApplyUpgradeDelta(instance);

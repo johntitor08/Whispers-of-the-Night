@@ -155,7 +155,11 @@ public class QuestGiver : MonoBehaviour, IPointerClickHandler
 
             if (AreAllObjectivesComplete(quest))
             {
-                QuestManager.Instance.CompleteQuest(quest);
+                if (quest.completionDialogue != null && DialogueManager.Instance != null)
+                    DialogueManager.Instance.StartDialogue(quest.completionDialogue, () => QuestManager.Instance.CompleteQuest(quest));
+                else
+                    QuestManager.Instance.CompleteQuest(quest);
+
                 return;
             }
 

@@ -15,6 +15,7 @@ public class ScenarioManager : MonoBehaviour
     private static readonly WaitForSeconds WAIT_HALF_SEC = new(0.5f);
     public event Action<ScenarioData> OnScenarioStart;
     public event Action<ScenarioData> OnScenarioComplete;
+    public event Action<ScenarioData> OnScenarioAborted;
     public event Action<ScenarioStep> OnStepStart;
     public event Action<ScenarioStep> OnStepComplete;
     private readonly HashSet<string> completedScenarios = new();
@@ -57,7 +58,7 @@ public class ScenarioManager : MonoBehaviour
             Destroy(gameObject);
         }
     }
-    
+
     public ScenarioSaveData GetSaveData()
     {
         var data = new ScenarioSaveData
@@ -184,8 +185,10 @@ public class ScenarioManager : MonoBehaviour
     {
         if (step.enemy != null && CombatManager.Instance != null)
         {
-            CombatManager.Instance.OnCombatEnded -= OnCombatEnded;
-            CombatManager.Instance.OnCombatEnded += OnCombatEnded;
+            CombatManager.Instance.OnCombatVictory -= OnCombatVictory;
+            CombatManager.Instance.OnCombatDefeat -= OnCombatDefeat;
+            CombatManager.Instance.OnCombatVictory += OnCombatVictory;
+            CombatManager.Instance.OnCombatDefeat += OnCombatDefeat;
             CombatManager.Instance.StartCombat(step.enemy);
         }
         else
@@ -194,12 +197,19 @@ public class ScenarioManager : MonoBehaviour
         }
     }
 
-    void OnCombatEnded()
+    void OnCombatVictory(EnemyData defeated)
     {
-        if (CombatManager.Instance != null)
-            CombatManager.Instance.OnCombatEnded -= OnCombatEnded;
-
+        CombatManager.Instance.OnCombatVictory -= OnCombatVictory;
+        CombatManager.Instance.OnCombatDefeat -= OnCombatDefeat;
         CompleteCurrentStep();
+    }
+
+    void OnCombatDefeat()
+    {
+        CombatManager.Instance.OnCombatVictory -= OnCombatVictory;
+        CombatManager.Instance.OnCombatDefeat -= OnCombatDefeat;
+        Debug.LogWarning($"[ScenarioManager] Combat defeat during scenario '{currentScenario?.scenarioID}'. Aborting.");
+        AbortScenario();
     }
 
     void ExecuteCollectItemStep(ScenarioStep step)
@@ -303,14 +313,37 @@ public class ScenarioManager : MonoBehaviour
     void FinalizeScenario()
     {
         if (CombatManager.Instance != null)
-            CombatManager.Instance.OnCombatEnded -= OnCombatEnded;
+        {
+            CombatManager.Instance.OnCombatVictory -= OnCombatVictory;
+            CombatManager.Instance.OnCombatDefeat -= OnCombatDefeat;
+        }
 
         OnScenarioComplete?.Invoke(currentScenario);
-        currentScenario  = null;
+        currentScenario = null;
         currentStepIndex = 0;
         isScenarioActive = false;
         StopActiveCoroutine();
         SaveSystem.SaveGame();
+    }
+
+    void AbortScenario()
+    {
+        if (!isScenarioActive)
+            return;
+
+        StopActiveCoroutine();
+
+        if (CombatManager.Instance != null)
+        {
+            CombatManager.Instance.OnCombatVictory -= OnCombatVictory;
+            CombatManager.Instance.OnCombatDefeat -= OnCombatDefeat;
+        }
+
+        var aborted = currentScenario;
+        currentScenario = null;
+        currentStepIndex = 0;
+        isScenarioActive = false;
+        OnScenarioAborted?.Invoke(aborted);
     }
 
     void GiveScenarioRewards()

@@ -16,10 +16,32 @@ MonoBehaviour:
   speakerPortrait: {fileID: 4637311792522910052, guid: 2ea562271e1428e4cb64a83cc25a5dd7, type: 3}
   speakerNameColor: {r: 1, g: 0.92156863, b: 0.015686275, a: 1}
   lines:
-  - Ah.
+  - "Since you\u2019re here relaxing, would you like me to tell you about the town\u2019s
+    history?"
   choices:
-  - choiceText: Bitch.
-    nextNode: {fileID: 0}
+  - choiceText: Sure.
+    nextNode: {fileID: 11400000, guid: 20e3d89748437374cbdf43836363ff1d, type: 2}
+    requiresItem: 0
+    requiredItem: {fileID: 0}
+    requiresStat: 0
+    requiredStat: 0
+    requiredStatValue: 0
+    requiresCurrency: 0
+    requiredCurrency: 0
+    requiredCurrencyAmount: 0
+    requiresFlag: 0
+    requiredFlag: 
+    consumeItem: 0
+    setFlag: 0
+    flagToSet: 
+    giveReward: 0
+    currencyRewards: []
+    itemRewards: []
+    experienceReward: 0
+    choiceColor: {r: 0, g: 0, b: 0, a: 0}
+    isDisabledChoice: 0
+  - choiceText: 'No need. '
+    nextNode: {fileID: 11400000, guid: 9f3310800707ae14ba8490bd83c8e438, type: 2}
     requiresItem: 0
     requiredItem: {fileID: 0}
     requiresStat: 0
@@ -51,5 +73,5 @@ MonoBehaviour:
   cameraTargetTag: MainCamera
   backgroundImage: {fileID: 0}
   fadeToBlack: 0
-  sceneContext: 0
+  sceneContext: 7
   isFinalNode: 0

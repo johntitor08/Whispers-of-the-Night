@@ -80,8 +80,20 @@ public class CombatUI : MonoBehaviour
 
     IEnumerator SubscribeWhenReady()
     {
-        while (CombatManager.Instance == null || PlayerStats.Instance == null)
+        float timeout = 10f;
+        float elapsed = 0f;
+
+        while ((CombatManager.Instance == null || PlayerStats.Instance == null) && elapsed < timeout)
+        {
+            elapsed += Time.deltaTime;
             yield return null;
+        }
+
+        if (CombatManager.Instance == null || PlayerStats.Instance == null)
+        {
+            Debug.LogWarning("[CombatUI] CombatManager or PlayerStats not ready after 10s — giving up.");
+            yield break;
+        }
 
         CombatManager.Instance.OnCombatStateChanged += UpdateUI;
         CombatManager.Instance.OnCombatLog += AddLogMessage;
@@ -234,18 +246,22 @@ public class CombatUI : MonoBehaviour
 
     void SetupActionButtons()
     {
-        foreach (var btn in actionButtons)
-            if (btn != null)
-                Destroy(btn.gameObject);
+        var actions = CombatManager.Instance != null ? CombatManager.Instance.GetAvailableActions() : null;
 
-        actionButtons.Clear();
-
-        if (CombatManager.Instance == null)
+        if (actions == null)
             return;
 
-        foreach (var action in CombatManager.Instance.GetAvailableActions())
+        for (int i = actionButtons.Count - 1; i >= actions.Count; i--)
         {
-            var btn = Instantiate(actionButtonPrefab, actionsParent);
+            if (actionButtons[i] != null)
+                Destroy(actionButtons[i].gameObject);
+
+            actionButtons.RemoveAt(i);
+        }
+
+        for (int i = 0; i < actions.Count; i++)
+        {
+            var action = actions[i];
 
             if (action.isFlee)
             {
@@ -253,8 +269,16 @@ public class CombatUI : MonoBehaviour
                 action.actionName = $"Kaç ({chance}%)";
             }
 
-            btn.Setup(action);
-            actionButtons.Add(btn);
+            if (i < actionButtons.Count)
+            {
+                actionButtons[i].Setup(action);
+            }
+            else
+            {
+                var btn = Instantiate(actionButtonPrefab, actionsParent);
+                btn.Setup(action);
+                actionButtons.Add(btn);
+            }
         }
 
         UpdateActionButtons(CombatManager.Instance.IsPlayerTurn());
