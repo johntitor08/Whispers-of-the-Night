@@ -8,6 +8,9 @@ public class NPCRoutine : MonoBehaviour
 
     void Start()
     {
+        if (TimePhaseManager.Instance == null)
+            return;
+
         TimePhaseManager.Instance.OnPhaseChanged += Apply;
         Apply(TimePhaseManager.Instance.currentPhase);
     }

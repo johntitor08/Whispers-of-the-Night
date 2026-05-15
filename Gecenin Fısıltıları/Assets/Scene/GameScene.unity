@@ -877,6 +877,7 @@ MonoBehaviour:
   enableEnergyRegen: 1
   energyRegenRate: 0.2
   energyRegenDelay: 2
+  regenSaveDebounceSeconds: 5
   baseDamage: 10
   attackCooldown: 1
 --- !u!114 &480454459
@@ -997,6 +998,7 @@ MonoBehaviour:
   allQuests:
   - {fileID: 11400000, guid: 4a0e1a7773fad094088fed8035813bfa, type: 2}
   maxActiveQuests: 5
+  maxDailyQuests: 3
 --- !u!4 &595739873
 Transform:
   m_ObjectHideFlags: 0
