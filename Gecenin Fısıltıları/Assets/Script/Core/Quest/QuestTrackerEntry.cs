@@ -11,14 +11,10 @@ public class QuestTrackerEntry : MonoBehaviour
     public TextMeshProUGUI objectiveTextPrefab;
     public ScrollRect scrollRect;
 
-    [Header("Sizing")]
-    public float objectiveRowHeight = 50f;
-    public int maxVisibleRows = 5;
-    public float questNameHeight = 40f;
-    public float nameToObjectivesGap = 6f;
-    public float verticalPadding = 8f;
-
     private readonly List<TextMeshProUGUI> objectiveTexts = new();
+    private readonly int maxVisibleRows = 4;
+    private readonly int objectiveTextHeight = 50;
+    private readonly int scrollRectHeight = 300;
 
     public void Setup(QuestData quest)
     {
@@ -54,14 +50,6 @@ public class QuestTrackerEntry : MonoBehaviour
                 var textComp = objectiveTexts[i];
                 textComp.text = $"• {obj.description} ({state.currentProgress}/{obj.GetRequiredCount()})";
                 textComp.gameObject.SetActive(true);
-                var rt = textComp.rectTransform;
-                rt.anchorMin = new Vector2(0f, 1f);
-                rt.anchorMax = new Vector2(1f, 1f);
-                rt.pivot = new Vector2(0.5f, 1f);
-                rt.offsetMin = new Vector2(rt.offsetMin.x, 0f);
-                rt.offsetMax = new Vector2(rt.offsetMax.x, 0f);
-                rt.anchoredPosition = new Vector2(0f, -i * objectiveRowHeight);
-                rt.sizeDelta = new Vector2(0f, objectiveRowHeight);
             }
             else
             {
@@ -69,12 +57,11 @@ public class QuestTrackerEntry : MonoBehaviour
             }
         }
 
-        float totalContentHeight = count * objectiveRowHeight;
-        objectivesContainer.sizeDelta = new Vector2(objectivesContainer.sizeDelta.x, totalContentHeight);
+        float totalContentHeight = count * objectiveTextHeight;
         bool needsScroll = count > maxVisibleRows;
-        float visibleAreaHeight = needsScroll ? maxVisibleRows * objectiveRowHeight : totalContentHeight;
+        float visibleAreaHeight = needsScroll ? maxVisibleRows * objectiveTextHeight : totalContentHeight;
         UpdateScrollRect(visibleAreaHeight, needsScroll);
-        ResizeSelf(visibleAreaHeight, count);
+        ResizeSelf(count);
     }
 
     private void UpdateScrollRect(float visibleAreaHeight, bool needsScroll)
@@ -88,16 +75,22 @@ public class QuestTrackerEntry : MonoBehaviour
         scrollRect.verticalNormalizedPosition = 1f;
 
         if (scrollRect.TryGetComponent<RectTransform>(out var scrollRt))
-            scrollRt.sizeDelta = new Vector2(scrollRt.sizeDelta.x, visibleAreaHeight);
+            scrollRt.sizeDelta = new Vector2(scrollRt.sizeDelta.x, needsScroll ? maxVisibleRows * objectiveTextHeight : visibleAreaHeight);
     }
 
-    private void ResizeSelf(float visibleAreaHeight, int objectiveCount)
+    private void ResizeSelf(int objectiveCount)
     {
         if (!TryGetComponent<RectTransform>(out var selfRt))
             return;
 
-        float gap = objectiveCount > 0 ? nameToObjectivesGap : 0f;
-        float height = verticalPadding + questNameHeight + gap + visibleAreaHeight + verticalPadding;
-        selfRt.sizeDelta = new Vector2(selfRt.sizeDelta.x, height);
+        if (objectiveCount > maxVisibleRows)
+        {
+            selfRt.sizeDelta = new Vector2(selfRt.sizeDelta.x, scrollRectHeight);
+        }
+        else
+        {
+            float extraHeight = (maxVisibleRows - objectiveCount) * objectiveTextHeight;
+            selfRt.sizeDelta = new Vector2(selfRt.sizeDelta.x, scrollRectHeight - extraHeight);
+        }
     }
 }

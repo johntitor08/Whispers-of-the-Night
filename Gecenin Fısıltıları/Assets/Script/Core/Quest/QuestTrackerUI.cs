@@ -26,7 +26,7 @@ public class QuestTrackerUI : MonoBehaviour
 
     [Header("Parent Scroll")]
     public ScrollRect parentScrollRect;
-    public float maxParentWidth = 700f;
+    public float maxParentHeight = 700f;
 
     void Awake()
     {
@@ -163,10 +163,7 @@ public class QuestTrackerUI : MonoBehaviour
         UpdateTracker();
     }
 
-    public void SetTrackedQuests(List<string> questIDs)
-    {
-        OnTrackedQuestsLoaded(questIDs);
-    }
+    public void SetTrackedQuests(List<string> questIDs) => OnTrackedQuestsLoaded(questIDs);
 
     public List<string> GetTrackedQuests() => new(trackedQuestIDs);
 
@@ -222,7 +219,13 @@ public class QuestTrackerUI : MonoBehaviour
         if (trackerPanel != null)
             trackerPanel.SetActive(!isPanelHiddenByUser && trackedQuestIDs.Count > 0);
 
-        UpdateParentScroll();
+        if (QuestUI.Instance.questPanel != null)
+            QuestUI.Instance.questPanel.SetActive(!isPanelHiddenByUser && trackedQuestIDs.Count > 0);
+
+        if (QuestUI.Instance.questLogPanel != null)
+            QuestUI.Instance.questLogPanel.SetActive(!isPanelHiddenByUser && trackedQuestIDs.Count > 0);
+
+        StartCoroutine(UpdateParentScrollNextFrame());
     }
 
     void RefreshEntries()
@@ -255,28 +258,19 @@ public class QuestTrackerUI : MonoBehaviour
         }
     }
 
+    System.Collections.IEnumerator UpdateParentScrollNextFrame()
+    {
+        yield return null;
+        UpdateParentScroll();
+    }
+
     void UpdateParentScroll()
     {
         if (parentScrollRect == null)
             return;
 
-        float contentHeight = 0f;
-
-        if (trackedQuestsContainer is RectTransform contentRt)
-        {
-            foreach (Transform child in contentRt)
-            {
-                if (!child.gameObject.activeSelf)
-                    continue;
-
-                if (child.TryGetComponent<RectTransform>(out var childRt))
-                    contentHeight += childRt.rect.height;
-            }
-
-            contentRt.sizeDelta = new Vector2(contentRt.sizeDelta.x, contentHeight);
-        }
-
-        bool needsScroll = contentHeight > maxParentWidth;
+        float contentHeight = trackedQuestsContainer is RectTransform rt ? rt.rect.height : 0f;
+        bool needsScroll = contentHeight > maxParentHeight;
         parentScrollRect.horizontal = false;
         parentScrollRect.vertical = needsScroll;
         parentScrollRect.verticalScrollbar = needsScroll ? parentScrollRect.verticalScrollbar : null;

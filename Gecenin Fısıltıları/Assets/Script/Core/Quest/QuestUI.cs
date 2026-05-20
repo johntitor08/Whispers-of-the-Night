@@ -25,19 +25,24 @@ public class QuestUI : MonoBehaviour
     public ScrollRect activeQuestsScrollRect;
     public ScrollRect availableQuestsScrollRect;
     public ScrollRect completedQuestsScrollRect;
-    public float maxLogPanelHeight = 750f;
+    public float maxLogPanelWidth = 750f;
 
     [Header("Quest Details")]
     public TextMeshProUGUI questTitleText;
     public TextMeshProUGUI questDescriptionText;
     public TextMeshProUGUI questTypeText;
     public Image questIcon;
-    public Transform objectivesParent;
+    public Transform objectivesContainer;
     public QuestObjectiveUI objectivePrefab;
-    public Transform rewardsParent;
+    public Transform rewardsContainer;
     public Button acceptButton;
     public Button abandonButton;
     public Button trackButton;
+
+    [Header("Quest Details ScrollRects")]
+    public ScrollRect objectivesScrollRect;
+    public ScrollRect rewardsScrollRect;
+    public float maxDetailsHeight = 300f;
 
     [Header("Settings")]
     public KeyCode toggleKey = KeyCode.Q;
@@ -126,30 +131,21 @@ public class QuestUI : MonoBehaviour
 
     void Update()
     {
-        if (Input.GetKeyDown(toggleKey))
+        if (Input.GetKeyDown(toggleKey) && questPanel != null)
         {
-            if (questPanel != null)
-            {
-                bool nowActive = !questPanel.activeSelf;
-                questPanel.SetActive(nowActive);
-                questLogPanel.SetActive(nowActive);
+            bool nowActive = !questPanel.activeSelf;
+            questPanel.SetActive(nowActive);
+            questLogPanel.SetActive(nowActive);
 
-                if (nowActive)
-                    RefreshQuestLog();
-            }
+            if (nowActive)
+                RefreshQuestLog();
         }
     }
 
     void RefreshQuestLog()
     {
-        if (QuestManager.Instance == null)
+        if (QuestManager.Instance == null || questSlotPrefab == null)
             return;
-
-        if (questSlotPrefab == null)
-        {
-            Debug.LogError("QuestUI: questSlotPrefab atanmamış.");
-            return;
-        }
 
         foreach (var slot in questSlots)
             if (slot != null)
@@ -159,9 +155,7 @@ public class QuestUI : MonoBehaviour
         index = RefreshSlots(QuestManager.Instance.GetActiveQuests(), activeQuestsContainer, false, index);
         index = RefreshSlots(QuestManager.Instance.GetAvailableQuests(), availableQuestsContainer, false, index);
         RefreshSlots(QuestManager.Instance.GetCompletedQuests(), completedQuestsContainer, true, index);
-        UpdateLogScrollRect(activeQuestsContainer, activeQuestsScrollRect);
-        UpdateLogScrollRect(availableQuestsContainer, availableQuestsScrollRect);
-        UpdateLogScrollRect(completedQuestsContainer, completedQuestsScrollRect);
+        StartCoroutine(UpdateLogScrollsNextFrame());
 
         if (selectedQuest != null && questDetailsPanel != null && questDetailsPanel.activeSelf)
             ShowQuestDetails(selectedQuest);
@@ -197,32 +191,12 @@ public class QuestUI : MonoBehaviour
         return index;
     }
 
-    void UpdateLogScrollRect(Transform contentParent, ScrollRect scrollRect)
+    System.Collections.IEnumerator UpdateLogScrollsNextFrame()
     {
-        if (scrollRect == null || contentParent == null)
-            return;
-
-        float contentWidth = 0f;
-
-        if (contentParent is RectTransform contentRt)
-        {
-            foreach (Transform child in contentRt)
-            {
-                if (!child.gameObject.activeSelf)
-                    continue;
-
-                if (child.TryGetComponent<RectTransform>(out var childRt))
-                    contentWidth += childRt.rect.width;
-            }
-
-            contentRt.sizeDelta = new Vector2(contentWidth, contentRt.sizeDelta.y);
-        }
-
-        bool needsScroll = contentWidth > maxLogPanelHeight;
-        scrollRect.vertical = false;
-        scrollRect.horizontal = needsScroll;
-        scrollRect.horizontalScrollbar = needsScroll ? scrollRect.horizontalScrollbar : null;
-        scrollRect.horizontalNormalizedPosition = 0f;
+        yield return null;
+        UpdateHorizontalScrollRect(activeQuestsContainer, activeQuestsScrollRect, maxLogPanelWidth);
+        UpdateHorizontalScrollRect(availableQuestsContainer, availableQuestsScrollRect, maxLogPanelWidth);
+        UpdateHorizontalScrollRect(completedQuestsContainer, completedQuestsScrollRect, maxLogPanelWidth);
     }
 
     public void ShowQuestDetails(QuestData quest)
@@ -249,14 +223,14 @@ public class QuestUI : MonoBehaviour
         if (questIcon != null)
             questIcon.sprite = quest.icon;
 
-        if (objectivesParent != null && objectivePrefab != null)
+        if (objectivesContainer != null && objectivePrefab != null)
         {
-            foreach (Transform child in objectivesParent)
+            foreach (Transform child in objectivesContainer)
                 Destroy(child.gameObject);
 
             foreach (var objective in quest.objectives)
             {
-                var objUI = Instantiate(objectivePrefab, objectivesParent);
+                var objUI = Instantiate(objectivePrefab, objectivesContainer);
                 var state = qm.GetObjectiveState(quest.questID, objective.objectiveID);
                 objUI.Setup(objective, state);
             }
@@ -280,6 +254,41 @@ public class QuestUI : MonoBehaviour
             if (label != null)
                 label.text = isTracked ? "Untrack" : "Track";
         }
+
+        StartCoroutine(UpdateDetailsScrollsNextFrame());
+    }
+
+    System.Collections.IEnumerator UpdateDetailsScrollsNextFrame()
+    {
+        yield return null;
+        UpdateVerticalScrollRect(objectivesContainer, objectivesScrollRect, maxDetailsHeight);
+        UpdateVerticalScrollRect(rewardsContainer, rewardsScrollRect, maxDetailsHeight);
+    }
+
+    void UpdateHorizontalScrollRect(Transform contentParent, ScrollRect sr, float threshold)
+    {
+        if (sr == null || contentParent == null)
+            return;
+
+        float contentWidth = contentParent is RectTransform rt ? rt.rect.width : 0f;
+        bool needsScroll = contentWidth > threshold;
+        sr.vertical = false;
+        sr.horizontal = needsScroll;
+        sr.horizontalScrollbar = needsScroll ? sr.horizontalScrollbar : null;
+        sr.horizontalNormalizedPosition = 0f;
+    }
+
+    void UpdateVerticalScrollRect(Transform contentParent, ScrollRect sr, float threshold)
+    {
+        if (sr == null || contentParent == null)
+            return;
+
+        float contentHeight = contentParent is RectTransform rt ? rt.rect.height : 0f;
+        bool needsScroll = contentHeight > threshold;
+        sr.horizontal = false;
+        sr.vertical = needsScroll;
+        sr.verticalScrollbar = needsScroll ? sr.verticalScrollbar : null;
+        sr.verticalNormalizedPosition = 1f;
     }
 
     void OnAcceptClicked()
@@ -331,5 +340,14 @@ public class QuestUI : MonoBehaviour
     {
         if (selectedQuest != null && selectedQuest.questID == quest.questID)
             ShowQuestDetails(selectedQuest);
+    }
+
+    public void CloseQuestPanel()
+    {
+        if (questPanel != null)
+            questPanel.SetActive(false);
+
+        if (questDetailsPanel != null)
+            questDetailsPanel.SetActive(false);
     }
 }
