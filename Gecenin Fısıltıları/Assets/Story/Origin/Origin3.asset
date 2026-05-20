@@ -1,0 +1,31 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: d87ff67fc346e5c409323c7653ea1920, type: 3}
+  m_Name: Origin3
+  m_EditorClassIdentifier: Assembly-CSharp::PlayerOriginData
+  originID: sinned_guardian
+  displayName: Sinned Guardian
+  summary: "You were Ashenveil's protector \u2014 until you made a deal with Voss
+    to save the village. The village survived. Three families did not. You chose
+    them. Shadow Garden recruited you not for your strength, but for your guilt."
+  icon: {fileID: 0}
+  baseHP: 85
+  baseATK: 80
+  baseDEF: 65
+  baseMANA: 35
+  baseSPD: 50
+  flagsOnSelect:
+  - origin_guardian
+  - still_smoke_done
+  startingItems: []
+  startingItemQty: 
+  passiveDescription: 

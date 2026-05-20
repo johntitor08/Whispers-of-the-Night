@@ -1,0 +1,31 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: d87ff67fc346e5c409323c7653ea1920, type: 3}
+  m_Name: Origin2
+  m_EditorClassIdentifier: Assembly-CSharp::PlayerOriginData
+  originID: foreign_echo
+  displayName: Foreign Echo
+  summary: "You arrived in Ashenveil from somewhere else \u2014 a dimension you can
+    no longer name. You exist between spaces, hearing whispers no one else can hear.
+    You are a stranger in every world. That makes you the only one who can see Voss's
+    system from outside."
+  icon: {fileID: 0}
+  baseHP: 40
+  baseATK: 55
+  baseDEF: 35
+  baseMANA: 80
+  baseSPD: 90
+  flagsOnSelect:
+  - origin_echo
+  startingItems: []
+  startingItemQty: 
+  passiveDescription: 
