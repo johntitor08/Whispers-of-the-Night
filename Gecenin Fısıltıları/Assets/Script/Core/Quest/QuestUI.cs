@@ -11,14 +11,21 @@ public class QuestUI : MonoBehaviour
     private bool isSubscribed = false;
 
     [Header("Panels")]
+    public GameObject questPanel;
     public GameObject questLogPanel;
     public GameObject questDetailsPanel;
 
     [Header("Quest Log")]
-    public Transform activeQuestsParent;
-    public Transform availableQuestsParent;
-    public Transform completedQuestsParent;
+    public Transform activeQuestsContainer;
+    public Transform availableQuestsContainer;
+    public Transform completedQuestsContainer;
     public QuestSlotUI questSlotPrefab;
+
+    [Header("Quest Log ScrollRects")]
+    public ScrollRect activeQuestsScrollRect;
+    public ScrollRect availableQuestsScrollRect;
+    public ScrollRect completedQuestsScrollRect;
+    public float maxLogPanelHeight = 750f;
 
     [Header("Quest Details")]
     public TextMeshProUGUI questTitleText;
@@ -48,6 +55,9 @@ public class QuestUI : MonoBehaviour
 
     void Start()
     {
+        if (questPanel != null)
+            questPanel.SetActive(false);
+
         if (questLogPanel != null)
             questLogPanel.SetActive(false);
 
@@ -118,9 +128,10 @@ public class QuestUI : MonoBehaviour
     {
         if (Input.GetKeyDown(toggleKey))
         {
-            if (questLogPanel != null)
+            if (questPanel != null)
             {
-                bool nowActive = !questLogPanel.activeSelf;
+                bool nowActive = !questPanel.activeSelf;
+                questPanel.SetActive(nowActive);
                 questLogPanel.SetActive(nowActive);
 
                 if (nowActive)
@@ -145,9 +156,12 @@ public class QuestUI : MonoBehaviour
                 slot.gameObject.SetActive(false);
 
         int index = 0;
-        index = RefreshSlots(QuestManager.Instance.GetActiveQuests(), activeQuestsParent, false, index);
-        index = RefreshSlots(QuestManager.Instance.GetAvailableQuests(), availableQuestsParent, false, index);
-        RefreshSlots(QuestManager.Instance.GetCompletedQuests(), completedQuestsParent, true, index);
+        index = RefreshSlots(QuestManager.Instance.GetActiveQuests(), activeQuestsContainer, false, index);
+        index = RefreshSlots(QuestManager.Instance.GetAvailableQuests(), availableQuestsContainer, false, index);
+        RefreshSlots(QuestManager.Instance.GetCompletedQuests(), completedQuestsContainer, true, index);
+        UpdateLogScrollRect(activeQuestsContainer, activeQuestsScrollRect);
+        UpdateLogScrollRect(availableQuestsContainer, availableQuestsScrollRect);
+        UpdateLogScrollRect(completedQuestsContainer, completedQuestsScrollRect);
 
         if (selectedQuest != null && questDetailsPanel != null && questDetailsPanel.activeSelf)
             ShowQuestDetails(selectedQuest);
@@ -181,6 +195,34 @@ public class QuestUI : MonoBehaviour
         }
 
         return index;
+    }
+
+    void UpdateLogScrollRect(Transform contentParent, ScrollRect scrollRect)
+    {
+        if (scrollRect == null || contentParent == null)
+            return;
+
+        float contentWidth = 0f;
+
+        if (contentParent is RectTransform contentRt)
+        {
+            foreach (Transform child in contentRt)
+            {
+                if (!child.gameObject.activeSelf)
+                    continue;
+
+                if (child.TryGetComponent<RectTransform>(out var childRt))
+                    contentWidth += childRt.rect.width;
+            }
+
+            contentRt.sizeDelta = new Vector2(contentWidth, contentRt.sizeDelta.y);
+        }
+
+        bool needsScroll = contentWidth > maxLogPanelHeight;
+        scrollRect.vertical = false;
+        scrollRect.horizontal = needsScroll;
+        scrollRect.horizontalScrollbar = needsScroll ? scrollRect.horizontalScrollbar : null;
+        scrollRect.horizontalNormalizedPosition = 0f;
     }
 
     public void ShowQuestDetails(QuestData quest)
