@@ -14,7 +14,6 @@ public class QuestTrackerEntry : MonoBehaviour
     private readonly List<TextMeshProUGUI> objectiveTexts = new();
     private readonly int maxVisibleRows = 4;
     private readonly int objectiveTextHeight = 50;
-    private readonly int scrollRectHeight = 200;
 
     public void Setup(QuestData quest)
     {
@@ -75,7 +74,7 @@ public class QuestTrackerEntry : MonoBehaviour
         scrollRect.verticalNormalizedPosition = 1f;
 
         if (scrollRect.TryGetComponent<RectTransform>(out var scrollRt))
-            scrollRt.sizeDelta = new Vector2(scrollRt.sizeDelta.x, needsScroll ? maxVisibleRows * objectiveTextHeight : visibleAreaHeight);
+            scrollRt.sizeDelta = new Vector2(scrollRt.sizeDelta.x, visibleAreaHeight);
     }
 
     private void ResizeSelf(int objectiveCount)
@@ -85,12 +84,12 @@ public class QuestTrackerEntry : MonoBehaviour
 
         if (objectiveCount > maxVisibleRows)
         {
-            selfRt.sizeDelta = new Vector2(selfRt.sizeDelta.x, scrollRectHeight);
+            selfRt.sizeDelta = new Vector2(selfRt.sizeDelta.x, maxVisibleRows * objectiveTextHeight + 100f);
         }
         else
         {
             float extraHeight = (maxVisibleRows - objectiveCount) * objectiveTextHeight;
-            selfRt.sizeDelta = new Vector2(selfRt.sizeDelta.x, scrollRectHeight - extraHeight);
+            selfRt.sizeDelta = new Vector2(selfRt.sizeDelta.x, objectiveCount * objectiveTextHeight + 100f);
         }
     }
 }
