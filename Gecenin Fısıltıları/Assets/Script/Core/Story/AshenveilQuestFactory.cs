@@ -297,7 +297,7 @@ public class AshenveilQuestFactory : MonoBehaviour
 
         q.objectives = new[]
         {
-            Kill("q10_obj1", "Depodaki 3 Gölge Muhafızı'nı öldür", assets?.shadowGuard, 3),
+            Kill("q10_obj1", "Depodaki 3 Gölge Muhafızı'nı öldür", assets != null ? assets.shadowGuard : null, 3),
             Interact("q10_obj2", "Kafeslerdeki esirleri serbest bırak"),
             Talk("q10_obj3", "Voss ile yüzleş"),
             Kill("q10_obj4", "Voss'u öldür (boss)", assets != null ? assets.vossBoss : null,    1)
