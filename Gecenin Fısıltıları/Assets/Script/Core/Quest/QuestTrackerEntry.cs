@@ -14,7 +14,7 @@ public class QuestTrackerEntry : MonoBehaviour
     private readonly List<TextMeshProUGUI> objectiveTexts = new();
     private readonly int maxVisibleRows = 4;
     private readonly int objectiveTextHeight = 50;
-    private readonly int scrollRectHeight = 300;
+    private readonly int scrollRectHeight = 200;
 
     public void Setup(QuestData quest)
     {
