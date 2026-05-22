@@ -1721,6 +1721,9 @@ GameObject:
   - component: {fileID: 1518996577}
   - component: {fileID: 1518996576}
   - component: {fileID: 1518996575}
+  - component: {fileID: 1518996580}
+  - component: {fileID: 1518996579}
+  - component: {fileID: 1518996578}
   m_Layer: 0
   m_Name: StoryManager
   m_TagString: Untagged
@@ -1755,7 +1758,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: e826ceb45a1db4141a57c1e3137cf134, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::AshenveilQuestFactory
-  assets: {fileID: 0}
+  assets: {fileID: 11400000, guid: fb0d1dc024c4f70418f9e04d565dbb00, type: 2}
 --- !u!114 &1518996576
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -1785,6 +1788,42 @@ MonoBehaviour:
   - {fileID: 11400000, guid: fef659d5cb363ea4286c2150c4471368, type: 2}
   - {fileID: 11400000, guid: f86b5ebb984880449a0ba5615ccfafe3, type: 2}
   - {fileID: 11400000, guid: c306ff261439ed04fa0d2a3845b5b717, type: 2}
+--- !u!114 &1518996578
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1518996573}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 9148c42af0195e94fbc7bccb08024211, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::SinnedGuardianQuestController
+--- !u!114 &1518996579
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1518996573}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: be93f5ef21019364bb0416b854cd8dd5, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::EchoQuestController
+--- !u!114 &1518996580
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1518996573}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 4f0f2e968f043b44a97f51f351a2924a, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::ArchivistQuestController
 --- !u!224 &1595800595 stripped
 RectTransform:
   m_CorrespondingSourceObject: {fileID: 6243480491290648276, guid: a8b92d82e978fae488f4a6e62e46ca1b, type: 3}

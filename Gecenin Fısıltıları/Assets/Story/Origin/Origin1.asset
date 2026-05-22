@@ -13,7 +13,7 @@ MonoBehaviour:
   m_Name: Origin1
   m_EditorClassIdentifier: Assembly-CSharp::PlayerOriginData
   originID: bound_archivist
-  displayName: Bound Archivist
+  displayName: The Bound Archivist
   summary: "You were a keeper of records inside Eyes of Wisdom \u2014 until a sealed
     contract file bore your name. Not as its author. As its subject. Now you carry
     the archive's knowledge and its deepest secret: the location of Voss's first
@@ -24,8 +24,9 @@ MonoBehaviour:
   baseDEF: 40
   baseMANA: 90
   baseSPD: 50
+  baseRP: 85
   flagsOnSelect:
-  - origin_archivist
+  - archivist_start
   startingItems: []
   startingItemQty: 
   passiveDescription: 

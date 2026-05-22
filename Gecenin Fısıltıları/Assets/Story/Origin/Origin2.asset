@@ -13,7 +13,7 @@ MonoBehaviour:
   m_Name: Origin2
   m_EditorClassIdentifier: Assembly-CSharp::PlayerOriginData
   originID: foreign_echo
-  displayName: Foreign Echo
+  displayName: The Foreign Echo
   summary: "You arrived in Ashenveil from somewhere else \u2014 a dimension you can
     no longer name. You exist between spaces, hearing whispers no one else can hear.
     You are a stranger in every world. That makes you the only one who can see Voss's
@@ -24,8 +24,9 @@ MonoBehaviour:
   baseDEF: 35
   baseMANA: 80
   baseSPD: 90
+  baseRP: 50
   flagsOnSelect:
-  - origin_echo
+  - echo_start
   startingItems: []
   startingItemQty: 
   passiveDescription: 
