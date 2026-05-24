@@ -1,114 +1,114 @@
 using UnityEngine;
 
-public class ArchivistQuestController : MonoBehaviour
+public class BoundArchivistQuestController : MonoBehaviour
 {
-    private static bool IsArchivist => StoryFlags.Has(QuestFlags.ArchivistStart);
+    private static bool IsBoundArchivist => StoryFlags.Has(QuestFlags.BoundArchivistStart);
 
     public void OnOpeningSceneComplete()
     {
-        StoryFlags.Add(QuestFlags.ArchivistStart);
+        StoryFlags.Add(QuestFlags.BoundArchivistStart);
         StoryFlags.Add(QuestFlags.BrahmaLeft);
         StoryFlags.Add(QuestFlags.SealedFileTaken);
-        TryAutoStartQuest("quest_archivist_01");
-        Debug.Log("[ArchivistQuest] Scene 1.1 flags set.");
+        TryAutoStartQuest("quest_bound_archivist_01");
+        Debug.Log("[BoundArchivistQuest] Scene 1.1 flags set.");
     }
 
     public void OnMarenGateMet()
     {
-        if (!IsArchivist)
+        if (!IsBoundArchivist)
             return;
 
-        StoryFlags.Add(QuestFlags.MarenMetArchivist);
+        StoryFlags.Add(QuestFlags.MarenMetBoundArchivist);
         StoryFlags.Add(QuestFlags.AshenveilEntered);
-        UpdateObjective("quest_archivist_01", "obj_speak_maren_gate");
-        Debug.Log("[ArchivistQuest] Maren met at gate.");
+        UpdateObjective("quest_bound_archivist_01", "obj_speak_maren_gate");
+        Debug.Log("[BoundArchivistQuest] Maren met at gate.");
     }
 
     public void OnMarenKitchenComplete()
     {
-        if (!IsArchivist)
+        if (!IsBoundArchivist)
             return;
 
         StoryFlags.Add(QuestFlags.MarenDialogueDone);
         StoryFlags.Add(QuestFlags.ReversalClauseKnown);
         StoryFlags.Add(QuestFlags.ChurchRuinsClue);
-        UpdateObjective("quest_archivist_01", "obj_learn_maren_knowledge");
-        Debug.Log("[ArchivistQuest] Maren kitchen dialogue done.");
+        UpdateObjective("quest_bound_archivist_01", "obj_learn_maren_knowledge");
+        Debug.Log("[BoundArchivistQuest] Maren kitchen dialogue done.");
     }
 
     public void OnElisMet()
     {
-        if (!IsArchivist)
+        if (!IsBoundArchivist)
             return;
 
         StoryFlags.Add(QuestFlags.ElisMet);
         StoryFlags.Add(QuestFlags.ThreeLocationsKnown);
-        UpdateObjective("quest_archivist_01", "obj_find_elis");
-        Debug.Log("[ArchivistQuest] Elis met (optional).");
+        UpdateObjective("quest_bound_archivist_01", "obj_find_elis");
+        Debug.Log("[BoundArchivistQuest] Elis met (optional).");
     }
 
     public void OnEowOperativeMet(bool tokenGranted)
     {
-        if (!IsArchivist)
+        if (!IsBoundArchivist)
             return;
 
         StoryFlags.Add(QuestFlags.EowOperativeMet);
         StoryFlags.Add(QuestFlags.EowWatching);
 
         if (tokenGranted)
-            StoryFlags.Add(QuestFlags.ArchivistEowToken);
+            StoryFlags.Add(QuestFlags.BoundArchivistEowToken);
 
-        UpdateObjective("quest_archivist_01", "obj_handle_eow_operative");
-        Debug.Log($"[ArchivistQuest] EoW operative met. Token granted: {tokenGranted}");
+        UpdateObjective("quest_bound_archivist_01", "obj_handle_eow_operative");
+        Debug.Log($"[BoundArchivistQuest] EoW operative met. Token granted: {tokenGranted}");
     }
 
     public void OnVossDay3Complete()
     {
-        if (!IsArchivist)
+        if (!IsBoundArchivist)
             return;
 
         if (!StoryFlags.Has(QuestFlags.EowWatching))
-            Debug.LogWarning("[ArchivistQuest] Voss Day 3 fired but eow_watching is not set.");
+            Debug.LogWarning("[BoundArchivistQuest] Voss Day 3 fired but eow_watching is not set.");
 
-        StoryFlags.Add(QuestFlags.VossDay3Archivist);
+        StoryFlags.Add(QuestFlags.VossDay3BoundArchivist);
         StoryFlags.Add(QuestFlags.RecordNotChurchConfirmed);
         StoryFlags.Add(QuestFlags.VossMovedRecord);
-        UpdateObjective("quest_archivist_01", "obj_speak_voss_day3");
-        Debug.Log("[ArchivistQuest] Voss Day 3 dialogue done.");
+        UpdateObjective("quest_bound_archivist_01", "obj_speak_voss_day3");
+        Debug.Log("[BoundArchivistQuest] Voss Day 3 dialogue done.");
     }
 
     public void OnCrossReferenceComplete()
     {
-        if (!IsArchivist)
+        if (!IsBoundArchivist)
             return;
 
         StoryFlags.Add(QuestFlags.RecordLocationNarrowed);
         StoryFlags.Add(QuestFlags.WitnessRequiredKnown);
-        UpdateObjective("quest_archivist_01", "obj_cross_reference");
-        Debug.Log("[ArchivistQuest] Cross-reference complete — location narrowed.");
+        UpdateObjective("quest_bound_archivist_01", "obj_cross_reference");
+        Debug.Log("[BoundArchivistQuest] Cross-reference complete — location narrowed.");
     }
 
     public void OnQuestComplete(bool branchC_eowInvited)
     {
-        if (!IsArchivist)
+        if (!IsBoundArchivist)
             return;
 
         if (branchC_eowInvited)
-            StoryFlags.Add(QuestFlags.ArchivistQ1EowInvited);
+            StoryFlags.Add(QuestFlags.BoundArchivistQ1EowInvited);
 
-        var quest = QuestManager.Instance != null ? QuestManager.Instance.GetActiveQuest("quest_archivist_01") : null;
+        var quest = QuestManager.Instance != null ? QuestManager.Instance.GetActiveQuest("quest_bound_archivist_01") : null;
 
         if (quest != null)
             QuestManager.Instance.CompleteQuest(quest);
         else
-            StoryFlags.Add(QuestFlags.ArchivistQuest1Done);
+            StoryFlags.Add(QuestFlags.BoundArchivistQuest1Done);
 
-        Debug.Log($"[ArchivistQuest] Quest 1 complete. EoW invited: {branchC_eowInvited}");
+        Debug.Log($"[BoundArchivistQuest] Quest 1 complete. EoW invited: {branchC_eowInvited}");
     }
 
     public static bool HasElisNotes => StoryFlags.Has(QuestFlags.ThreeLocationsKnown);
 
-    public static bool HasEowToken => StoryFlags.Has(QuestFlags.ArchivistEowToken);
+    public static bool HasEowToken => StoryFlags.Has(QuestFlags.BoundArchivistEowToken);
 
     public static string GetPreferredWitness()
     {
