@@ -282,7 +282,7 @@ MonoBehaviour:
   m_text: "Story A - The Bound Archivist:\n\nYou were a keeper of records in Eyes
     of Wisdom's archive - until a sealed contract file bore your name. Not as author.
     As subject. Voss signed you into his system before you were born. You carry the
-    archive's knowledge and its deepest secret: the location of Voss's first contract.\nWhisper:
+    archive's knowledge and its deepest secret: the location of Voss's first contract.\n\nWhisper:
     \"Every record has a keeper. Every keeper has a price.\"\n\nStats: MANA 90 \xB7
     RP 85 \xB7 ATK 45 \xB7 HP 55"
   m_isRightToLeft: 0
@@ -1588,7 +1588,7 @@ MonoBehaviour:
   m_text: "Story C - The Sinned Guardian:\n\nYou were Ashenveil's protector - until
     you made a deal with Voss to save the village from plague. The village survived.
     Three families did not. You chose them. Shadow Garden recruited you not for your
-    strength - but for your guilt.\nWhisper: \"The ones you gave away - they are
+    strength - but for your guilt.\n\nWhisper: \"The ones you gave away - they are
     still out there. Voss does not destroy. He collects.\" - Maren\n\nStats: HP 85
     \xB7 ATK 80 \xB7 DEF 65 \xB7 MANA 35"
   m_isRightToLeft: 0
@@ -1785,13 +1785,13 @@ MonoBehaviour:
   storyAPanel: {fileID: 1551968514636576800}
   storyBPanel: {fileID: 116631529505353556}
   storyCPanel: {fileID: 3531232032174014682}
+  mainStoryText: {fileID: 425968246701679831}
   storyAText: {fileID: 8675708748290746978}
   storyBText: {fileID: 4821694596442028728}
   storyCText: {fileID: 1053109867108359126}
   continueAButton: {fileID: 2144998188526770426}
   continueBButton: {fileID: 3975196218128125181}
   continueCButton: {fileID: 8865057871554109629}
-  startDialogueNode: {fileID: 11400000, guid: cd41f428ab56e5848bd387e39ed15f52, type: 2}
 --- !u!1 &5023956106651990950
 GameObject:
   m_ObjectHideFlags: 0
@@ -2281,9 +2281,9 @@ MonoBehaviour:
     you can no longer name. The crossing left you fractured - you exist between spaces,
     hearing whispers no one else can. You don't know why Ashenveil pulled you here.
     But every whisper carries the same name: Voss. A stranger in every world - which
-    makes you the only one who can see the system from outside.\nWhisper: \"You are
-    not from here. That is exactly why you matter.\"\n\nStats: SPD 90 \xB7 MANA 80
-    \xB7 ATK 55 \xB7 HP 40"
+    makes you the only one who can see the system from outside.\n\nWhisper: \"You
+    are not from here. That is exactly why you matter.\"\n\nStats: SPD 90 \xB7 MANA
+    80 \xB7 ATK 55 \xB7 HP 40"
   m_isRightToLeft: 0
   m_fontAsset: {fileID: 11400000, guid: 79307f501eb267b44be9d7ca808a3dfb, type: 2}
   m_sharedMaterial: {fileID: -3191260080303070782, guid: 79307f501eb267b44be9d7ca808a3dfb, type: 2}
