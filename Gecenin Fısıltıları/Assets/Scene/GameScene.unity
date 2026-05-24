@@ -1350,6 +1350,22 @@ PrefabInstance:
       propertyPath: m_AnchoredPosition.y
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 337530519187908232, guid: f0a1f10dab26d9745915d588d0af4675, type: 3}
+      propertyPath: m_AnchorMax.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 337530519187908232, guid: f0a1f10dab26d9745915d588d0af4675, type: 3}
+      propertyPath: m_AnchorMin.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 337530519187908232, guid: f0a1f10dab26d9745915d588d0af4675, type: 3}
+      propertyPath: m_AnchoredPosition.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 337530519187908232, guid: f0a1f10dab26d9745915d588d0af4675, type: 3}
+      propertyPath: m_AnchoredPosition.y
+      value: 0
+      objectReference: {fileID: 0}
     - target: {fileID: 358892824366465412, guid: f0a1f10dab26d9745915d588d0af4675, type: 3}
       propertyPath: m_AnchorMax.y
       value: 0
@@ -1542,6 +1558,22 @@ PrefabInstance:
       propertyPath: m_AnchoredPosition.y
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 5378821303958814548, guid: f0a1f10dab26d9745915d588d0af4675, type: 3}
+      propertyPath: m_AnchorMax.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 5378821303958814548, guid: f0a1f10dab26d9745915d588d0af4675, type: 3}
+      propertyPath: m_AnchorMin.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 5378821303958814548, guid: f0a1f10dab26d9745915d588d0af4675, type: 3}
+      propertyPath: m_AnchoredPosition.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 5378821303958814548, guid: f0a1f10dab26d9745915d588d0af4675, type: 3}
+      propertyPath: m_AnchoredPosition.y
+      value: 0
+      objectReference: {fileID: 0}
     - target: {fileID: 6418082667608532361, guid: f0a1f10dab26d9745915d588d0af4675, type: 3}
       propertyPath: m_AnchorMax.y
       value: 0
@@ -1587,6 +1619,22 @@ PrefabInstance:
       value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 6587897528926502597, guid: f0a1f10dab26d9745915d588d0af4675, type: 3}
+      propertyPath: m_AnchoredPosition.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 7388298678466575666, guid: f0a1f10dab26d9745915d588d0af4675, type: 3}
+      propertyPath: m_AnchorMax.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 7388298678466575666, guid: f0a1f10dab26d9745915d588d0af4675, type: 3}
+      propertyPath: m_AnchorMin.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 7388298678466575666, guid: f0a1f10dab26d9745915d588d0af4675, type: 3}
+      propertyPath: m_AnchoredPosition.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 7388298678466575666, guid: f0a1f10dab26d9745915d588d0af4675, type: 3}
       propertyPath: m_AnchoredPosition.y
       value: 0
       objectReference: {fileID: 0}
@@ -1623,6 +1671,11 @@ GameObject:
 --- !u!95 &864109662 stripped
 Animator:
   m_CorrespondingSourceObject: {fileID: 6664457938236370697, guid: f0a1f10dab26d9745915d588d0af4675, type: 3}
+  m_PrefabInstance: {fileID: 864109660}
+  m_PrefabAsset: {fileID: 0}
+--- !u!1 &864109663 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 3647514260878571199, guid: f0a1f10dab26d9745915d588d0af4675, type: 3}
   m_PrefabInstance: {fileID: 864109660}
   m_PrefabAsset: {fileID: 0}
 --- !u!1 &918308923 stripped
@@ -2222,6 +2275,10 @@ MonoBehaviour:
   combatMapPanel: {fileID: 6325985728856098006}
   equipmentPanel: {fileID: 6961252706512682384}
   coinPanel: {fileID: 4314447815532699382}
+  questPanel: {fileID: 7439319628688424900}
+  storyPanel: {fileID: 3049210355570852458}
+  settingsPanel: {fileID: 1445289262}
+  savePanel: {fileID: 2869440048499353746}
   houseIconsPanel: {fileID: 248846264}
   sleepingPanel: {fileID: 8833126262445808397}
   mapImage: {fileID: 6325985728856098005}
@@ -2272,6 +2329,7 @@ MonoBehaviour:
   dungeonIcon: {fileID: 0}
   castleIcon: {fileID: 0}
   arenaIcon: {fileID: 0}
+  questIcon: {fileID: 864109663}
   livingRoomIcon: {fileID: 2186542413836712496}
   bedroomIcon: {fileID: 2186542413836712495}
   tvRoomIcon: {fileID: 2186542413836712494}
@@ -4255,6 +4313,11 @@ PrefabInstance:
     m_AddedGameObjects: []
     m_AddedComponents: []
   m_SourcePrefab: {fileID: 100100000, guid: 6e0528a0ecde9654598de7e9030bee36, type: 3}
+--- !u!1 &2869440048499353746 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 7649745944582361819, guid: 6e0528a0ecde9654598de7e9030bee36, type: 3}
+  m_PrefabInstance: {fileID: 2869440048499353745}
+  m_PrefabAsset: {fileID: 0}
 --- !u!1001 &3049210355570852457
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -4360,6 +4423,11 @@ PrefabInstance:
     m_AddedGameObjects: []
     m_AddedComponents: []
   m_SourcePrefab: {fileID: 100100000, guid: cb0cb21f9adc5e348b535fcf96625f4f, type: 3}
+--- !u!1 &3049210355570852458 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 2080194518838554643, guid: cb0cb21f9adc5e348b535fcf96625f4f, type: 3}
+  m_PrefabInstance: {fileID: 3049210355570852457}
+  m_PrefabAsset: {fileID: 0}
 --- !u!1001 &3118180884494587116
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -6489,6 +6557,11 @@ PrefabInstance:
     m_AddedGameObjects: []
     m_AddedComponents: []
   m_SourcePrefab: {fileID: 100100000, guid: 3151b7a46295fb74194a471505fd33f0, type: 3}
+--- !u!1 &7439319628688424900 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 6403266544150896802, guid: 3151b7a46295fb74194a471505fd33f0, type: 3}
+  m_PrefabInstance: {fileID: 7439319628688424899}
+  m_PrefabAsset: {fileID: 0}
 --- !u!1001 &8620635037866316595
 PrefabInstance:
   m_ObjectHideFlags: 0
