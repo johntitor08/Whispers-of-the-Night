@@ -6,6 +6,9 @@ public class ForeignEchoQuestController : MonoBehaviour
 
     public void OnOpeningSceneComplete()
     {
+        if (IsForeignEcho)
+            return;
+
         StoryFlags.Add(QuestFlags.ForeignEchoStart);
         StoryFlags.Add(QuestFlags.ShadowAnomalySeen);
         StoryFlags.Add(QuestFlags.AshenveilEntered);

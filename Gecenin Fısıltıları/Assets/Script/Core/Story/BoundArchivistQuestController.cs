@@ -6,6 +6,9 @@ public class BoundArchivistQuestController : MonoBehaviour
 
     public void OnOpeningSceneComplete()
     {
+        if (IsBoundArchivist)
+            return;
+
         StoryFlags.Add(QuestFlags.BoundArchivistStart);
         StoryFlags.Add(QuestFlags.BrahmaLeft);
         StoryFlags.Add(QuestFlags.SealedFileTaken);
