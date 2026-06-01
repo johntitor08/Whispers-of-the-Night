@@ -1,7 +1,6 @@
 ﻿using System;
 using System.Collections;
 using System.Collections.Generic;
-using TMPro;
 using UnityEngine;
 using UnityEngine.UI;
 
@@ -173,6 +172,8 @@ public class SceneEvent : MonoBehaviour, IDialoguePanelAnimator
         HideAllPanels();
         SubscribeDialogue();
         SubscribeHoverEffects();
+        SetActive(timePanel, false);
+        SetActive(iconPanel, false);
 
         if (charImage != null)
             charImage.gameObject.SetActive(false);
@@ -703,6 +704,9 @@ public class SceneEvent : MonoBehaviour, IDialoguePanelAnimator
     {
         if (endedNode == null || !endedNode.isFinalNode)
             return;
+
+        SetActive(timePanel, true);
+        SetActive(iconPanel, true);
 
         if (timePanelAnimator != null)
             timePanelAnimator.SetTrigger(timePanelOpenTrigger);
