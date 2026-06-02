@@ -1589,14 +1589,6 @@ PrefabInstance:
       propertyPath: m_AnchoredPosition.y
       value: 0
       objectReference: {fileID: 0}
-    - target: {fileID: 7330974734387882546, guid: f0a1f10dab26d9745915d588d0af4675, type: 3}
-      propertyPath: m_Enabled
-      value: 1
-      objectReference: {fileID: 0}
-    - target: {fileID: 7330974734387882546, guid: f0a1f10dab26d9745915d588d0af4675, type: 3}
-      propertyPath: m_Padding.m_Left
-      value: 25
-      objectReference: {fileID: 0}
     - target: {fileID: 7388298678466575666, guid: f0a1f10dab26d9745915d588d0af4675, type: 3}
       propertyPath: m_AnchorMax.y
       value: 0
@@ -1762,6 +1754,7 @@ GameObject:
   - component: {fileID: 1518996580}
   - component: {fileID: 1518996579}
   - component: {fileID: 1518996578}
+  - component: {fileID: 1518996581}
   m_Layer: 0
   m_Name: StoryManager
   m_TagString: Untagged
@@ -1862,6 +1855,30 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 4f0f2e968f043b44a97f51f351a2924a, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::ArchivistQuestController
+--- !u!114 &1518996581
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1518996573}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c7a91e4b2f8d4e6a9b0c3d5e7f1a2b4c, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::AshenveilQuestMapRegions
+  hoverRegionPrefab: {fileID: 100100000, guid: e96b228649cd3494b81e91131617c937, type: 3}
+  regionParentOverride: {fileID: 0}
+  spawnQ01OnStart: 1
+  q01Placements:
+  - objectName: Ashenveil_Kitchen_Stove
+    catalogObjectiveID: q01_obj3
+    anchoredPosition: {x: 420, y: -180}
+    kind: 1
+  - objectName: Ashenveil_Maren_TeaHandIn
+    catalogObjectiveID: q01_obj4
+    anchoredPosition: {x: -120, y: 280}
+    kind: 0
 --- !u!224 &1595800595 stripped
 RectTransform:
   m_CorrespondingSourceObject: {fileID: 6243480491290648276, guid: a8b92d82e978fae488f4a6e62e46ca1b, type: 3}

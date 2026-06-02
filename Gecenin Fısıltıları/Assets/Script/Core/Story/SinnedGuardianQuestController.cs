@@ -6,9 +6,10 @@ public class SinnedGuardianQuestController : MonoBehaviour
 
     public void OnOpeningSceneComplete()
     {
-        if (IsGuardian)
+        if (StoryFlags.Has(QuestFlags.SinnedGuardianOpeningComplete))
             return;
 
+        StoryFlags.Add(QuestFlags.SinnedGuardianOpeningComplete);
         StoryFlags.Add(QuestFlags.SinnedGuardianStart);
         TryAutoStartQuest("q_sg01_the_debt_that_breathes");
         Debug.Log("[GuardianQuest] Opening scene complete.");

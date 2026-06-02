@@ -50,6 +50,7 @@
   </ItemGroup>
   <ItemGroup>
     <Compile Include="Assets\Unity.VisualScripting.Generated\VisualScripting.Core\Property Providers\PropertyProvider_UnityEngine_LowLevelPhysics2D_PhysicsLayers_LayerNames.cs" />
+    <Compile Include="Assets\Script\Core\Story\AshenveilQuestTriggerCatalog.cs" />
     <Compile Include="Assets\Script\Core\Stat\StatType.cs" />
     <Compile Include="Assets\Script\Core\Combat\EnemyLoot.cs" />
     <Compile Include="Assets\Script\Core\Dialogue\DialogueNode.cs" />
@@ -59,6 +60,7 @@
     <Compile Include="Assets\Unity.VisualScripting.Generated\VisualScripting.Core\Property Providers\PropertyProvider_UnityEngine_TextCore_Glyph.cs" />
     <Compile Include="Assets\Script\Core\Stat\PlayerStats.cs" />
     <Compile Include="Assets\Unity.VisualScripting.Generated\VisualScripting.Core\Property Providers\PropertyProvider_UnityEngine_TextCore_LowLevel_GlyphPairAdjustmentRecord.cs" />
+    <Compile Include="Assets\Script\Core\Story\AshenveilQuestMapRegions.cs" />
     <Compile Include="Assets\TextMesh Pro\Examples &amp; Extras\Scripts\EnvMapAnimator.cs" />
     <Compile Include="Assets\Script\Core\Shop - Market\ShopSlot.cs" />
     <Compile Include="Assets\Unity.VisualScripting.Generated\VisualScripting.Core\Property Providers\PropertyProvider_UnityEngine_UI_Slider_SliderEvent.cs" />
@@ -83,6 +85,7 @@
     <Compile Include="Assets\Unity.VisualScripting.Generated\VisualScripting.Core\Property Providers\PropertyProvider_UnityEngine_TextCore_Text_FontWeightPair.cs" />
     <Compile Include="Assets\Script\Core\Quest\QuestObjective.cs" />
     <Compile Include="Assets\Script\Core\Equipment\EquipmentSetBonus.cs" />
+    <Compile Include="Assets\Script\Core\Quest\QuestLocationTrigger.cs" />
     <Compile Include="Assets\Script\Core\Quest\QuestManager.cs" />
     <Compile Include="Assets\Script\Core\Currency\CurrencyManager.cs" />
     <Compile Include="Assets\Script\Core\Currency\CurrencyPickup.cs" />
@@ -92,6 +95,7 @@
     <Compile Include="Assets\Script\Core\Shop - Market\ShopManager.cs" />
     <Compile Include="Assets\Script\Core\Equipment\EquipmentManager.cs" />
     <Compile Include="Assets\Script\Core\Dialogue\DialogueTrigger.cs" />
+    <Compile Include="Assets\Script\Core\Quest\QuestUIHoverBridge.cs" />
     <Compile Include="Assets\Script\Core\TimePhase\PhaseVisuals.cs" />
     <Compile Include="Assets\Unity.VisualScripting.Generated\VisualScripting.Core\Property Providers\PropertyProvider_TMPro_HorizontalAlignmentOptions.cs" />
     <Compile Include="Assets\Unity.VisualScripting.Generated\VisualScripting.Core\Property Providers\PropertyProvider_UnityEngine_Audio_IAudioGenerator_Serializable.cs" />
@@ -117,6 +121,7 @@
     <Compile Include="Assets\Unity.VisualScripting.Generated\VisualScripting.Core\Property Providers\PropertyProvider_UnityEngine_UI_AnimationTriggers.cs" />
     <Compile Include="Assets\Script\Core\Combat\CombatActionButton.cs" />
     <Compile Include="Assets\Unity.VisualScripting.Generated\VisualScripting.Core\Property Providers\PropertyProvider_UnityEngine_UI_Scrollbar_ScrollEvent.cs" />
+    <Compile Include="Assets\Script\Core\Story\AshenveilQuestChainDebug.cs" />
     <Compile Include="Assets\Script\Core\Quest\QuestSlotUI.cs" />
     <Compile Include="Assets\Unity.VisualScripting.Generated\VisualScripting.Core\Property Providers\PropertyProvider_UnityEngine_UI_InputField_SubmitEvent.cs" />
     <Compile Include="Assets\Script\Core\Combat\CombatManager.cs" />
@@ -156,11 +161,13 @@
     <Compile Include="Assets\Script\Core\Equipment\Fusion\FusionRecipe.cs" />
     <Compile Include="Assets\Script\Core\Stat\StatsBase.cs" />
     <Compile Include="Assets\Unity.VisualScripting.Generated\VisualScripting.Core\Property Providers\PropertyProvider_UnityEngine_Rendering_RenderPipelineGraphicsSettingsCollection.cs" />
+    <Compile Include="Assets\Script\Core\Quest\QuestInteractTrigger.cs" />
     <Compile Include="Assets\TextMesh Pro\Examples &amp; Extras\Scripts\TMP_TextSelector_B.cs" />
     <Compile Include="Assets\Script\Core\Inventory\WorldItem.cs" />
     <Compile Include="Assets\Script\Core\Minigame\Drawing App\Tools\EyedropperTool.cs" />
     <Compile Include="Assets\Unity.VisualScripting.Generated\VisualScripting.Core\Property Providers\PropertyProvider_TMPro_MarkToMarkAdjustmentRecord.cs" />
     <Compile Include="Assets\Script\Core\Minigame\Drawing App\IO\SaveManager.cs" />
+    <Compile Include="Assets\Script\Core\Quest\QuestProgressTrigger.cs" />
     <Compile Include="Assets\TextMesh Pro\Examples &amp; Extras\Scripts\SkewTextExample.cs" />
     <Compile Include="Assets\Script\Core\Inventory\ItemDetailPanel.cs" />
     <Compile Include="Assets\TextMesh Pro\Examples &amp; Extras\Scripts\WarpTextExample.cs" />
@@ -298,6 +305,8 @@
     <Compile Include="Assets\Script\Core\Combat\EnemyData.cs" />
     <Compile Include="Assets\Script\Core\Inventory\ItemData.cs" />
     <Compile Include="Assets\Script\Core\Profile\ProfileIconDatabase.cs" />
+    <Compile Include="Assets\Script\Core\Quest\QuestTalkTrigger.cs" />
+    <Compile Include="Assets\Script\Core\Quest\QuestPlayerTriggerBase.cs" />
     <Compile Include="Assets\Script\Core\Quest\QuestUI.cs" />
   </ItemGroup>
   <ItemGroup>
