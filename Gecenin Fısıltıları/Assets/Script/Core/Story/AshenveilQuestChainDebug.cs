@@ -1,21 +1,16 @@
 using UnityEngine;
 using System.Text;
 
-/// <summary>
-/// q01–q11 Ashenveil yan görev zinciri test / debug. Sahneye ekle, questID seç, Context Menu kullan.
-/// Origin testleri için <see cref="QuestTestRunner"/>.
-/// </summary>
 public class AshenveilQuestChainDebug : MonoBehaviour
 {
     public string questID = AshenveilQuestIds.Q01;
+    QuestManager QM => QuestManager.Instance;
 
     [Header("Prerequisites (optional)")]
     public bool setRequiredFlagsBeforeStart = true;
 
     [Header("Output")]
     public bool logToConsole = true;
-
-    QuestManager QM => QuestManager.Instance;
 
     [ContextMenu("Log · Active quest state")]
     public void LogQuestState() => Log(BuildQuestState(questID));
@@ -221,10 +216,7 @@ public class AshenveilQuestChainDebug : MonoBehaviour
         }
     }
 
-    static bool IsNotifyObjective(QuestObjective objective) =>
-        objective.type == QuestObjectiveType.TalkToNPC
-        || objective.type == QuestObjectiveType.InteractWithObject
-        || objective.type == QuestObjectiveType.GoToLocation;
+    static bool IsNotifyObjective(QuestObjective objective) => objective.type == QuestObjectiveType.TalkToNPC || objective.type == QuestObjectiveType.InteractWithObject || objective.type == QuestObjectiveType.GoToLocation;
 
     static void AdvanceNotifyObjective(QuestObjective objective, int amount)
     {
@@ -331,6 +323,7 @@ public class AshenveilQuestChainDebug : MonoBehaviour
 
             var state = QM.GetObjectiveState(id, obj.objectiveID);
             string mark = state.isCompleted ? "✓" : " ";
+
             string tag = obj.type switch
             {
                 QuestObjectiveType.TalkToNPC => $"npc={obj.npcTag}",
@@ -339,9 +332,7 @@ public class AshenveilQuestChainDebug : MonoBehaviour
                 _ => obj.type.ToString()
             };
 
-            sb.Append(compact
-                ? $"{mark}{obj.objectiveID} "
-                : $"  [{mark}] {obj.objectiveID} {state.currentProgress}/{obj.GetRequiredCount()} ({tag}) — {obj.description}\n");
+            sb.Append(compact ? $"{mark}{obj.objectiveID} " : $"  [{mark}] {obj.objectiveID} {state.currentProgress}/{obj.GetRequiredCount()} ({tag}) — {obj.description}\n");
         }
 
         return sb.ToString().TrimEnd();

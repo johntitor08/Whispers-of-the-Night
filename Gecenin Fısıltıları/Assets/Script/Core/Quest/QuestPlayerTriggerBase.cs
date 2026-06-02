@@ -4,11 +4,7 @@ using UnityEngine.EventSystems;
 public abstract class QuestPlayerTriggerBase : MonoBehaviour, IPointerClickHandler
 {
     [Header("Quest Filter")]
-    [Tooltip("Boş bırakılırsa herhangi bir aktif görevde eşleşir.")]
     public string questID;
-
-    [Tooltip("İşaretliyse questID aktif olmalı.")]
-    public bool requireQuestActive = true;
 
     [Header("Trigger")]
     public bool triggerOnce = true;
@@ -21,6 +17,7 @@ public abstract class QuestPlayerTriggerBase : MonoBehaviour, IPointerClickHandl
 
     private bool hasFired;
     private bool playerInRange;
+    public bool requireQuestActive = true;
 
     protected virtual void Start()
     {
@@ -69,19 +66,7 @@ public abstract class QuestPlayerTriggerBase : MonoBehaviour, IPointerClickHandl
 
     public void TryFire()
     {
-        if (!CanAcceptInput())
-            return;
-
-        if (requirePlayerInRange && !playerInRange)
-            return;
-
-        if (!PassesQuestFilter())
-            return;
-
-        if (hasFired && triggerOnce)
-            return;
-
-        if (!OnBeforeFire())
+        if (!CanAcceptInput() || (requirePlayerInRange && !playerInRange) || !PassesQuestFilter() || (hasFired && triggerOnce) || !OnBeforeFire())
             return;
 
         OnFire();

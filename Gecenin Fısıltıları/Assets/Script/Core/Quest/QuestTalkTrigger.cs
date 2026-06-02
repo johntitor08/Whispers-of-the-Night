@@ -1,13 +1,8 @@
 using UnityEngine;
 
-/// <summary>
-/// NPC konuşması. npcTag, QuestObjective.npcTag ile eşleşmeli.
-/// İsteğe bağlı diyalog bittikten sonra ilerleme verilir.
-/// </summary>
 public class QuestTalkTrigger : QuestPlayerTriggerBase
 {
     [Header("Talk")]
-    [Tooltip("Boşsa GameObject adı kullanılır.")]
     public string npcTag;
 
     [Min(1)]

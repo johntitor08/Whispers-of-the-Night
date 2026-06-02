@@ -1,9 +1,5 @@
 using System.Collections.Generic;
 
-/// <summary>
-/// q01–q11 Talk / Interact / Progress trigger kurulum kataloğu.
-/// Sahne adları öneridir — GameScene / Ashenveil haritasında bu isimlerle oluşturun.
-/// </summary>
 public static class AshenveilQuestTriggerCatalog
 {
     public enum RecommendedComponent
@@ -30,16 +26,7 @@ public static class AshenveilQuestTriggerCatalog
         public readonly int progressAmount;
         public readonly string notes;
 
-        public Entry(
-            string questID,
-            string objectiveID,
-            string suggestedSceneObjectName,
-            QuestUIHoverBridge.TriggerKind kind,
-            RecommendedComponent component,
-            string parentHint = "",
-            string tag = null,
-            int progressAmount = 1,
-            string notes = "")
+        public Entry(string questID, string objectiveID, string suggestedSceneObjectName, QuestUIHoverBridge.TriggerKind kind, RecommendedComponent component, string parentHint = "", string tag = null, int progressAmount = 1, string notes = "")
         {
             this.questID = questID;
             this.objectiveID = objectiveID;
@@ -55,7 +42,6 @@ public static class AshenveilQuestTriggerCatalog
 
     public static readonly Entry[] All =
     {
-        // —— Q01 Bir Fincan Huzur ——
         new(AshenveilQuestIds.Q01, "q01_obj1", "Ashenveil_Garden_ApplePickup", QuestUIHoverBridge.TriggerKind.Interact, RecommendedComponent.WorldItem,
             "MapCanvas / Garden", notes: "WorldItem + freshApple. Mevcut GardenHoleRegion yakını."),
         new(AshenveilQuestIds.Q01, "q01_obj2", "Ashenveil_Kitchen_CinnamonShelf", QuestUIHoverBridge.TriggerKind.Interact, RecommendedComponent.WorldItem,
@@ -64,8 +50,6 @@ public static class AshenveilQuestTriggerCatalog
             "houseIconsPanel / Kitchen", notes: "QuestUIHoverBridge · catalogObjectiveID = q01_obj3"),
         new(AshenveilQuestIds.Q01, "q01_obj4", "Ashenveil_Maren_TeaHandIn", QuestUIHoverBridge.TriggerKind.Talk, RecommendedComponent.UIHoverBridge,
             "Maren NPC veya kapı hover", notes: "İsteğe bağlı DialogueNode. Talk veya Interact (npcTag = q01_obj4)."),
-
-        // —— Q02 Hâlâ Duman ——
         new(AshenveilQuestIds.Q02, "q02_obj1", "Ashenveil_House_Blacksmith_Search", QuestUIHoverBridge.TriggerKind.Interact, RecommendedComponent.WorldItem,
             "Köy / Demirci evi", notes: "WorldItem tornContract."),
         new(AshenveilQuestIds.Q02, "q02_obj2", "Ashenveil_House_Baker_Search", QuestUIHoverBridge.TriggerKind.Interact, RecommendedComponent.WorldItem,
@@ -76,8 +60,6 @@ public static class AshenveilQuestTriggerCatalog
             "Harita dışı / combat map", notes: "CombatTrigger shadowLurker ×2."),
         new(AshenveilQuestIds.Q02, "q02_obj5", "Ashenveil_NPC_Corvin", QuestUIHoverBridge.TriggerKind.Talk, RecommendedComponent.UIHoverBridge,
             "Köy meydanı", notes: "QuestUIHoverBridge + Corvin diyalog. npcTag = q02_obj5"),
-
-        // —— Q03 Kırık Mühür ——
         new(AshenveilQuestIds.Q03, "q03_obj1", "Ashenveil_Villager_Talk_01", QuestUIHoverBridge.TriggerKind.DirectProgress, RecommendedComponent.UIHoverBridge,
             "Köy", tag: "q03_obj1", notes: "3 ayrı NPC: Villager_Talk_02, _03. QuestUIHoverBridge kind=DirectProgress."),
         new(AshenveilQuestIds.Q03, "q03_obj1", "Ashenveil_Villager_Talk_02", QuestUIHoverBridge.TriggerKind.DirectProgress, RecommendedComponent.UIHoverBridge,
@@ -88,16 +70,12 @@ public static class AshenveilQuestTriggerCatalog
             "townIcon / meydan"),
         new(AshenveilQuestIds.Q03, "q03_obj3", "Ashenveil_Barn_BackChest", QuestUIHoverBridge.TriggerKind.Interact, RecommendedComponent.UIHoverBridge,
             "Ahır bölgesi"),
-
-        // —— Q04 Yaşlı Adam ——
         new(AshenveilQuestIds.Q04, "q04_obj1", "Ashenveil_NPC_Corvin_Evening", QuestUIHoverBridge.TriggerKind.Talk, RecommendedComponent.UIHoverBridge,
             "Corvin", notes: "Akşam diyalogu."),
         new(AshenveilQuestIds.Q04, "q04_obj2", "Ashenveil_OldSquare_Fountain", QuestUIHoverBridge.TriggerKind.Interact, RecommendedComponent.UIHoverBridge,
             "Eski meydan"),
         new(AshenveilQuestIds.Q04, "q04_obj3", "Ashenveil_Fountain_HiddenDocument", QuestUIHoverBridge.TriggerKind.Interact, RecommendedComponent.UIHoverBridge,
             "Çeşme altı", notes: "Tamamlanınca vossDiary envantere (ayrı script veya WorldItem)."),
-
-        // —— Q05 Açık El ——
         new(AshenveilQuestIds.Q05, "q05_obj1", "Ashenveil_Mill_Investigate", QuestUIHoverBridge.TriggerKind.Interact, RecommendedComponent.UIHoverBridge,
             "Değirmen"),
         new(AshenveilQuestIds.Q05, "q05_obj2", "Ashenveil_Mill_CaveEntrance", QuestUIHoverBridge.TriggerKind.Interact, RecommendedComponent.UIHoverBridge,
@@ -108,14 +86,10 @@ public static class AshenveilQuestTriggerCatalog
             "Mağara içi"),
         new(AshenveilQuestIds.Q05, "q05_obj5", "Ashenveil_Village_ReturnPrisoner", QuestUIHoverBridge.TriggerKind.Interact, RecommendedComponent.UIHoverBridge,
             "Köy girişi"),
-
-        // —— Q06 Tarif Defteri ——
         new(AshenveilQuestIds.Q06, "q06_obj1", "Ashenveil_Field_RecipePage", QuestUIHoverBridge.TriggerKind.Interact, RecommendedComponent.WorldItem,
             "Tarla", notes: "WorldItem recipePage."),
         new(AshenveilQuestIds.Q06, "q06_obj2", "Ashenveil_Maren_RecipeDelivery", QuestUIHoverBridge.TriggerKind.Talk, RecommendedComponent.UIHoverBridge,
             "Maren"),
-
-        // —— Q07 Corvin'in Borcu ——
         new(AshenveilQuestIds.Q07, "q07_obj1", "Ashenveil_ChurchRuins_Entrance", QuestUIHoverBridge.TriggerKind.Interact, RecommendedComponent.UIHoverBridge,
             "churchIcon / harabe"),
         new(AshenveilQuestIds.Q07, "q07_obj2", "Ashenveil_ChurchRuins_CursedGuards", QuestUIHoverBridge.TriggerKind.Interact, RecommendedComponent.CombatTrigger,
@@ -124,16 +98,12 @@ public static class AshenveilQuestTriggerCatalog
             "Harabe", notes: "rustedKey kontrolü ayrı script."),
         new(AshenveilQuestIds.Q07, "q07_obj4", "Ashenveil_Corvin_DocumentReturn", QuestUIHoverBridge.TriggerKind.Talk, RecommendedComponent.UIHoverBridge,
             "Corvin", notes: "Collect corvinsDocument — otomatik envanter."),
-
-        // —— Q08 Defterdeki Sesler ——
         new(AshenveilQuestIds.Q08, "q08_obj1", "Ashenveil_NPC_MysteriousStranger", QuestUIHoverBridge.TriggerKind.Talk, RecommendedComponent.UIHoverBridge,
             "Köy / gece"),
         new(AshenveilQuestIds.Q08, "q08_obj2", "Ashenveil_Village_Symbol", QuestUIHoverBridge.TriggerKind.Interact, RecommendedComponent.UIHoverBridge,
             "Köy"),
         new(AshenveilQuestIds.Q08, "q08_obj3", "Ashenveil_Village_Symbol_Seal", QuestUIHoverBridge.TriggerKind.Interact, RecommendedComponent.UIHoverBridge,
             "Sembol", notes: "Opsiyonel. corvinSeal kontrolü."),
-
-        // —— Q09 Bekleyiş ——
         new(AshenveilQuestIds.Q09, "q09_obj1", "Ashenveil_Gate_VossWait", QuestUIHoverBridge.TriggerKind.Interact, RecommendedComponent.UIHoverBridge,
             "Köy girişi / gece"),
         new(AshenveilQuestIds.Q09, "q09_obj2", "Ashenveil_Voss_Stall", QuestUIHoverBridge.TriggerKind.Interact, RecommendedComponent.UIHoverBridge,
@@ -142,8 +112,6 @@ public static class AshenveilQuestTriggerCatalog
             "Köy girişi"),
         new(AshenveilQuestIds.Q09, "q09_obj4", "Ashenveil_Voss_HiddenWarehouse", QuestUIHoverBridge.TriggerKind.Interact, RecommendedComponent.UIHoverBridge,
             "Depo girişi"),
-
-        // —— Q10 Açık Hesap ——
         new(AshenveilQuestIds.Q10, "q10_obj1", "Ashenveil_Warehouse_ShadowGuards", QuestUIHoverBridge.TriggerKind.Interact, RecommendedComponent.CombatTrigger,
             "Depo", notes: "shadowGuard ×3."),
         new(AshenveilQuestIds.Q10, "q10_obj2", "Ashenveil_Warehouse_PrisonCages", QuestUIHoverBridge.TriggerKind.Interact, RecommendedComponent.UIHoverBridge,
@@ -152,8 +120,6 @@ public static class AshenveilQuestTriggerCatalog
             "Depo", notes: "Sonra CombatTrigger vossBoss (q10_obj4)."),
         new(AshenveilQuestIds.Q10, "q10_obj4", "Ashenveil_Warehouse_VossBoss", QuestUIHoverBridge.TriggerKind.Interact, RecommendedComponent.CombatTrigger,
             "Depo", notes: "AshenveilVossWeakPoint sahnesinde."),
-
-        // —— Q11 Fincan Başında ——
         new(AshenveilQuestIds.Q11, "q11_obj1", "Ashenveil_Maren_FinaleTalk", QuestUIHoverBridge.TriggerKind.Talk, RecommendedComponent.UIHoverBridge,
             "Maren kapısı"),
         new(AshenveilQuestIds.Q11, "q11_obj2", "Ashenveil_Garden_FinaleWalk", QuestUIHoverBridge.TriggerKind.Interact, RecommendedComponent.UIHoverBridge,
@@ -191,10 +157,6 @@ public static class AshenveilQuestTriggerCatalog
     public static string FormatSetupReport()
     {
         var sb = new System.Text.StringBuilder();
-        sb.AppendLine("=== Ashenveil Quest Trigger Setup (q01–q11) ===");
-        sb.AppendLine("Bileşen: QuestUIHoverBridge (+ UIHoverRegion) harita için | QuestInteractTrigger/TalkTrigger fizik sahne için");
-        sb.AppendLine();
-
         string currentQuest = null;
 
         foreach (var e in All)
@@ -205,17 +167,12 @@ public static class AshenveilQuestTriggerCatalog
                 sb.AppendLine($"## {currentQuest}");
             }
 
-            sb.AppendLine($"  [{e.objectiveID}] {e.suggestedSceneObjectName}");
-            sb.AppendLine($"      Kind: {e.recommendedKind} | Component: {e.component} | Parent: {e.parentHint}");
+            sb.AppendLine($"[{e.objectiveID}] {e.suggestedSceneObjectName}");
+            sb.AppendLine($"Kind: {e.recommendedKind} | Component: {e.component} | Parent: {e.parentHint}");
 
             if (!string.IsNullOrEmpty(e.notes))
-                sb.AppendLine($"      Note: {e.notes}");
+                sb.AppendLine($"Note: {e.notes}");
         }
-
-        sb.AppendLine();
-        sb.AppendLine("Mevcut GameScene referansları (eski prologue — yeniden adlandırılabilir):");
-        sb.AppendLine("  DoorHoverRegion, GardenHoleRegion, BedHoverRegion, CashierGirlHoverRegion, …");
-        sb.AppendLine("  SceneEvent.hoverEffects[7]=GardenHole, [8]=AppleTeaSeed");
 
         return sb.ToString();
     }

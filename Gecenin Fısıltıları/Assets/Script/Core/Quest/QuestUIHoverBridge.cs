@@ -1,9 +1,5 @@
 using UnityEngine;
 
-/// <summary>
-/// Harita/UI <see cref="UIHoverRegion"/> tıklamalarını quest ilerlemesine bağlar.
-/// Ashenveil köy haritasındaki tıklanabilir bölgeler için kullan (Player trigger değil).
-/// </summary>
 [DisallowMultipleComponent]
 public class QuestUIHoverBridge : MonoBehaviour
 {
@@ -15,26 +11,24 @@ public class QuestUIHoverBridge : MonoBehaviour
         DirectProgress
     }
 
+    UIHoverRegion hoverRegion;
+    public bool requireQuestActive = true;
+
     [Header("Quest")]
     public TriggerKind kind = TriggerKind.Interact;
     public string questID;
-    public string tag;
+    public new string tag;
     public string objectiveID;
 
     [Min(1)]
     public int progressAmount = 1;
-
-    public bool requireQuestActive = true;
 
     [Header("Talk · Dialogue")]
     public DialogueNode dialogue;
     public bool waitForDialogueEnd = true;
 
     [Header("Catalog")]
-    [Tooltip("Doldurulursa Awake'te questID/tag/kind otomatik atanır.")]
     public string catalogObjectiveID;
-
-    UIHoverRegion hoverRegion;
 
     void Awake()
     {
@@ -60,10 +54,7 @@ public class QuestUIHoverBridge : MonoBehaviour
 
     public void TryFire()
     {
-        if (QuestManager.Instance == null)
-            return;
-
-        if (requireQuestActive && !string.IsNullOrEmpty(questID) && !QuestManager.Instance.IsQuestActive(questID))
+        if (QuestManager.Instance == null || (requireQuestActive && !string.IsNullOrEmpty(questID) && !QuestManager.Instance.IsQuestActive(questID)))
             return;
 
         if (dialogue != null && DialogueManager.Instance != null && kind == TriggerKind.Talk)
@@ -121,10 +112,7 @@ public class QuestUIHoverBridge : MonoBehaviour
 
     public void ApplyCatalogEntry()
     {
-        if (string.IsNullOrEmpty(catalogObjectiveID))
-            return;
-
-        if (!AshenveilQuestTriggerCatalog.TryGet(catalogObjectiveID, out var entry))
+        if (string.IsNullOrEmpty(catalogObjectiveID) || !AshenveilQuestTriggerCatalog.TryGet(catalogObjectiveID, out var entry))
             return;
 
         questID = entry.questID;

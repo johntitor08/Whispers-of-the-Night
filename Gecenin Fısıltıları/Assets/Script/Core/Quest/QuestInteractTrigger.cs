@@ -1,13 +1,8 @@
 using UnityEngine;
 
-/// <summary>
-/// Sahnedeki etkileşim noktası. interactTag, QuestObjective.interactObjectTag ile eşleşmeli
-/// (Ashenveil factory varsayılan olarak objectiveID kullanır).
-/// </summary>
 public class QuestInteractTrigger : QuestPlayerTriggerBase
 {
     [Header("Interact")]
-    [Tooltip("Boşsa GameObject adı kullanılır.")]
     public string interactTag;
 
     [Min(1)]

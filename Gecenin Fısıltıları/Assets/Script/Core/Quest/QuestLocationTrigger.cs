@@ -1,12 +1,8 @@
 using UnityEngine;
 
-/// <summary>
-/// Konum hedefi. Oyuncu trigger'a girdiğinde NotifyLocationReached çağrılır.
-/// </summary>
 public class QuestLocationTrigger : QuestPlayerTriggerBase
 {
     [Header("Location")]
-    [Tooltip("Boşsa GameObject adı kullanılır.")]
     public string locationTag;
 
     [Min(1)]

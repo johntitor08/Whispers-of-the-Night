@@ -1,10 +1,6 @@
 using System.Collections.Generic;
 using UnityEngine;
 
-/// <summary>
-/// Ashenveil q01–q11 harita hover bölgelerini MapPanel/Map altında toplar.
-/// Prologue hover'ları (SceneEvent.hoverEffects) ev/iç mekân içindir; köy görevleri buraya gelir.
-/// </summary>
 public class AshenveilQuestMapRegions : MonoBehaviour
 {
     private readonly List<SpawnedRegion> spawned = new();
@@ -12,11 +8,9 @@ public class AshenveilQuestMapRegions : MonoBehaviour
     private bool subscribed;
 
     [Header("Prefab")]
-    [Tooltip("GardenHoleRegion veya AshenveilQuestHoverRegion")]
     public GameObject hoverRegionPrefab;
 
     [Header("Parent (optional)")]
-    [Tooltip("Boşsa MapPanel/Map/AshenveilQuestRegions aranır veya oluşturulur.")]
     public RectTransform regionParentOverride;
 
     [Header("Q01 · Bir Fincan Huzur")]
