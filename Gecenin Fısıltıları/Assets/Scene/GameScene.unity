@@ -1819,6 +1819,9 @@ MonoBehaviour:
   - {fileID: 11400000, guid: fef659d5cb363ea4286c2150c4471368, type: 2}
   - {fileID: 11400000, guid: f86b5ebb984880449a0ba5615ccfafe3, type: 2}
   - {fileID: 11400000, guid: c306ff261439ed04fa0d2a3845b5b717, type: 2}
+  boundArchivistQuest: {fileID: 1518996580}
+  foreignEchoQuest: {fileID: 1518996579}
+  sinnedGuardianQuest: {fileID: 1518996578}
 --- !u!114 &1518996578
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -1867,18 +1870,8 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: c7a91e4b2f8d4e6a9b0c3d5e7f1a2b4c, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::AshenveilQuestMapRegions
-  hoverRegionPrefab: {fileID: 100100000, guid: e96b228649cd3494b81e91131617c937, type: 3}
+  hoverRegionPrefab: {fileID: 6325985728856098008}
   regionParentOverride: {fileID: 0}
-  spawnQ01OnStart: 1
-  q01Placements:
-  - objectName: Ashenveil_Kitchen_Stove
-    catalogObjectiveID: q01_obj3
-    anchoredPosition: {x: 420, y: -180}
-    kind: 1
-  - objectName: Ashenveil_Maren_TeaHandIn
-    catalogObjectiveID: q01_obj4
-    anchoredPosition: {x: -120, y: 280}
-    kind: 0
 --- !u!224 &1595800595 stripped
 RectTransform:
   m_CorrespondingSourceObject: {fileID: 6243480491290648276, guid: a8b92d82e978fae488f4a6e62e46ca1b, type: 3}
@@ -9413,7 +9406,8 @@ PrefabInstance:
       propertyPath: m_OnClick.m_PersistentCalls.m_Calls.Array.data[1].m_Target
       value: 
       objectReference: {fileID: 2024474132}
-    m_RemovedComponents: []
+    m_RemovedComponents:
+    - {fileID: 5569180049265363754, guid: c17ce82cd133ef94a9fc4fab844c0c13, type: 3}
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
     m_AddedComponents: []
@@ -9442,6 +9436,11 @@ GameObject:
 --- !u!1 &6325985728856098007 stripped
 GameObject:
   m_CorrespondingSourceObject: {fileID: 6561446405763053382, guid: c17ce82cd133ef94a9fc4fab844c0c13, type: 3}
+  m_PrefabInstance: {fileID: 6325985728856098003}
+  m_PrefabAsset: {fileID: 0}
+--- !u!1 &6325985728856098008 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 9100000000000000001, guid: c17ce82cd133ef94a9fc4fab844c0c13, type: 3}
   m_PrefabInstance: {fileID: 6325985728856098003}
   m_PrefabAsset: {fileID: 0}
 --- !u!1001 &6951560192318252923
