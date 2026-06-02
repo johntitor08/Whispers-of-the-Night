@@ -14,15 +14,15 @@ GameObject:
   - component: {fileID: 6560718953441189707}
   - component: {fileID: 1572000773493973737}
   - component: {fileID: 6004408558071094883}
-  - component: {fileID: 5014073046863710895}
   - component: {fileID: 1782603253596837572}
+  - component: {fileID: -2397347424929969316}
   m_Layer: 0
   m_Name: BedHoverRegion
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
-  m_IsActive: 0
+  m_IsActive: 1
 --- !u!224 &8730002245653858924
 RectTransform:
   m_ObjectHideFlags: 0
@@ -713,7 +713,51 @@ MonoBehaviour:
   m_FillOrigin: 0
   m_UseSpriteMesh: 0
   m_PixelsPerUnitMultiplier: 1
---- !u!60 &5014073046863710895
+--- !u!114 &1782603253596837572
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 4127270172803381973}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 4e29b1a8efbd4b44bb3f3716e73f07ff, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: UnityEngine.UI::UnityEngine.UI.Button
+  m_Navigation:
+    m_Mode: 3
+    m_WrapAround: 0
+    m_SelectOnUp: {fileID: 0}
+    m_SelectOnDown: {fileID: 0}
+    m_SelectOnLeft: {fileID: 0}
+    m_SelectOnRight: {fileID: 0}
+  m_Transition: 1
+  m_Colors:
+    m_NormalColor: {r: 1, g: 1, b: 1, a: 1}
+    m_HighlightedColor: {r: 0.9607843, g: 0.9607843, b: 0.9607843, a: 1}
+    m_PressedColor: {r: 0.78431374, g: 0.78431374, b: 0.78431374, a: 1}
+    m_SelectedColor: {r: 0.9607843, g: 0.9607843, b: 0.9607843, a: 1}
+    m_DisabledColor: {r: 0.78431374, g: 0.78431374, b: 0.78431374, a: 0.5019608}
+    m_ColorMultiplier: 1
+    m_FadeDuration: 0.1
+  m_SpriteState:
+    m_HighlightedSprite: {fileID: 0}
+    m_PressedSprite: {fileID: 0}
+    m_SelectedSprite: {fileID: 0}
+    m_DisabledSprite: {fileID: 0}
+  m_AnimationTriggers:
+    m_NormalTrigger: Normal
+    m_HighlightedTrigger: Highlighted
+    m_PressedTrigger: Pressed
+    m_SelectedTrigger: Selected
+    m_DisabledTrigger: Disabled
+  m_Interactable: 1
+  m_TargetGraphic: {fileID: 6004408558071094883}
+  m_OnClick:
+    m_PersistentCalls:
+      m_Calls: []
+--- !u!60 &-2397347424929969316
 PolygonCollider2D:
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}
@@ -759,69 +803,9 @@ PolygonCollider2D:
   m_AutoTiling: 0
   m_Points:
     m_Paths:
-    - - {x: 79.7201, y: 219.64755}
-      - {x: 21.166258, y: 207.16667}
-      - {x: -50.313892, y: 191.93036}
-      - {x: -50.510723, y: 191.88843}
-      - {x: -51.46662, y: 46.679703}
-      - {x: -52.08541, y: -47.325195}
-      - {x: -52.639523, y: -131.50974}
-      - {x: -13.152849, y: -145.07307}
-      - {x: 35.80246, y: -161.88916}
-      - {x: 57.273342, y: -135.64677}
-      - {x: 91.03551, y: -126.05156}
-      - {x: 89.86655, y: -90.33483}
-      - {x: 88.1144, y: -36.80313}
-      - {x: 87.066376, y: -4.7842717}
-      - {x: 85.95286, y: 29.235859}
-      - {x: 84.822914, y: 63.75641}
-      - {x: 83.70937, y: 97.77656}
-      - {x: 82.66132, y: 129.79549}
-      - {x: 81.7279, y: 158.31197}
-      - {x: 80.28677, y: 202.33815}
-      - {x: 79.7201, y: 219.64755}
+    - - {x: 19.200516, y: 219.95378}
+      - {x: -162.51567, y: 87.929245}
+      - {x: -93.10625, y: -125.69095}
+      - {x: 131.50732, y: -125.69093}
+      - {x: 200.91669, y: 87.92927}
   m_UseDelaunayMesh: 1
---- !u!114 &1782603253596837572
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 4127270172803381973}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 4e29b1a8efbd4b44bb3f3716e73f07ff, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: UnityEngine.UI::UnityEngine.UI.Button
-  m_Navigation:
-    m_Mode: 3
-    m_WrapAround: 0
-    m_SelectOnUp: {fileID: 0}
-    m_SelectOnDown: {fileID: 0}
-    m_SelectOnLeft: {fileID: 0}
-    m_SelectOnRight: {fileID: 0}
-  m_Transition: 1
-  m_Colors:
-    m_NormalColor: {r: 1, g: 1, b: 1, a: 1}
-    m_HighlightedColor: {r: 0.9607843, g: 0.9607843, b: 0.9607843, a: 1}
-    m_PressedColor: {r: 0.78431374, g: 0.78431374, b: 0.78431374, a: 1}
-    m_SelectedColor: {r: 0.9607843, g: 0.9607843, b: 0.9607843, a: 1}
-    m_DisabledColor: {r: 0.78431374, g: 0.78431374, b: 0.78431374, a: 0.5019608}
-    m_ColorMultiplier: 1
-    m_FadeDuration: 0.1
-  m_SpriteState:
-    m_HighlightedSprite: {fileID: 0}
-    m_PressedSprite: {fileID: 0}
-    m_SelectedSprite: {fileID: 0}
-    m_DisabledSprite: {fileID: 0}
-  m_AnimationTriggers:
-    m_NormalTrigger: Normal
-    m_HighlightedTrigger: Highlighted
-    m_PressedTrigger: Pressed
-    m_SelectedTrigger: Selected
-    m_DisabledTrigger: Disabled
-  m_Interactable: 1
-  m_TargetGraphic: {fileID: 6004408558071094883}
-  m_OnClick:
-    m_PersistentCalls:
-      m_Calls: []
