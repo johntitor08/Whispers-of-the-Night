@@ -41,7 +41,7 @@ public class GameUI : MonoBehaviour
         float elapsed = Time.time - startTime;
         int min = Mathf.FloorToInt(elapsed / 60f);
         int sec = Mathf.FloorToInt(elapsed % 60f);
-        timeText.text = $"Süre: {min:00}:{sec:00}";
+        timeText.text = $"Sï¿½re: {min:00}:{sec:00}";
     }
 
     void StartTimer()
@@ -70,7 +70,7 @@ public class GameUI : MonoBehaviour
         startTime = Time.time;
         timerRunning = true;
         movesText.text = "Hamle: 0";
-        timeText.text = "Süre: 00:00";
+        timeText.text = "Sï¿½re: 00:00";
 
         if (winPanel)
             winPanel.SetActive(false);

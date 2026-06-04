@@ -6,19 +6,19 @@ public class NameValidator
 
         if (string.IsNullOrWhiteSpace(name))
         {
-            error = "Ýsim boþ olamaz!";
+            error = "ï¿½sim boï¿½ olamaz!";
             return false;
         }
 
         if (name.Length < 3)
         {
-            error = "Ýsim çok kýsa!";
+            error = "ï¿½sim ï¿½ok kï¿½sa!";
             return false;
         }
 
         if (name.Length > 15)
         {
-            error = "Ýsim çok uzun!";
+            error = "ï¿½sim ï¿½ok uzun!";
             return false;
         }
 

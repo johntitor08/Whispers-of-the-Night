@@ -2,12 +2,6 @@ using UnityEngine;
 using UnityEngine.UI;
 using TMPro;
 
-/// <summary>
-/// Opt-in theming: attach to a UI element and pick a Role; the matching color
-/// from the assigned UITheme is applied to this object's Image / TMP_Text / Selectable.
-/// Nothing is themed unless this component is present, so existing styled art is
-/// only changed where you choose. Safe to apply in edit mode via the context menu.
-/// </summary>
 [DisallowMultipleComponent]
 public class UIThemeApplier : MonoBehaviour
 {

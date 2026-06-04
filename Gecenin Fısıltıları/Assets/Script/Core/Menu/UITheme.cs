@@ -1,9 +1,5 @@
 using UnityEngine;
 
-/// <summary>
-/// Dark-gothic / parchment UI palette. Assign to UIThemeApplier components to
-/// colour panels, headers, body text, buttons, and accents consistently.
-/// </summary>
 [CreateAssetMenu(menuName = "UI/UI Theme", fileName = "UITheme_DarkGothic")]
 public class UITheme : ScriptableObject
 {
