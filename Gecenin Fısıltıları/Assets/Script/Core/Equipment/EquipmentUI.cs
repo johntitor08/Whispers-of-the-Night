@@ -54,6 +54,9 @@ public class EquipmentUI : MonoBehaviour
         if (!gameStarted)
             return;
 
+        if (GameMenuManager.Instance != null && GameMenuManager.Instance.IsPaused())
+            return;
+
         if (Input.GetKeyDown(toggleKey))
             TogglePanel();
     }

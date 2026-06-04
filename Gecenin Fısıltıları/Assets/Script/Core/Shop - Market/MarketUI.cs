@@ -19,7 +19,10 @@ public class MarketUI : MonoBehaviour
         if (!gameStarted || SaveSystem.IsLoading)
             return;
 
-        if (Input.GetKeyDown(KeyCode.S))
+        if (GameMenuManager.Instance != null && GameMenuManager.Instance.IsPaused())
+            return;
+
+        if (Input.GetKeyDown(KeyCode.S) && marketPanel != null)
         {
             if (marketPanel.activeSelf)
                 CloseAll();
@@ -35,7 +38,9 @@ public class MarketUI : MonoBehaviour
 
     public void OpenMarket()
     {
-        marketPanel.SetActive(true);
+        if (marketPanel != null)
+            marketPanel.SetActive(true);
+
         OpenShop();
     }
 
@@ -81,6 +86,7 @@ public class MarketUI : MonoBehaviour
         if (SellUI.Instance != null)
             SellUI.Instance.Close();
 
-        marketPanel.SetActive(false);
+        if (marketPanel != null)
+            marketPanel.SetActive(false);
     }
 }
