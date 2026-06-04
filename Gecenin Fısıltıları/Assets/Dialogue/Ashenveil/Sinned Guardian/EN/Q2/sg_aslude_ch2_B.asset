@@ -1,0 +1,41 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 23345ab65be3446448624519f7191c10, type: 3}
+  m_Name: sg_aslude_ch2_B
+  m_EditorClassIdentifier: Assembly-CSharp::DialogueNode
+  speakerName: Aslude
+  speakerPortrait: {fileID: 0}
+  speakerNameColor: {r: 0.35686275, g: 0.54901963, b: 0.3529412, a: 1}
+  lines:
+  - "Yapmayacak. Voss sana iptal maddesinden s\xF6z etti \u2014 kazara yapan biri
+    de\u011Fil. Denenilmesini istiyor."
+  - "Yine de devam ediyoruz. Ama onu izle. Odaya do\u011Fru hareket ederse \u2014
+    sorun var."
+  - "Senin g\xF6revin o senaryoda okumalarla aramda olmak. \u0130risin. Bunu kullan."
+  choices: []
+  autoAdvance: 0
+  autoAdvanceDelay: 3
+  onEnter:
+    m_PersistentCalls:
+      m_Calls: []
+  onExit:
+    m_PersistentCalls:
+      m_Calls: []
+  flagsToSetOnExit:
+  - guardian_physical_role_defined
+  - voss_intervention_protocol
+  changeCameraOnEnter: 0
+  cameraTargetTag: MainCamera
+  backgroundImage: {fileID: 0}
+  fadeToBlack: 0
+  sceneContext: 0
+  isFinalNode: 0

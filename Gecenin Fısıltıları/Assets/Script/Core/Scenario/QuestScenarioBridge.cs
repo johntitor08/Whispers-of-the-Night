@@ -1,12 +1,5 @@
 using UnityEngine;
 
-/// <summary>
-/// Connects the dialogue-driven ScenarioManager to the quest system. When an
-/// origin's start flag is set, it launches the matching ScenarioData; as each
-/// dialogue beat (scenario step) completes, it advances the matching quest
-/// objective (the step's stepName holds the objective id, or "complete").
-/// Decoupled and data-driven via the Branches mapping in the Inspector.
-/// </summary>
 public class QuestScenarioBridge : MonoBehaviour
 {
     [System.Serializable]

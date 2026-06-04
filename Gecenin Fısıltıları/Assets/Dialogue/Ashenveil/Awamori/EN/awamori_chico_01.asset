@@ -1,0 +1,101 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 23345ab65be3446448624519f7191c10, type: 3}
+  m_Name: awamori_chico_01
+  m_EditorClassIdentifier: Assembly-CSharp::DialogueNode
+  speakerName: Chico
+  speakerPortrait: {fileID: 0}
+  speakerNameColor: {r: 0.6901961, g: 0.74509805, b: 0.77254903, a: 1}
+  lines:
+  - "Awamori. Frekans analizi tamamland\u0131. Kap\u0131n\u0131n \xF6tesindeki boyut
+    bu boyutla ayn\u0131 ama Axios yo\u011Funlu\u011Fu %340 daha y\xFCksek."
+  - "Bu yo\u011Funlukta Xevelyr rezonans\u0131 g\xFC\xE7leniyor. Senin i\xE7in f\u0131rsat.
+    Ba\u015Fkas\u0131 i\xE7in tehlike."
+  choices:
+  - choiceText: Sen kimsin?
+    nextNode: {fileID: 11400000, guid: bf0e696d6928bdc4b8919fcc67c77863, type: 2}
+    requiresItem: 0
+    requiredItem: {fileID: 0}
+    requiresStat: 0
+    requiredStat: 0
+    requiredStatValue: 0
+    requiresCurrency: 0
+    requiredCurrency: 0
+    requiredCurrencyAmount: 0
+    requiresFlag: 0
+    requiredFlag: 
+    consumeItem: 0
+    setFlag: 0
+    flagToSet: 
+    giveReward: 0
+    currencyRewards: []
+    itemRewards: []
+    experienceReward: 0
+    choiceColor: {r: 0, g: 0, b: 0, a: 1}
+    isDisabledChoice: 0
+  - choiceText: "Kap\u0131n\u0131n \xF6tesinde ne var?"
+    nextNode: {fileID: 11400000, guid: e9fa36028bea8b446a4edcc763015bf7, type: 2}
+    requiresItem: 0
+    requiredItem: {fileID: 0}
+    requiresStat: 0
+    requiredStat: 0
+    requiredStatValue: 0
+    requiresCurrency: 0
+    requiredCurrency: 0
+    requiredCurrencyAmount: 0
+    requiresFlag: 0
+    requiredFlag: 
+    consumeItem: 0
+    setFlag: 0
+    flagToSet: 
+    giveReward: 0
+    currencyRewards: []
+    itemRewards: []
+    experienceReward: 0
+    choiceColor: {r: 0, g: 0, b: 0, a: 1}
+    isDisabledChoice: 0
+  - choiceText: "Zaten biliyormu\u015Fsun gibi konu\u015Fuyorsun."
+    nextNode: {fileID: 11400000, guid: b2893faa584fce8418a41159cfd6f399, type: 2}
+    requiresItem: 0
+    requiredItem: {fileID: 0}
+    requiresStat: 0
+    requiredStat: 0
+    requiredStatValue: 0
+    requiresCurrency: 0
+    requiredCurrency: 0
+    requiredCurrencyAmount: 0
+    requiresFlag: 0
+    requiredFlag: 
+    consumeItem: 0
+    setFlag: 0
+    flagToSet: 
+    giveReward: 0
+    currencyRewards: []
+    itemRewards: []
+    experienceReward: 0
+    choiceColor: {r: 0, g: 0, b: 0, a: 1}
+    isDisabledChoice: 0
+  autoAdvance: 0
+  autoAdvanceDelay: 3
+  onEnter:
+    m_PersistentCalls:
+      m_Calls: []
+  onExit:
+    m_PersistentCalls:
+      m_Calls: []
+  flagsToSetOnExit: []
+  changeCameraOnEnter: 0
+  cameraTargetTag: MainCamera
+  backgroundImage: {fileID: 0}
+  fadeToBlack: 0
+  sceneContext: 0
+  isFinalNode: 0

@@ -1,0 +1,103 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 23345ab65be3446448624519f7191c10, type: 3}
+  m_Name: eulogy_archives_01
+  m_EditorClassIdentifier: Assembly-CSharp::DialogueNode
+  speakerName: Archives Sesi
+  speakerPortrait: {fileID: 0}
+  speakerNameColor: {r: 0.7529412, g: 0.7529412, b: 0.7529412, a: 1}
+  lines:
+  - "Son S\xF6z Bek\xE7isi."
+  - "Kay\u0131t var. Sekiz y\xFCz y\u0131ll\u0131k bir sistem \xE7\xF6z\xFCl\xFCyor.
+    Axios katman\u0131nda b\xFCy\xFCk bir ge\xE7i\u015F."
+  - "Ge\xE7i\u015F s\u0131ras\u0131nda kaybolacak son s\xF6zler var. Onlar\u0131
+    ta\u015F\u0131man gerekiyor."
+  choices:
+  - choiceText: "Kimlerin son s\xF6zleri?"
+    nextNode: {fileID: 11400000, guid: 39c2f0b4b55c43a4682699f48f8eace2, type: 2}
+    requiresItem: 0
+    requiredItem: {fileID: 0}
+    requiresStat: 0
+    requiredStat: 0
+    requiredStatValue: 0
+    requiresCurrency: 0
+    requiredCurrency: 0
+    requiredCurrencyAmount: 0
+    requiresFlag: 0
+    requiredFlag: 
+    consumeItem: 0
+    setFlag: 0
+    flagToSet: 
+    giveReward: 0
+    currencyRewards: []
+    itemRewards: []
+    experienceReward: 0
+    choiceColor: {r: 0, g: 0, b: 0, a: 1}
+    isDisabledChoice: 0
+  - choiceText: "Sekiz y\xFCz y\u0131ll\u0131k bir sistem \u2014 bu Voss de\u011Fil
+      mi?"
+    nextNode: {fileID: 11400000, guid: dc2b434df9aff9849bd97b8d9f6294f8, type: 2}
+    requiresItem: 0
+    requiredItem: {fileID: 0}
+    requiresStat: 0
+    requiredStat: 0
+    requiredStatValue: 0
+    requiresCurrency: 0
+    requiredCurrency: 0
+    requiredCurrencyAmount: 0
+    requiresFlag: 0
+    requiredFlag: 
+    consumeItem: 0
+    setFlag: 0
+    flagToSet: 
+    giveReward: 0
+    currencyRewards: []
+    itemRewards: []
+    experienceReward: 0
+    choiceColor: {r: 0, g: 0, b: 0, a: 1}
+    isDisabledChoice: 0
+  - choiceText: "Ka\xE7 tane?"
+    nextNode: {fileID: 11400000, guid: 666e53e403aedd445b0772cf6689b3cf, type: 2}
+    requiresItem: 0
+    requiredItem: {fileID: 0}
+    requiresStat: 0
+    requiredStat: 0
+    requiredStatValue: 0
+    requiresCurrency: 0
+    requiredCurrency: 0
+    requiredCurrencyAmount: 0
+    requiresFlag: 0
+    requiredFlag: 
+    consumeItem: 0
+    setFlag: 0
+    flagToSet: 
+    giveReward: 0
+    currencyRewards: []
+    itemRewards: []
+    experienceReward: 0
+    choiceColor: {r: 0, g: 0, b: 0, a: 1}
+    isDisabledChoice: 0
+  autoAdvance: 0
+  autoAdvanceDelay: 3
+  onEnter:
+    m_PersistentCalls:
+      m_Calls: []
+  onExit:
+    m_PersistentCalls:
+      m_Calls: []
+  flagsToSetOnExit: []
+  changeCameraOnEnter: 0
+  cameraTargetTag: MainCamera
+  backgroundImage: {fileID: 0}
+  fadeToBlack: 0
+  sceneContext: 0
+  isFinalNode: 0

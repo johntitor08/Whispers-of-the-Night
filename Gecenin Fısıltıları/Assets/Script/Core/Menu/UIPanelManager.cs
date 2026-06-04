@@ -2,44 +2,23 @@ using System.Collections.Generic;
 using UnityEngine;
 using UnityEngine.EventSystems;
 
-/// <summary>
-/// Lightweight, decoupled coordinator for the gameplay HUD windows
-/// (Inventory, Equipment, Quest, Market, ...). It operates purely on panel
-/// root GameObjects assigned in the Inspector, so it references none of the
-/// individual UI scripts' internals. If left unwired it does nothing and
-/// existing behaviour is unchanged.
-///
-/// Responsibilities:
-///   * ESC back-out  - GameMenuManager calls CloseOpenPanels() before pausing.
-///   * Mutual exclusion - when one window opens, the others auto-close.
-///   * Default focus - optionally selects a control on open for keyboard/gamepad nav.
-/// </summary>
 public class UIPanelManager : MonoBehaviour
 {
     public static UIPanelManager Instance { get; private set; }
+    public List<PanelEntry> panels = new();
+    public bool enforceMutualExclusion = true;
 
     [System.Serializable]
     public class PanelEntry
     {
-        [Tooltip("Root GameObject of the window (e.g. InventoryUI.panel, EquipmentUI.equipmentPanel).")]
         public GameObject root;
-
-        [Tooltip("Companion objects that open/close together with the root (e.g. Quest log + details panels).")]
         public GameObject[] companions;
-
-        [Tooltip("Optional: control to focus when this panel opens (keyboard/gamepad navigation start point).")]
         public GameObject firstSelected;
 
         [System.NonSerialized] public bool wasActive;
         [System.NonSerialized] public UIPanelAnimator animator;
         [System.NonSerialized] public bool animatorResolved;
     }
-
-    [Tooltip("All gameplay HUD windows that should be mutually exclusive and ESC-closable.")]
-    public List<PanelEntry> panels = new();
-
-    [Tooltip("When a panel opens, automatically close the others.")]
-    public bool enforceMutualExclusion = true;
 
     void Awake()
     {
@@ -70,7 +49,6 @@ public class UIPanelManager : MonoBehaviour
         if (!enforceMutualExclusion || panels == null)
             return;
 
-        // React to fresh opens (inactive -> active), regardless of which UI toggled the panel.
         for (int i = 0; i < panels.Count; i++)
         {
             var entry = panels[i];
@@ -90,7 +68,6 @@ public class UIPanelManager : MonoBehaviour
         }
     }
 
-    /// <summary>Closes any open gameplay panels. Returns true if something was closed.</summary>
     public bool CloseOpenPanels()
     {
         if (panels == null)
@@ -113,7 +90,6 @@ public class UIPanelManager : MonoBehaviour
         return closedAny;
     }
 
-    /// <summary>True if any registered panel is currently open.</summary>
     public bool AnyPanelOpen()
     {
         if (panels == null)
@@ -150,13 +126,13 @@ public class UIPanelManager : MonoBehaviour
             return;
         }
 
-        // Closing: animate out via UIPanelAnimator if present, then deactivate.
         var animator = ResolveAnimator(entry);
 
         if (animator != null && entry.root != null && entry.root.activeInHierarchy)
         {
             var root = entry.root;
             var captured = entry;
+
             animator.PlayClose(() =>
             {
                 if (root != null)
@@ -164,8 +140,7 @@ public class UIPanelManager : MonoBehaviour
 
                 SetCompanions(captured, false);
             });
-            // Leave entry.wasActive as-is; Update() flips it to false once the root
-            // actually deactivates, avoiding a false "re-open" detection mid-animation.
+
             return;
         }
 

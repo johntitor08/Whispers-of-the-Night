@@ -1,0 +1,42 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 23345ab65be3446448624519f7191c10, type: 3}
+  m_Name: awamori_eulogy_B
+  m_EditorClassIdentifier: Assembly-CSharp::DialogueNode
+  speakerName: Eulogy
+  speakerPortrait: {fileID: 0}
+  speakerNameColor: {r: 0.4392157, g: 0.5019608, b: 0.5647059, a: 1}
+  lines:
+  - "Her Axios frekans\u0131 sonunda \xE7\xF6z\xFCl\xFCr. \xD6l\xFCm, ba\u011F kopmas\u0131,
+    g\xF6n\xFCll\xFC vazge\xE7i\u015F \u2014 farkl\u0131 yollar ama ayn\u0131 son."
+  - "Seninki \xE7\xF6z\xFClm\xFCyor. Bitmek yerine \u2014 evrim ge\xE7iriyor. Bu
+    Xevelyr'e \xF6zg\xFC bir \xF6zellik. Ama sen son Xevelyr de\u011Filsin."
+  - "Rho da b\xF6yleydi."
+  choices: []
+  autoAdvance: 0
+  autoAdvanceDelay: 3
+  onEnter:
+    m_PersistentCalls:
+      m_Calls: []
+  onExit:
+    m_PersistentCalls:
+      m_Calls: []
+  flagsToSetOnExit:
+  - eulogy_met
+  - frequency_evolution
+  - rho_mentioned_eulogy
+  changeCameraOnEnter: 0
+  cameraTargetTag: MainCamera
+  backgroundImage: {fileID: 0}
+  fadeToBlack: 0
+  sceneContext: 0
+  isFinalNode: 0
