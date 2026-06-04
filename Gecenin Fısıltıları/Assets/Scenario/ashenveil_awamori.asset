@@ -1,0 +1,104 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 2efd13eca358f8447bfcbfc1e0566171, type: 3}
+  m_Name: ashenveil_awamori
+  m_EditorClassIdentifier: Assembly-CSharp::ScenarioData
+  scenarioID: ashenveil_awamori
+  scenarioName: The Wrong Frequency
+  description: The Wrong Frequency
+  thumbnail: {fileID: 0}
+  requiredLevel: 1
+  requiredFlags:
+  - awamori_start
+  prerequisiteScenarios: []
+  introDialogue: {fileID: 11400000, guid: 21540ec572682f74c869edc255dd0c3e, type: 2}
+  steps:
+  - stepName: awamori_eulogy_01
+    stepDescription: awamori_eulogy_01
+    type: 0
+    enemy: {fileID: 0}
+    dialogue: {fileID: 11400000, guid: ac7aba32062f09c47a24a79ba2d9fe6c, type: 2}
+    requiredItem: {fileID: 0}
+    requiredQuantity: 1
+    targetLocationTag: 
+    waitDuration: 0
+    onStepStart:
+      m_PersistentCalls:
+        m_Calls: []
+    onStepComplete:
+      m_PersistentCalls:
+        m_Calls: []
+    onCustomStepEvent:
+      m_PersistentCalls:
+        m_Calls: []
+  - stepName: awamori_chico_01
+    stepDescription: awamori_chico_01
+    type: 0
+    enemy: {fileID: 0}
+    dialogue: {fileID: 11400000, guid: af72b641bb35b9845b3addf408844220, type: 2}
+    requiredItem: {fileID: 0}
+    requiredQuantity: 1
+    targetLocationTag: 
+    waitDuration: 0
+    onStepStart:
+      m_PersistentCalls:
+        m_Calls: []
+    onStepComplete:
+      m_PersistentCalls:
+        m_Calls: []
+    onCustomStepEvent:
+      m_PersistentCalls:
+        m_Calls: []
+  - stepName: awamori_soyeon_01
+    stepDescription: awamori_soyeon_01
+    type: 0
+    enemy: {fileID: 0}
+    dialogue: {fileID: 11400000, guid: 73b52fc69050af547bd6c7d1eef528ea, type: 2}
+    requiredItem: {fileID: 0}
+    requiredQuantity: 1
+    targetLocationTag: 
+    waitDuration: 0
+    onStepStart:
+      m_PersistentCalls:
+        m_Calls: []
+    onStepComplete:
+      m_PersistentCalls:
+        m_Calls: []
+    onCustomStepEvent:
+      m_PersistentCalls:
+        m_Calls: []
+  - stepName: awamori_gate_approach
+    stepDescription: awamori_gate_approach
+    type: 0
+    enemy: {fileID: 0}
+    dialogue: {fileID: 11400000, guid: 802241e33304d9447b773d34a698fdde, type: 2}
+    requiredItem: {fileID: 0}
+    requiredQuantity: 1
+    targetLocationTag: 
+    waitDuration: 0
+    onStepStart:
+      m_PersistentCalls:
+        m_Calls: []
+    onStepComplete:
+      m_PersistentCalls:
+        m_Calls: []
+    onCustomStepEvent:
+      m_PersistentCalls:
+        m_Calls: []
+  outroDialogue: {fileID: 0}
+  experienceReward: 300
+  currencyRewards: []
+  itemRewards: []
+  flagsToSet:
+  - awamori_quest1_done
+  canFail: 0
+  failureDialogue: {fileID: 0}

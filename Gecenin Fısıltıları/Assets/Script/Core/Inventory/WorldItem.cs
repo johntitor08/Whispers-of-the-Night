@@ -12,8 +12,7 @@ public class WorldItem : MonoBehaviour, IPointerClickHandler
 
     void Awake()
     {
-        if (!string.IsNullOrEmpty(catalogObjectiveID) &&
-            AshenveilQuestTriggerCatalog.TryGet(catalogObjectiveID, out var entry))
+        if (!string.IsNullOrEmpty(catalogObjectiveID) && AshenveilQuestTriggerCatalog.TryGet(catalogObjectiveID, out var entry))
             questObjectiveTag = entry.tag;
     }
 

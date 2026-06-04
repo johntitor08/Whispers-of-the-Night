@@ -91,11 +91,7 @@ public class MainMenuManager : MonoBehaviour
         {
             if (ConfirmationDialog.Instance != null)
             {
-                ConfirmationDialog.Instance.Show(
-                    "New Game",
-                    "This will overwrite your save. Continue?",
-                    StartNewGame,
-                    () => SetButtonPanel(true));
+                ConfirmationDialog.Instance.Show("New Game", "This will overwrite your save. Continue?", StartNewGame, () => SetButtonPanel(true));
             }
             else
             {
@@ -127,8 +123,8 @@ public class MainMenuManager : MonoBehaviour
     {
         PlayButtonSound();
         PlaySound(menuOpenSound);
-
         SetButtonPanel(false);
+
         if (settingsMenu != null)
             settingsMenu.SetActive(true);
     }
@@ -199,8 +195,10 @@ public class MainMenuManager : MonoBehaviour
         if (op == null)
         {
             Debug.LogError($"[MainMenuManager] Scene not found: {sceneName}");
+
             if (loadingScreen != null)
                 loadingScreen.SetActive(false);
+
             yield break;
         }
 

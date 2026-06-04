@@ -550,8 +550,8 @@ public class CombatManager : MonoBehaviour
             case EnemyAIPattern.Finisher:
                 FinisherDecision(playerHp);
                 break;
-            default:
 
+            default:
                 RandomDecision();
                 break;
         }

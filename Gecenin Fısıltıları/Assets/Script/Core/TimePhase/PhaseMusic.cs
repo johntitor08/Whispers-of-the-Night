@@ -30,28 +30,24 @@ public class PhaseMusic : MonoBehaviour
         switch (p)
         {
             case TimePhase.Morning:
-
                 if (morning != null)
                     morning.Play();
 
                 break;
 
             case TimePhase.Noon:
-
                 if (noon != null)
                     noon.Play();
 
                 break;
 
             case TimePhase.Evening:
-
                 if (evening != null)
                     evening.Play();
 
                 break;
 
             case TimePhase.Night:
-
                 if (night != null)
                     night.Play();
 

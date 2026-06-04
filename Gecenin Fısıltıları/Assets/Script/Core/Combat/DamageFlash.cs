@@ -13,6 +13,7 @@ public class DamageFlash : MonoBehaviour
 
     [Header("Target Stats")]
     [SerializeField] private StatsBase _statsTarget;
+
     public StatsBase StatsTarget
     {
         get => _statsTarget;

@@ -1,0 +1,39 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 23345ab65be3446448624519f7191c10, type: 3}
+  m_Name: sg_petra_A
+  m_EditorClassIdentifier: Assembly-CSharp::DialogueNode
+  speakerName: Petra
+  speakerPortrait: {fileID: 0}
+  speakerNameColor: {r: 0.8039216, g: 0.54509807, b: 0.41568628, a: 1}
+  lines:
+  - "Maren maddeyi bana a\xE7\u0131klad\u0131. Evet. Ar\u015Fiv e\u011Fitimim yok.
+    Ama talimat izleyebilir ve \xE7ok kolay korkmam."
+  - "Bir duraklama. \"Ara s\u0131ra korkar\u0131m. Ama \xE7ok kolay de\u011Fil."
+  choices: []
+  autoAdvance: 0
+  autoAdvanceDelay: 3
+  onEnter:
+    m_PersistentCalls:
+      m_Calls: []
+  onExit:
+    m_PersistentCalls:
+      m_Calls: []
+  flagsToSetOnExit:
+  - petra_representative_confirmed
+  - petra_will_attempt
+  changeCameraOnEnter: 0
+  cameraTargetTag: MainCamera
+  backgroundImage: {fileID: 0}
+  fadeToBlack: 0
+  sceneContext: 0
+  isFinalNode: 0

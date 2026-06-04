@@ -27,16 +27,13 @@ public class NameValidator
 
     public static string SanitizeName(string name)
     {
-        // Remove extra spaces
         name = name.Trim();
 
-        // Replace multiple spaces with single space
         while (name.Contains("  "))
         {
             name = name.Replace("  ", " ");
         }
 
-        // Capitalize first letter
         if (name.Length > 0)
         {
             name = char.ToUpper(name[0]) + name[1..];

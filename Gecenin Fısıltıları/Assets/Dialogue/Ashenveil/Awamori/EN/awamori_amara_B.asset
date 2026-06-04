@@ -1,0 +1,43 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 23345ab65be3446448624519f7191c10, type: 3}
+  m_Name: awamori_amara_B
+  m_EditorClassIdentifier: Assembly-CSharp::DialogueNode
+  speakerName: Amara
+  speakerPortrait: {fileID: 0}
+  speakerNameColor: {r: 0.83137256, g: 0.627451, b: 1, a: 1}
+  lines:
+  - "Xevelyr rezonans\u0131.\" Tekrarl\u0131yor. \"Biliyorsun demek."
+  - "Atalar\u0131n\u0131 hi\xE7 duydun mu? Sadece kay\u0131tlarda de\u011Fil \u2014
+    Axios katman\u0131nda. Yank\u0131 olarak."
+  - "Xevelyr yank\u0131s\u0131 nesiller boyu Axios'a g\xF6m\xFCl\xFC kal\u0131r.
+    Yeterince derin duyabilirsen \u2014 atalar\u0131n bu sabah sana bir \u015Fey
+    s\xF6yl\xFCyor."
+  choices: []
+  autoAdvance: 0
+  autoAdvanceDelay: 3
+  onEnter:
+    m_PersistentCalls:
+      m_Calls: []
+  onExit:
+    m_PersistentCalls:
+      m_Calls: []
+  flagsToSetOnExit:
+  - amara_met
+  - xevelyr_resonance_identified
+  - ancestor_echo
+  changeCameraOnEnter: 0
+  cameraTargetTag: MainCamera
+  backgroundImage: {fileID: 0}
+  fadeToBlack: 0
+  sceneContext: 0
+  isFinalNode: 0

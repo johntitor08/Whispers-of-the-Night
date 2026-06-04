@@ -66,7 +66,8 @@ public class EquipmentTooltip : MonoBehaviour
     void UpdateSetBonuses(EquipmentData equipment)
     {
         foreach (var t in activeSetTexts)
-            if (t != null) t.gameObject.SetActive(false);
+            if (t != null)
+                t.gameObject.SetActive(false);
 
         if (EquipmentManager.Instance == null || setBonusParent == null || setBonusTextPrefab == null || equipment.setData == null)
             return;

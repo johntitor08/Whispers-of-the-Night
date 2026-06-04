@@ -1784,6 +1784,9 @@ MonoBehaviour:
   - {fileID: 11400000, guid: a8ee177b0e18e5141ac293dd4e280356, type: 2}
   - {fileID: 11400000, guid: 7bbba83fe4c537544807c3f62553447f, type: 2}
   - {fileID: 11400000, guid: 53faa416f416ef047acf1beb13db48fc, type: 2}
+  - {fileID: 11400000, guid: 005f30bee7ab32548bb1578a74f53181, type: 2}
+  - {fileID: 11400000, guid: b3d2f4bfebb72414fb16045a9c6d6268, type: 2}
+  - {fileID: 11400000, guid: 6c14800be20818d43b85598156f16986, type: 2}
 --- !u!4 &1268302801
 Transform:
   m_ObjectHideFlags: 0
@@ -1913,6 +1916,8 @@ MonoBehaviour:
   - {fileID: 11400000, guid: fef659d5cb363ea4286c2150c4471368, type: 2}
   - {fileID: 11400000, guid: f86b5ebb984880449a0ba5615ccfafe3, type: 2}
   - {fileID: 11400000, guid: c306ff261439ed04fa0d2a3845b5b717, type: 2}
+  - {fileID: 11400000, guid: 485c7b1f264810f4e9f7055c2268a292, type: 2}
+  - {fileID: 11400000, guid: cefed5498a6fde8459a4fb1a01eead59, type: 2}
   boundArchivistQuest: {fileID: 1518996580}
   foreignEchoQuest: {fileID: 1518996579}
   sinnedGuardianQuest: {fileID: 1518996578}
@@ -2003,6 +2008,15 @@ MonoBehaviour:
   - startFlag: foreign_echo_start
     scenarioID: ashenveil_foreign_echo
     questID: q_fe01_the_originating_record
+  - startFlag: sinned_guardian_quest1_done
+    scenarioID: ashenveil_sinned_guardian_q2
+    questID: 
+  - startFlag: awamori_start
+    scenarioID: ashenveil_awamori
+    questID: 
+  - startFlag: eulogy_start
+    scenarioID: ashenveil_eulogy
+    questID: 
 --- !u!224 &1595800595 stripped
 RectTransform:
   m_CorrespondingSourceObject: {fileID: 6243480491290648276, guid: a8b92d82e978fae488f4a6e62e46ca1b, type: 3}
@@ -6892,9 +6906,33 @@ PrefabInstance:
     m_TransformParent: {fileID: 0}
     m_Modifications:
     - target: {fileID: 474768732340676977, guid: cb0cb21f9adc5e348b535fcf96625f4f, type: 3}
+      propertyPath: detailText
+      value: 
+      objectReference: {fileID: 3049210355570852459}
+    - target: {fileID: 474768732340676977, guid: cb0cb21f9adc5e348b535fcf96625f4f, type: 3}
       propertyPath: typewriter
       value: 
       objectReference: {fileID: 145724835}
+    - target: {fileID: 474768732340676977, guid: cb0cb21f9adc5e348b535fcf96625f4f, type: 3}
+      propertyPath: detailPanel
+      value: 
+      objectReference: {fileID: 3049210355570852460}
+    - target: {fileID: 474768732340676977, guid: cb0cb21f9adc5e348b535fcf96625f4f, type: 3}
+      propertyPath: continueButton
+      value: 
+      objectReference: {fileID: 3049210355570852458}
+    - target: {fileID: 474768732340676977, guid: cb0cb21f9adc5e348b535fcf96625f4f, type: 3}
+      propertyPath: originButtonTemplate
+      value: 
+      objectReference: {fileID: 3049210355570852462}
+    - target: {fileID: 474768732340676977, guid: cb0cb21f9adc5e348b535fcf96625f4f, type: 3}
+      propertyPath: originButtonContainer
+      value: 
+      objectReference: {fileID: 3049210355570852461}
+    - target: {fileID: 515920407357071682, guid: cb0cb21f9adc5e348b535fcf96625f4f, type: 3}
+      propertyPath: m_IsActive
+      value: 0
+      objectReference: {fileID: 0}
     - target: {fileID: 2080194518838554643, guid: cb0cb21f9adc5e348b535fcf96625f4f, type: 3}
       propertyPath: m_IsActive
       value: 0
@@ -6983,6 +7021,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: StoryCanvas
       objectReference: {fileID: 0}
+    - target: {fileID: 5514746018993809222, guid: cb0cb21f9adc5e348b535fcf96625f4f, type: 3}
+      propertyPath: m_IsActive
+      value: 0
+      objectReference: {fileID: 0}
     - target: {fileID: 6270617540202571136, guid: cb0cb21f9adc5e348b535fcf96625f4f, type: 3}
       propertyPath: m_IsActive
       value: 1
@@ -6992,6 +7034,49 @@ PrefabInstance:
     m_AddedGameObjects: []
     m_AddedComponents: []
   m_SourcePrefab: {fileID: 100100000, guid: cb0cb21f9adc5e348b535fcf96625f4f, type: 3}
+--- !u!114 &3049210355570852458 stripped
+MonoBehaviour:
+  m_CorrespondingSourceObject: {fileID: 2144998188526770426, guid: cb0cb21f9adc5e348b535fcf96625f4f, type: 3}
+  m_PrefabInstance: {fileID: 3049210355570852457}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 4e29b1a8efbd4b44bb3f3716e73f07ff, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: UnityEngine.UI::UnityEngine.UI.Button
+--- !u!114 &3049210355570852459 stripped
+MonoBehaviour:
+  m_CorrespondingSourceObject: {fileID: 8675708748290746978, guid: cb0cb21f9adc5e348b535fcf96625f4f, type: 3}
+  m_PrefabInstance: {fileID: 3049210355570852457}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f4688fdb7df04437aeb418b961361dc5, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Unity.TextMeshPro::TMPro.TextMeshProUGUI
+--- !u!1 &3049210355570852460 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 1551968514636576800, guid: cb0cb21f9adc5e348b535fcf96625f4f, type: 3}
+  m_PrefabInstance: {fileID: 3049210355570852457}
+  m_PrefabAsset: {fileID: 0}
+--- !u!224 &3049210355570852461 stripped
+RectTransform:
+  m_CorrespondingSourceObject: {fileID: 6023414353073306890, guid: cb0cb21f9adc5e348b535fcf96625f4f, type: 3}
+  m_PrefabInstance: {fileID: 3049210355570852457}
+  m_PrefabAsset: {fileID: 0}
+--- !u!114 &3049210355570852462 stripped
+MonoBehaviour:
+  m_CorrespondingSourceObject: {fileID: 198095975873693684, guid: cb0cb21f9adc5e348b535fcf96625f4f, type: 3}
+  m_PrefabInstance: {fileID: 3049210355570852457}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 4e29b1a8efbd4b44bb3f3716e73f07ff, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: UnityEngine.UI::UnityEngine.UI.Button
 --- !u!1001 &3118180884494587116
 PrefabInstance:
   m_ObjectHideFlags: 0

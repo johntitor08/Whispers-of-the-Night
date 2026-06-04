@@ -1,0 +1,44 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 23345ab65be3446448624519f7191c10, type: 3}
+  m_Name: eulogy_amara_main
+  m_EditorClassIdentifier: Assembly-CSharp::DialogueNode
+  speakerName: Amara
+  speakerPortrait: {fileID: 0}
+  speakerNameColor: {r: 0.83137256, g: 0.627451, b: 1, a: 1}
+  lines:
+  - "Bir \u015Fey s\xF6yleyeyim \u2014 Archives'\u0131n sana s\xF6ylemedi\u011Fi."
+  - "Son s\xF6zleri ta\u015F\u0131mak kolay. Ama buradaki insanlar \u2014 \xE7\xF6z\xFCnme
+    s\xFCrecini ya\u015Fayanlar \u2014 onlar\u0131n da sana son s\xF6z\xFC olmayan
+    bir \u015Feyi s\xF6ylemesini bekleyebilirsin."
+  - "Bir s\xFCre\xE7 ba\u015Flamadan \xF6nce ne hissedildi\u011Fi. Bu da Archives'a
+    gider. Sadece son de\u011Fil \u2014 ba\u015Flang\u0131\xE7 da."
+  - "Dinlemeye haz\u0131r ol. Sadece \xE7\xF6z\xFCnme i\xE7in de\u011Fil."
+  choices: []
+  autoAdvance: 0
+  autoAdvanceDelay: 3
+  onEnter:
+    m_PersistentCalls:
+      m_Calls: []
+  onExit:
+    m_PersistentCalls:
+      m_Calls: []
+  flagsToSetOnExit:
+  - amara_eulogy_met
+  - before_and_after_collection
+  - broader_witness_role
+  changeCameraOnEnter: 0
+  cameraTargetTag: MainCamera
+  backgroundImage: {fileID: 0}
+  fadeToBlack: 0
+  sceneContext: 0
+  isFinalNode: 0

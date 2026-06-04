@@ -1,6 +1,6 @@
 using UnityEngine;
 
-public class MarketUI : MonoBehaviour
+public class MarketUI : HotkeyPanelUI
 {
     public static MarketUI Instance;
     public GameObject marketPanel;
@@ -16,10 +16,7 @@ public class MarketUI : MonoBehaviour
 
     private void Update()
     {
-        if (!gameStarted || SaveSystem.IsLoading)
-            return;
-
-        if (GameMenuManager.Instance != null && GameMenuManager.Instance.IsPaused())
+        if (!gameStarted || SaveSystem.IsLoading || PanelInputBlocked())
             return;
 
         if (Input.GetKeyDown(KeyCode.S) && marketPanel != null)

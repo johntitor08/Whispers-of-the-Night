@@ -1,0 +1,41 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 23345ab65be3446448624519f7191c10, type: 3}
+  m_Name: sg_petra_C
+  m_EditorClassIdentifier: Assembly-CSharp::DialogueNode
+  speakerName: Petra
+  speakerPortrait: {fileID: 0}
+  speakerNameColor: {r: 0.8039216, g: 0.54509807, b: 0.41568628, a: 1}
+  lines:
+  - Uzun bir sessizlik.
+  - Biliyorum.
+  - "Durdurmam i\xE7in s\xF6yl\xFCyorsan \u2014 durdurmam. Duyma hakk\u0131 olan
+    birisine y\xFCksek sesle s\xF6ylemen gerekti\u011Fi i\xE7in s\xF6yl\xFCyorsan
+    \u2014 s\xF6yledin. \u015Eimdi amcam\u0131 \xE7\u0131karmama yard\u0131m et."
+  choices: []
+  autoAdvance: 0
+  autoAdvanceDelay: 3
+  onEnter:
+    m_PersistentCalls:
+      m_Calls: []
+  onExit:
+    m_PersistentCalls:
+      m_Calls: []
+  flagsToSetOnExit:
+  - guardian_acknowledged_to_petra
+  - petra_will_attempt
+  changeCameraOnEnter: 0
+  cameraTargetTag: MainCamera
+  backgroundImage: {fileID: 0}
+  fadeToBlack: 0
+  sceneContext: 0
+  isFinalNode: 0
