@@ -1,0 +1,194 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 2efd13eca358f8447bfcbfc1e0566171, type: 3}
+  m_Name: ashenveil_sinned_guardian_q3
+  m_EditorClassIdentifier: Assembly-CSharp::ScenarioData
+  scenarioID: ashenveil_sinned_guardian_q3
+  scenarioName: The Fourth Pedestal (Q3)
+  description: The Fourth Pedestal (Q3)
+  thumbnail: {fileID: 0}
+  requiredLevel: 1
+  requiredFlags:
+  - sinned_guardian_quest2_done
+  prerequisiteScenarios: []
+  introDialogue: {fileID: 11400000, guid: 551c13100ad59544fb22c8d88725cf2a, type: 2}
+  steps:
+  - stepName: sg_rowan_01
+    stepDescription: sg_rowan_01
+    type: 0
+    enemy: {fileID: 0}
+    dialogue: {fileID: 11400000, guid: 495dafb40552e0342bc829588bba227a, type: 2}
+    requiredItem: {fileID: 0}
+    requiredQuantity: 1
+    targetLocationTag: 
+    waitDuration: 0
+    onStepStart:
+      m_PersistentCalls:
+        m_Calls: []
+    onStepComplete:
+      m_PersistentCalls:
+        m_Calls: []
+    onCustomStepEvent:
+      m_PersistentCalls:
+        m_Calls: []
+  - stepName: sg_rowan_final
+    stepDescription: sg_rowan_final
+    type: 0
+    enemy: {fileID: 0}
+    dialogue: {fileID: 11400000, guid: a646983aceeee10409596122dd3ea8d0, type: 2}
+    requiredItem: {fileID: 0}
+    requiredQuantity: 1
+    targetLocationTag: 
+    waitDuration: 0
+    onStepStart:
+      m_PersistentCalls:
+        m_Calls: []
+    onStepComplete:
+      m_PersistentCalls:
+        m_Calls: []
+    onCustomStepEvent:
+      m_PersistentCalls:
+        m_Calls: []
+  - stepName: sg_zhen_01
+    stepDescription: sg_zhen_01
+    type: 0
+    enemy: {fileID: 0}
+    dialogue: {fileID: 11400000, guid: 615eea59d57395e42bd746c5980be7c6, type: 2}
+    requiredItem: {fileID: 0}
+    requiredQuantity: 1
+    targetLocationTag: 
+    waitDuration: 0
+    onStepStart:
+      m_PersistentCalls:
+        m_Calls: []
+    onStepComplete:
+      m_PersistentCalls:
+        m_Calls: []
+    onCustomStepEvent:
+      m_PersistentCalls:
+        m_Calls: []
+  - stepName: sg_zhen_final
+    stepDescription: sg_zhen_final
+    type: 0
+    enemy: {fileID: 0}
+    dialogue: {fileID: 11400000, guid: a8b9bf929fd37c841943ad1f292d0f0b, type: 2}
+    requiredItem: {fileID: 0}
+    requiredQuantity: 1
+    targetLocationTag: 
+    waitDuration: 0
+    onStepStart:
+      m_PersistentCalls:
+        m_Calls: []
+    onStepComplete:
+      m_PersistentCalls:
+        m_Calls: []
+    onCustomStepEvent:
+      m_PersistentCalls:
+        m_Calls: []
+  - stepName: sg_voss_ch3_01
+    stepDescription: sg_voss_ch3_01
+    type: 0
+    enemy: {fileID: 0}
+    dialogue: {fileID: 11400000, guid: 5c6355f09d033474a9a5551078f289a8, type: 2}
+    requiredItem: {fileID: 0}
+    requiredQuantity: 1
+    targetLocationTag: 
+    waitDuration: 0
+    onStepStart:
+      m_PersistentCalls:
+        m_Calls: []
+    onStepComplete:
+      m_PersistentCalls:
+        m_Calls: []
+    onCustomStepEvent:
+      m_PersistentCalls:
+        m_Calls: []
+  - stepName: sg_voss_ch3_final
+    stepDescription: sg_voss_ch3_final
+    type: 0
+    enemy: {fileID: 0}
+    dialogue: {fileID: 11400000, guid: c3f77155ec1eb0548a82f1c6cd695b25, type: 2}
+    requiredItem: {fileID: 0}
+    requiredQuantity: 1
+    targetLocationTag: 
+    waitDuration: 0
+    onStepStart:
+      m_PersistentCalls:
+        m_Calls: []
+    onStepComplete:
+      m_PersistentCalls:
+        m_Calls: []
+    onCustomStepEvent:
+      m_PersistentCalls:
+        m_Calls: []
+  - stepName: sg_final_choice
+    stepDescription: sg_final_choice
+    type: 0
+    enemy: {fileID: 0}
+    dialogue: {fileID: 11400000, guid: 335f618809c786747968088d49776815, type: 2}
+    requiredItem: {fileID: 0}
+    requiredQuantity: 1
+    targetLocationTag: 
+    waitDuration: 0
+    onStepStart:
+      m_PersistentCalls:
+        m_Calls: []
+    onStepComplete:
+      m_PersistentCalls:
+        m_Calls: []
+    onCustomStepEvent:
+      m_PersistentCalls:
+        m_Calls: []
+  - stepName: sg_final_maren_01
+    stepDescription: sg_final_maren_01
+    type: 0
+    enemy: {fileID: 0}
+    dialogue: {fileID: 11400000, guid: 4816ca1c7073f5f4dbe956bb8a84bdf1, type: 2}
+    requiredItem: {fileID: 0}
+    requiredQuantity: 1
+    targetLocationTag: 
+    waitDuration: 0
+    onStepStart:
+      m_PersistentCalls:
+        m_Calls: []
+    onStepComplete:
+      m_PersistentCalls:
+        m_Calls: []
+    onCustomStepEvent:
+      m_PersistentCalls:
+        m_Calls: []
+  - stepName: sg_final_aslude
+    stepDescription: sg_final_aslude
+    type: 0
+    enemy: {fileID: 0}
+    dialogue: {fileID: 11400000, guid: d5d48c9b606eb094fad96c48510b43b6, type: 2}
+    requiredItem: {fileID: 0}
+    requiredQuantity: 1
+    targetLocationTag: 
+    waitDuration: 0
+    onStepStart:
+      m_PersistentCalls:
+        m_Calls: []
+    onStepComplete:
+      m_PersistentCalls:
+        m_Calls: []
+    onCustomStepEvent:
+      m_PersistentCalls:
+        m_Calls: []
+  outroDialogue: {fileID: 0}
+  experienceReward: 350
+  currencyRewards: []
+  itemRewards: []
+  flagsToSet:
+  - sinned_guardian_quest3_done
+  canFail: 0
+  failureDialogue: {fileID: 0}

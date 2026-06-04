@@ -1,0 +1,232 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 2efd13eca358f8447bfcbfc1e0566171, type: 3}
+  m_Name: ashenveil_bound_archivist_q2
+  m_EditorClassIdentifier: Assembly-CSharp::ScenarioData
+  scenarioID: ashenveil_bound_archivist_q2
+  scenarioName: The Originating Record (Q2)
+  description: The Originating Record (Q2)
+  thumbnail: {fileID: 0}
+  requiredLevel: 1
+  requiredFlags:
+  - bound_archivist_quest1_done
+  prerequisiteScenarios: []
+  introDialogue: {fileID: 11400000, guid: 8ad60f7d3eae7ae4f82661141fd2a590, type: 2}
+  steps:
+  - stepName: ba_elis_ch2_01
+    stepDescription: ba_elis_ch2_01
+    type: 0
+    enemy: {fileID: 0}
+    dialogue: {fileID: 11400000, guid: f8073d437b3f68a4faf0c3e6e82decc6, type: 2}
+    requiredItem: {fileID: 0}
+    requiredQuantity: 1
+    targetLocationTag: 
+    waitDuration: 0
+    onStepStart:
+      m_PersistentCalls:
+        m_Calls: []
+    onStepComplete:
+      m_PersistentCalls:
+        m_Calls: []
+    onCustomStepEvent:
+      m_PersistentCalls:
+        m_Calls: []
+  - stepName: ba_elis_ch2_final
+    stepDescription: ba_elis_ch2_final
+    type: 0
+    enemy: {fileID: 0}
+    dialogue: {fileID: 11400000, guid: b7c1d5817db71574a8bb56928dd8491b, type: 2}
+    requiredItem: {fileID: 0}
+    requiredQuantity: 1
+    targetLocationTag: 
+    waitDuration: 0
+    onStepStart:
+      m_PersistentCalls:
+        m_Calls: []
+    onStepComplete:
+      m_PersistentCalls:
+        m_Calls: []
+    onCustomStepEvent:
+      m_PersistentCalls:
+        m_Calls: []
+  - stepName: bramwick_ch2_01
+    stepDescription: bramwick_ch2_01
+    type: 0
+    enemy: {fileID: 0}
+    dialogue: {fileID: 11400000, guid: 123431e15071f0a4b97a693cd8d59bb2, type: 2}
+    requiredItem: {fileID: 0}
+    requiredQuantity: 1
+    targetLocationTag: 
+    waitDuration: 0
+    onStepStart:
+      m_PersistentCalls:
+        m_Calls: []
+    onStepComplete:
+      m_PersistentCalls:
+        m_Calls: []
+    onCustomStepEvent:
+      m_PersistentCalls:
+        m_Calls: []
+  - stepName: bramwick_ch2_final
+    stepDescription: bramwick_ch2_final
+    type: 0
+    enemy: {fileID: 0}
+    dialogue: {fileID: 11400000, guid: 0ba5b1752f0addc4482e6efab6630a5d, type: 2}
+    requiredItem: {fileID: 0}
+    requiredQuantity: 1
+    targetLocationTag: 
+    waitDuration: 0
+    onStepStart:
+      m_PersistentCalls:
+        m_Calls: []
+    onStepComplete:
+      m_PersistentCalls:
+        m_Calls: []
+    onCustomStepEvent:
+      m_PersistentCalls:
+        m_Calls: []
+  - stepName: ba_solen_01
+    stepDescription: ba_solen_01
+    type: 0
+    enemy: {fileID: 0}
+    dialogue: {fileID: 11400000, guid: b5fd8e365519d9f43bce72262d5afa6d, type: 2}
+    requiredItem: {fileID: 0}
+    requiredQuantity: 1
+    targetLocationTag: 
+    waitDuration: 0
+    onStepStart:
+      m_PersistentCalls:
+        m_Calls: []
+    onStepComplete:
+      m_PersistentCalls:
+        m_Calls: []
+    onCustomStepEvent:
+      m_PersistentCalls:
+        m_Calls: []
+  - stepName: ba_solen_final
+    stepDescription: ba_solen_final
+    type: 0
+    enemy: {fileID: 0}
+    dialogue: {fileID: 11400000, guid: 012eef97b19eb6e4d82d196b4e0059c7, type: 2}
+    requiredItem: {fileID: 0}
+    requiredQuantity: 1
+    targetLocationTag: 
+    waitDuration: 0
+    onStepStart:
+      m_PersistentCalls:
+        m_Calls: []
+    onStepComplete:
+      m_PersistentCalls:
+        m_Calls: []
+    onCustomStepEvent:
+      m_PersistentCalls:
+        m_Calls: []
+  - stepName: ba_voss_ch2_01
+    stepDescription: ba_voss_ch2_01
+    type: 0
+    enemy: {fileID: 0}
+    dialogue: {fileID: 11400000, guid: cf12aa2f172a0b646b55f216a8924971, type: 2}
+    requiredItem: {fileID: 0}
+    requiredQuantity: 1
+    targetLocationTag: 
+    waitDuration: 0
+    onStepStart:
+      m_PersistentCalls:
+        m_Calls: []
+    onStepComplete:
+      m_PersistentCalls:
+        m_Calls: []
+    onCustomStepEvent:
+      m_PersistentCalls:
+        m_Calls: []
+  - stepName: ba_voss_ch2_final
+    stepDescription: ba_voss_ch2_final
+    type: 0
+    enemy: {fileID: 0}
+    dialogue: {fileID: 11400000, guid: bb4ed3f5c5e6bde4a83eb30a13f575f9, type: 2}
+    requiredItem: {fileID: 0}
+    requiredQuantity: 1
+    targetLocationTag: 
+    waitDuration: 0
+    onStepStart:
+      m_PersistentCalls:
+        m_Calls: []
+    onStepComplete:
+      m_PersistentCalls:
+        m_Calls: []
+    onCustomStepEvent:
+      m_PersistentCalls:
+        m_Calls: []
+  - stepName: ba_reading_scene
+    stepDescription: ba_reading_scene
+    type: 0
+    enemy: {fileID: 0}
+    dialogue: {fileID: 11400000, guid: d4c296c7e9c231848907933b1d2115aa, type: 2}
+    requiredItem: {fileID: 0}
+    requiredQuantity: 1
+    targetLocationTag: 
+    waitDuration: 0
+    onStepStart:
+      m_PersistentCalls:
+        m_Calls: []
+    onStepComplete:
+      m_PersistentCalls:
+        m_Calls: []
+    onCustomStepEvent:
+      m_PersistentCalls:
+        m_Calls: []
+  - stepName: ba_ch2_complete_01
+    stepDescription: ba_ch2_complete_01
+    type: 0
+    enemy: {fileID: 0}
+    dialogue: {fileID: 11400000, guid: f9648e8d37147cd41977b296e343d38b, type: 2}
+    requiredItem: {fileID: 0}
+    requiredQuantity: 1
+    targetLocationTag: 
+    waitDuration: 0
+    onStepStart:
+      m_PersistentCalls:
+        m_Calls: []
+    onStepComplete:
+      m_PersistentCalls:
+        m_Calls: []
+    onCustomStepEvent:
+      m_PersistentCalls:
+        m_Calls: []
+  - stepName: ba_ch2_complete_final
+    stepDescription: ba_ch2_complete_final
+    type: 0
+    enemy: {fileID: 0}
+    dialogue: {fileID: 11400000, guid: 3e8f36c18b3a8fd4b8e7b7cec31d2fae, type: 2}
+    requiredItem: {fileID: 0}
+    requiredQuantity: 1
+    targetLocationTag: 
+    waitDuration: 0
+    onStepStart:
+      m_PersistentCalls:
+        m_Calls: []
+    onStepComplete:
+      m_PersistentCalls:
+        m_Calls: []
+    onCustomStepEvent:
+      m_PersistentCalls:
+        m_Calls: []
+  outroDialogue: {fileID: 0}
+  experienceReward: 350
+  currencyRewards: []
+  itemRewards: []
+  flagsToSet:
+  - archivist_quest2_done
+  - originating_record_read
+  - bloodline_contract_broken
+  canFail: 0
+  failureDialogue: {fileID: 0}

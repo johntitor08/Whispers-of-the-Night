@@ -1,0 +1,44 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 23345ab65be3446448624519f7191c10, type: 3}
+  m_Name: ba_ondine_C
+  m_EditorClassIdentifier: Assembly-CSharp::DialogueNode
+  speakerName: Ondine (uzak)
+  speakerPortrait: {fileID: 0}
+  speakerNameColor: {r: 0.41960785, g: 0.41960785, b: 0.6862745, a: 1}
+  lines:
+  - "Jeton arac\u0131l\u0131\u011F\u0131yla g\xF6nder. Mevcut ve \xF6zg\xFCnl\xFC\u011F\xFC
+    teyit edebilecek s\xF6rvey\xF6r\xFC olan otuz y\u0131ll\u0131k saha g\xFCnl\xFC\u011F\xFCn\xFC
+    kabul ederim."
+  - "S\xF6rvey\xF6r mevcut mu?"
+  - "Oyuncu: \"Evet. Buradad\u0131r."
+  - "O zaman ikinci jeton temas\u0131 ayarlaman\u0131z\u0131 \xF6neririm. S\xF6rvey\xF6r
+    ifadesi art\u0131 denetim \xE7a\u011Fr\u0131s\u0131 \u2014 \xE7ok daha g\xFC\xE7l\xFC
+    bir dosya."
+  choices: []
+  autoAdvance: 0
+  autoAdvanceDelay: 3
+  onEnter:
+    m_PersistentCalls:
+      m_Calls: []
+  onExit:
+    m_PersistentCalls:
+      m_Calls: []
+  flagsToSetOnExit:
+  - bramwick_testimony_needed
+  - ondine_requested_surveyor
+  changeCameraOnEnter: 0
+  cameraTargetTag: MainCamera
+  backgroundImage: {fileID: 0}
+  fadeToBlack: 0
+  sceneContext: 0
+  isFinalNode: 0

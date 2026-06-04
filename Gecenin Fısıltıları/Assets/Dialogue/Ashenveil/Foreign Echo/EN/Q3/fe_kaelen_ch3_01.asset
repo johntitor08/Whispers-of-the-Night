@@ -1,0 +1,43 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 23345ab65be3446448624519f7191c10, type: 3}
+  m_Name: fe_kaelen_ch3_01
+  m_EditorClassIdentifier: Assembly-CSharp::DialogueNode
+  speakerName: Kaelen
+  speakerPortrait: {fileID: 0}
+  speakerNameColor: {r: 0.48235294, g: 0.40784314, b: 0.93333334, a: 1}
+  lines:
+  - "Bir selefi. Senin boyutundan.\" Awamori s\xF6ylemi\u015Fti. \"Mesaj geri d\xF6nmeyi
+    s\xF6yl\xFCyor. Ya ayr\u0131ld\u0131lar, ya bulduklar\u0131 y\xF6ntemi kullanamazlard\u0131.
+    Ya da y\xF6ntem onlarda olmayan bir \u015Fey gerektiriyor. Sende olan."
+  - "O yaz\u0131da ger\xE7ek bir geri d\xF6n\xFC\u015F yolu varsa \u2014 Voss'un
+    defterinde ne varsa ondan daha de\u011Ferli."
+  - "Ben i\xE7in de\u011Fil. Ben kullanamam. Ama yanl\u0131\u015F yoldan gelip eve
+    kap\u0131y\u0131 bulamayanlar\u0131n hepsi i\xE7in."
+  choices: []
+  autoAdvance: 0
+  autoAdvanceDelay: 3
+  onEnter:
+    m_PersistentCalls:
+      m_Calls: []
+  onExit:
+    m_PersistentCalls:
+      m_Calls: []
+  flagsToSetOnExit:
+  - kaelen_ch3_spoken
+  - return_path_scope_understood
+  changeCameraOnEnter: 0
+  cameraTargetTag: MainCamera
+  backgroundImage: {fileID: 0}
+  fadeToBlack: 0
+  sceneContext: 0
+  isFinalNode: 0

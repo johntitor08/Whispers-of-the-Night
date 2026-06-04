@@ -1,0 +1,39 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 23345ab65be3446448624519f7191c10, type: 3}
+  m_Name: ba_voss_ch3_A
+  m_EditorClassIdentifier: Assembly-CSharp::DialogueNode
+  speakerName: Voss
+  speakerPortrait: {fileID: 0}
+  speakerNameColor: {r: 0.47058824, g: 0.5647059, b: 0.6117647, a: 1}
+  lines:
+  - "Hakl\u0131lar.\" Savunmas\u0131zca de\u011Fil. Hesap olarak. \"Mekanizmay\u0131
+    anlad\u0131m. Niyete uymad\u0131m. Niyet \u2014 pratikte buldu\u011Fumdan daha
+    idealistti."
+  - "Bu bir \xF6z\xFCr de\u011Fil. Bir hesap."
+  choices: []
+  autoAdvance: 0
+  autoAdvanceDelay: 3
+  onEnter:
+    m_PersistentCalls:
+      m_Calls: []
+  onExit:
+    m_PersistentCalls:
+      m_Calls: []
+  flagsToSetOnExit:
+  - voss_admits_intent_deviation
+  changeCameraOnEnter: 0
+  cameraTargetTag: MainCamera
+  backgroundImage: {fileID: 0}
+  fadeToBlack: 0
+  sceneContext: 0
+  isFinalNode: 0

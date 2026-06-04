@@ -1,0 +1,40 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 23345ab65be3446448624519f7191c10, type: 3}
+  m_Name: ba_entity_B
+  m_EditorClassIdentifier: Assembly-CSharp::DialogueNode
+  speakerName: "Varl\u0131k"
+  speakerPortrait: {fileID: 0}
+  speakerNameColor: {r: 0.6901961, g: 0.6901961, b: 1, a: 1}
+  lines:
+  - "Aktif. Eskisinden az. \xC7er\xE7eve birka\xE7 y\xFCzy\u0131ld\u0131r bak\u0131ms\u0131z
+    \xE7al\u0131\u015F\u0131yor. Voss onu s\xFCrd\xFCrmedi. Kulland\u0131. Fark var."
+  - "Denetim \xE7a\u011Fr\u0131s\u0131 benim onay\u0131m\u0131 gerektiriyor. Onay\u0131m:
+    evet. Denetimin yetkisi var. Dosyala."
+  choices: []
+  autoAdvance: 0
+  autoAdvanceDelay: 3
+  onEnter:
+    m_PersistentCalls:
+      m_Calls: []
+  onExit:
+    m_PersistentCalls:
+      m_Calls: []
+  flagsToSetOnExit:
+  - entity_is_active_confirmed
+  - entity_acknowledges_invocation
+  changeCameraOnEnter: 0
+  cameraTargetTag: MainCamera
+  backgroundImage: {fileID: 0}
+  fadeToBlack: 0
+  sceneContext: 0
+  isFinalNode: 0

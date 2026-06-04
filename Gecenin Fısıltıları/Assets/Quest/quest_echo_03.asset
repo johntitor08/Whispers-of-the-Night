@@ -1,0 +1,191 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 58f98df4132a651478f92f99bce5a33a, type: 3}
+  m_Name: quest_echo_03
+  m_EditorClassIdentifier: Assembly-CSharp::QuestData
+  questID: quest_echo_03
+  questName: Return or Remain
+  description: Return or Remain
+  icon: {fileID: 0}
+  questType: 0
+  difficulty: 1
+  requiredLevel: 1
+  requiredFlags:
+  - echo_quest2_done
+  prerequisiteQuests: []
+  objectives:
+  - targetItem: {fileID: 0}
+    itemCount: 1
+    consumeItems: 1
+    npcTag: 
+    locationTag: 
+    locationRadius: 2
+    interactObjectTag: 
+    craftTarget: {fileID: 0}
+    craftCount: 1
+    currencyType: 0
+    currencyAmount: 100
+    objectiveID: fe_awamori_ch3_01
+    description: Ch3
+    type: 7
+    targetEnemy: {fileID: 0}
+    targetCount: 1
+    isOptional: 0
+    onObjectiveStart:
+      m_PersistentCalls:
+        m_Calls: []
+    onObjectiveComplete:
+      m_PersistentCalls:
+        m_Calls: []
+  - targetItem: {fileID: 0}
+    itemCount: 1
+    consumeItems: 1
+    npcTag: 
+    locationTag: 
+    locationRadius: 2
+    interactObjectTag: 
+    craftTarget: {fileID: 0}
+    craftCount: 1
+    currencyType: 0
+    currencyAmount: 100
+    objectiveID: fe_awamori_ch3_final
+    description: Ch3
+    type: 7
+    targetEnemy: {fileID: 0}
+    targetCount: 1
+    isOptional: 0
+    onObjectiveStart:
+      m_PersistentCalls:
+        m_Calls: []
+    onObjectiveComplete:
+      m_PersistentCalls:
+        m_Calls: []
+  - targetItem: {fileID: 0}
+    itemCount: 1
+    consumeItems: 1
+    npcTag: 
+    locationTag: 
+    locationRadius: 2
+    interactObjectTag: 
+    craftTarget: {fileID: 0}
+    craftCount: 1
+    currencyType: 0
+    currencyAmount: 100
+    objectiveID: fe_zael_01
+    description: Zael
+    type: 7
+    targetEnemy: {fileID: 0}
+    targetCount: 1
+    isOptional: 0
+    onObjectiveStart:
+      m_PersistentCalls:
+        m_Calls: []
+    onObjectiveComplete:
+      m_PersistentCalls:
+        m_Calls: []
+  - targetItem: {fileID: 0}
+    itemCount: 1
+    consumeItems: 1
+    npcTag: 
+    locationTag: 
+    locationRadius: 2
+    interactObjectTag: 
+    craftTarget: {fileID: 0}
+    craftCount: 1
+    currencyType: 0
+    currencyAmount: 100
+    objectiveID: fe_zael_final
+    description: Zael
+    type: 7
+    targetEnemy: {fileID: 0}
+    targetCount: 1
+    isOptional: 0
+    onObjectiveStart:
+      m_PersistentCalls:
+        m_Calls: []
+    onObjectiveComplete:
+      m_PersistentCalls:
+        m_Calls: []
+  - targetItem: {fileID: 0}
+    itemCount: 1
+    consumeItems: 1
+    npcTag: 
+    locationTag: 
+    locationRadius: 2
+    interactObjectTag: 
+    craftTarget: {fileID: 0}
+    craftCount: 1
+    currencyType: 0
+    currencyAmount: 100
+    objectiveID: fe_second_crossing
+    description: Second crossing
+    type: 7
+    targetEnemy: {fileID: 0}
+    targetCount: 1
+    isOptional: 0
+    onObjectiveStart:
+      m_PersistentCalls:
+        m_Calls: []
+    onObjectiveComplete:
+      m_PersistentCalls:
+        m_Calls: []
+  - targetItem: {fileID: 0}
+    itemCount: 1
+    consumeItems: 1
+    npcTag: 
+    locationTag: 
+    locationRadius: 2
+    interactObjectTag: 
+    craftTarget: {fileID: 0}
+    craftCount: 1
+    currencyType: 0
+    currencyAmount: 100
+    objectiveID: fe_choice_maren_01
+    description: Choice maren
+    type: 7
+    targetEnemy: {fileID: 0}
+    targetCount: 1
+    isOptional: 0
+    onObjectiveStart:
+      m_PersistentCalls:
+        m_Calls: []
+    onObjectiveComplete:
+      m_PersistentCalls:
+        m_Calls: []
+  startDialogue: {fileID: 0}
+  progressDialogue: {fileID: 0}
+  completionDialogue: {fileID: 0}
+  completeDialogue: {fileID: 0}
+  failureDialogue: {fileID: 0}
+  experienceReward: 100
+  currencyRewards: []
+  itemRewards: []
+  itemRewardQuantities: 
+  optionalRewards: []
+  trackObjectives: 1
+  showOnMap: 1
+  questMarkerPosition: {x: 0, y: 0, z: 0}
+  autoCompleteWhenObjectivesComplete: 1
+  hasTimeLimit: 0
+  timeLimitSeconds: 300
+  canFail: 0
+  onQuestStart:
+    m_PersistentCalls:
+      m_Calls: []
+  onQuestComplete:
+    m_PersistentCalls:
+      m_Calls: []
+  onQuestFail:
+    m_PersistentCalls:
+      m_Calls: []
+  flagsToSetOnStart: []
+  flagsToSetOnComplete: []

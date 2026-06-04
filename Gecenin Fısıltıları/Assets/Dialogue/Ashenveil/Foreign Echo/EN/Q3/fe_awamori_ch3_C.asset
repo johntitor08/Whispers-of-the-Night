@@ -1,0 +1,43 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 23345ab65be3446448624519f7191c10, type: 3}
+  m_Name: fe_awamori_ch3_C
+  m_EditorClassIdentifier: Assembly-CSharp::DialogueNode
+  speakerName: Awamori
+  speakerPortrait: {fileID: 0}
+  speakerNameColor: {r: 0.6901961, g: 0.53333336, b: 0.3137255, a: 1}
+  lines:
+  - "Veri.\" \xC7ok do\u011Frudan. \"Ba\u015Fka bir boyuttan gelen bir Veilwalker,
+    zemin-alt\u0131 Axios yo\u011Fun ortam\u0131ndan ge\xE7ip ayn\u0131 men\u015Fe
+    boyutundan selefi taraf\u0131ndan yaz\u0131lm\u0131\u015F bir yaz\u0131y\u0131
+    okuyor. On iki y\u0131ld\u0131r navigat\xF6r\xFCm. Buna yak\u0131n hi\xE7bir
+    \u015Fey g\xF6rmedim."
+  - "Veriyi, yerinden edilmi\u015F olarak gelen Veilwalker'lar i\xE7in ge\xE7i\u015F
+    g\xFCvenli\u011Fi protokollerini iyile\u015Ftirmek i\xE7in kullanaca\u011F\u0131m."
+  - "Bu y\xFCzden istasyonu yeterli de\u011Fil, toleransa g\xF6re kurdum."
+  choices: []
+  autoAdvance: 0
+  autoAdvanceDelay: 3
+  onEnter:
+    m_PersistentCalls:
+      m_Calls: []
+  onExit:
+    m_PersistentCalls:
+      m_Calls: []
+  flagsToSetOnExit:
+  - awamori_data_motivation
+  changeCameraOnEnter: 0
+  cameraTargetTag: MainCamera
+  backgroundImage: {fileID: 0}
+  fadeToBlack: 0
+  sceneContext: 0
+  isFinalNode: 0

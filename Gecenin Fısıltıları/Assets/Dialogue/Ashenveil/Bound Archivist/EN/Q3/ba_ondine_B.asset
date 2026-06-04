@@ -1,0 +1,41 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 23345ab65be3446448624519f7191c10, type: 3}
+  m_Name: ba_ondine_B
+  m_EditorClassIdentifier: Assembly-CSharp::DialogueNode
+  speakerName: Ondine (uzak)
+  speakerPortrait: {fileID: 0}
+  speakerNameColor: {r: 0.41960785, g: 0.41960785, b: 0.6862745, a: 1}
+  lines:
+  - "Denetim mevcut s\xF6zle\u015Fmelerini feshetmiyor. Yapt\u0131\u011F\u0131: inceleme
+    ask\u0131ya al\u0131nana kadar yeni s\xF6zle\u015Fmeleri bekletmek ve t\xFCm
+    mevcut s\xF6zle\u015Fmelerin ar\u015Five a\xE7\u0131klanmas\u0131n\u0131 zorlamak."
+  - "A\xE7\u0131kland\u0131ktan sonra, bask\u0131, yanl\u0131\u015F bilgi veya yasay\u0131
+    ihlal eden \u015Fartlar alt\u0131nda imzalayanlara bireysel fesih yolu a\xE7\u0131l\u0131r."
+  choices: []
+  autoAdvance: 0
+  autoAdvanceDelay: 3
+  onEnter:
+    m_PersistentCalls:
+      m_Calls: []
+  onExit:
+    m_PersistentCalls:
+      m_Calls: []
+  flagsToSetOnExit:
+  - audit_mechanics_understood
+  - individual_dissolutions_possible
+  changeCameraOnEnter: 0
+  cameraTargetTag: MainCamera
+  backgroundImage: {fileID: 0}
+  fadeToBlack: 0
+  sceneContext: 0
+  isFinalNode: 0

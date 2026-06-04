@@ -1,0 +1,41 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 23345ab65be3446448624519f7191c10, type: 3}
+  m_Name: fe_choice_go
+  m_EditorClassIdentifier: Assembly-CSharp::DialogueNode
+  speakerName: speakerNameColor
+  speakerPortrait: {fileID: 0}
+  speakerNameColor: {r: 1, g: 0.8431373, b: 0, a: 1}
+  lines:
+  - "[Maren ba\u015F\u0131n\u0131 sall\u0131yor. Ba\u015Fka bir \u015Fey s\xF6ylemiyor.]"
+  - "[Sabah Awamori'nin istasyonundan ge\xE7i\u015F. Chico sana d\xF6n\xFCk. Frekans\u0131n
+    temiz. Kap\u0131 a\xE7\u0131k.]"
+  - "[Ashenveil'in sisi giderek k\xFC\xE7\xFCl\xFCyor.]"
+  - "[Evdesin. Zael kayd\u0131 g\xFCncelliyor: 'Geri D\xF6nd\xFC \u2014 Aktif']"
+  choices: []
+  autoAdvance: 1
+  autoAdvanceDelay: 3
+  onEnter:
+    m_PersistentCalls:
+      m_Calls: []
+  onExit:
+    m_PersistentCalls:
+      m_Calls: []
+  flagsToSetOnExit:
+  - echo_chooses_return
+  - echo_quest3_done
+  changeCameraOnEnter: 0
+  cameraTargetTag: MainCamera
+  backgroundImage: {fileID: 0}
+  fadeToBlack: 0
+  sceneContext: 0
+  isFinalNode: 0

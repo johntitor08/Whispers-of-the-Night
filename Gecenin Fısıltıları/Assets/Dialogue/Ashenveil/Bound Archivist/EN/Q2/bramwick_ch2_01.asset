@@ -1,0 +1,101 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 23345ab65be3446448624519f7191c10, type: 3}
+  m_Name: bramwick_ch2_01
+  m_EditorClassIdentifier: Assembly-CSharp::DialogueNode
+  speakerName: Bramwick
+  speakerPortrait: {fileID: 0}
+  speakerNameColor: {r: 0.54509807, g: 0.4509804, b: 0.33333334, a: 1}
+  lines:
+  - "Ar\u015Fiv tutu\u015Fu.\" Ellerine i\u015Faret etti. \"Ben de harabalarda \xE7al\u0131\u015Ft\u0131m.
+    Otuz y\u0131l \xF6nce. \xDC\xE7 \u015Fey buldular ve ikisini kataloglad\u0131lar.
+    \xDC\xE7\xFCnc\xFCs\xFCn\xFC kataloglamad\u0131lar \u2014 ikinci duvar\u0131n
+    alt\u0131ndayd\u0131."
+  choices:
+  - choiceText: Ne buldular?
+    nextNode: {fileID: 11400000, guid: 1520b300960c2ad45a3bbf919adf6212, type: 2}
+    requiresItem: 0
+    requiredItem: {fileID: 0}
+    requiresStat: 0
+    requiredStat: 0
+    requiredStatValue: 0
+    requiresCurrency: 0
+    requiredCurrency: 0
+    requiredCurrencyAmount: 0
+    requiresFlag: 0
+    requiredFlag: 
+    consumeItem: 0
+    setFlag: 0
+    flagToSet: 
+    giveReward: 0
+    currencyRewards: []
+    itemRewards: []
+    experienceReward: 0
+    choiceColor: {r: 0, g: 0, b: 0, a: 1}
+    isDisabledChoice: 0
+  - choiceText: Kendin neden bildirmedin?
+    nextNode: {fileID: 11400000, guid: 0c77b66d8903706499bdd9e92e5f7226, type: 2}
+    requiresItem: 0
+    requiredItem: {fileID: 0}
+    requiresStat: 0
+    requiredStat: 0
+    requiredStatValue: 0
+    requiresCurrency: 0
+    requiredCurrency: 0
+    requiredCurrencyAmount: 0
+    requiresFlag: 0
+    requiredFlag: 
+    consumeItem: 0
+    setFlag: 0
+    flagToSet: 
+    giveReward: 0
+    currencyRewards: []
+    itemRewards: []
+    experienceReward: 0
+    choiceColor: {r: 0, g: 0, b: 0, a: 1}
+    isDisabledChoice: 0
+  - choiceText: "\u0130kinci duvardaki Lurker'lar\u0131 nas\u0131l ge\xE7erim?"
+    nextNode: {fileID: 11400000, guid: 50a7c16dd0fbc4646ac1a9ea3878d865, type: 2}
+    requiresItem: 0
+    requiredItem: {fileID: 0}
+    requiresStat: 0
+    requiredStat: 0
+    requiredStatValue: 0
+    requiresCurrency: 0
+    requiredCurrency: 0
+    requiredCurrencyAmount: 0
+    requiresFlag: 0
+    requiredFlag: 
+    consumeItem: 0
+    setFlag: 0
+    flagToSet: 
+    giveReward: 0
+    currencyRewards: []
+    itemRewards: []
+    experienceReward: 0
+    choiceColor: {r: 0, g: 0, b: 0, a: 1}
+    isDisabledChoice: 0
+  autoAdvance: 0
+  autoAdvanceDelay: 3
+  onEnter:
+    m_PersistentCalls:
+      m_Calls: []
+  onExit:
+    m_PersistentCalls:
+      m_Calls: []
+  flagsToSetOnExit: []
+  changeCameraOnEnter: 0
+  cameraTargetTag: MainCamera
+  backgroundImage: {fileID: 0}
+  fadeToBlack: 0
+  sceneContext: 0
+  isFinalNode: 0

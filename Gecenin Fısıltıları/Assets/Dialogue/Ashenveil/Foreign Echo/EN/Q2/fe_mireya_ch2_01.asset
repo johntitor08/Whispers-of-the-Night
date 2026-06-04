@@ -1,0 +1,81 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 23345ab65be3446448624519f7191c10, type: 3}
+  m_Name: fe_mireya_ch2_01
+  m_EditorClassIdentifier: Assembly-CSharp::DialogueNode
+  speakerName: Mireya
+  speakerPortrait: {fileID: 0}
+  speakerNameColor: {r: 0.61960787, g: 0.61960787, b: 0.61960787, a: 1}
+  lines:
+  - "\xDC\xE7 kristal. Aile ruh-imzalar\u0131. Ruh ba\u011Flamas\u0131ndan \u015F\xFCpheleniyordum
+    \u2014 do\u011Frulama yoktu. Bir Veilwalker i\xE7in haz\u0131rlanm\u0131\u015F
+    d\xF6rd\xFCnc\xFC slot. Bunu hi\xE7 bilmiyordum."
+  - "Sorabilirim \u2014 slotun bir s\xF6zle\u015Fme yap\u0131s\u0131 var m\u0131,
+    yoksa sadece rezonans \xE7apas\u0131 m\u0131?"
+  choices:
+  - choiceText: "Giri\u015Fi olmadan s\xF6zle\u015Fme yap\u0131s\u0131n\u0131 okuyamad\u0131m."
+    nextNode: {fileID: 11400000, guid: 59fcb77dbf2987943a0ccb43cc4d0a3c, type: 2}
+    requiresItem: 0
+    requiredItem: {fileID: 0}
+    requiresStat: 0
+    requiredStat: 0
+    requiredStatValue: 0
+    requiresCurrency: 0
+    requiredCurrency: 0
+    requiredCurrencyAmount: 0
+    requiresFlag: 0
+    requiredFlag: 
+    consumeItem: 0
+    setFlag: 0
+    flagToSet: 
+    giveReward: 0
+    currencyRewards: []
+    itemRewards: []
+    experienceReward: 0
+    choiceColor: {r: 0, g: 0, b: 0, a: 1}
+    isDisabledChoice: 0
+  - choiceText: "\xC7apa gibi hissettirdi. Bekleyen bir frekans."
+    nextNode: {fileID: 11400000, guid: a0c8269a92d474b46a84de6dd03b7cce, type: 2}
+    requiresItem: 0
+    requiredItem: {fileID: 0}
+    requiresStat: 0
+    requiredStat: 0
+    requiredStatValue: 0
+    requiresCurrency: 0
+    requiredCurrency: 0
+    requiredCurrencyAmount: 0
+    requiresFlag: 0
+    requiredFlag: 
+    consumeItem: 0
+    setFlag: 0
+    flagToSet: 
+    giveReward: 0
+    currencyRewards: []
+    itemRewards: []
+    experienceReward: 0
+    choiceColor: {r: 0, g: 0, b: 0, a: 1}
+    isDisabledChoice: 0
+  autoAdvance: 0
+  autoAdvanceDelay: 3
+  onEnter:
+    m_PersistentCalls:
+      m_Calls: []
+  onExit:
+    m_PersistentCalls:
+      m_Calls: []
+  flagsToSetOnExit: []
+  changeCameraOnEnter: 0
+  cameraTargetTag: MainCamera
+  backgroundImage: {fileID: 0}
+  fadeToBlack: 0
+  sceneContext: 0
+  isFinalNode: 0

@@ -65,7 +65,37 @@ public class QuestScenarioBridge : MonoBehaviour
         var data = FindScenario(scenarioID);
 
         if (data != null && ScenarioManager.Instance != null && ScenarioManager.Instance.CanStartScenario(data))
+        {
             ScenarioManager.Instance.StartScenario(data);
+            StartQuestForScenario(scenarioID);
+        }
+    }
+
+    void StartQuestForScenario(string scenarioID)
+    {
+        string questID = QuestForScenario(scenarioID);
+
+        if (string.IsNullOrEmpty(questID) || QuestManager.Instance == null)
+            return;
+
+        var quest = FindQuest(questID);
+
+        if (quest != null && QuestManager.Instance.CanStartQuest(quest))
+            QuestManager.Instance.StartQuest(quest);
+    }
+
+    QuestData FindQuest(string questID)
+    {
+        var qm = QuestManager.Instance;
+
+        if (qm == null || qm.allQuests == null)
+            return null;
+
+        foreach (var q in qm.allQuests)
+            if (q != null && q.questID == questID)
+                return q;
+
+        return null;
     }
 
     void OnStepComplete(ScenarioStep step)
