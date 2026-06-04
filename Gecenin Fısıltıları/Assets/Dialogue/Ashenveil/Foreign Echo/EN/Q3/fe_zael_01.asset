@@ -1,0 +1,103 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 23345ab65be3446448624519f7191c10, type: 3}
+  m_Name: fe_zael_01
+  m_EditorClassIdentifier: Assembly-CSharp::DialogueNode
+  speakerName: Zael (relay)
+  speakerPortrait: {fileID: 0}
+  speakerNameColor: {r: 0.49411765, g: 0.78431374, b: 1, a: 1}
+  lines:
+  - "Foreign Echo. Awamori'nin \xF6zeti \xFC\xE7 relay noktas\u0131yla ula\u015Ft\u0131.
+    Zael \u2014 kendi b\xF6lgen i\xE7in boyutsal kap\u0131 kayd\u0131n\u0131 tutuyorum."
+  - "Ayr\u0131l\u0131\u015F\u0131n\u0131n kayd\u0131 var. Plans\u0131z, on yedi ay
+    \xF6nce. Alt\u0131 ay sonra Ge\xE7i\u015Fte-Kay\u0131p olarak s\u0131n\u0131fland\u0131rd\u0131k."
+  - "Kay\u0131p de\u011Filsin. Locatable's\u0131n. Bu \xF6nemli."
+  choices:
+  - choiceText: "Bu taraftan bir geri d\xF6n\xFC\u015F kap\u0131s\u0131 a\xE7abilir
+      misin?"
+    nextNode: {fileID: 11400000, guid: 13df1889d6df6da408203f7f3921be42, type: 2}
+    requiresItem: 0
+    requiredItem: {fileID: 0}
+    requiresStat: 0
+    requiredStat: 0
+    requiredStatValue: 0
+    requiresCurrency: 0
+    requiredCurrency: 0
+    requiredCurrencyAmount: 0
+    requiresFlag: 0
+    requiredFlag: 
+    consumeItem: 0
+    setFlag: 0
+    flagToSet: 
+    giveReward: 0
+    currencyRewards: []
+    itemRewards: []
+    experienceReward: 0
+    choiceColor: {r: 0, g: 0, b: 0, a: 1}
+    isDisabledChoice: 0
+  - choiceText: "Bir selefi vard\u0131 \u2014 boyutumuzdan. Kay\u0131t var m\u0131?"
+    nextNode: {fileID: 11400000, guid: 5e4eb947bb2151c4eb82b9c53d315526, type: 2}
+    requiresItem: 0
+    requiredItem: {fileID: 0}
+    requiresStat: 0
+    requiredStat: 0
+    requiredStatValue: 0
+    requiresCurrency: 0
+    requiredCurrency: 0
+    requiredCurrencyAmount: 0
+    requiresFlag: 0
+    requiredFlag: 
+    consumeItem: 0
+    setFlag: 0
+    flagToSet: 
+    giveReward: 0
+    currencyRewards: []
+    itemRewards: []
+    experienceReward: 0
+    choiceColor: {r: 0, g: 0, b: 0, a: 1}
+    isDisabledChoice: 0
+  - choiceText: "Geri d\xF6nmek istemeyebilirim. Hen\xFCz de\u011Fil."
+    nextNode: {fileID: 11400000, guid: fee5877690e697144bf81f6ec69edfbc, type: 2}
+    requiresItem: 0
+    requiredItem: {fileID: 0}
+    requiresStat: 0
+    requiredStat: 0
+    requiredStatValue: 0
+    requiresCurrency: 0
+    requiredCurrency: 0
+    requiredCurrencyAmount: 0
+    requiresFlag: 0
+    requiredFlag: 
+    consumeItem: 0
+    setFlag: 0
+    flagToSet: 
+    giveReward: 0
+    currencyRewards: []
+    itemRewards: []
+    experienceReward: 0
+    choiceColor: {r: 0, g: 0, b: 0, a: 1}
+    isDisabledChoice: 0
+  autoAdvance: 0
+  autoAdvanceDelay: 3
+  onEnter:
+    m_PersistentCalls:
+      m_Calls: []
+  onExit:
+    m_PersistentCalls:
+      m_Calls: []
+  flagsToSetOnExit: []
+  changeCameraOnEnter: 0
+  cameraTargetTag: MainCamera
+  backgroundImage: {fileID: 0}
+  fadeToBlack: 0
+  sceneContext: 0
+  isFinalNode: 0

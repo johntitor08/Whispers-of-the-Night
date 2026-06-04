@@ -1,0 +1,42 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 23345ab65be3446448624519f7191c10, type: 3}
+  m_Name: fe_choice_stay
+  m_EditorClassIdentifier: Assembly-CSharp::DialogueNode
+  speakerName: speakerNameColor
+  speakerPortrait: {fileID: 0}
+  speakerNameColor: {r: 1, g: 0.8431373, b: 0, a: 1}
+  lines:
+  - "[Maren hi\xE7bir \u015Fey s\xF6ylemiyor. Ama seni farkl\u0131 bak\u0131yor.]"
+  - "[Sabah kap\u0131 h\xE2l\xE2 a\xE7\u0131k. Gitmiyorsun. Bu da bir se\xE7im.]"
+  - "[On yedi ay. Daha fazla g\xFCn. Her sabah se\xE7iyorsun, ve her sabah cevap
+    ayn\u0131.]"
+  - "[Chico kayd\u0131n\u0131 g\xFCncelliyor: 'Foreign Echo \u2014 Ashenveil, Aktif.
+    Se\xE7im: Kalmak.']"
+  choices: []
+  autoAdvance: 1
+  autoAdvanceDelay: 3
+  onEnter:
+    m_PersistentCalls:
+      m_Calls: []
+  onExit:
+    m_PersistentCalls:
+      m_Calls: []
+  flagsToSetOnExit:
+  - echo_chooses_remain
+  - echo_quest3_done
+  changeCameraOnEnter: 0
+  cameraTargetTag: MainCamera
+  backgroundImage: {fileID: 0}
+  fadeToBlack: 0
+  sceneContext: 0
+  isFinalNode: 0

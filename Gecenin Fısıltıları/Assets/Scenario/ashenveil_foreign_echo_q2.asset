@@ -1,0 +1,249 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 2efd13eca358f8447bfcbfc1e0566171, type: 3}
+  m_Name: ashenveil_foreign_echo_q2
+  m_EditorClassIdentifier: Assembly-CSharp::ScenarioData
+  scenarioID: ashenveil_foreign_echo_q2
+  scenarioName: The Predecessor (Q2)
+  description: The Predecessor (Q2)
+  thumbnail: {fileID: 0}
+  requiredLevel: 1
+  requiredFlags:
+  - foreign_echo_quest1_done
+  prerequisiteScenarios: []
+  introDialogue: {fileID: 11400000, guid: e06e47e06d2c04c4aa3de3d1a3987bf7, type: 2}
+  steps:
+  - stepName: fe_ch2_maren_01
+    stepDescription: fe_ch2_maren_01
+    type: 0
+    enemy: {fileID: 0}
+    dialogue: {fileID: 11400000, guid: 439ae111d379c014c85ba4f8cf951b69, type: 2}
+    requiredItem: {fileID: 0}
+    requiredQuantity: 1
+    targetLocationTag: 
+    waitDuration: 0
+    onStepStart:
+      m_PersistentCalls:
+        m_Calls: []
+    onStepComplete:
+      m_PersistentCalls:
+        m_Calls: []
+    onCustomStepEvent:
+      m_PersistentCalls:
+        m_Calls: []
+  - stepName: fe_awamori_01
+    stepDescription: fe_awamori_01
+    type: 0
+    enemy: {fileID: 0}
+    dialogue: {fileID: 11400000, guid: d7c06eded5b84634e971bce65617d6e3, type: 2}
+    requiredItem: {fileID: 0}
+    requiredQuantity: 1
+    targetLocationTag: 
+    waitDuration: 0
+    onStepStart:
+      m_PersistentCalls:
+        m_Calls: []
+    onStepComplete:
+      m_PersistentCalls:
+        m_Calls: []
+    onCustomStepEvent:
+      m_PersistentCalls:
+        m_Calls: []
+  - stepName: fe_awamori_main
+    stepDescription: fe_awamori_main
+    type: 0
+    enemy: {fileID: 0}
+    dialogue: {fileID: 11400000, guid: bdbfb227cbd306c41bb1ac474ed10277, type: 2}
+    requiredItem: {fileID: 0}
+    requiredQuantity: 1
+    targetLocationTag: 
+    waitDuration: 0
+    onStepStart:
+      m_PersistentCalls:
+        m_Calls: []
+    onStepComplete:
+      m_PersistentCalls:
+        m_Calls: []
+    onCustomStepEvent:
+      m_PersistentCalls:
+        m_Calls: []
+  - stepName: fe_kaelen_01
+    stepDescription: fe_kaelen_01
+    type: 0
+    enemy: {fileID: 0}
+    dialogue: {fileID: 11400000, guid: 5cfdc6c78f10f644aa80b4f2337d7dca, type: 2}
+    requiredItem: {fileID: 0}
+    requiredQuantity: 1
+    targetLocationTag: 
+    waitDuration: 0
+    onStepStart:
+      m_PersistentCalls:
+        m_Calls: []
+    onStepComplete:
+      m_PersistentCalls:
+        m_Calls: []
+    onCustomStepEvent:
+      m_PersistentCalls:
+        m_Calls: []
+  - stepName: fe_kaelen_main
+    stepDescription: fe_kaelen_main
+    type: 0
+    enemy: {fileID: 0}
+    dialogue: {fileID: 11400000, guid: 35019243404e7ed44b5803de07474c53, type: 2}
+    requiredItem: {fileID: 0}
+    requiredQuantity: 1
+    targetLocationTag: 
+    waitDuration: 0
+    onStepStart:
+      m_PersistentCalls:
+        m_Calls: []
+    onStepComplete:
+      m_PersistentCalls:
+        m_Calls: []
+    onCustomStepEvent:
+      m_PersistentCalls:
+        m_Calls: []
+  - stepName: fe_mireya_ch2_01
+    stepDescription: fe_mireya_ch2_01
+    type: 0
+    enemy: {fileID: 0}
+    dialogue: {fileID: 11400000, guid: 1290e6afb501fb54dbd6a58cb63624d3, type: 2}
+    requiredItem: {fileID: 0}
+    requiredQuantity: 1
+    targetLocationTag: 
+    waitDuration: 0
+    onStepStart:
+      m_PersistentCalls:
+        m_Calls: []
+    onStepComplete:
+      m_PersistentCalls:
+        m_Calls: []
+    onCustomStepEvent:
+      m_PersistentCalls:
+        m_Calls: []
+  - stepName: fe_mireya_ch2_final
+    stepDescription: fe_mireya_ch2_final
+    type: 0
+    enemy: {fileID: 0}
+    dialogue: {fileID: 11400000, guid: 59d5f804b089f544e87d0d7ea11e92c6, type: 2}
+    requiredItem: {fileID: 0}
+    requiredQuantity: 1
+    targetLocationTag: 
+    waitDuration: 0
+    onStepStart:
+      m_PersistentCalls:
+        m_Calls: []
+    onStepComplete:
+      m_PersistentCalls:
+        m_Calls: []
+    onCustomStepEvent:
+      m_PersistentCalls:
+        m_Calls: []
+  - stepName: fe_voss_ch2_01
+    stepDescription: fe_voss_ch2_01
+    type: 0
+    enemy: {fileID: 0}
+    dialogue: {fileID: 11400000, guid: 5bdd122a286d4ba43804fa71ea7ea0d6, type: 2}
+    requiredItem: {fileID: 0}
+    requiredQuantity: 1
+    targetLocationTag: 
+    waitDuration: 0
+    onStepStart:
+      m_PersistentCalls:
+        m_Calls: []
+    onStepComplete:
+      m_PersistentCalls:
+        m_Calls: []
+    onCustomStepEvent:
+      m_PersistentCalls:
+        m_Calls: []
+  - stepName: fe_voss_ch2_final
+    stepDescription: fe_voss_ch2_final
+    type: 0
+    enemy: {fileID: 0}
+    dialogue: {fileID: 11400000, guid: 15f3681a67e87dd42ab0ba38dbbb4b11, type: 2}
+    requiredItem: {fileID: 0}
+    requiredQuantity: 1
+    targetLocationTag: 
+    waitDuration: 0
+    onStepStart:
+      m_PersistentCalls:
+        m_Calls: []
+    onStepComplete:
+      m_PersistentCalls:
+        m_Calls: []
+    onCustomStepEvent:
+      m_PersistentCalls:
+        m_Calls: []
+  - stepName: fe_crossing_scene
+    stepDescription: fe_crossing_scene
+    type: 0
+    enemy: {fileID: 0}
+    dialogue: {fileID: 11400000, guid: d83798db39e02e748b40584ee438bc01, type: 2}
+    requiredItem: {fileID: 0}
+    requiredQuantity: 1
+    targetLocationTag: 
+    waitDuration: 0
+    onStepStart:
+      m_PersistentCalls:
+        m_Calls: []
+    onStepComplete:
+      m_PersistentCalls:
+        m_Calls: []
+    onCustomStepEvent:
+      m_PersistentCalls:
+        m_Calls: []
+  - stepName: fe_ch2_chico_complete
+    stepDescription: fe_ch2_chico_complete
+    type: 0
+    enemy: {fileID: 0}
+    dialogue: {fileID: 11400000, guid: 52344aeeb2f041649889e5760c848877, type: 2}
+    requiredItem: {fileID: 0}
+    requiredQuantity: 1
+    targetLocationTag: 
+    waitDuration: 0
+    onStepStart:
+      m_PersistentCalls:
+        m_Calls: []
+    onStepComplete:
+      m_PersistentCalls:
+        m_Calls: []
+    onCustomStepEvent:
+      m_PersistentCalls:
+        m_Calls: []
+  - stepName: fe_ch2_maren_complete
+    stepDescription: fe_ch2_maren_complete
+    type: 0
+    enemy: {fileID: 0}
+    dialogue: {fileID: 11400000, guid: 42960636e3b8afa4a8d33a3123bf949c, type: 2}
+    requiredItem: {fileID: 0}
+    requiredQuantity: 1
+    targetLocationTag: 
+    waitDuration: 0
+    onStepStart:
+      m_PersistentCalls:
+        m_Calls: []
+    onStepComplete:
+      m_PersistentCalls:
+        m_Calls: []
+    onCustomStepEvent:
+      m_PersistentCalls:
+        m_Calls: []
+  outroDialogue: {fileID: 0}
+  experienceReward: 350
+  currencyRewards: []
+  itemRewards: []
+  flagsToSet:
+  - echo_quest2_done
+  - originating_record_read_echo
+  canFail: 0
+  failureDialogue: {fileID: 0}

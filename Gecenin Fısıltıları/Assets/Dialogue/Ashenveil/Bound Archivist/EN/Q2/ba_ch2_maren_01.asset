@@ -1,0 +1,40 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 23345ab65be3446448624519f7191c10, type: 3}
+  m_Name: ba_ch2_maren_01
+  m_EditorClassIdentifier: Assembly-CSharp::DialogueNode
+  speakerName: Maren
+  speakerPortrait: {fileID: 0}
+  speakerNameColor: {r: 0.78431374, g: 0.6627451, b: 0.43137255, a: 1}
+  lines:
+  - "\u0130kinci duvar buras\u0131.\" Do\u011Fudaki ana harabe g\xF6vdesinin bir
+    noktas\u0131na dokundu. \"Bu kadar ileri gidebildim. Lurker'lar durdurmaya \xE7al\u0131\u015Ft\u0131.
+    Ama g\xF6rebildim \u2014 do\u011Fal bir oda var. \u0130n\u015Fa edilmemi\u015F.
+    Harabeler, zaten orada olan bir \u015Feyin etraf\u0131na kurulmu\u015F."
+  choices: []
+  autoAdvance: 0
+  autoAdvanceDelay: 3
+  onEnter:
+    m_PersistentCalls:
+      m_Calls: []
+  onExit:
+    m_PersistentCalls:
+      m_Calls: []
+  flagsToSetOnExit:
+  - natural_chamber_known
+  - dragsimo_map_received
+  changeCameraOnEnter: 0
+  cameraTargetTag: MainCamera
+  backgroundImage: {fileID: 0}
+  fadeToBlack: 0
+  sceneContext: 0
+  isFinalNode: 0

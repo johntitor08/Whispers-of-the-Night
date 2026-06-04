@@ -1,0 +1,40 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 23345ab65be3446448624519f7191c10, type: 3}
+  m_Name: sg_rowan_C
+  m_EditorClassIdentifier: Assembly-CSharp::DialogueNode
+  speakerName: Rowan
+  speakerPortrait: {fileID: 0}
+  speakerNameColor: {r: 0.7529412, g: 0.4392157, b: 0.3764706, a: 1}
+  lines:
+  - "Biliyorum. Ailem orijinal s\xF6zle\u015Fmeyi imzalad\u0131 ticaretin korunmas\u0131
+    i\xE7in. Se\xE7im yapt\u0131k."
+  - "Sen zor bir durumda se\xE7im yapt\u0131n. Ben daha iyi bir durumda se\xE7im
+    yapt\u0131m ve yine de buraya geldim."
+  - "Se\xE7imlerin k\xF6t\xFC durumlarda karma\u015F\u0131k oldu\u011Funu s\xF6yl\xFCyorum."
+  choices: []
+  autoAdvance: 0
+  autoAdvanceDelay: 3
+  onEnter:
+    m_PersistentCalls:
+      m_Calls: []
+  onExit:
+    m_PersistentCalls:
+      m_Calls: []
+  flagsToSetOnExit:
+  - rowan_contextual_understanding
+  changeCameraOnEnter: 0
+  cameraTargetTag: MainCamera
+  backgroundImage: {fileID: 0}
+  fadeToBlack: 0
+  sceneContext: 0
+  isFinalNode: 0

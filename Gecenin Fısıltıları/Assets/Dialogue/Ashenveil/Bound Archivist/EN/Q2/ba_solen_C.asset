@@ -1,0 +1,39 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 23345ab65be3446448624519f7191c10, type: 3}
+  m_Name: ba_solen_C
+  m_EditorClassIdentifier: Assembly-CSharp::DialogueNode
+  speakerName: Solen (uzak)
+  speakerPortrait: {fileID: 0}
+  speakerNameColor: {r: 0.41960785, g: 0.5568628, b: 0.62352943, a: 1}
+  lines:
+  - "Bu do\u011Fru i\xE7g\xFCd\xFC. EoW yava\u015F hareket etmesi gereken yerde h\u0131zl\u0131,
+    etmemesi gereken yerde yava\u015F hareket eder."
+  - "Kurumsal tan\u0131k olmadan ilerlemek tescili karma\u015F\u0131kla\u015Ft\u0131rabilir.
+    Ama bu, Voss'a zaman vermekten daha tercih edilir."
+  choices: []
+  autoAdvance: 0
+  autoAdvanceDelay: 3
+  onEnter:
+    m_PersistentCalls:
+      m_Calls: []
+  onExit:
+    m_PersistentCalls:
+      m_Calls: []
+  flagsToSetOnExit:
+  - solen_approved_immediate_action
+  changeCameraOnEnter: 0
+  cameraTargetTag: MainCamera
+  backgroundImage: {fileID: 0}
+  fadeToBlack: 0
+  sceneContext: 0
+  isFinalNode: 0

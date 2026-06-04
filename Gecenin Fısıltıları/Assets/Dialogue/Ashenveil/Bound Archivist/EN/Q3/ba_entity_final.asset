@@ -1,0 +1,42 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 23345ab65be3446448624519f7191c10, type: 3}
+  m_Name: ba_entity_final
+  m_EditorClassIdentifier: Assembly-CSharp::DialogueNode
+  speakerName: "Varl\u0131k"
+  speakerPortrait: {fileID: 0}
+  speakerNameColor: {r: 0.6901961, g: 0.6901961, b: 1, a: 1}
+  lines:
+  - "[Son, solukla\u015Fan rezonans:]"
+  - "\xC7er\xE7eve denetim tamamland\u0131\u011F\u0131nda kapanacak. Bunun i\xE7in
+    bekliyordu \u2014 senden daha uzun s\xFCre."
+  - "Geri d\xF6nme. D\xF6nd\xFC\u011F\xFCnde burada olacak bir \u015Fey kalmayacak."
+  - "[Y\xFCzey so\u011Fuyor. Karanl\u0131k de\u011Fil \u2014 yok.]"
+  choices: []
+  autoAdvance: 1
+  autoAdvanceDelay: 3
+  onEnter:
+    m_PersistentCalls:
+      m_Calls: []
+  onExit:
+    m_PersistentCalls:
+      m_Calls: []
+  flagsToSetOnExit:
+  - entity_spoken
+  - framework_closing
+  - audit_acknowledged_by_source
+  changeCameraOnEnter: 0
+  cameraTargetTag: MainCamera
+  backgroundImage: {fileID: 0}
+  fadeToBlack: 0
+  sceneContext: 0
+  isFinalNode: 0

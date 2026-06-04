@@ -1,0 +1,41 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 23345ab65be3446448624519f7191c10, type: 3}
+  m_Name: sg_rowan_A
+  m_EditorClassIdentifier: Assembly-CSharp::DialogueNode
+  speakerName: Rowan
+  speakerPortrait: {fileID: 0}
+  speakerNameColor: {r: 0.7529412, g: 0.4392157, b: 0.3764706, a: 1}
+  lines:
+  - "Evet.\" \xC7ekici al\u0131yor. \"Petra kald\u0131\u011F\u0131n\u0131 s\xF6yledi.
+    Sonra. Gitmedin."
+  - "Bu k\u0131sm\u0131 tam anlam\u0131yorum. Ama Petra anl\u0131yor, ve Petra benden
+    daha iyi yarg\u0131l\u0131yor \u015Fu an."
+  - "Bir hafta sonra geri gel. Daha fazlas\u0131 i\xE7in kelimeler bulaca\u011F\u0131m."
+  choices: []
+  autoAdvance: 0
+  autoAdvanceDelay: 3
+  onEnter:
+    m_PersistentCalls:
+      m_Calls: []
+  onExit:
+    m_PersistentCalls:
+      m_Calls: []
+  flagsToSetOnExit:
+  - rowan_ch3_spoken
+  - rowan_deferred_judgment
+  changeCameraOnEnter: 0
+  cameraTargetTag: MainCamera
+  backgroundImage: {fileID: 0}
+  fadeToBlack: 0
+  sceneContext: 0
+  isFinalNode: 0

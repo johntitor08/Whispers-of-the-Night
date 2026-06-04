@@ -1,0 +1,41 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 23345ab65be3446448624519f7191c10, type: 3}
+  m_Name: fe_ch2_chico_complete
+  m_EditorClassIdentifier: Assembly-CSharp::DialogueNode
+  speakerName: Chico
+  speakerPortrait: {fileID: 0}
+  speakerNameColor: {r: 0.6901961, g: 0.74509805, b: 0.77254903, a: 1}
+  lines:
+  - "Ge\xE7i\u015F ba\u015Far\u0131l\u0131. Boyutsal stabilite: tam. Okuma: k\u0131smi.
+    \xDC\xE7 sat\u0131r."
+  - "\u0130kincil yaz\u0131 senin boyutunun dilinde. Bu \u2014 beklenmedik veri."
+  - "Bu kay\u0131t senden \xF6nce ba\u015Fka biri taraf\u0131ndan ziyaret edildi.
+    Mesaj sana b\u0131rak\u0131ld\u0131."
+  choices: []
+  autoAdvance: 0
+  autoAdvanceDelay: 3
+  onEnter:
+    m_PersistentCalls:
+      m_Calls: []
+  onExit:
+    m_PersistentCalls:
+      m_Calls: []
+  flagsToSetOnExit:
+  - predecessor_confirmed
+  - message_intended_for_echo
+  changeCameraOnEnter: 0
+  cameraTargetTag: MainCamera
+  backgroundImage: {fileID: 0}
+  fadeToBlack: 0
+  sceneContext: 0
+  isFinalNode: 0

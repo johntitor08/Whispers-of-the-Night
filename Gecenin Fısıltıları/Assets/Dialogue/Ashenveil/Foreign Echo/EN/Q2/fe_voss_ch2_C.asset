@@ -1,0 +1,41 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 23345ab65be3446448624519f7191c10, type: 3}
+  m_Name: fe_voss_ch2_C
+  m_EditorClassIdentifier: Assembly-CSharp::DialogueNode
+  speakerName: Voss
+  speakerPortrait: {fileID: 0}
+  speakerNameColor: {r: 0.47058824, g: 0.5647059, b: 0.6117647, a: 1}
+  lines:
+  - "De\u011Ferlendirmeyi bitiriyor. \"Dizi h\xE2l\xE2 tutuyor. D\xF6rd\xFCnc\xFC
+    slot bu mesafeden senin frekans\u0131nla rezonans etmeye devam ediyor. Bu daha
+    \xF6nce olmam\u0131\u015Ft\u0131."
+  - "Ge\xE7i\u015F i\xE7in bunun ne anlama geldi\u011Fini bilmiyorum. Kayd\u0131n
+    zaten seni almaya ba\u015Flad\u0131\u011F\u0131 anlam\u0131na geldi\u011Finden
+    \u015F\xFCpheleniyorum."
+  choices: []
+  autoAdvance: 0
+  autoAdvanceDelay: 3
+  onEnter:
+    m_PersistentCalls:
+      m_Calls: []
+  onExit:
+    m_PersistentCalls:
+      m_Calls: []
+  flagsToSetOnExit:
+  - voss_noted_remote_resonance
+  changeCameraOnEnter: 0
+  cameraTargetTag: MainCamera
+  backgroundImage: {fileID: 0}
+  fadeToBlack: 0
+  sceneContext: 0
+  isFinalNode: 0

@@ -1,0 +1,39 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 23345ab65be3446448624519f7191c10, type: 3}
+  m_Name: bramwick_ch2_B
+  m_EditorClassIdentifier: Assembly-CSharp::DialogueNode
+  speakerName: Bramwick
+  speakerPortrait: {fileID: 0}
+  speakerNameColor: {r: 0.54509807, g: 0.4509804, b: 0.33333334, a: 1}
+  lines:
+  - "Kime? G\xFCnl\xFC\u011F\xFCme yazd\u0131m ve alt\u0131 ay sonra geri d\xF6nd\xFCm."
+  - "Lurker'lar oradayd\u0131. Daha \xF6nce yoktular. Biz gittikten sonra \xF6zellikle
+    o odan\u0131n etraf\u0131na yerle\u015Ftirilmi\u015Fler."
+  choices: []
+  autoAdvance: 0
+  autoAdvanceDelay: 3
+  onEnter:
+    m_PersistentCalls:
+      m_Calls: []
+  onExit:
+    m_PersistentCalls:
+      m_Calls: []
+  flagsToSetOnExit:
+  - lurker_placement_post_survey
+  - bramwick_survey_account
+  changeCameraOnEnter: 0
+  cameraTargetTag: MainCamera
+  backgroundImage: {fileID: 0}
+  fadeToBlack: 0
+  sceneContext: 0
+  isFinalNode: 0

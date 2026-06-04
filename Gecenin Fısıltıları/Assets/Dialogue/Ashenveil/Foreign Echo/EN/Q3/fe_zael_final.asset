@@ -1,0 +1,41 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 23345ab65be3446448624519f7191c10, type: 3}
+  m_Name: fe_zael_final
+  m_EditorClassIdentifier: Assembly-CSharp::DialogueNode
+  speakerName: Zael (relay)
+  speakerPortrait: {fileID: 0}
+  speakerNameColor: {r: 0.49411765, g: 0.78431374, b: 1, a: 1}
+  lines:
+  - "Selefi: Rho. Geri d\xF6nd\xFCler. Kayd\u0131 var."
+  - "Bir \u015Fey daha: kay\u0131t diyor ki 'b\u0131rakt\u0131\u011F\u0131m bir mesaj
+    var \u2014 profil e\u015Fle\u015Firse iletilmeli.' Ama \xF6nce kayd\u0131 oku.
+    Rho'nun mesaj\u0131 tam okundu\u011Funda g\xF6nderilmek \xFCzere haz\u0131rland\u0131."
+  choices: []
+  autoAdvance: 0
+  autoAdvanceDelay: 3
+  onEnter:
+    m_PersistentCalls:
+      m_Calls: []
+  onExit:
+    m_PersistentCalls:
+      m_Calls: []
+  flagsToSetOnExit:
+  - zael_met
+  - rho_message_pending
+  - full_reading_required
+  changeCameraOnEnter: 0
+  cameraTargetTag: MainCamera
+  backgroundImage: {fileID: 0}
+  fadeToBlack: 0
+  sceneContext: 0
+  isFinalNode: 0

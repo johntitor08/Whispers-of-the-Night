@@ -1,0 +1,106 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 23345ab65be3446448624519f7191c10, type: 3}
+  m_Name: ba_ondine_01
+  m_EditorClassIdentifier: Assembly-CSharp::DialogueNode
+  speakerName: Ondine (uzak)
+  speakerPortrait: {fileID: 0}
+  speakerNameColor: {r: 0.41960785, g: 0.41960785, b: 0.6862745, a: 1}
+  lines:
+  - "Ar\u015Fivci. Solen beni bilgilendirdi. Audit Protocol Epsilon'u \xE7a\u011F\u0131rd\u0131n.
+    Resmi kayd\u0131 a\xE7madan \xF6nce bunun ne anlama geldi\u011Fini anlad\u0131\u011F\u0131n\u0131
+    teyit etmem gerekiyor."
+  - "Epsilon \u015Funlar\u0131 gerektiriyor: bir \u2014 ad\u0131n ger\xE7ek ve do\u011Frulanabilir
+    olmas\u0131. \u0130ki \u2014 birincil konumda kayd\u0131 okumu\u015F olman. \xDC\xE7
+    \u2014 denetimin 48 saat i\xE7inde dosyalanmas\u0131. Bu konu\u015Fmadan itibaren
+    48 saatiniz var."
+  choices:
+  - choiceText: "Voss en az 30 y\u0131ld\u0131r ar\u015Fiv kay\u0131tlar\u0131n\u0131
+      tahrif ediyor."
+    nextNode: {fileID: 11400000, guid: e923d66ad58625b4b862ef900760187e, type: 2}
+    requiresItem: 0
+    requiredItem: {fileID: 0}
+    requiresStat: 0
+    requiredStat: 0
+    requiredStatValue: 0
+    requiresCurrency: 0
+    requiredCurrency: 0
+    requiredCurrencyAmount: 0
+    requiresFlag: 0
+    requiredFlag: 
+    consumeItem: 0
+    setFlag: 0
+    flagToSet: 
+    giveReward: 0
+    currencyRewards: []
+    itemRewards: []
+    experienceReward: 0
+    choiceColor: {r: 0, g: 0, b: 0, a: 1}
+    isDisabledChoice: 0
+  - choiceText: "Denetim mevcut s\xF6zle\u015Fmelerine ne yap\u0131yor?"
+    nextNode: {fileID: 11400000, guid: a6ba67d966e37394a8682289d572cdc1, type: 2}
+    requiresItem: 0
+    requiredItem: {fileID: 0}
+    requiresStat: 0
+    requiredStat: 0
+    requiredStatValue: 0
+    requiresCurrency: 0
+    requiredCurrency: 0
+    requiredCurrencyAmount: 0
+    requiresFlag: 0
+    requiredFlag: 
+    consumeItem: 0
+    setFlag: 0
+    flagToSet: 
+    giveReward: 0
+    currencyRewards: []
+    itemRewards: []
+    experienceReward: 0
+    choiceColor: {r: 0, g: 0, b: 0, a: 1}
+    isDisabledChoice: 0
+  - choiceText: "Odan\u0131n jeolojik olmad\u0131\u011F\u0131n\u0131 kan\u0131tlayan
+      et\xFCt belgem var."
+    nextNode: {fileID: 11400000, guid: 87801d455d7893c4792004bb76bf5b81, type: 2}
+    requiresItem: 0
+    requiredItem: {fileID: 0}
+    requiresStat: 0
+    requiredStat: 0
+    requiredStatValue: 0
+    requiresCurrency: 0
+    requiredCurrency: 0
+    requiredCurrencyAmount: 0
+    requiresFlag: 0
+    requiredFlag: 
+    consumeItem: 0
+    setFlag: 0
+    flagToSet: 
+    giveReward: 0
+    currencyRewards: []
+    itemRewards: []
+    experienceReward: 0
+    choiceColor: {r: 0, g: 0, b: 0, a: 1}
+    isDisabledChoice: 0
+  autoAdvance: 0
+  autoAdvanceDelay: 3
+  onEnter:
+    m_PersistentCalls:
+      m_Calls: []
+  onExit:
+    m_PersistentCalls:
+      m_Calls: []
+  flagsToSetOnExit: []
+  changeCameraOnEnter: 0
+  cameraTargetTag: MainCamera
+  backgroundImage: {fileID: 0}
+  fadeToBlack: 0
+  sceneContext: 0
+  isFinalNode: 0

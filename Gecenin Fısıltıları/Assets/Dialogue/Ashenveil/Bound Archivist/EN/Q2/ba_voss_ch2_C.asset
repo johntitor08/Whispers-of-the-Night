@@ -1,0 +1,42 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 23345ab65be3446448624519f7191c10, type: 3}
+  m_Name: ba_voss_ch2_C
+  m_EditorClassIdentifier: Assembly-CSharp::DialogueNode
+  speakerName: Voss
+  speakerPortrait: {fileID: 0}
+  speakerNameColor: {r: 0.47058824, g: 0.5647059, b: 0.6117647, a: 1}
+  lines:
+  - "\xDC\xE7\xFCnc\xFC stanzadaki proto-yaz\u0131 ters \xE7evirme, yanl\u0131\u015F
+    telaffuz edilirse maddeyi yok ediyor. Birinci de\u011Fil \u2014 herkes birinciden
+    korkar. \xDC\xE7\xFCnc\xFCs\xFC."
+  - "Bu okumay\u0131 deneyen iki ki\u015Fiyi izledim. Her ikisi de \xFC\xE7\xFCnc\xFC
+    stanzada ba\u015Far\u0131s\u0131z oldu."
+  - "H\xE2l\xE2 defterde."
+  choices: []
+  autoAdvance: 0
+  autoAdvanceDelay: 3
+  onEnter:
+    m_PersistentCalls:
+      m_Calls: []
+  onExit:
+    m_PersistentCalls:
+      m_Calls: []
+  flagsToSetOnExit:
+  - third_stanza_warning
+  - previous_attempts_failed
+  changeCameraOnEnter: 0
+  cameraTargetTag: MainCamera
+  backgroundImage: {fileID: 0}
+  fadeToBlack: 0
+  sceneContext: 0
+  isFinalNode: 0
