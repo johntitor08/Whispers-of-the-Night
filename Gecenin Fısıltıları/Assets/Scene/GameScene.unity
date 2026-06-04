@@ -388,6 +388,64 @@ GameObject:
   m_CorrespondingSourceObject: {fileID: 686322575435034518, guid: a8b92d82e978fae488f4a6e62e46ca1b, type: 3}
   m_PrefabInstance: {fileID: 2186542413836712490}
   m_PrefabAsset: {fileID: 0}
+--- !u!1 &330808884
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 330808886}
+  - component: {fileID: 330808885}
+  m_Layer: 0
+  m_Name: UIPanelManager
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!114 &330808885
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 330808884}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e1e4d2f24eeeb334b87efb86854f540e, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::UIPanelManager
+  panels:
+  - root: {fileID: 6951560192318252924}
+    companions: []
+  - root: {fileID: 6961252706512682384}
+    companions:
+    - {fileID: 6961252706512682385}
+  - root: {fileID: 7439319628688424900}
+    companions:
+    - {fileID: 7439319628688424902}
+    - {fileID: 7439319628688424901}
+  - root: {fileID: 2406450613633862526}
+    companions:
+    - {fileID: 2406450613633862527}
+  enforceMutualExclusion: 1
+--- !u!4 &330808886
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 330808884}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 0}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1 &372166016 stripped
 GameObject:
   m_CorrespondingSourceObject: {fileID: 7691119753906662772, guid: c17ce82cd133ef94a9fc4fab844c0c13, type: 3}
@@ -6587,6 +6645,11 @@ GameObject:
   m_CorrespondingSourceObject: {fileID: 718419155551559789, guid: da04960a4b70f1440a69ad331b3daea8, type: 3}
   m_PrefabInstance: {fileID: 2406450613633862525}
   m_PrefabAsset: {fileID: 0}
+--- !u!1 &2406450613633862527 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 6033473578046677499, guid: da04960a4b70f1440a69ad331b3daea8, type: 3}
+  m_PrefabInstance: {fileID: 2406450613633862525}
+  m_PrefabAsset: {fileID: 0}
 --- !u!1001 &2869440048499353745
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -9798,6 +9861,11 @@ GameObject:
   m_CorrespondingSourceObject: {fileID: 1399311187627611888, guid: be07e9fecdf2ddd4f99696545e327e21, type: 3}
   m_PrefabInstance: {fileID: 6961252706512682383}
   m_PrefabAsset: {fileID: 0}
+--- !u!1 &6961252706512682385 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 3273858392269747009, guid: be07e9fecdf2ddd4f99696545e327e21, type: 3}
+  m_PrefabInstance: {fileID: 6961252706512682383}
+  m_PrefabAsset: {fileID: 0}
 --- !u!1001 &6974098134329793155
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -11038,6 +11106,16 @@ GameObject:
   m_CorrespondingSourceObject: {fileID: 6403266544150896802, guid: 3151b7a46295fb74194a471505fd33f0, type: 3}
   m_PrefabInstance: {fileID: 7439319628688424899}
   m_PrefabAsset: {fileID: 0}
+--- !u!1 &7439319628688424901 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 7787239676545432787, guid: 3151b7a46295fb74194a471505fd33f0, type: 3}
+  m_PrefabInstance: {fileID: 7439319628688424899}
+  m_PrefabAsset: {fileID: 0}
+--- !u!1 &7439319628688424902 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 7734643163257914449, guid: 3151b7a46295fb74194a471505fd33f0, type: 3}
+  m_PrefabInstance: {fileID: 7439319628688424899}
+  m_PrefabAsset: {fileID: 0}
 --- !u!1 &7605471541794995658 stripped
 GameObject:
   m_CorrespondingSourceObject: {fileID: 6368971308557440943, guid: 3362e0237892469479cf695bf71417e1, type: 3}
@@ -11718,3 +11796,4 @@ SceneRoots:
   - {fileID: 595739873}
   - {fileID: 1268302801}
   - {fileID: 1518996574}
+  - {fileID: 330808886}

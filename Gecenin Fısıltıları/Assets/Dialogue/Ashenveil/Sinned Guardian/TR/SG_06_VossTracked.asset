@@ -1,0 +1,56 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 23345ab65be3446448624519f7191c10, type: 3}
+  m_Name: SG_06_VossTracked
+  m_EditorClassIdentifier: Assembly-CSharp::DialogueNode
+  speakerName: Narrator
+  speakerPortrait: {fileID: 0}
+  speakerNameColor: {r: 1, g: 0.92156863, b: 0.015686275, a: 1}
+  lines:
+  - "Bat\u0131 yolunda bekledin. Voss'un arabas\u0131 karanl\u0131kta ge\u00e7ip gitti, tekerlekleri a\u011f\u0131rl\u0131ktan al\u00e7akt\u0131."
+  - "Sessiz ad\u0131mlarla takip ettin \u2014 ta ki yol do\u011fuya k\u0131vr\u0131l\u0131p hava so\u011fuyana dek."
+  choices:
+  - choiceText: "Takibe devam et."
+    nextNode: {fileID: 0}
+    requiresItem: 0
+    requiredItem: {fileID: 0}
+    requiresStat: 0
+    requiredStat: 0
+    requiredStatValue: 0
+    requiresCurrency: 0
+    requiredCurrency: 0
+    requiredCurrencyAmount: 0
+    requiresFlag: 0
+    requiredFlag:
+    consumeItem: 0
+    setFlag: 1
+    flagToSet: voss_tracked_guardian
+    giveReward: 0
+    currencyRewards: []
+    itemRewards: []
+    experienceReward: 0
+    choiceColor: {r: 0, g: 0, b: 0, a: 1}
+    isDisabledChoice: 0
+  autoAdvance: 0
+  autoAdvanceDelay: 3
+  onEnter:
+    m_PersistentCalls:
+      m_Calls: []
+  onExit:
+    m_PersistentCalls:
+      m_Calls: []
+  changeCameraOnEnter: 0
+  cameraTargetTag: MainCamera
+  backgroundImage: {fileID: 0}
+  fadeToBlack: 0
+  sceneContext: 0
+  isFinalNode: 0

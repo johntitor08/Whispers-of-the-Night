@@ -1,0 +1,78 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 23345ab65be3446448624519f7191c10, type: 3}
+  m_Name: SG_08_SecondWall
+  m_EditorClassIdentifier: Assembly-CSharp::DialogueNode
+  speakerName: Narrator
+  speakerPortrait: {fileID: 0}
+  speakerNameColor: {r: 1, g: 0.92156863, b: 0.015686275, a: 1}
+  lines:
+  - "Dragsimo'nun do\u011fusunda sahte duvar bir g\u00f6lge mente\u015fesi \u00fczerinde a\u00e7\u0131ld\u0131."
+  - "Ard\u0131nda: ikinci bir duvar ve i\u00e7ine yerle\u015ftirilmi\u015f d\u00f6rt yuva \u2014 \u00fc\u00e7\u00fc so\u011fuk \u0131\u015f\u0131kla dolu, biri bo\u015f ve bekliyor."
+  - "Voss s\u00f6zle\u015fmeyi \u00e7oktan haz\u0131rlam\u0131\u015f. Geriye kalan tek bo\u015fluk senin ad\u0131n."
+  choices:
+  - choiceText: "Bo\u015f yuvay\u0131 incele."
+    nextNode: {fileID: 11400000, guid: 353b8b7787a947d786fa94009d2c92bc, type: 2}
+    requiresItem: 0
+    requiredItem: {fileID: 0}
+    requiresStat: 0
+    requiredStat: 0
+    requiredStatValue: 0
+    requiresCurrency: 0
+    requiredCurrency: 0
+    requiredCurrencyAmount: 0
+    requiresFlag: 0
+    requiredFlag:
+    consumeItem: 0
+    setFlag: 0
+    flagToSet: 
+    giveReward: 0
+    currencyRewards: []
+    itemRewards: []
+    experienceReward: 0
+    choiceColor: {r: 0, g: 0, b: 0, a: 1}
+    isDisabledChoice: 0
+  - choiceText: "Geri \u00e7ekil."
+    nextNode: {fileID: 0}
+    requiresItem: 0
+    requiredItem: {fileID: 0}
+    requiresStat: 0
+    requiredStat: 0
+    requiredStatValue: 0
+    requiresCurrency: 0
+    requiredCurrency: 0
+    requiredCurrencyAmount: 0
+    requiresFlag: 0
+    requiredFlag:
+    consumeItem: 0
+    setFlag: 1
+    flagToSet: dragsimo_second_wall_known
+    giveReward: 0
+    currencyRewards: []
+    itemRewards: []
+    experienceReward: 0
+    choiceColor: {r: 0, g: 0, b: 0, a: 1}
+    isDisabledChoice: 0
+  autoAdvance: 0
+  autoAdvanceDelay: 3
+  onEnter:
+    m_PersistentCalls:
+      m_Calls: []
+  onExit:
+    m_PersistentCalls:
+      m_Calls: []
+  changeCameraOnEnter: 0
+  cameraTargetTag: MainCamera
+  backgroundImage: {fileID: 0}
+  fadeToBlack: 0
+  sceneContext: 0
+  isFinalNode: 0
