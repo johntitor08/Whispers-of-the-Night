@@ -69,6 +69,10 @@ public class GameMenuManager : MonoBehaviour
 
         if (Input.GetKeyDown(pauseKey))
         {
+            // If a HUD panel is open, ESC backs out of it instead of opening the pause menu.
+            if (!_isPaused && UIPanelManager.Instance != null && UIPanelManager.Instance.CloseOpenPanels())
+                return;
+
             if (_isPaused)
                 ResumeGame();
             else

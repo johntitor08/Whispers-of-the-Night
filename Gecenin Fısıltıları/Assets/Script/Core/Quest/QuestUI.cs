@@ -131,6 +131,9 @@ public class QuestUI : MonoBehaviour
 
     void Update()
     {
+        if (GameMenuManager.Instance != null && GameMenuManager.Instance.IsPaused())
+            return;
+
         if (Input.GetKeyDown(toggleKey) && questPanel != null)
         {
             bool nowActive = !questPanel.activeSelf;
