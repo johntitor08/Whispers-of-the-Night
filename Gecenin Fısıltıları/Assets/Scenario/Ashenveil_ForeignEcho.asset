@@ -1,0 +1,159 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 2efd13eca358f8447bfcbfc1e0566171, type: 3}
+  m_Name: Ashenveil_ForeignEcho
+  m_EditorClassIdentifier: Assembly-CSharp::ScenarioData
+  scenarioID: ashenveil_foreign_echo
+  scenarioName: The Originating Record
+  description: Foreign Echo origin branch (Ashenveil).
+  thumbnail: {fileID: 0}
+  requiredLevel: 1
+  requiredFlags:
+  - foreign_echo_start
+  prerequisiteScenarios: []
+  introDialogue: {fileID: 11400000, guid: 08bb98b8ef104349a76b5d8962665b45, type: 2}
+  steps:
+  - stepName: obj_follow_shadow_maren
+    stepDescription: FE_02_MarenDoor
+    type: 0
+    enemy: {fileID: 0}
+    dialogue: {fileID: 11400000, guid: c5d141ca72f1448b8764e1035f6a44ec, type: 2}
+    requiredItem: {fileID: 0}
+    requiredQuantity: 1
+    targetLocationTag: 
+    waitDuration: 0
+    onStepStart:
+      m_PersistentCalls:
+        m_Calls: []
+    onStepComplete:
+      m_PersistentCalls:
+        m_Calls: []
+    onCustomStepEvent:
+      m_PersistentCalls:
+        m_Calls: []
+  - stepName: obj_understand_maren_need
+    stepDescription: FE_03_Mission
+    type: 0
+    enemy: {fileID: 0}
+    dialogue: {fileID: 11400000, guid: 6649a234e3e446878d8a332ff7f43f92, type: 2}
+    requiredItem: {fileID: 0}
+    requiredQuantity: 1
+    targetLocationTag: 
+    waitDuration: 0
+    onStepStart:
+      m_PersistentCalls:
+        m_Calls: []
+    onStepComplete:
+      m_PersistentCalls:
+        m_Calls: []
+    onCustomStepEvent:
+      m_PersistentCalls:
+        m_Calls: []
+  - stepName: obj_speak_mireya
+    stepDescription: FE_04_Mireya
+    type: 0
+    enemy: {fileID: 0}
+    dialogue: {fileID: 11400000, guid: 538ce155b43449e7a05d811fe1ad5fa2, type: 2}
+    requiredItem: {fileID: 0}
+    requiredQuantity: 1
+    targetLocationTag: 
+    waitDuration: 0
+    onStepStart:
+      m_PersistentCalls:
+        m_Calls: []
+    onStepComplete:
+      m_PersistentCalls:
+        m_Calls: []
+    onCustomStepEvent:
+      m_PersistentCalls:
+        m_Calls: []
+  - stepName: obj_meet_chico
+    stepDescription: FE_05_Chico
+    type: 0
+    enemy: {fileID: 0}
+    dialogue: {fileID: 11400000, guid: f8bc7b1127854003b4d9137bef729641, type: 2}
+    requiredItem: {fileID: 0}
+    requiredQuantity: 1
+    targetLocationTag: 
+    waitDuration: 0
+    onStepStart:
+      m_PersistentCalls:
+        m_Calls: []
+    onStepComplete:
+      m_PersistentCalls:
+        m_Calls: []
+    onCustomStepEvent:
+      m_PersistentCalls:
+        m_Calls: []
+  - stepName: obj_speak_voss_day3
+    stepDescription: FE_06_VossDay3
+    type: 0
+    enemy: {fileID: 0}
+    dialogue: {fileID: 11400000, guid: d99d1eb3012e48558f75f653cefb07cb, type: 2}
+    requiredItem: {fileID: 0}
+    requiredQuantity: 1
+    targetLocationTag: 
+    waitDuration: 0
+    onStepStart:
+      m_PersistentCalls:
+        m_Calls: []
+    onStepComplete:
+      m_PersistentCalls:
+        m_Calls: []
+    onCustomStepEvent:
+      m_PersistentCalls:
+        m_Calls: []
+  - stepName: obj_identify_axios_anomaly
+    stepDescription: FE_07_Chamber
+    type: 0
+    enemy: {fileID: 0}
+    dialogue: {fileID: 11400000, guid: 6978e190dc6642dd836cccd037dc418d, type: 2}
+    requiredItem: {fileID: 0}
+    requiredQuantity: 1
+    targetLocationTag: 
+    waitDuration: 0
+    onStepStart:
+      m_PersistentCalls:
+        m_Calls: []
+    onStepComplete:
+      m_PersistentCalls:
+        m_Calls: []
+    onCustomStepEvent:
+      m_PersistentCalls:
+        m_Calls: []
+  - stepName: complete
+    stepDescription: FE_08_Complete
+    type: 0
+    enemy: {fileID: 0}
+    dialogue: {fileID: 11400000, guid: cfce46d361a94254bc9b9a43b1001986, type: 2}
+    requiredItem: {fileID: 0}
+    requiredQuantity: 1
+    targetLocationTag: 
+    waitDuration: 0
+    onStepStart:
+      m_PersistentCalls:
+        m_Calls: []
+    onStepComplete:
+      m_PersistentCalls:
+        m_Calls: []
+    onCustomStepEvent:
+      m_PersistentCalls:
+        m_Calls: []
+  outroDialogue: {fileID: 0}
+  experienceReward: 360
+  currencyRewards: []
+  itemRewards: []
+  flagsToSet:
+  - foreign_echo_quest1_done
+  - chamber_interior_seen
+  canFail: 0
+  failureDialogue: {fileID: 0}

@@ -1,0 +1,178 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 2efd13eca358f8447bfcbfc1e0566171, type: 3}
+  m_Name: Ashenveil_SinnedGuardian
+  m_EditorClassIdentifier: Assembly-CSharp::ScenarioData
+  scenarioID: ashenveil_sinned_guardian
+  scenarioName: The Debt That Breathes
+  description: Sinned Guardian origin branch (Ashenveil).
+  thumbnail: {fileID: 0}
+  requiredLevel: 1
+  requiredFlags:
+  - sinned_guardian_start
+  prerequisiteScenarios: []
+  introDialogue: {fileID: 11400000, guid: c21970d8f0d243eb933434095d07f67f, type: 2}
+  steps:
+  - stepName: q_sg01_obj1
+    stepDescription: SG_02_MarenNight
+    type: 0
+    enemy: {fileID: 0}
+    dialogue: {fileID: 11400000, guid: f4883bb3edf744f78f87ba3ea15f75ae, type: 2}
+    requiredItem: {fileID: 0}
+    requiredQuantity: 1
+    targetLocationTag: 
+    waitDuration: 0
+    onStepStart:
+      m_PersistentCalls:
+        m_Calls: []
+    onStepComplete:
+      m_PersistentCalls:
+        m_Calls: []
+    onCustomStepEvent:
+      m_PersistentCalls:
+        m_Calls: []
+  - stepName: q_sg01_obj2
+    stepDescription: SG_03_Aslude
+    type: 0
+    enemy: {fileID: 0}
+    dialogue: {fileID: 11400000, guid: 562e9cae513147bb813bce29304e1578, type: 2}
+    requiredItem: {fileID: 0}
+    requiredQuantity: 1
+    targetLocationTag: 
+    waitDuration: 0
+    onStepStart:
+      m_PersistentCalls:
+        m_Calls: []
+    onStepComplete:
+      m_PersistentCalls:
+        m_Calls: []
+    onCustomStepEvent:
+      m_PersistentCalls:
+        m_Calls: []
+  - stepName: q_sg01_obj3
+    stepDescription: SG_04_Corvin
+    type: 0
+    enemy: {fileID: 0}
+    dialogue: {fileID: 11400000, guid: 2674c4cffc7848bca59ad9285500b454, type: 2}
+    requiredItem: {fileID: 0}
+    requiredQuantity: 1
+    targetLocationTag: 
+    waitDuration: 0
+    onStepStart:
+      m_PersistentCalls:
+        m_Calls: []
+    onStepComplete:
+      m_PersistentCalls:
+        m_Calls: []
+    onCustomStepEvent:
+      m_PersistentCalls:
+        m_Calls: []
+  - stepName: q_sg01_obj4
+    stepDescription: SG_05_WesternEdge
+    type: 0
+    enemy: {fileID: 0}
+    dialogue: {fileID: 11400000, guid: 7de832d9143c4ef693b8675b6dfc5a89, type: 2}
+    requiredItem: {fileID: 0}
+    requiredQuantity: 1
+    targetLocationTag: 
+    waitDuration: 0
+    onStepStart:
+      m_PersistentCalls:
+        m_Calls: []
+    onStepComplete:
+      m_PersistentCalls:
+        m_Calls: []
+    onCustomStepEvent:
+      m_PersistentCalls:
+        m_Calls: []
+  - stepName: q_sg01_obj5
+    stepDescription: SG_06_VossTracked
+    type: 0
+    enemy: {fileID: 0}
+    dialogue: {fileID: 11400000, guid: b73aadca2ff14264b048da0d0626e633, type: 2}
+    requiredItem: {fileID: 0}
+    requiredQuantity: 1
+    targetLocationTag: 
+    waitDuration: 0
+    onStepStart:
+      m_PersistentCalls:
+        m_Calls: []
+    onStepComplete:
+      m_PersistentCalls:
+        m_Calls: []
+    onCustomStepEvent:
+      m_PersistentCalls:
+        m_Calls: []
+  - stepName: q_sg01_obj6
+    stepDescription: SG_07_VossDay3
+    type: 0
+    enemy: {fileID: 0}
+    dialogue: {fileID: 11400000, guid: 5c3a1203cc544fe2821009d8fe059754, type: 2}
+    requiredItem: {fileID: 0}
+    requiredQuantity: 1
+    targetLocationTag: 
+    waitDuration: 0
+    onStepStart:
+      m_PersistentCalls:
+        m_Calls: []
+    onStepComplete:
+      m_PersistentCalls:
+        m_Calls: []
+    onCustomStepEvent:
+      m_PersistentCalls:
+        m_Calls: []
+  - stepName: q_sg01_obj7
+    stepDescription: SG_08_SecondWall
+    type: 0
+    enemy: {fileID: 0}
+    dialogue: {fileID: 11400000, guid: 06ce9ea753dd46998956b1e07f9a2d07, type: 2}
+    requiredItem: {fileID: 0}
+    requiredQuantity: 1
+    targetLocationTag: 
+    waitDuration: 0
+    onStepStart:
+      m_PersistentCalls:
+        m_Calls: []
+    onStepComplete:
+      m_PersistentCalls:
+        m_Calls: []
+    onCustomStepEvent:
+      m_PersistentCalls:
+        m_Calls: []
+  - stepName: q_sg01_obj9
+    stepDescription: SG_09_Complete
+    type: 0
+    enemy: {fileID: 0}
+    dialogue: {fileID: 11400000, guid: aa9d7709bc444b72876048b62baf5a0b, type: 2}
+    requiredItem: {fileID: 0}
+    requiredQuantity: 1
+    targetLocationTag: 
+    waitDuration: 0
+    onStepStart:
+      m_PersistentCalls:
+        m_Calls: []
+    onStepComplete:
+      m_PersistentCalls:
+        m_Calls: []
+    onCustomStepEvent:
+      m_PersistentCalls:
+        m_Calls: []
+  outroDialogue: {fileID: 0}
+  experienceReward: 420
+  currencyRewards: []
+  itemRewards: []
+  flagsToSet:
+  - three_families_located
+  - shadow_garden_rank1
+  - sinned_guardian_quest1_done
+  canFail: 0
+  failureDialogue: {fileID: 0}
