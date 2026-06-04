@@ -420,16 +420,20 @@ MonoBehaviour:
   panels:
   - root: {fileID: 6951560192318252924}
     companions: []
+    firstSelected: {fileID: 0}
   - root: {fileID: 6961252706512682384}
     companions:
     - {fileID: 6961252706512682385}
+    firstSelected: {fileID: 0}
   - root: {fileID: 7439319628688424900}
     companions:
     - {fileID: 7439319628688424902}
     - {fileID: 7439319628688424901}
+    firstSelected: {fileID: 0}
   - root: {fileID: 2406450613633862526}
     companions:
     - {fileID: 2406450613633862527}
+    firstSelected: {fileID: 0}
   enforceMutualExclusion: 1
 --- !u!4 &330808886
 Transform:
@@ -1713,6 +1717,33 @@ GameObject:
   m_CorrespondingSourceObject: {fileID: 4962441879582129568, guid: f0a1f10dab26d9745915d588d0af4675, type: 3}
   m_PrefabInstance: {fileID: 864109660}
   m_PrefabAsset: {fileID: 0}
+--- !u!114 &1043038497
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 7439319628688424900}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: d18b2a3460150d74da46c89d8fe0069c, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::UIPanelAnimator
+  duration: 0.14
+  animateScale: 1
+  startScale: 0.94
+--- !u!225 &1043038498
+CanvasGroup:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 7439319628688424900}
+  m_Enabled: 1
+  m_Alpha: 1
+  m_Interactable: 1
+  m_BlocksRaycasts: 1
+  m_IgnoreParentGroups: 0
 --- !u!1 &1111433335 stripped
 GameObject:
   m_CorrespondingSourceObject: {fileID: 2509541819952445454, guid: d7bfe50b599059242badd7202ef6ae98, type: 3}
@@ -6638,7 +6669,19 @@ PrefabInstance:
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
-    m_AddedComponents: []
+    m_AddedComponents:
+    - targetCorrespondingSourceObject: {fileID: 718419155551559789, guid: da04960a4b70f1440a69ad331b3daea8, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 2406450613633862531}
+    - targetCorrespondingSourceObject: {fileID: 718419155551559789, guid: da04960a4b70f1440a69ad331b3daea8, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 2406450613633862530}
+    - targetCorrespondingSourceObject: {fileID: 6033473578046677499, guid: da04960a4b70f1440a69ad331b3daea8, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 2406450613633862529}
+    - targetCorrespondingSourceObject: {fileID: 6033473578046677499, guid: da04960a4b70f1440a69ad331b3daea8, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 2406450613633862528}
   m_SourcePrefab: {fileID: 100100000, guid: da04960a4b70f1440a69ad331b3daea8, type: 3}
 --- !u!1 &2406450613633862526 stripped
 GameObject:
@@ -6650,6 +6693,60 @@ GameObject:
   m_CorrespondingSourceObject: {fileID: 6033473578046677499, guid: da04960a4b70f1440a69ad331b3daea8, type: 3}
   m_PrefabInstance: {fileID: 2406450613633862525}
   m_PrefabAsset: {fileID: 0}
+--- !u!114 &2406450613633862528
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2406450613633862527}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: d18b2a3460150d74da46c89d8fe0069c, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::UIPanelAnimator
+  duration: 0.14
+  animateScale: 1
+  startScale: 0.94
+--- !u!225 &2406450613633862529
+CanvasGroup:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2406450613633862527}
+  m_Enabled: 1
+  m_Alpha: 1
+  m_Interactable: 1
+  m_BlocksRaycasts: 1
+  m_IgnoreParentGroups: 0
+--- !u!114 &2406450613633862530
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2406450613633862526}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: d18b2a3460150d74da46c89d8fe0069c, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::UIPanelAnimator
+  duration: 0.14
+  animateScale: 1
+  startScale: 0.94
+--- !u!225 &2406450613633862531
+CanvasGroup:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2406450613633862526}
+  m_Enabled: 1
+  m_Alpha: 1
+  m_Interactable: 1
+  m_BlocksRaycasts: 1
+  m_IgnoreParentGroups: 0
 --- !u!1001 &2869440048499353745
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -9740,13 +9837,46 @@ PrefabInstance:
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
-    m_AddedComponents: []
+    m_AddedComponents:
+    - targetCorrespondingSourceObject: {fileID: 3705211261630786592, guid: 8a5785bc8ef90e54196cdac9d350c778, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 6951560192318252926}
+    - targetCorrespondingSourceObject: {fileID: 3705211261630786592, guid: 8a5785bc8ef90e54196cdac9d350c778, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 6951560192318252925}
   m_SourcePrefab: {fileID: 100100000, guid: 8a5785bc8ef90e54196cdac9d350c778, type: 3}
 --- !u!1 &6951560192318252924 stripped
 GameObject:
   m_CorrespondingSourceObject: {fileID: 3705211261630786592, guid: 8a5785bc8ef90e54196cdac9d350c778, type: 3}
   m_PrefabInstance: {fileID: 6951560192318252923}
   m_PrefabAsset: {fileID: 0}
+--- !u!114 &6951560192318252925
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 6951560192318252924}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: d18b2a3460150d74da46c89d8fe0069c, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::UIPanelAnimator
+  duration: 0.14
+  animateScale: 1
+  startScale: 0.94
+--- !u!225 &6951560192318252926
+CanvasGroup:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 6951560192318252924}
+  m_Enabled: 1
+  m_Alpha: 1
+  m_Interactable: 1
+  m_BlocksRaycasts: 1
+  m_IgnoreParentGroups: 0
 --- !u!1001 &6961252706512682383
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -9854,7 +9984,19 @@ PrefabInstance:
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
-    m_AddedComponents: []
+    m_AddedComponents:
+    - targetCorrespondingSourceObject: {fileID: 1399311187627611888, guid: be07e9fecdf2ddd4f99696545e327e21, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 6961252706512682389}
+    - targetCorrespondingSourceObject: {fileID: 1399311187627611888, guid: be07e9fecdf2ddd4f99696545e327e21, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 6961252706512682388}
+    - targetCorrespondingSourceObject: {fileID: 3273858392269747009, guid: be07e9fecdf2ddd4f99696545e327e21, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 6961252706512682387}
+    - targetCorrespondingSourceObject: {fileID: 3273858392269747009, guid: be07e9fecdf2ddd4f99696545e327e21, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 6961252706512682386}
   m_SourcePrefab: {fileID: 100100000, guid: be07e9fecdf2ddd4f99696545e327e21, type: 3}
 --- !u!1 &6961252706512682384 stripped
 GameObject:
@@ -9866,6 +10008,60 @@ GameObject:
   m_CorrespondingSourceObject: {fileID: 3273858392269747009, guid: be07e9fecdf2ddd4f99696545e327e21, type: 3}
   m_PrefabInstance: {fileID: 6961252706512682383}
   m_PrefabAsset: {fileID: 0}
+--- !u!114 &6961252706512682386
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 6961252706512682385}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: d18b2a3460150d74da46c89d8fe0069c, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::UIPanelAnimator
+  duration: 0.14
+  animateScale: 1
+  startScale: 0.94
+--- !u!225 &6961252706512682387
+CanvasGroup:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 6961252706512682385}
+  m_Enabled: 1
+  m_Alpha: 1
+  m_Interactable: 1
+  m_BlocksRaycasts: 1
+  m_IgnoreParentGroups: 0
+--- !u!114 &6961252706512682388
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 6961252706512682384}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: d18b2a3460150d74da46c89d8fe0069c, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::UIPanelAnimator
+  duration: 0.14
+  animateScale: 1
+  startScale: 0.94
+--- !u!225 &6961252706512682389
+CanvasGroup:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 6961252706512682384}
+  m_Enabled: 1
+  m_Alpha: 1
+  m_Interactable: 1
+  m_BlocksRaycasts: 1
+  m_IgnoreParentGroups: 0
 --- !u!1001 &6974098134329793155
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -11099,7 +11295,25 @@ PrefabInstance:
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
-    m_AddedComponents: []
+    m_AddedComponents:
+    - targetCorrespondingSourceObject: {fileID: 6403266544150896802, guid: 3151b7a46295fb74194a471505fd33f0, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 1043038498}
+    - targetCorrespondingSourceObject: {fileID: 6403266544150896802, guid: 3151b7a46295fb74194a471505fd33f0, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 1043038497}
+    - targetCorrespondingSourceObject: {fileID: 7734643163257914449, guid: 3151b7a46295fb74194a471505fd33f0, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 7439319628688424906}
+    - targetCorrespondingSourceObject: {fileID: 7734643163257914449, guid: 3151b7a46295fb74194a471505fd33f0, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 7439319628688424905}
+    - targetCorrespondingSourceObject: {fileID: 7787239676545432787, guid: 3151b7a46295fb74194a471505fd33f0, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 7439319628688424904}
+    - targetCorrespondingSourceObject: {fileID: 7787239676545432787, guid: 3151b7a46295fb74194a471505fd33f0, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 7439319628688424903}
   m_SourcePrefab: {fileID: 100100000, guid: 3151b7a46295fb74194a471505fd33f0, type: 3}
 --- !u!1 &7439319628688424900 stripped
 GameObject:
@@ -11116,6 +11330,60 @@ GameObject:
   m_CorrespondingSourceObject: {fileID: 7734643163257914449, guid: 3151b7a46295fb74194a471505fd33f0, type: 3}
   m_PrefabInstance: {fileID: 7439319628688424899}
   m_PrefabAsset: {fileID: 0}
+--- !u!114 &7439319628688424903
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 7439319628688424901}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: d18b2a3460150d74da46c89d8fe0069c, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::UIPanelAnimator
+  duration: 0.14
+  animateScale: 1
+  startScale: 0.94
+--- !u!225 &7439319628688424904
+CanvasGroup:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 7439319628688424901}
+  m_Enabled: 1
+  m_Alpha: 1
+  m_Interactable: 1
+  m_BlocksRaycasts: 1
+  m_IgnoreParentGroups: 0
+--- !u!114 &7439319628688424905
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 7439319628688424902}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: d18b2a3460150d74da46c89d8fe0069c, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::UIPanelAnimator
+  duration: 0.14
+  animateScale: 1
+  startScale: 0.94
+--- !u!225 &7439319628688424906
+CanvasGroup:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 7439319628688424902}
+  m_Enabled: 1
+  m_Alpha: 1
+  m_Interactable: 1
+  m_BlocksRaycasts: 1
+  m_IgnoreParentGroups: 0
 --- !u!1 &7605471541794995658 stripped
 GameObject:
   m_CorrespondingSourceObject: {fileID: 6368971308557440943, guid: 3362e0237892469479cf695bf71417e1, type: 3}

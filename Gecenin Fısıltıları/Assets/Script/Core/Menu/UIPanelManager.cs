@@ -31,6 +31,8 @@ public class UIPanelManager : MonoBehaviour
         public GameObject firstSelected;
 
         [System.NonSerialized] public bool wasActive;
+        [System.NonSerialized] public UIPanelAnimator animator;
+        [System.NonSerialized] public bool animatorResolved;
     }
 
     [Tooltip("All gameplay HUD windows that should be mutually exclusive and ESC-closable.")]
@@ -138,17 +140,63 @@ public class UIPanelManager : MonoBehaviour
 
     void SetEntryActive(PanelEntry entry, bool active)
     {
-        if (entry.root != null && entry.root.activeSelf != active)
-            entry.root.SetActive(active);
-
-        if (entry.companions != null)
+        if (active)
         {
-            foreach (var companion in entry.companions)
-                if (companion != null && companion.activeSelf != active)
-                    companion.SetActive(active);
+            if (entry.root != null && !entry.root.activeSelf)
+                entry.root.SetActive(true);
+
+            SetCompanions(entry, true);
+            entry.wasActive = true;
+            return;
         }
 
-        entry.wasActive = active;
+        // Closing: animate out via UIPanelAnimator if present, then deactivate.
+        var animator = ResolveAnimator(entry);
+
+        if (animator != null && entry.root != null && entry.root.activeInHierarchy)
+        {
+            var root = entry.root;
+            var captured = entry;
+            animator.PlayClose(() =>
+            {
+                if (root != null)
+                    root.SetActive(false);
+
+                SetCompanions(captured, false);
+            });
+            // Leave entry.wasActive as-is; Update() flips it to false once the root
+            // actually deactivates, avoiding a false "re-open" detection mid-animation.
+            return;
+        }
+
+        if (entry.root != null && entry.root.activeSelf)
+            entry.root.SetActive(false);
+
+        SetCompanions(entry, false);
+        entry.wasActive = false;
+    }
+
+    void SetCompanions(PanelEntry entry, bool active)
+    {
+        if (entry.companions == null)
+            return;
+
+        foreach (var companion in entry.companions)
+            if (companion != null && companion.activeSelf != active)
+                companion.SetActive(active);
+    }
+
+    UIPanelAnimator ResolveAnimator(PanelEntry entry)
+    {
+        if (!entry.animatorResolved)
+        {
+            if (entry.root != null)
+                entry.animator = entry.root.GetComponent<UIPanelAnimator>();
+
+            entry.animatorResolved = true;
+        }
+
+        return entry.animator;
     }
 
     void FocusEntry(PanelEntry entry)
