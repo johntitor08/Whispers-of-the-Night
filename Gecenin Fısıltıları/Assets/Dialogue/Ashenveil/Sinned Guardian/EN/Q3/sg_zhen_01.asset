@@ -12,15 +12,15 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 23345ab65be3446448624519f7191c10, type: 3}
   m_Name: sg_zhen_01
   m_EditorClassIdentifier: Assembly-CSharp::DialogueNode
-  speakerName: Zhen (uzak)
+  speakerName: Zhen (distant)
   speakerPortrait: {fileID: 0}
   speakerNameColor: {r: 0.29803923, g: 0.627451, b: 0.40784314, a: 1}
   lines:
-  - Sinned Guardian. Shadow Garden size resmi olarak tam saha komisyonu teklif etmek
-    istiyor. Derece 3.
+  - Sinned Guardian. Shadow Garden wishes to formally offer you a full field commission.
+    Rank 3.
   choices:
-  - choiceText: Ne bekliyordunuz?
-    nextNode: {fileID: 11400000, guid: a0be611f685132f4995e9fbce94efb0b, type: 2}
+  - choiceText: What were you expecting?
+    nextNode: {fileID: 11400000, guid: d1bbe6a997047244198a2428c6cf7577, type: 2}
     requiresItem: 0
     requiredItem: {fileID: 0}
     requiresStat: 0
@@ -40,8 +40,8 @@ MonoBehaviour:
     experienceReward: 0
     choiceColor: {r: 0, g: 0, b: 0, a: 1}
     isDisabledChoice: 0
-  - choiceText: "Pedestal. Ger\xE7ekten arad\u0131\u011F\u0131n bu."
-    nextNode: {fileID: 11400000, guid: d1e9a17b8c024e346bc7ae125d728b6f, type: 2}
+  - choiceText: The pedestal. That's what you're really after.
+    nextNode: {fileID: 11400000, guid: 7985527b38ed73641a2d2ec9716a3090, type: 2}
     requiresItem: 0
     requiredItem: {fileID: 0}
     requiresStat: 0
@@ -61,8 +61,8 @@ MonoBehaviour:
     experienceReward: 0
     choiceColor: {r: 0, g: 0, b: 0, a: 1}
     isDisabledChoice: 0
-  - choiceText: "Komisyon \u015Fu an \xF6nemli de\u011Fil."
-    nextNode: {fileID: 11400000, guid: 4db6c7d0b8769a24f973cb61fb75dc4e, type: 2}
+  - choiceText: The commission doesn't matter right now.
+    nextNode: {fileID: 11400000, guid: 9220a82d6ec6ce7478e7884821457158, type: 2}
     requiresItem: 0
     requiredItem: {fileID: 0}
     requiresStat: 0

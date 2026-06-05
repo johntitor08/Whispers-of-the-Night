@@ -16,12 +16,12 @@ MonoBehaviour:
   speakerPortrait: {fileID: 0}
   speakerNameColor: {r: 0.8039216, g: 0.54509807, b: 0.41568628, a: 1}
   lines:
-  - "Aldric \u2014 demirci. Amcam. Voss d\xF6rt ay \xF6nce tahsil etti. Meydandayd\u0131m
-    al\u0131nd\u0131klar\u0131nda. Hi\xE7bir \u015Fey imzalamad\u0131m. S\xF6zle\u015Fmesi
-    olmayan tek yeti\u015Fkin Aldric benim."
+  - "Aldric \u2014 the blacksmith. My uncle. Voss collected him four months ago.
+    I was in the square when they were taken. I signed nothing. I'm the only adult
+    Aldric without a contract."
   choices:
-  - choiceText: "Bu se\xE7ilen temsilci olabilece\u011Fin anlam\u0131na geliyor."
-    nextNode: {fileID: 11400000, guid: fc2647c12e1e9344495047483b41b01f, type: 2}
+  - choiceText: That means you could be the chosen representative.
+    nextNode: {fileID: 11400000, guid: 8325fe3008657444a99506b569d3c2bf, type: 2}
     requiresItem: 0
     requiredItem: {fileID: 0}
     requiresStat: 0
@@ -41,8 +41,8 @@ MonoBehaviour:
     experienceReward: 0
     choiceColor: {r: 0, g: 0, b: 0, a: 1}
     isDisabledChoice: 0
-  - choiceText: "Geri almas\u0131na yard\u0131m etmemi istiyor musun?"
-    nextNode: {fileID: 11400000, guid: 4b8ac1360e270814fbe9c528c2d99167, type: 2}
+  - choiceText: Do you want me to help bring him back?
+    nextNode: {fileID: 11400000, guid: 6fd41fc41de300e47b639885409a74cb, type: 2}
     requiresItem: 0
     requiredItem: {fileID: 0}
     requiresStat: 0
@@ -62,8 +62,8 @@ MonoBehaviour:
     experienceReward: 0
     choiceColor: {r: 0, g: 0, b: 0, a: 1}
     isDisabledChoice: 0
-  - choiceText: "Ben se\xE7tim. Bunu bilmeni istedim."
-    nextNode: {fileID: 11400000, guid: 3442f70bec82afc4c8777fa25598e179, type: 2}
+  - choiceText: I made the choice. I wanted you to know.
+    nextNode: {fileID: 11400000, guid: ddc8592911ec67c4ca809092e09ec913, type: 2}
     requiresItem: 0
     requiredItem: {fileID: 0}
     requiresStat: 0

@@ -12,14 +12,14 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 23345ab65be3446448624519f7191c10, type: 3}
   m_Name: sg_final_choice
   m_EditorClassIdentifier: Assembly-CSharp::DialogueNode
-  speakerName: speakerNameColor
+  speakerName: Narrator
   speakerPortrait: {fileID: 0}
-  speakerNameColor: {r: 1, g: 0.8431373, b: 0, a: 1}
+  speakerNameColor: {r: 0.8, g: 0.8, b: 0.8, a: 1}
   lines:
-  - "[KARAR ANLARI \u2014 oyuncu se\xE7iyor]"
+  - "[THE MOMENT OF DECISION \u2014 the player chooses.]"
   choices:
-  - choiceText: "Kullan\u0131yorum."
-    nextNode: {fileID: 11400000, guid: a5319b4f169b3cc4e83a94392d8f0513, type: 2}
+  - choiceText: I use it.
+    nextNode: {fileID: 11400000, guid: f84059ab26c3fd6448d9dcdc32541e20, type: 2}
     requiresItem: 0
     requiredItem: {fileID: 0}
     requiresStat: 0
@@ -39,8 +39,8 @@ MonoBehaviour:
     experienceReward: 0
     choiceColor: {r: 0, g: 0, b: 0, a: 1}
     isDisabledChoice: 0
-  - choiceText: Reddediyorum.
-    nextNode: {fileID: 11400000, guid: bea43301eb25cef4196e9d9fcf405f65, type: 2}
+  - choiceText: I refuse.
+    nextNode: {fileID: 11400000, guid: 2f7087f91d4b9f8419a63f32f9640f53, type: 2}
     requiresItem: 0
     requiredItem: {fileID: 0}
     requiresStat: 0

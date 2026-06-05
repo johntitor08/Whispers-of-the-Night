@@ -12,18 +12,17 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 23345ab65be3446448624519f7191c10, type: 3}
   m_Name: eulogy_archives_01
   m_EditorClassIdentifier: Assembly-CSharp::DialogueNode
-  speakerName: Archives Sesi
+  speakerName: Voice of the Archives
   speakerPortrait: {fileID: 0}
   speakerNameColor: {r: 0.7529412, g: 0.7529412, b: 0.7529412, a: 1}
   lines:
-  - "Son S\xF6z Bek\xE7isi."
-  - "Kay\u0131t var. Sekiz y\xFCz y\u0131ll\u0131k bir sistem \xE7\xF6z\xFCl\xFCyor.
-    Axios katman\u0131nda b\xFCy\xFCk bir ge\xE7i\u015F."
-  - "Ge\xE7i\u015F s\u0131ras\u0131nda kaybolacak son s\xF6zler var. Onlar\u0131
-    ta\u015F\u0131man gerekiyor."
+  - Keeper of Last Words.
+  - There is a record. An eight-hundred-year-old system is dissolving. A great transition
+    in the Axios layer.
+  - There are last words that will be lost in the transition. You must carry them.
   choices:
-  - choiceText: "Kimlerin son s\xF6zleri?"
-    nextNode: {fileID: 11400000, guid: 39c2f0b4b55c43a4682699f48f8eace2, type: 2}
+  - choiceText: Whose last words?
+    nextNode: {fileID: 11400000, guid: 4034d6fd0ddadd549b7eb63aa8ce75fb, type: 2}
     requiresItem: 0
     requiredItem: {fileID: 0}
     requiresStat: 0
@@ -43,9 +42,8 @@ MonoBehaviour:
     experienceReward: 0
     choiceColor: {r: 0, g: 0, b: 0, a: 1}
     isDisabledChoice: 0
-  - choiceText: "Sekiz y\xFCz y\u0131ll\u0131k bir sistem \u2014 bu Voss de\u011Fil
-      mi?"
-    nextNode: {fileID: 11400000, guid: dc2b434df9aff9849bd97b8d9f6294f8, type: 2}
+  - choiceText: "An eight-hundred-year-old system \u2014 isn't that Voss?"
+    nextNode: {fileID: 11400000, guid: 962c1e58cf6106a4798c64fa78a005b6, type: 2}
     requiresItem: 0
     requiredItem: {fileID: 0}
     requiresStat: 0
@@ -65,8 +63,8 @@ MonoBehaviour:
     experienceReward: 0
     choiceColor: {r: 0, g: 0, b: 0, a: 1}
     isDisabledChoice: 0
-  - choiceText: "Ka\xE7 tane?"
-    nextNode: {fileID: 11400000, guid: 666e53e403aedd445b0772cf6689b3cf, type: 2}
+  - choiceText: How many?
+    nextNode: {fileID: 11400000, guid: 177fbf080be00a7499fc0fa453c41636, type: 2}
     requiresItem: 0
     requiredItem: {fileID: 0}
     requiresStat: 0

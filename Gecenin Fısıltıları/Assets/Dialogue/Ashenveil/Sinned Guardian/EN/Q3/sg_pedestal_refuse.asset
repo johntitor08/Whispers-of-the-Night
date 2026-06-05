@@ -12,15 +12,15 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 23345ab65be3446448624519f7191c10, type: 3}
   m_Name: sg_pedestal_refuse
   m_EditorClassIdentifier: Assembly-CSharp::DialogueNode
-  speakerName: speakerNameColor
+  speakerName: Narrator
   speakerPortrait: {fileID: 0}
-  speakerNameColor: {r: 1, g: 0.8431373, b: 0, a: 1}
+  speakerNameColor: {r: 0.8, g: 0.8, b: 0.8, a: 1}
   lines:
-  - "[De\u011Fil. Kap\u0131da duruyorsun. Frekans\u0131n\u0131n \xE7ekildi\u011Fini
-    hissediyorsun. Girmiyorsun.]"
-  - "[Bu da bir \u015Fey. Tercih de bir cevapt\u0131r.]"
-  - "[Beklenmedik: bir hafiflik. Reddedilecek bir \u015Fey kalmad\u0131\u011F\u0131
-    zaman \u2014 sadece d\u0131\u015Far\u0131da olma hissi.]"
+  - '[No. You stand at the threshold. You feel your frequency being pulled. You don''t
+    enter.]'
+  - '[That''s something too. A choice is also an answer.]'
+  - "[Unexpected: a lightness. When there's nothing left to refuse \u2014 just the
+    feeling of being outside.]"
   choices: []
   autoAdvance: 1
   autoAdvanceDelay: 3

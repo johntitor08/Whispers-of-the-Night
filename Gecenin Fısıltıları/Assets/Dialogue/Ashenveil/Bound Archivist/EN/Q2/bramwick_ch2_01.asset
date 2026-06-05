@@ -16,13 +16,12 @@ MonoBehaviour:
   speakerPortrait: {fileID: 0}
   speakerNameColor: {r: 0.54509807, g: 0.4509804, b: 0.33333334, a: 1}
   lines:
-  - "Ar\u015Fiv tutu\u015Fu.\" Ellerine i\u015Faret etti. \"Ben de harabalarda \xE7al\u0131\u015Ft\u0131m.
-    Otuz y\u0131l \xF6nce. \xDC\xE7 \u015Fey buldular ve ikisini kataloglad\u0131lar.
-    \xDC\xE7\xFCnc\xFCs\xFCn\xFC kataloglamad\u0131lar \u2014 ikinci duvar\u0131n
-    alt\u0131ndayd\u0131."
+  - "\"An archivist's grip.\" He gestured to your hands. \"I worked the ruins too.
+    Thirty years ago. They found three things and catalogued two. The third they
+    didn't catalogue \u2014 it was beneath the second wall."
   choices:
-  - choiceText: Ne buldular?
-    nextNode: {fileID: 11400000, guid: 1520b300960c2ad45a3bbf919adf6212, type: 2}
+  - choiceText: What did they find?
+    nextNode: {fileID: 11400000, guid: 150e865c0fe58e0469c4ef44684912e9, type: 2}
     requiresItem: 0
     requiredItem: {fileID: 0}
     requiresStat: 0
@@ -42,8 +41,8 @@ MonoBehaviour:
     experienceReward: 0
     choiceColor: {r: 0, g: 0, b: 0, a: 1}
     isDisabledChoice: 0
-  - choiceText: Kendin neden bildirmedin?
-    nextNode: {fileID: 11400000, guid: 0c77b66d8903706499bdd9e92e5f7226, type: 2}
+  - choiceText: Why didn't you report it yourself?
+    nextNode: {fileID: 11400000, guid: 7fe3bd68d692f7545a0759e3a20caf75, type: 2}
     requiresItem: 0
     requiredItem: {fileID: 0}
     requiresStat: 0
@@ -63,8 +62,8 @@ MonoBehaviour:
     experienceReward: 0
     choiceColor: {r: 0, g: 0, b: 0, a: 1}
     isDisabledChoice: 0
-  - choiceText: "\u0130kinci duvardaki Lurker'lar\u0131 nas\u0131l ge\xE7erim?"
-    nextNode: {fileID: 11400000, guid: 50a7c16dd0fbc4646ac1a9ea3878d865, type: 2}
+  - choiceText: How do I get past the Lurkers at the second wall?
+    nextNode: {fileID: 11400000, guid: 6fde53807355c3249bb0cd30f7e3dcee, type: 2}
     requiresItem: 0
     requiredItem: {fileID: 0}
     requiresStat: 0

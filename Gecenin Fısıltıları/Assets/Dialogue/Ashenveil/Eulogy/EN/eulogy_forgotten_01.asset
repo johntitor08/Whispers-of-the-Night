@@ -12,16 +12,16 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 23345ab65be3446448624519f7191c10, type: 3}
   m_Name: eulogy_forgotten_01
   m_EditorClassIdentifier: Assembly-CSharp::DialogueNode
-  speakerName: "Unutulmu\u015F Ruh"
+  speakerName: Forgotten Soul
   speakerPortrait: {fileID: 0}
   speakerNameColor: {r: 0.627451, g: 0.627451, b: 0.7529412, a: 1}
   lines:
-  - "[\u015Eekil belirsiz. Ses \xE7ok uzaktan geliyor gibi.]"
-  - "Bek\xE7i."
-  - "Son s\xF6z\xFCm vard\u0131. Kayboldu. Ama sen buradas\u0131n."
+  - '[The shape is indistinct. The voice seems to come from far away.]'
+  - Keeper.
+  - I had a last word. It was lost. But you are here.
   choices:
-  - choiceText: Dinliyorum.
-    nextNode: {fileID: 11400000, guid: 1947f37b2ef123a41a67b73ec4be56ad, type: 2}
+  - choiceText: I'm listening.
+    nextNode: {fileID: 11400000, guid: 88c94ddb8183f114284928acc74bb511, type: 2}
     requiresItem: 0
     requiredItem: {fileID: 0}
     requiresStat: 0
@@ -41,8 +41,8 @@ MonoBehaviour:
     experienceReward: 0
     choiceColor: {r: 0, g: 0, b: 0, a: 1}
     isDisabledChoice: 0
-  - choiceText: Ne zaman oldu?
-    nextNode: {fileID: 11400000, guid: b10af1e26820fa24a85694808711fd39, type: 2}
+  - choiceText: When did it happen?
+    nextNode: {fileID: 11400000, guid: a59a20b9f41d18541ba47e307db34fbb, type: 2}
     requiresItem: 0
     requiredItem: {fileID: 0}
     requiresStat: 0

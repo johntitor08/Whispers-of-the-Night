@@ -1,0 +1,41 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 23345ab65be3446448624519f7191c10, type: 3}
+  m_Name: sg_pedestal_use
+  m_EditorClassIdentifier: Assembly-CSharp::DialogueNode
+  speakerName: speakerNameColor
+  speakerPortrait: {fileID: 0}
+  speakerNameColor: {r: 1, g: 0.8431373, b: 0, a: 1}
+  lines:
+  - "[Giriyorsun. Pedestal frekans\u0131n\u0131 buluyor. Rezonans k\u0131sa, tam,
+    ard\u0131ndan bitti.]"
+  - "[Yay\u0131m tamamlan\u0131yor. Denetim doldurulmu\u015F bir do\u011Frulama slotunu
+    not ediyor.]"
+  - "[Maren sana bak\u0131yor. Hi\xE7bir \u015Fey s\xF6ylemiyor. Bu yeterli.]"
+  choices: []
+  autoAdvance: 1
+  autoAdvanceDelay: 3
+  onEnter:
+    m_PersistentCalls:
+      m_Calls: []
+  onExit:
+    m_PersistentCalls:
+      m_Calls: []
+  flagsToSetOnExit:
+  - pedestal_used
+  - sinned_guardian_quest3_done
+  changeCameraOnEnter: 0
+  cameraTargetTag: MainCamera
+  backgroundImage: {fileID: 0}
+  fadeToBlack: 0
+  sceneContext: 0
+  isFinalNode: 0

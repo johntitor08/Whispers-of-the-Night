@@ -1,0 +1,101 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 23345ab65be3446448624519f7191c10, type: 3}
+  m_Name: sg_final_maren_01
+  m_EditorClassIdentifier: Assembly-CSharp::DialogueNode
+  speakerName: Maren
+  speakerPortrait: {fileID: 0}
+  speakerNameColor: {r: 0.78431374, g: 0.6627451, b: 0.43137255, a: 1}
+  lines:
+  - "Bor\xE7. Kulland\u0131\u011F\u0131n\u0131 d\xFC\u015F\xFCnd\xFCn m\xFC?\" Su\xE7lamadan,
+    ger\xE7ekten merak ederek."
+  - "\xDC\xE7 aileyi sisteme sokman\u0131n senin hatandan ba\u015Fka bir \u015Fey
+    oldu\u011Fu fikrine yer var m\u0131 akl\u0131nda?"
+  choices:
+  - choiceText: "Evet. Ama bu farkl\u0131 bir bor\xE7 de\u011Fil. Sadece senin."
+    nextNode: {fileID: 11400000, guid: 637571420acdb9e4d82e46150e7f2b7e, type: 2}
+    requiresItem: 0
+    requiredItem: {fileID: 0}
+    requiresStat: 0
+    requiredStat: 0
+    requiredStatValue: 0
+    requiresCurrency: 0
+    requiredCurrency: 0
+    requiredCurrencyAmount: 0
+    requiresFlag: 0
+    requiredFlag: 
+    consumeItem: 0
+    setFlag: 0
+    flagToSet: 
+    giveReward: 0
+    currencyRewards: []
+    itemRewards: []
+    experienceReward: 0
+    choiceColor: {r: 0, g: 0, b: 0, a: 1}
+    isDisabledChoice: 0
+  - choiceText: "Yok. Onlarla her \u015Feyi kabul etmeye karar verdim."
+    nextNode: {fileID: 11400000, guid: 00619cbf83526344b9013401901e22ef, type: 2}
+    requiresItem: 0
+    requiredItem: {fileID: 0}
+    requiresStat: 0
+    requiredStat: 0
+    requiredStatValue: 0
+    requiresCurrency: 0
+    requiredCurrency: 0
+    requiredCurrencyAmount: 0
+    requiresFlag: 0
+    requiredFlag: 
+    consumeItem: 0
+    setFlag: 0
+    flagToSet: 
+    giveReward: 0
+    currencyRewards: []
+    itemRewards: []
+    experienceReward: 0
+    choiceColor: {r: 0, g: 0, b: 0, a: 1}
+    isDisabledChoice: 0
+  - choiceText: "Her g\xFCn daha az yer kapl\u0131yor."
+    nextNode: {fileID: 11400000, guid: 76235b8146f4f0f43b60b53556e05530, type: 2}
+    requiresItem: 0
+    requiredItem: {fileID: 0}
+    requiresStat: 0
+    requiredStat: 0
+    requiredStatValue: 0
+    requiresCurrency: 0
+    requiredCurrency: 0
+    requiredCurrencyAmount: 0
+    requiresFlag: 0
+    requiredFlag: 
+    consumeItem: 0
+    setFlag: 0
+    flagToSet: 
+    giveReward: 0
+    currencyRewards: []
+    itemRewards: []
+    experienceReward: 0
+    choiceColor: {r: 0, g: 0, b: 0, a: 1}
+    isDisabledChoice: 0
+  autoAdvance: 0
+  autoAdvanceDelay: 3
+  onEnter:
+    m_PersistentCalls:
+      m_Calls: []
+  onExit:
+    m_PersistentCalls:
+      m_Calls: []
+  flagsToSetOnExit: []
+  changeCameraOnEnter: 0
+  cameraTargetTag: MainCamera
+  backgroundImage: {fileID: 0}
+  fadeToBlack: 0
+  sceneContext: 0
+  isFinalNode: 0

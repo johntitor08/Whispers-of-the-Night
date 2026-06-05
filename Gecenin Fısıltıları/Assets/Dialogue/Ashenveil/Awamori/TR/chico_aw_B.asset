@@ -1,0 +1,42 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 23345ab65be3446448624519f7191c10, type: 3}
+  m_Name: chico_aw_B
+  m_EditorClassIdentifier: Assembly-CSharp::DialogueNode
+  speakerName: Chico
+  speakerPortrait: {fileID: 0}
+  speakerNameColor: {r: 0.6901961, g: 0.74509805, b: 0.77254903, a: 1}
+  lines:
+  - "Axios yo\u011Funlu\u011Fu a\xE7\u0131s\u0131ndan bu boyutun en aktif noktalar\u0131ndan
+    biri. Bir sistem var \u2014 eski, sekiz y\xFCz y\u0131ll\u0131k, h\xE2l\xE2 \xE7al\u0131\u015F\u0131yor."
+  - "Sistem bir \xE7er\xE7eve \xFCzerine kurulu. \xC7er\xE7evenin temeli kaynak kay\u0131t
+    denen bir belgede. Kay\u0131t aktif."
+  - "Senin rezonans\u0131n o kayd\u0131n frekans\u0131yla uyumlu. Bu tesad\xFCf de\u011Fil."
+  choices: []
+  autoAdvance: 0
+  autoAdvanceDelay: 3
+  onEnter:
+    m_PersistentCalls:
+      m_Calls: []
+  onExit:
+    m_PersistentCalls:
+      m_Calls: []
+  flagsToSetOnExit:
+  - chico_aw_met
+  - system_described
+  - frequency_compatibility
+  changeCameraOnEnter: 0
+  cameraTargetTag: MainCamera
+  backgroundImage: {fileID: 0}
+  fadeToBlack: 0
+  sceneContext: 0
+  isFinalNode: 0

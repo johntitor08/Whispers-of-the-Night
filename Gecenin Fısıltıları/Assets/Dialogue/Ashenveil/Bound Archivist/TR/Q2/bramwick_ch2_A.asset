@@ -1,0 +1,41 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 23345ab65be3446448624519f7191c10, type: 3}
+  m_Name: bramwick_ch2_A
+  m_EditorClassIdentifier: Assembly-CSharp::DialogueNode
+  speakerName: Bramwick
+  speakerPortrait: {fileID: 0}
+  speakerNameColor: {r: 0.54509807, g: 0.4509804, b: 0.33333334, a: 1}
+  lines:
+  - "Bir oda. Do\u011Fal. Ve kay\u0131t y\xFCzeyi \u2014 par\u015F\xF6men de\u011Fil,
+    ta\u015F de\u011Fil. O zamandan bu yana bir daha g\xF6rmedi\u011Fim bir \u015Fey.
+    Ekip lideri jeolojik dedi. Jeolojik olmad\u0131\u011F\u0131n\u0131 biliyordum.
+    Jeolojik olu\u015Fumlar\u0131n tutarl\u0131 soldan sa\u011Fa yaz\u0131 desenleri
+    olmaz."
+  choices: []
+  autoAdvance: 0
+  autoAdvanceDelay: 3
+  onEnter:
+    m_PersistentCalls:
+      m_Calls: []
+  onExit:
+    m_PersistentCalls:
+      m_Calls: []
+  flagsToSetOnExit:
+  - natural_recording_surface_known
+  - bramwick_survey_account
+  changeCameraOnEnter: 0
+  cameraTargetTag: MainCamera
+  backgroundImage: {fileID: 0}
+  fadeToBlack: 0
+  sceneContext: 0
+  isFinalNode: 0

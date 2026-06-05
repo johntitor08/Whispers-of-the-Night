@@ -16,12 +16,11 @@ MonoBehaviour:
   speakerPortrait: {fileID: 0}
   speakerNameColor: {r: 0.78431374, g: 0.6627451, b: 0.43137255, a: 1}
   lines:
-  - "Uzun bir s\xFCre hi\xE7bir \u015Fey s\xF6ylemiyor. Y\xFCzeye bak\u0131yor."
-  - Bitti.
+  - For a long while she says nothing. She looks at the surface.
+  - It's done.
   choices:
-  - choiceText: "Kan ba\u011F\u0131 s\xF6zle\u015Fmem \u2014 k\u0131r\u0131ld\u0131
-      m\u0131?"
-    nextNode: {fileID: 11400000, guid: 7a588629c85913d4986fa9254b30c4de, type: 2}
+  - choiceText: "My bloodline contract \u2014 is it broken?"
+    nextNode: {fileID: 11400000, guid: e27bfa4f928fe2a47a04ef1e3624e762, type: 2}
     requiresItem: 0
     requiredItem: {fileID: 0}
     requiresStat: 0
@@ -41,8 +40,8 @@ MonoBehaviour:
     experienceReward: 0
     choiceColor: {r: 0, g: 0, b: 0, a: 1}
     isDisabledChoice: 0
-  - choiceText: "Voss'un sisteminde h\xE2l\xE2 serbest olmayanlar var."
-    nextNode: {fileID: 11400000, guid: 2bc087f3a263c194b8031ed3cbf1bd9f, type: 2}
+  - choiceText: There are still people in Voss's system who aren't free.
+    nextNode: {fileID: 11400000, guid: 663d0c4f325b11942a46f39693885ebb, type: 2}
     requiresItem: 0
     requiredItem: {fileID: 0}
     requiresStat: 0
@@ -62,8 +61,8 @@ MonoBehaviour:
     experienceReward: 0
     choiceColor: {r: 0, g: 0, b: 0, a: 1}
     isDisabledChoice: 0
-  - choiceText: "Kay\u0131ttaki varl\u0131\u011F\u0131n ad\u0131. Kim?"
-    nextNode: {fileID: 11400000, guid: aa890fd72fdd2aa49ba1042827c5a976, type: 2}
+  - choiceText: The name of the entity in the record. Who is it?
+    nextNode: {fileID: 11400000, guid: 523f27be875fa6b49810cce3b0ab7ed7, type: 2}
     requiresItem: 0
     requiredItem: {fileID: 0}
     requiresStat: 0

@@ -12,19 +12,17 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 23345ab65be3446448624519f7191c10, type: 3}
   m_Name: awamori_soyeon_01
   m_EditorClassIdentifier: Assembly-CSharp::DialogueNode
-  speakerName: Soyeon (ses)
+  speakerName: Soyeon (voice)
   speakerPortrait: {fileID: 0}
   speakerNameColor: {r: 0.5294118, g: 0.80784315, b: 0.92156863, a: 1}
   lines:
-  - "Zaman-\u0131\u015F\u0131k kodu \u015Funu g\xF6steriyor: bu ge\xE7i\u015F \xFC\xE7
-    \u015Feyi de\u011Fi\u015Ftiriyor."
-  - "Birincisi: nereye ait oldu\u011Fun sorusu. \u0130kincisi: kiminle y\xFCr\xFCd\xFC\u011F\xFCn
-    sorusu. \xDC\xE7\xFCnc\xFCs\xFC: ne i\xE7in y\xFCr\xFCd\xFC\u011F\xFCn sorusu."
-  - "Sana hangisinin \xF6nce cevapland\u0131\u011F\u0131n\u0131 s\xF6yleyemiyorum.
-    Ama \xFC\xE7\xFC de cevap bulacak."
+  - 'The time-light code shows this: this crossing changes three things.'
+  - 'First: the question of where you belong. Second: the question of who you walk
+    with. Third: the question of what you walk for.'
+  - I can't tell you which is answered first. But all three will find their answer.
   choices:
-  - choiceText: Bu yeterli.
-    nextNode: {fileID: 11400000, guid: fcdd296b256f2d24aabc9819935af896, type: 2}
+  - choiceText: That's enough.
+    nextNode: {fileID: 11400000, guid: 44a2936cede07f8469b56163908e2960, type: 2}
     requiresItem: 0
     requiredItem: {fileID: 0}
     requiresStat: 0
@@ -44,8 +42,8 @@ MonoBehaviour:
     experienceReward: 0
     choiceColor: {r: 0, g: 0, b: 0, a: 1}
     isDisabledChoice: 0
-  - choiceText: "Tehlike var m\u0131?"
-    nextNode: {fileID: 11400000, guid: 316fc5791ac1a0d4c91994576cc5da2a, type: 2}
+  - choiceText: Is there danger?
+    nextNode: {fileID: 11400000, guid: 95132fe6fc716104badbf76ab7d2cf74, type: 2}
     requiresItem: 0
     requiredItem: {fileID: 0}
     requiresStat: 0

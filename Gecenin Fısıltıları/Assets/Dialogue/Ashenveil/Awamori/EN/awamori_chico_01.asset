@@ -16,13 +16,13 @@ MonoBehaviour:
   speakerPortrait: {fileID: 0}
   speakerNameColor: {r: 0.6901961, g: 0.74509805, b: 0.77254903, a: 1}
   lines:
-  - "Awamori. Frekans analizi tamamland\u0131. Kap\u0131n\u0131n \xF6tesindeki boyut
-    bu boyutla ayn\u0131 ama Axios yo\u011Funlu\u011Fu %340 daha y\xFCksek."
-  - "Bu yo\u011Funlukta Xevelyr rezonans\u0131 g\xFC\xE7leniyor. Senin i\xE7in f\u0131rsat.
-    Ba\u015Fkas\u0131 i\xE7in tehlike."
+  - Awamori. Frequency analysis complete. The dimension beyond the gate is identical
+    to this one, but Axios density is 340% higher.
+  - At that density, Xevelyr resonance strengthens. An opportunity for you. A danger
+    for anyone else.
   choices:
-  - choiceText: Sen kimsin?
-    nextNode: {fileID: 11400000, guid: bf0e696d6928bdc4b8919fcc67c77863, type: 2}
+  - choiceText: Who are you?
+    nextNode: {fileID: 11400000, guid: a09407dafcf9f26459fd18ea9381f676, type: 2}
     requiresItem: 0
     requiredItem: {fileID: 0}
     requiresStat: 0
@@ -42,8 +42,8 @@ MonoBehaviour:
     experienceReward: 0
     choiceColor: {r: 0, g: 0, b: 0, a: 1}
     isDisabledChoice: 0
-  - choiceText: "Kap\u0131n\u0131n \xF6tesinde ne var?"
-    nextNode: {fileID: 11400000, guid: e9fa36028bea8b446a4edcc763015bf7, type: 2}
+  - choiceText: What is beyond the gate?
+    nextNode: {fileID: 11400000, guid: cc777b418809c404eba50f2f46b7c10b, type: 2}
     requiresItem: 0
     requiredItem: {fileID: 0}
     requiresStat: 0
@@ -63,8 +63,8 @@ MonoBehaviour:
     experienceReward: 0
     choiceColor: {r: 0, g: 0, b: 0, a: 1}
     isDisabledChoice: 0
-  - choiceText: "Zaten biliyormu\u015Fsun gibi konu\u015Fuyorsun."
-    nextNode: {fileID: 11400000, guid: b2893faa584fce8418a41159cfd6f399, type: 2}
+  - choiceText: You talk as if you already knew.
+    nextNode: {fileID: 11400000, guid: 78a3a72cf7205284a8b336586ca76588, type: 2}
     requiresItem: 0
     requiredItem: {fileID: 0}
     requiresStat: 0

@@ -1,0 +1,40 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 23345ab65be3446448624519f7191c10, type: 3}
+  m_Name: ba_ch2_comp_B
+  m_EditorClassIdentifier: Assembly-CSharp::DialogueNode
+  speakerName: Maren
+  speakerPortrait: {fileID: 0}
+  speakerNameColor: {r: 0.78431374, g: 0.6627451, b: 0.43137255, a: 1}
+  lines:
+  - "Evet. Madde sadece k\xF6ken kayd\u0131n\u0131n t\xFCrevlerini k\u0131r\u0131yor.
+    Voss'un yeni s\xF6zle\u015Fmeleri farkl\u0131 yap\u0131land\u0131r\u0131lm\u0131\u015F.
+    Bunlar sa\u011Flam."
+  - "Ama k\xF6ken kayd\u0131n\u0131n k\u0131r\u0131labilir oldu\u011Funu bilmek,
+    temelin kal\u0131c\u0131 olmad\u0131\u011F\u0131n\u0131 bilmek anlam\u0131na
+    gelir."
+  choices: []
+  autoAdvance: 0
+  autoAdvanceDelay: 3
+  onEnter:
+    m_PersistentCalls:
+      m_Calls: []
+  onExit:
+    m_PersistentCalls:
+      m_Calls: []
+  flagsToSetOnExit: []
+  changeCameraOnEnter: 0
+  cameraTargetTag: MainCamera
+  backgroundImage: {fileID: 0}
+  fadeToBlack: 0
+  sceneContext: 0
+  isFinalNode: 0

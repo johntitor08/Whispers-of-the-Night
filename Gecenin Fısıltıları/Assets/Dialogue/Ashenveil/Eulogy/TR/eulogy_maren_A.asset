@@ -1,0 +1,40 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 23345ab65be3446448624519f7191c10, type: 3}
+  m_Name: eulogy_maren_A
+  m_EditorClassIdentifier: Assembly-CSharp::DialogueNode
+  speakerName: Maren
+  speakerPortrait: {fileID: 0}
+  speakerNameColor: {r: 0.78431374, g: 0.6627451, b: 0.43137255, a: 1}
+  lines:
+  - '[Uzun bir sessizlik.]'
+  - "Bu kelimeleri duyaca\u011F\u0131m\u0131 biliyordum. Annem hep b\xF6yle konu\u015Furdu."
+  - "\u0130\xE7eri gel. S\xF6zle\u015Fme sistemi \xE7\xF6z\xFCl\xFCyor. Benim s\xF6z\xFCm
+    de yak\u0131nda Archives'a gidecek. Haz\u0131r olmak istiyorum."
+  choices: []
+  autoAdvance: 0
+  autoAdvanceDelay: 3
+  onEnter:
+    m_PersistentCalls:
+      m_Calls: []
+  onExit:
+    m_PersistentCalls:
+      m_Calls: []
+  flagsToSetOnExit:
+  - maren_last_word_preparing
+  - maren_eulogy_trust
+  changeCameraOnEnter: 0
+  cameraTargetTag: MainCamera
+  backgroundImage: {fileID: 0}
+  fadeToBlack: 0
+  sceneContext: 0
+  isFinalNode: 0

@@ -12,18 +12,15 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 23345ab65be3446448624519f7191c10, type: 3}
   m_Name: ba_reading_scene
   m_EditorClassIdentifier: Assembly-CSharp::DialogueNode
-  speakerName: speakerNameColor
+  speakerName: Narrator
   speakerPortrait: {fileID: 0}
-  speakerNameColor: {r: 1, g: 0.8431373, b: 0, a: 1}
+  speakerNameColor: {r: 0.8, g: 0.8, b: 0.8, a: 1}
   lines:
-  - "[OYUNCU G\u0130R\u0130\u015E SIRASI \u2014 proto-yaz\u0131 okuma mekani\u011Fi
-    aktifle\u015Fiyor]"
-  - "Y\xFCzey karar\u0131yor. Dramatik de\u011Fil \u2014 sadece daha az mevcut oluyor.
-    Dikkatini \xE7eken bir \u015Feyin dikkatini \xE7ekmeyi b\u0131rakmas\u0131 gibi."
-  - "Kan ba\u011F\u0131 s\xF6zle\u015Fmen k\u0131r\u0131l\u0131yor. Bunu y\u0131llarca
-    yanl\u0131\u015F telaffuz etti\u011Fin bir kelimeyi aniden d\xFCzeltilmi\u015F
-    halde duyar gibi hissediyorsun \u2014 k\xFC\xE7\xFCk, a\xE7\u0131k ve tamamen
-    geri d\xF6n\xFClemez."
+  - "[PLAYER INPUT SEQUENCE \u2014 the proto-script reading mechanic activates.]"
+  - "The surface darkens. Not dramatically \u2014 it simply becomes less present.
+    Like something that held your attention ceasing to."
+  - "Your bloodline contract breaks. It feels like hearing a word you mispronounced
+    for years suddenly corrected \u2014 small, clear, and entirely irreversible."
   choices: []
   autoAdvance: 1
   autoAdvanceDelay: 3

@@ -16,12 +16,12 @@ MonoBehaviour:
   speakerPortrait: {fileID: 0}
   speakerNameColor: {r: 0.47058824, g: 0.5647059, b: 0.6117647, a: 1}
   lines:
-  - "Yar\u0131n.\" Soru de\u011Fil."
-  - "Yar\u0131n pedestal hakk\u0131nda karar veriyorsun."
-  - Seni bekliyor.
+  - '"Tomorrow." Not a question.'
+  - Tomorrow you decide about the pedestal.
+  - It's waiting for you.
   choices:
-  - choiceText: "Kullan\u0131rsam ne olur?"
-    nextNode: {fileID: 11400000, guid: f928f40ab6333ea429a14e257503b355, type: 2}
+  - choiceText: What happens if I use it?
+    nextNode: {fileID: 11400000, guid: 5c61e179e9fed3a4488fd38f50784fff, type: 2}
     requiresItem: 0
     requiredItem: {fileID: 0}
     requiresStat: 0
@@ -41,8 +41,8 @@ MonoBehaviour:
     experienceReward: 0
     choiceColor: {r: 0, g: 0, b: 0, a: 1}
     isDisabledChoice: 0
-  - choiceText: Reddedersem ne olur?
-    nextNode: {fileID: 11400000, guid: 6906bb1e4f0cd534788bd9a00200fc3d, type: 2}
+  - choiceText: What happens if I refuse?
+    nextNode: {fileID: 11400000, guid: 220082f50410ac244bf97b49c1c4d136, type: 2}
     requiresItem: 0
     requiredItem: {fileID: 0}
     requiresStat: 0
@@ -62,8 +62,8 @@ MonoBehaviour:
     experienceReward: 0
     choiceColor: {r: 0, g: 0, b: 0, a: 1}
     isDisabledChoice: 0
-  - choiceText: Neden umuruyorsun?
-    nextNode: {fileID: 11400000, guid: 039e57068b703104481f0968bb21b2c4, type: 2}
+  - choiceText: Why do you care?
+    nextNode: {fileID: 11400000, guid: 6b9c886c2135f5847a06c35c5c37ec3f, type: 2}
     requiresItem: 0
     requiredItem: {fileID: 0}
     requiresStat: 0

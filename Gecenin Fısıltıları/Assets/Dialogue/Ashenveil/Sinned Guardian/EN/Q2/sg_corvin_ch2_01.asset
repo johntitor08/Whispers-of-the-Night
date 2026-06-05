@@ -16,10 +16,10 @@ MonoBehaviour:
   speakerPortrait: {fileID: 0}
   speakerNameColor: {r: 0.627451, g: 0.5372549, b: 0.41568628, a: 1}
   lines:
-  - "Madde okumalar\u0131. Orada olmak istiyorum."
+  - The clause readings. I want to be there.
   choices:
-  - choiceText: "Olmak zorunda de\u011Filsin."
-    nextNode: {fileID: 11400000, guid: 365288770f6dbf04e9a68e57ee97f401, type: 2}
+  - choiceText: You don't have to be.
+    nextNode: {fileID: 11400000, guid: 6584162715b55b349968b03787c22462, type: 2}
     requiresItem: 0
     requiredItem: {fileID: 0}
     requiresStat: 0
@@ -39,9 +39,9 @@ MonoBehaviour:
     experienceReward: 0
     choiceColor: {r: 0, g: 0, b: 0, a: 1}
     isDisabledChoice: 0
-  - choiceText: "Kessler maddesi \u2014 okuyacak kimse yok, aile olmadan. Kessler
-      ailesi misin?"
-    nextNode: {fileID: 11400000, guid: 403c547b562d2d64c930aa0244083bce, type: 2}
+  - choiceText: "The Kessler clause \u2014 there's no one to read it, without family.
+      Are you Kessler family?"
+    nextNode: {fileID: 11400000, guid: 79211b3e2be96aa449d2912e49b201f4, type: 2}
     requiresItem: 0
     requiredItem: {fileID: 0}
     requiresStat: 0
@@ -61,8 +61,8 @@ MonoBehaviour:
     experienceReward: 0
     choiceColor: {r: 0, g: 0, b: 0, a: 1}
     isDisabledChoice: 0
-  - choiceText: Tamam. Gel.
-    nextNode: {fileID: 11400000, guid: 891170ed11cf2054eb7bcf91375151ea, type: 2}
+  - choiceText: All right. Come.
+    nextNode: {fileID: 11400000, guid: 6302a7d9660f4674b9ce525a9b3e97d4, type: 2}
     requiresItem: 0
     requiredItem: {fileID: 0}
     requiresStat: 0

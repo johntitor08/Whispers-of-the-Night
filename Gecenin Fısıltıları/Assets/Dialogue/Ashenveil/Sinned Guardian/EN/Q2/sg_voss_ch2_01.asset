@@ -16,18 +16,17 @@ MonoBehaviour:
   speakerPortrait: {fileID: 0}
   speakerNameColor: {r: 0.47058824, g: 0.5647059, b: 0.6117647, a: 1}
   lines:
-  - "\xDC\xE7 madde i\xE7in de okuyucu buldun."
-  - "Beklenenden h\u0131zl\u0131.\" \u0130roni olmadan. \"Okumalar ger\xE7ekle\u015Fmeden
-    \xF6nce bir \u015Feyi anlaman\u0131 istiyorum."
-  - "Madde ruh-imzas\u0131n\u0131 serbest b\u0131rak\u0131yor. Ki\u015Fi ba\u011Flamay\u0131
-    hat\u0131rlayacak \u2014 onu d\u0131\u015Far\u0131dan kendilerine olan bir \u015Fey
-    olarak de\u011Fil, i\xE7eride kabul ettikleri bir \u015Fey olarak. \xC7\xFCnk\xFC
-    kabul ettiler, s\xF6zle\u015Fme an\u0131nda."
-  - "Onlar\u0131 serbest b\u0131rakmak haf\u0131zalar\u0131n\u0131 silmiyor. Belirli
-    bir minnet bekleyen insanlar \u2014 minnet daha karma\u015F\u0131k."
+  - You've found a reader for all three clauses.
+  - Faster than expected." Without irony. "Before the readings happen, I want you
+    to understand something.
+  - "The clause releases the soul-signature. The person will remember the binding
+    \u2014 not as something done to them from outside, but as something they accepted
+    within. Because they did accept it, at the moment of the contract."
+  - "Freeing them doesn't erase their memory. For people expecting a certain gratitude
+    \u2014 gratitude is more complicated."
   choices:
-  - choiceText: "Bu zaten bildi\u011Fim bir \u015Fey."
-    nextNode: {fileID: 11400000, guid: 9b7b556898b0e114c807ddeba30061bb, type: 2}
+  - choiceText: That's something I already know.
+    nextNode: {fileID: 11400000, guid: f66bc6aaec96daa41853795fac939e2e, type: 2}
     requiresItem: 0
     requiredItem: {fileID: 0}
     requiresStat: 0
@@ -47,8 +46,8 @@ MonoBehaviour:
     experienceReward: 0
     choiceColor: {r: 0, g: 0, b: 0, a: 1}
     isDisabledChoice: 0
-  - choiceText: "Neden bana s\xF6yl\xFCyorsun?"
-    nextNode: {fileID: 11400000, guid: 23835b1df366897428308f7db79f2cf2, type: 2}
+  - choiceText: Why are you telling me this?
+    nextNode: {fileID: 11400000, guid: ad86d8aacf5f23c4eb88b124ae3a29e5, type: 2}
     requiresItem: 0
     requiredItem: {fileID: 0}
     requiresStat: 0
@@ -68,8 +67,8 @@ MonoBehaviour:
     experienceReward: 0
     choiceColor: {r: 0, g: 0, b: 0, a: 1}
     isDisabledChoice: 0
-  - choiceText: '[Devam etsin.]'
-    nextNode: {fileID: 11400000, guid: cfdc65be7a6cee04aa7d5bbb8e66f5c3, type: 2}
+  - choiceText: '[Let him continue.]'
+    nextNode: {fileID: 11400000, guid: 7ca839c894982044f997c2625dd39db6, type: 2}
     requiresItem: 0
     requiredItem: {fileID: 0}
     requiresStat: 0

@@ -1,0 +1,42 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 23345ab65be3446448624519f7191c10, type: 3}
+  m_Name: sg_rowan_final
+  m_EditorClassIdentifier: Assembly-CSharp::DialogueNode
+  speakerName: Rowan
+  speakerPortrait: {fileID: 0}
+  speakerNameColor: {r: 0.7529412, g: 0.4392157, b: 0.3764706, a: 1}
+  lines:
+  - "Pedestal. Aslude s\xF6yledi.\" \xC7eki\xE7le oca\u011Fa d\xF6n\xFCyor. \"Ne
+    karar verirsen ver \u2014 senindir."
+  - "Ama de\u011Feri oldu\u011Fu kadar: alt\u0131 ay boyunca \xE7ok d\xFCzenli ve
+    tamamen r\u0131zam olmadan bir sistemin i\xE7indeydim. Ne se\xE7ersen se\xE7
+    \u2014 seninki oldu\u011Fundan emin ol."
+  choices: []
+  autoAdvance: 0
+  autoAdvanceDelay: 3
+  onEnter:
+    m_PersistentCalls:
+      m_Calls: []
+  onExit:
+    m_PersistentCalls:
+      m_Calls: []
+  flagsToSetOnExit:
+  - rowan_met
+  - rowan_pedestal_advice
+  - rowan_consent_frame
+  changeCameraOnEnter: 0
+  cameraTargetTag: MainCamera
+  backgroundImage: {fileID: 0}
+  fadeToBlack: 0
+  sceneContext: 0
+  isFinalNode: 0

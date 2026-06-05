@@ -16,12 +16,11 @@ MonoBehaviour:
   speakerPortrait: {fileID: 0}
   speakerNameColor: {r: 0.61960787, g: 0.61960787, b: 0.61960787, a: 1}
   lines:
-  - "Kurallar\u0131 sana \xF6\u011Fretebilirim. \xDC\xE7 saat s\xFCrer ve hepsinden
-    nefret edeceksin. Ama bu kayd\u0131 do\u011Fru okumak i\xE7in hepsini bilmen
-    \u015Fart."
+  - I can teach you the rules. It takes three hours and you'll hate every one of
+    them. But to read this record correctly, you must know them all.
   choices:
-  - choiceText: "\xD6\u011Fret. \u015Eimdi ba\u015Fla."
-    nextNode: {fileID: 11400000, guid: e140bbfd1882e1642bf7a9554446e55e, type: 2}
+  - choiceText: Teach me. Start now.
+    nextNode: {fileID: 11400000, guid: 9033e2033c210674bab098c7aa137cde, type: 2}
     requiresItem: 0
     requiredItem: {fileID: 0}
     requiresStat: 0
@@ -41,8 +40,8 @@ MonoBehaviour:
     experienceReward: 0
     choiceColor: {r: 0, g: 0, b: 0, a: 1}
     isDisabledChoice: 0
-  - choiceText: Benimle gelebilir misin?
-    nextNode: {fileID: 11400000, guid: fdc416107ac5be242977892f0cddaa52, type: 2}
+  - choiceText: Can you come with me?
+    nextNode: {fileID: 11400000, guid: 7500360d31e3582409ba850438e1a52c, type: 2}
     requiresItem: 0
     requiredItem: {fileID: 0}
     requiresStat: 0
@@ -62,8 +61,8 @@ MonoBehaviour:
     experienceReward: 0
     choiceColor: {r: 0, g: 0, b: 0, a: 1}
     isDisabledChoice: 0
-  - choiceText: "Yanl\u0131\u015F yaparsam ne olur?"
-    nextNode: {fileID: 11400000, guid: bfeba6d6fbc11174aafa858a07cd45ea, type: 2}
+  - choiceText: What happens if I get it wrong?
+    nextNode: {fileID: 11400000, guid: 5357adb861277c34aae45833630253d5, type: 2}
     requiresItem: 0
     requiredItem: {fileID: 0}
     requiresStat: 0

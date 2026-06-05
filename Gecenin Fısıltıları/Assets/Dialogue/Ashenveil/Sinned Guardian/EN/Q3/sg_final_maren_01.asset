@@ -16,13 +16,13 @@ MonoBehaviour:
   speakerPortrait: {fileID: 0}
   speakerNameColor: {r: 0.78431374, g: 0.6627451, b: 0.43137255, a: 1}
   lines:
-  - "Bor\xE7. Kulland\u0131\u011F\u0131n\u0131 d\xFC\u015F\xFCnd\xFCn m\xFC?\" Su\xE7lamadan,
-    ger\xE7ekten merak ederek."
-  - "\xDC\xE7 aileyi sisteme sokman\u0131n senin hatandan ba\u015Fka bir \u015Fey
-    oldu\u011Fu fikrine yer var m\u0131 akl\u0131nda?"
+  - '"The debt. Have you considered whether you''ve used it up?" Without accusation,
+    genuinely curious.'
+  - Is there room in your mind for the idea that putting three families into the
+    system was something other than only your fault?
   choices:
-  - choiceText: "Evet. Ama bu farkl\u0131 bir bor\xE7 de\u011Fil. Sadece senin."
-    nextNode: {fileID: 11400000, guid: 637571420acdb9e4d82e46150e7f2b7e, type: 2}
+  - choiceText: Yes. But that doesn't make it a different debt. It's mine.
+    nextNode: {fileID: 11400000, guid: c3fc8db2a8c05f843af128f287290e7f, type: 2}
     requiresItem: 0
     requiredItem: {fileID: 0}
     requiresStat: 0
@@ -42,8 +42,8 @@ MonoBehaviour:
     experienceReward: 0
     choiceColor: {r: 0, g: 0, b: 0, a: 1}
     isDisabledChoice: 0
-  - choiceText: "Yok. Onlarla her \u015Feyi kabul etmeye karar verdim."
-    nextNode: {fileID: 11400000, guid: 00619cbf83526344b9013401901e22ef, type: 2}
+  - choiceText: No. I decided to accept everything, along with them.
+    nextNode: {fileID: 11400000, guid: bf708bf2802da1a49878f1c0d5f1ff8b, type: 2}
     requiresItem: 0
     requiredItem: {fileID: 0}
     requiresStat: 0
@@ -63,8 +63,8 @@ MonoBehaviour:
     experienceReward: 0
     choiceColor: {r: 0, g: 0, b: 0, a: 1}
     isDisabledChoice: 0
-  - choiceText: "Her g\xFCn daha az yer kapl\u0131yor."
-    nextNode: {fileID: 11400000, guid: 76235b8146f4f0f43b60b53556e05530, type: 2}
+  - choiceText: It takes up less room every day.
+    nextNode: {fileID: 11400000, guid: 8d72f65afc8211840adc6657b3856823, type: 2}
     requiresItem: 0
     requiredItem: {fileID: 0}
     requiresStat: 0

@@ -16,11 +16,11 @@ MonoBehaviour:
   speakerPortrait: {fileID: 0}
   speakerNameColor: {r: 0.47058824, g: 0.5647059, b: 0.6117647, a: 1}
   lines:
-  - "Ters \xE7evirme kurallar\u0131n\u0131 \xF6\u011Frenmi\u015Fsin."
-  - "Bunu \u2014 bir s\xFCredir \u2014 kimse yapmam\u0131\u015Ft\u0131."
+  - You've learned the inversion rules.
+  - "No one \u2014 in a long while \u2014 had done that."
   choices:
-  - choiceText: "Bu gece kayd\u0131 okuyorum."
-    nextNode: {fileID: 11400000, guid: 0a077925f796d8e42b17714b7f43d095, type: 2}
+  - choiceText: I'm reading the record tonight.
+    nextNode: {fileID: 11400000, guid: a13b8cd0ed53b0d4eacbed2773f6101e, type: 2}
     requiresItem: 0
     requiredItem: {fileID: 0}
     requiresStat: 0
@@ -40,8 +40,8 @@ MonoBehaviour:
     experienceReward: 0
     choiceColor: {r: 0, g: 0, b: 0, a: 1}
     isDisabledChoice: 0
-  - choiceText: "Beni durduramazs\u0131n. Kendin s\xF6yledin."
-    nextNode: {fileID: 11400000, guid: 60699df1ecb2bcd49966b8bec1722b6c, type: 2}
+  - choiceText: You can't stop me. You said so yourself.
+    nextNode: {fileID: 11400000, guid: 3a2387e84dac26947ae7c727f5aaa3a4, type: 2}
     requiresItem: 0
     requiredItem: {fileID: 0}
     requiresStat: 0
@@ -61,8 +61,8 @@ MonoBehaviour:
     experienceReward: 0
     choiceColor: {r: 0, g: 0, b: 0, a: 1}
     isDisabledChoice: 0
-  - choiceText: "[Hi\xE7bir \u015Fey s\xF6yleme.]"
-    nextNode: {fileID: 11400000, guid: 09c41702c74fa78488961ec478039169, type: 2}
+  - choiceText: '[Say nothing.]'
+    nextNode: {fileID: 11400000, guid: f6bb1167b1858ae48a5a98eec2a85967, type: 2}
     requiresItem: 0
     requiredItem: {fileID: 0}
     requiresStat: 0

@@ -16,12 +16,12 @@ MonoBehaviour:
   speakerPortrait: {fileID: 0}
   speakerNameColor: {r: 0.35686275, g: 0.54901963, b: 0.3529412, a: 1}
   lines:
-  - "Einherjar ekibi yar\u0131n geliyor. \xDC\xE7 ki\u015Fi. Shadow Garden'\u0131n
-    tutumu: Voss ile do\u011Frudan y\xFCzle\u015Fmiyoruz. S\xF6zle\u015Fmeleri yasal
-    olarak k\u0131rabildi\u011Fimiz yerde k\u0131r\u0131yoruz."
+  - 'The Einherjar team arrives tomorrow. Three of them. Shadow Garden''s stance:
+    we don''t confront Voss directly. Where we can break the contracts lawfully,
+    we break them.'
   choices:
-  - choiceText: "S\xF6zle\u015Fmeleri k\u0131rmak yeterli olmazsa?"
-    nextNode: {fileID: 11400000, guid: 9c408517222e59f4587013ce0ca01fcb, type: 2}
+  - choiceText: And if breaking the contracts isn't enough?
+    nextNode: {fileID: 11400000, guid: 6b689dc3084e3664190e2bc82967f750, type: 2}
     requiresItem: 0
     requiredItem: {fileID: 0}
     requiresStat: 0
@@ -41,9 +41,8 @@ MonoBehaviour:
     experienceReward: 0
     choiceColor: {r: 0, g: 0, b: 0, a: 1}
     isDisabledChoice: 0
-  - choiceText: "Madde okumalar\u0131 s\u0131ras\u0131nda Voss m\xFCdahale ederse
-      plan ne?"
-    nextNode: {fileID: 11400000, guid: 8310b1f5236df304dbb10827de462c6e, type: 2}
+  - choiceText: What's the plan if Voss intervenes during the clause readings?
+    nextNode: {fileID: 11400000, guid: 91b73739433eff34d964ece0c9b7ef48, type: 2}
     requiresItem: 0
     requiredItem: {fileID: 0}
     requiresStat: 0
@@ -63,9 +62,9 @@ MonoBehaviour:
     experienceReward: 0
     choiceColor: {r: 0, g: 0, b: 0, a: 1}
     isDisabledChoice: 0
-  - choiceText: "D\xF6rd\xFCnc\xFC pedestal \u2014 Voss onu benim i\xE7in haz\u0131rlad\u0131.
-      Bu hesab\u0131n\u0131 de\u011Fi\u015Ftiriyor."
-    nextNode: {fileID: 11400000, guid: c4880a62d23cd1f4aa2480319c4462b3, type: 2}
+  - choiceText: "The fourth pedestal \u2014 Voss prepared it for me. That changes
+      your calculation."
+    nextNode: {fileID: 11400000, guid: c033f8f079a5e1744bcaf2b3bf542575, type: 2}
     requiresItem: 0
     requiredItem: {fileID: 0}
     requiresStat: 0

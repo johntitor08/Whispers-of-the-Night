@@ -1,0 +1,38 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 23345ab65be3446448624519f7191c10, type: 3}
+  m_Name: sg_voss_ch2_A
+  m_EditorClassIdentifier: Assembly-CSharp::DialogueNode
+  speakerName: Voss
+  speakerPortrait: {fileID: 0}
+  speakerNameColor: {r: 0.47058824, g: 0.5647059, b: 0.6117647, a: 1}
+  lines:
+  - "Evet. G\xF6r\xFCn\xFC\u015Fe g\xF6re.\" Kaydeden, de\u011Ferlendiren de\u011Fil.
+    \"O zaman bir \u015Fey daha: d\xF6rd\xFCnc\xFC pedestal. Serbest kalan \xFC\xE7
+    kristal onu aktifle\u015Ftirecek. Bunu bilmen i\xE7in s\xF6yl\xFCyorum \u2014
+    beklenti olarak de\u011Fil. Bir ger\xE7ek olarak."
+  choices: []
+  autoAdvance: 0
+  autoAdvanceDelay: 3
+  onEnter:
+    m_PersistentCalls:
+      m_Calls: []
+  onExit:
+    m_PersistentCalls:
+      m_Calls: []
+  flagsToSetOnExit: []
+  changeCameraOnEnter: 0
+  cameraTargetTag: MainCamera
+  backgroundImage: {fileID: 0}
+  fadeToBlack: 0
+  sceneContext: 0
+  isFinalNode: 0

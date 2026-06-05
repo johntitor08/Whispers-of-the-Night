@@ -16,13 +16,12 @@ MonoBehaviour:
   speakerPortrait: {fileID: 0}
   speakerNameColor: {r: 0.7529412, g: 0.4392157, b: 0.3764706, a: 1}
   lines:
-  - "Uzun bir sessizlik. \xC7eki\xE7 aran\u0131zda."
-  - "Bunu e\u015Fit yapmad\u0131\u011F\u0131n\u0131 s\xF6ylemeyece\u011Fim. Yapm\u0131yor."
-  - "Ayn\u0131 zamanda \xF6nemli olmad\u0131\u011F\u0131n\u0131 s\xF6ylemeyece\u011Fim.
-    \xD6nemli."
+  - A long silence. The hammer between you.
+  - I won't say this makes us even. It doesn't.
+  - I also won't say it doesn't matter. It does.
   choices:
-  - choiceText: Evet. Her ikisini de biliyorum.
-    nextNode: {fileID: 11400000, guid: c9e59bb6808a50a4ab6301462d38e5b4, type: 2}
+  - choiceText: Yes. I know both.
+    nextNode: {fileID: 11400000, guid: e18ab49723d11944d9e2dc0f73fc4271, type: 2}
     requiresItem: 0
     requiredItem: {fileID: 0}
     requiresStat: 0
@@ -42,8 +41,8 @@ MonoBehaviour:
     experienceReward: 0
     choiceColor: {r: 0, g: 0, b: 0, a: 1}
     isDisabledChoice: 0
-  - choiceText: "Sinirlenebilirsin. Olmal\u0131s\u0131n."
-    nextNode: {fileID: 11400000, guid: ebf1b80b1416c104694b91f7d59c88a8, type: 2}
+  - choiceText: You can be angry. You should be.
+    nextNode: {fileID: 11400000, guid: d26fca251eee7b8449081f0691a7dc1b, type: 2}
     requiresItem: 0
     requiredItem: {fileID: 0}
     requiresStat: 0
@@ -63,8 +62,8 @@ MonoBehaviour:
     experienceReward: 0
     choiceColor: {r: 0, g: 0, b: 0, a: 1}
     isDisabledChoice: 0
-  - choiceText: "K\xF6y yok oluyordu. Bu bir mazeret de\u011Fil. Olan bu."
-    nextNode: {fileID: 11400000, guid: ba7cabbc9b7182d469060a7e1deb7ac8, type: 2}
+  - choiceText: The village was dying. That's not an excuse. It's what happened.
+    nextNode: {fileID: 11400000, guid: 697bba36f7d5007469673d2d7fff239c, type: 2}
     requiresItem: 0
     requiredItem: {fileID: 0}
     requiresStat: 0

@@ -16,12 +16,11 @@ MonoBehaviour:
   speakerPortrait: {fileID: 0}
   speakerNameColor: {r: 0.83137256, g: 0.627451, b: 1, a: 1}
   lines:
-  - "Son S\xF6z Bek\xE7isi.\" Onay olarak. \"Bu sizi Ashenveil'e getiriyor."
-  - "K\xF6t\xFC bir zaman de\u011Fil. Sistem \xE7\xF6z\xFCl\xFCyor. \xC7ok son s\xF6z
-    olacak."
+  - '"Keeper of Last Words." As acknowledgment. "That brings you to Ashenveil.'
+  - Not a bad time. The system is dissolving. There will be many last words.
   choices:
-  - choiceText: "Haz\u0131r m\u0131s\u0131n? Bu sizi etkiliyor."
-    nextNode: {fileID: 11400000, guid: 2040aa5414ef4d648856d67d672735bf, type: 2}
+  - choiceText: Are you ready? This is affecting you.
+    nextNode: {fileID: 11400000, guid: 0a58a1c79e1b9a340a1c07fb82c45ce0, type: 2}
     requiresItem: 0
     requiredItem: {fileID: 0}
     requiresStat: 0
@@ -41,8 +40,8 @@ MonoBehaviour:
     experienceReward: 0
     choiceColor: {r: 0, g: 0, b: 0, a: 1}
     isDisabledChoice: 0
-  - choiceText: "Kurucu varl\u0131\u011F\u0131n son s\xF6zu \u2014 bunu duyacak m\u0131s\u0131n?"
-    nextNode: {fileID: 11400000, guid: 88d4071925f9e394c8715c57fdf8455f, type: 2}
+  - choiceText: "The founding entity's last word \u2014 will you hear it?"
+    nextNode: {fileID: 11400000, guid: 7fd2ec139fa418f4e83805f726e4a846, type: 2}
     requiresItem: 0
     requiredItem: {fileID: 0}
     requiresStat: 0
@@ -62,8 +61,8 @@ MonoBehaviour:
     experienceReward: 0
     choiceColor: {r: 0, g: 0, b: 0, a: 1}
     isDisabledChoice: 0
-  - choiceText: "Ashenveil neden bu kadar yo\u011Fun?"
-    nextNode: {fileID: 11400000, guid: 61667ff6284375e4e8b1a4605f5031c4, type: 2}
+  - choiceText: Why is Ashenveil so dense?
+    nextNode: {fileID: 11400000, guid: 46ee3932f37bd2f4db34f8c791107cf3, type: 2}
     requiresItem: 0
     requiredItem: {fileID: 0}
     requiresStat: 0

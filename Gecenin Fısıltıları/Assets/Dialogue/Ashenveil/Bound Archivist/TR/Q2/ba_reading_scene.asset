@@ -1,0 +1,45 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 23345ab65be3446448624519f7191c10, type: 3}
+  m_Name: ba_reading_scene
+  m_EditorClassIdentifier: Assembly-CSharp::DialogueNode
+  speakerName: speakerNameColor
+  speakerPortrait: {fileID: 0}
+  speakerNameColor: {r: 1, g: 0.8431373, b: 0, a: 1}
+  lines:
+  - "[OYUNCU G\u0130R\u0130\u015E SIRASI \u2014 proto-yaz\u0131 okuma mekani\u011Fi
+    aktifle\u015Fiyor]"
+  - "Y\xFCzey karar\u0131yor. Dramatik de\u011Fil \u2014 sadece daha az mevcut oluyor.
+    Dikkatini \xE7eken bir \u015Feyin dikkatini \xE7ekmeyi b\u0131rakmas\u0131 gibi."
+  - "Kan ba\u011F\u0131 s\xF6zle\u015Fmen k\u0131r\u0131l\u0131yor. Bunu y\u0131llarca
+    yanl\u0131\u015F telaffuz etti\u011Fin bir kelimeyi aniden d\xFCzeltilmi\u015F
+    halde duyar gibi hissediyorsun \u2014 k\xFC\xE7\xFCk, a\xE7\u0131k ve tamamen
+    geri d\xF6n\xFClemez."
+  choices: []
+  autoAdvance: 1
+  autoAdvanceDelay: 3
+  onEnter:
+    m_PersistentCalls:
+      m_Calls: []
+  onExit:
+    m_PersistentCalls:
+      m_Calls: []
+  flagsToSetOnExit:
+  - originating_record_read
+  - bloodline_contract_broken
+  - three_crystals_status_changed
+  changeCameraOnEnter: 0
+  cameraTargetTag: MainCamera
+  backgroundImage: {fileID: 0}
+  fadeToBlack: 0
+  sceneContext: 0
+  isFinalNode: 0

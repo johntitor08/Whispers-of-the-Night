@@ -1,0 +1,101 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 23345ab65be3446448624519f7191c10, type: 3}
+  m_Name: awamori_amara_03
+  m_EditorClassIdentifier: Assembly-CSharp::DialogueNode
+  speakerName: Amara
+  speakerPortrait: {fileID: 0}
+  speakerNameColor: {r: 0.83137256, g: 0.627451, b: 1, a: 1}
+  lines:
+  - "On d\xF6rt y\u0131ld\u0131r bu k\u0131y\u0131ya geliyorsun. On d\xF6rt y\u0131lda
+    Okinawa'n\u0131n Axios katman\u0131n\u0131 h\xFCcre h\xFCcre \xF6\u011Frendin."
+  - "Tan\u0131mad\u0131\u011F\u0131n bir frekans \u2014 bu seni korkutmal\u0131 m\u0131
+    yoksa merakland\u0131rmal\u0131 m\u0131?"
+  choices:
+  - choiceText: "Her ikisi de. Ama merak daha a\u011F\u0131r bas\u0131yor."
+    nextNode: {fileID: 11400000, guid: b0532a3294e07f848a75ebeefbf6f911, type: 2}
+    requiresItem: 0
+    requiredItem: {fileID: 0}
+    requiresStat: 0
+    requiredStat: 0
+    requiredStatValue: 0
+    requiresCurrency: 0
+    requiredCurrency: 0
+    requiredCurrencyAmount: 0
+    requiresFlag: 0
+    requiredFlag: 
+    consumeItem: 0
+    setFlag: 0
+    flagToSet: 
+    giveReward: 0
+    currencyRewards: []
+    itemRewards: []
+    experienceReward: 0
+    choiceColor: {r: 0, g: 0, b: 0, a: 1}
+    isDisabledChoice: 0
+  - choiceText: "Kayna\u011F\u0131 bulmam gerekiyor. Bu Xevelyr rezonans\u0131."
+    nextNode: {fileID: 11400000, guid: 7d1c0017b92c6504995f8fd9c8a45b0d, type: 2}
+    requiresItem: 0
+    requiredItem: {fileID: 0}
+    requiresStat: 0
+    requiredStat: 0
+    requiredStatValue: 0
+    requiresCurrency: 0
+    requiredCurrency: 0
+    requiredCurrencyAmount: 0
+    requiresFlag: 0
+    requiredFlag: 
+    consumeItem: 0
+    setFlag: 0
+    flagToSet: 
+    giveReward: 0
+    currencyRewards: []
+    itemRewards: []
+    experienceReward: 0
+    choiceColor: {r: 0, g: 0, b: 0, a: 1}
+    isDisabledChoice: 0
+  - choiceText: "Neden bu soruyu soruyorsun? Cevab\u0131 biliyorsun."
+    nextNode: {fileID: 11400000, guid: a37c9bc1bdb062a4b81c392bda8a131e, type: 2}
+    requiresItem: 0
+    requiredItem: {fileID: 0}
+    requiresStat: 0
+    requiredStat: 0
+    requiredStatValue: 0
+    requiresCurrency: 0
+    requiredCurrency: 0
+    requiredCurrencyAmount: 0
+    requiresFlag: 0
+    requiredFlag: 
+    consumeItem: 0
+    setFlag: 0
+    flagToSet: 
+    giveReward: 0
+    currencyRewards: []
+    itemRewards: []
+    experienceReward: 0
+    choiceColor: {r: 0, g: 0, b: 0, a: 1}
+    isDisabledChoice: 0
+  autoAdvance: 0
+  autoAdvanceDelay: 3
+  onEnter:
+    m_PersistentCalls:
+      m_Calls: []
+  onExit:
+    m_PersistentCalls:
+      m_Calls: []
+  flagsToSetOnExit: []
+  changeCameraOnEnter: 0
+  cameraTargetTag: MainCamera
+  backgroundImage: {fileID: 0}
+  fadeToBlack: 0
+  sceneContext: 0
+  isFinalNode: 0

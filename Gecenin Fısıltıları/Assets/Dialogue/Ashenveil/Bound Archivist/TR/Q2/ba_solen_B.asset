@@ -1,0 +1,41 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 23345ab65be3446448624519f7191c10, type: 3}
+  m_Name: ba_solen_B
+  m_EditorClassIdentifier: Assembly-CSharp::DialogueNode
+  speakerName: Solen (uzak)
+  speakerPortrait: {fileID: 0}
+  speakerNameColor: {r: 0.41960785, g: 0.5568628, b: 0.62352943, a: 1}
+  lines:
+  - "Voss'un kay\u0131t aktifle\u015Ftirilmek \xFCzere oldu\u011Funu bildi\u011Fini
+    d\xFC\u015F\xFCn\xFCyorum. Kayd\u0131 ta\u015F\u0131rsa konum verisi s\u0131f\u0131rlan\u0131r."
+  - "Bu gece gitmelisin. Maren'i tan\u0131k olarak kullan. Orijinal madde kurumsal
+    gerekliliklerin \xF6ncesine dayan\u0131yor \u2014 sadece 'bir tan\u0131k' belirtilmi\u015F."
+  - "Bunu s\xF6ylemedim. Jeton giden mesajlar\u0131 kaydetmiyor. Bu gece git."
+  choices: []
+  autoAdvance: 0
+  autoAdvanceDelay: 3
+  onEnter:
+    m_PersistentCalls:
+      m_Calls: []
+  onExit:
+    m_PersistentCalls:
+      m_Calls: []
+  flagsToSetOnExit:
+  - solen_advised_tonight
+  - maren_qualifies_as_witness
+  changeCameraOnEnter: 0
+  cameraTargetTag: MainCamera
+  backgroundImage: {fileID: 0}
+  fadeToBlack: 0
+  sceneContext: 0
+  isFinalNode: 0

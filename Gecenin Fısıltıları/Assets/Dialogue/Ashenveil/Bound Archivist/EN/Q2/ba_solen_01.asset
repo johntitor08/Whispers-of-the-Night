@@ -12,17 +12,16 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 23345ab65be3446448624519f7191c10, type: 3}
   m_Name: ba_solen_01
   m_EditorClassIdentifier: Assembly-CSharp::DialogueNode
-  speakerName: Solen (uzak)
+  speakerName: Solen (distant)
   speakerPortrait: {fileID: 0}
   speakerNameColor: {r: 0.41960785, g: 0.5568628, b: 0.62352943, a: 1}
   lines:
-  - "Ar\u015Fivci. K\xF6ken kayd\u0131n\u0131 buldun. Eyes of Wisdom durumunu iki
-    g\xFCnd\xFCr tart\u0131\u015Ft\u0131. Neye karar verdi\u011Fimizi s\xF6yleyece\u011Fim,
-    sonra ne d\xFC\u015F\xFCnd\xFC\u011F\xFCm\xFC ayr\u0131ca anlataca\u011F\u0131m.
-    Bu iki \u015Fey ayn\u0131 de\u011Fil."
+  - Archivist. You've found the origin record. The Eyes of Wisdom has debated the
+    situation for two days. I'll tell you what we decided, then I'll tell you separately
+    what I think. Those two are not the same.
   choices:
-  - choiceText: Eyes of Wisdom ne karar verdi?
-    nextNode: {fileID: 11400000, guid: 597662810b9001743bda9f5ecfb79a0e, type: 2}
+  - choiceText: What did the Eyes of Wisdom decide?
+    nextNode: {fileID: 11400000, guid: 02f364a2a9bdf7746aa9ddfde5aea677, type: 2}
     requiresItem: 0
     requiredItem: {fileID: 0}
     requiresStat: 0
@@ -42,8 +41,8 @@ MonoBehaviour:
     experienceReward: 0
     choiceColor: {r: 0, g: 0, b: 0, a: 1}
     isDisabledChoice: 0
-  - choiceText: "Ne d\xFC\u015F\xFCnd\xFC\u011F\xFCn\xFC s\xF6yle."
-    nextNode: {fileID: 11400000, guid: ac8af36e3f27d8845a283f2e63750dae, type: 2}
+  - choiceText: Tell me what you think.
+    nextNode: {fileID: 11400000, guid: c5effed71a6c3044086eec5298795b27, type: 2}
     requiresItem: 0
     requiredItem: {fileID: 0}
     requiresStat: 0
@@ -63,8 +62,8 @@ MonoBehaviour:
     experienceReward: 0
     choiceColor: {r: 0, g: 0, b: 0, a: 1}
     isDisabledChoice: 0
-  - choiceText: "Kurumsal onay\u0131 beklemeyece\u011Fim."
-    nextNode: {fileID: 11400000, guid: e813a4f5a5d5e5f4699c1e9b44301dbb, type: 2}
+  - choiceText: I won't wait for institutional approval.
+    nextNode: {fileID: 11400000, guid: 426951091c7d8ba4cae1fa1ab0a8b8a3, type: 2}
     requiresItem: 0
     requiredItem: {fileID: 0}
     requiresStat: 0
