@@ -1833,6 +1833,8 @@ GameObject:
   - component: {fileID: 545142844768047989}
   - component: {fileID: 5042205746488702459}
   - component: {fileID: 7030833172496473016}
+  - component: {fileID: 2256001121914814349}
+  - component: {fileID: 278098227443823275}
   m_Layer: 5
   m_Name: SettingsPanel
   m_TagString: Untagged
@@ -1901,6 +1903,33 @@ MonoBehaviour:
   m_FillOrigin: 0
   m_UseSpriteMesh: 0
   m_PixelsPerUnitMultiplier: 1
+--- !u!225 &2256001121914814349
+CanvasGroup:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1506420447943886312}
+  m_Enabled: 1
+  m_Alpha: 1
+  m_Interactable: 1
+  m_BlocksRaycasts: 1
+  m_IgnoreParentGroups: 0
+--- !u!114 &278098227443823275
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1506420447943886312}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: d18b2a3460150d74da46c89d8fe0069c, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::UIPanelAnimator
+  duration: 0.14
+  animateScale: 1
+  startScale: 0.94
 --- !u!1 &1740183653614624283
 GameObject:
   m_ObjectHideFlags: 0
@@ -7767,6 +7796,8 @@ GameObject:
   - component: {fileID: 7031910293194215421}
   - component: {fileID: 6969205299873996961}
   - component: {fileID: 7669188006262520204}
+  - component: {fileID: 2538403675068189260}
+  - component: {fileID: 7477498095782899615}
   m_Layer: 5
   m_Name: SavePanel
   m_TagString: Untagged
@@ -7842,6 +7873,33 @@ MonoBehaviour:
   m_FillOrigin: 0
   m_UseSpriteMesh: 0
   m_PixelsPerUnitMultiplier: 1
+--- !u!225 &2538403675068189260
+CanvasGroup:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 6760586163583786811}
+  m_Enabled: 1
+  m_Alpha: 1
+  m_Interactable: 1
+  m_BlocksRaycasts: 1
+  m_IgnoreParentGroups: 0
+--- !u!114 &7477498095782899615
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 6760586163583786811}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: d18b2a3460150d74da46c89d8fe0069c, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::UIPanelAnimator
+  duration: 0.14
+  animateScale: 1
+  startScale: 0.94
 --- !u!1 &7014830120115655482
 GameObject:
   m_ObjectHideFlags: 0
