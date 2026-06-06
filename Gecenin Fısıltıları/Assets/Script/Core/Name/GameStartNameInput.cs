@@ -355,10 +355,13 @@ public class GameStartNameInput : MonoBehaviour
             return;
         }
 
-        confirmButton.gameObject.SetActive(false);
-        randomNameButton.gameObject.SetActive(false);
+        if (confirmButton != null)
+            confirmButton.gameObject.SetActive(false);
+
+        if (randomNameButton != null)
+            randomNameButton.gameObject.SetActive(false);
+
         StartGame(playerName);
-        PlaySound(confirmSound);
     }
 
     void OnRandomNameClicked()
