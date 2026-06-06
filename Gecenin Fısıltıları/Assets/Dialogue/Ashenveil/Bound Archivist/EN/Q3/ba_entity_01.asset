@@ -1,0 +1,100 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 23345ab65be3446448624519f7191c10, type: 3}
+  m_Name: ba_entity_01
+  m_EditorClassIdentifier: Assembly-CSharp::DialogueNode
+  speakerName: The Entity
+  speakerPortrait: {fileID: 0}
+  speakerNameColor: {r: 0.6901961, g: 0.6901961, b: 1, a: 1}
+  lines:
+  - '[Not words. A resonance. Meaning taking shape in the mind:]'
+  - You broke what was built in my name without my consent.
+  choices:
+  - choiceText: My bloodline contract was written without my ancestors' informed
+      consent. The clause I invoked was yours.
+    nextNode: {fileID: 11400000, guid: 616d1bc3cd3a0794e9d4e11bcec768ba, type: 2}
+    requiresItem: 0
+    requiredItem: {fileID: 0}
+    requiresStat: 0
+    requiredStat: 0
+    requiredStatValue: 0
+    requiresCurrency: 0
+    requiredCurrency: 0
+    requiredCurrencyAmount: 0
+    requiresFlag: 0
+    requiredFlag: 
+    consumeItem: 0
+    setFlag: 0
+    flagToSet: 
+    giveReward: 0
+    currencyRewards: []
+    itemRewards: []
+    experienceReward: 0
+    choiceColor: {r: 0, g: 0, b: 0, a: 1}
+    isDisabledChoice: 0
+  - choiceText: Are you still active?
+    nextNode: {fileID: 11400000, guid: b21a58b06a7a3a84c9d2930efad782bf, type: 2}
+    requiresItem: 0
+    requiredItem: {fileID: 0}
+    requiresStat: 0
+    requiredStat: 0
+    requiredStatValue: 0
+    requiresCurrency: 0
+    requiredCurrency: 0
+    requiredCurrencyAmount: 0
+    requiresFlag: 0
+    requiredFlag: 
+    consumeItem: 0
+    setFlag: 0
+    flagToSet: 
+    giveReward: 0
+    currencyRewards: []
+    itemRewards: []
+    experienceReward: 0
+    choiceColor: {r: 0, g: 0, b: 0, a: 1}
+    isDisabledChoice: 0
+  - choiceText: '[Say nothing. Wait.]'
+    nextNode: {fileID: 11400000, guid: e9f3f5c02c792bd4e8b5b75445c06d89, type: 2}
+    requiresItem: 0
+    requiredItem: {fileID: 0}
+    requiresStat: 0
+    requiredStat: 0
+    requiredStatValue: 0
+    requiresCurrency: 0
+    requiredCurrency: 0
+    requiredCurrencyAmount: 0
+    requiresFlag: 0
+    requiredFlag: 
+    consumeItem: 0
+    setFlag: 0
+    flagToSet: 
+    giveReward: 0
+    currencyRewards: []
+    itemRewards: []
+    experienceReward: 0
+    choiceColor: {r: 0, g: 0, b: 0, a: 1}
+    isDisabledChoice: 0
+  autoAdvance: 0
+  autoAdvanceDelay: 3
+  onEnter:
+    m_PersistentCalls:
+      m_Calls: []
+  onExit:
+    m_PersistentCalls:
+      m_Calls: []
+  flagsToSetOnExit: []
+  changeCameraOnEnter: 0
+  cameraTargetTag: MainCamera
+  backgroundImage: {fileID: 0}
+  fadeToBlack: 0
+  sceneContext: 0
+  isFinalNode: 0

@@ -1,0 +1,41 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 23345ab65be3446448624519f7191c10, type: 3}
+  m_Name: fe_zael_B
+  m_EditorClassIdentifier: Assembly-CSharp::DialogueNode
+  speakerName: Zael (relay)
+  speakerPortrait: {fileID: 0}
+  speakerNameColor: {r: 0.43529412, g: 0.6901961, b: 0.65882355, a: 1}
+  lines:
+  - 'I checked. A Veilwalker four hundred and twelve years ago. Record name: Rho.
+    There''s a departure document. They left an additional note after we sent you.'
+  - The note requires a profile match. You match that profile.
+  - Read the script. When you return, the note will open.
+  choices: []
+  autoAdvance: 0
+  autoAdvanceDelay: 3
+  onEnter:
+    m_PersistentCalls:
+      m_Calls: []
+  onExit:
+    m_PersistentCalls:
+      m_Calls: []
+  flagsToSetOnExit:
+  - rho_identified
+  - rho_left_a_note
+  - profile_match_confirmed
+  changeCameraOnEnter: 0
+  cameraTargetTag: MainCamera
+  backgroundImage: {fileID: 0}
+  fadeToBlack: 0
+  sceneContext: 0
+  isFinalNode: 0

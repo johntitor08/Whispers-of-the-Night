@@ -1,0 +1,46 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 23345ab65be3446448624519f7191c10, type: 3}
+  m_Name: fe_crossing_scene
+  m_EditorClassIdentifier: Assembly-CSharp::DialogueNode
+  speakerName: Narrator
+  speakerPortrait: {fileID: 0}
+  speakerNameColor: {r: 0.8, g: 0.8, b: 0.8, a: 1}
+  lines:
+  - "[PLAYER INPUT SEQUENCE \u2014 sub-ground dimensional crossing mechanic.]"
+  - "You find the record. Blue-white, smooth, warm. You feel the writing \u2014 through
+    Axios structure."
+  - 'Then: something beneath the main frame. A secondary script. In the language
+    of your dimension.'
+  - You read the first three lines. When Chico's anchor flickers you stop at the
+    fourth half-line. You come back. The right call.
+  choices: []
+  autoAdvance: 1
+  autoAdvanceDelay: 3
+  onEnter:
+    m_PersistentCalls:
+      m_Calls: []
+  onExit:
+    m_PersistentCalls:
+      m_Calls: []
+  flagsToSetOnExit:
+  - echo_quest2_done
+  - originating_record_read_echo
+  - predecessor_message_shared
+  - three_lines_read
+  - four_through_six_unknown
+  changeCameraOnEnter: 0
+  cameraTargetTag: MainCamera
+  backgroundImage: {fileID: 0}
+  fadeToBlack: 0
+  sceneContext: 0
+  isFinalNode: 0

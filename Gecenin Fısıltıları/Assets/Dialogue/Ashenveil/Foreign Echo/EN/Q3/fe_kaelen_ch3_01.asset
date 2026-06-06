@@ -1,0 +1,43 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 23345ab65be3446448624519f7191c10, type: 3}
+  m_Name: fe_kaelen_ch3_01
+  m_EditorClassIdentifier: Assembly-CSharp::DialogueNode
+  speakerName: Kaelen
+  speakerPortrait: {fileID: 0}
+  speakerNameColor: {r: 0.7137255, g: 0.65882355, b: 0.8666667, a: 1}
+  lines:
+  - A predecessor. From your dimension." Awamori told him. "The message says to return.
+    Either they left, or they couldn't use the method they found. Or the method requires
+    something they didn't have. That you have.
+  - "If there's a real way back in that script \u2014 it's worth more than anything
+    in Voss's ledger."
+  - Not for me. I can't use it. But for everyone who came the wrong way and couldn't
+    find the door home.
+  choices: []
+  autoAdvance: 0
+  autoAdvanceDelay: 3
+  onEnter:
+    m_PersistentCalls:
+      m_Calls: []
+  onExit:
+    m_PersistentCalls:
+      m_Calls: []
+  flagsToSetOnExit:
+  - kaelen_ch3_spoken
+  - return_path_scope_understood
+  changeCameraOnEnter: 0
+  cameraTargetTag: MainCamera
+  backgroundImage: {fileID: 0}
+  fadeToBlack: 0
+  sceneContext: 0
+  isFinalNode: 0

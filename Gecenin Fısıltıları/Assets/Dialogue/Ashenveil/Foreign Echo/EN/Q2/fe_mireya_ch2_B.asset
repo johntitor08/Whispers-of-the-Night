@@ -1,0 +1,41 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 23345ab65be3446448624519f7191c10, type: 3}
+  m_Name: fe_mireya_ch2_B
+  m_EditorClassIdentifier: Assembly-CSharp::DialogueNode
+  speakerName: Mireya
+  speakerPortrait: {fileID: 0}
+  speakerNameColor: {r: 0.7882353, g: 0.65882355, b: 0.65882355, a: 1}
+  lines:
+  - An anchor. A pickup point, not a binding agent. Designed to hold a frequency.
+    Entry may not count as contract acceptance. But it ties your frequency to the
+    chamber's Axios array.
+  - It could be useful for the sub-ground crossing. And dangerous in ways I can't
+    fully calculate.
+  choices: []
+  autoAdvance: 0
+  autoAdvanceDelay: 3
+  onEnter:
+    m_PersistentCalls:
+      m_Calls: []
+  onExit:
+    m_PersistentCalls:
+      m_Calls: []
+  flagsToSetOnExit:
+  - slot_is_anchor_confirmed
+  - anchor_crossing_interaction_possible
+  changeCameraOnEnter: 0
+  cameraTargetTag: MainCamera
+  backgroundImage: {fileID: 0}
+  fadeToBlack: 0
+  sceneContext: 0
+  isFinalNode: 0

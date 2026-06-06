@@ -1,0 +1,39 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 23345ab65be3446448624519f7191c10, type: 3}
+  m_Name: fe_kaelen_B
+  m_EditorClassIdentifier: Assembly-CSharp::DialogueNode
+  speakerName: Kaelen
+  speakerPortrait: {fileID: 0}
+  speakerNameColor: {r: 0.7137255, g: 0.65882355, b: 0.8666667, a: 1}
+  lines:
+  - Because for twenty years I told no one and the system is still running. Not telling
+    has a limited window of effectiveness.
+  - You're the first Veilwalker since me to arrive here without being in his ledger.
+    That means options.
+  choices: []
+  autoAdvance: 0
+  autoAdvanceDelay: 3
+  onEnter:
+    m_PersistentCalls:
+      m_Calls: []
+  onExit:
+    m_PersistentCalls:
+      m_Calls: []
+  flagsToSetOnExit:
+  - kaelen_motive_known
+  changeCameraOnEnter: 0
+  cameraTargetTag: MainCamera
+  backgroundImage: {fileID: 0}
+  fadeToBlack: 0
+  sceneContext: 0
+  isFinalNode: 0

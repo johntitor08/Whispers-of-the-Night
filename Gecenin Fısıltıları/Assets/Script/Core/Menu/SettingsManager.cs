@@ -30,6 +30,9 @@ public class SettingsManager : MonoBehaviour
     public Toggle subtitlesToggle;
     public Toggle autosaveToggle;
 
+    [Header("Language")]
+    public TMP_Dropdown languageDropdown;
+
     [Header("Buttons")]
     public Button applyButton;
     public Button resetButton;
@@ -73,6 +76,14 @@ public class SettingsManager : MonoBehaviour
 
     void SetupDropdowns()
     {
+        if (languageDropdown != null)
+        {
+            languageDropdown.ClearOptions();
+            languageDropdown.AddOptions(new List<string> { "English", "Türkçe" });
+            languageDropdown.value = (int)LanguageManager.Current;
+            languageDropdown.RefreshShownValue();
+        }
+
         if (qualityDropdown != null)
         {
             qualityDropdown.ClearOptions();
@@ -145,6 +156,12 @@ public class SettingsManager : MonoBehaviour
             difficultySlider.onValueChanged.AddListener(OnDifficultyChanged);
         }
 
+        if (languageDropdown != null)
+        {
+            languageDropdown.onValueChanged.RemoveAllListeners();
+            languageDropdown.onValueChanged.AddListener(OnLanguageChanged);
+        }
+
         if (applyButton != null)
         {
             applyButton.onClick.RemoveAllListeners();
@@ -185,6 +202,11 @@ public class SettingsManager : MonoBehaviour
     void OnQualityChanged(int index)
     {
         QualitySettings.SetQualityLevel(index);
+    }
+
+    void OnLanguageChanged(int index)
+    {
+        LanguageManager.SetLanguage(index == 0 ? GameLanguage.EN : GameLanguage.TR);
     }
 
     void OnDifficultyChanged(float value)
@@ -301,6 +323,9 @@ public class SettingsManager : MonoBehaviour
 
         if (qualityDropdown != null)
             qualityDropdown.value = PlayerPrefs.GetInt("QualityLevel", QualitySettings.GetQualityLevel());
+
+        if (languageDropdown != null)
+            languageDropdown.value = (int)LanguageManager.Current;
 
         if (fullscreenToggle != null)
             fullscreenToggle.isOn = PlayerPrefs.GetInt("Fullscreen", 1) == 1;
