@@ -57,6 +57,7 @@ public class DialogueManager : MonoBehaviour
     {
         if (Instance != null && Instance != this)
         {
+            Instance.AdoptSceneReferences(this);
             Destroy(gameObject);
             return;
         }
@@ -71,6 +72,33 @@ public class DialogueManager : MonoBehaviour
 
         PanelAnimator ??= GetComponent<IDialoguePanelAnimator>();
         BuildLocMap();
+    }
+
+    void AdoptSceneReferences(DialogueManager fresh)
+    {
+        if (fresh == null)
+            return;
+
+        dialoguePanel = fresh.dialoguePanel;
+        speakerNameText = fresh.speakerNameText;
+        dialogueText = fresh.dialogueText;
+        speakerPortrait = fresh.speakerPortrait;
+        backgroundImage = fresh.backgroundImage;
+        continueButton = fresh.continueButton;
+        choicesPanel = fresh.choicesPanel;
+        choicesContainer = fresh.choicesContainer;
+        choiceButtonPrefab = fresh.choiceButtonPrefab;
+
+        if (typewriter != fresh.typewriter)
+        {
+            if (typewriter != null)
+                typewriter.OnTypingComplete -= OnTypingFinished;
+
+            typewriter = fresh.typewriter;
+
+            if (typewriter != null)
+                typewriter.OnTypingComplete += OnTypingFinished;
+        }
     }
 
     void BuildLocMap()
