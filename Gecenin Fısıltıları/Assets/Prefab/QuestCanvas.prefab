@@ -806,6 +806,7 @@ MonoBehaviour:
   objectivesContainer: {fileID: 8020726895498804900}
   objectivePrefab: {fileID: 6291818644934753447, guid: 02392dde28035d74cb38fc25aea2882c, type: 3}
   rewardsContainer: {fileID: 5312908589937847518}
+  rewardItemPrefab: {fileID: 0}
   acceptButton: {fileID: 8776206608620949499}
   abandonButton: {fileID: 3686393603549717993}
   trackButton: {fileID: 3168458765439583951}
@@ -3624,6 +3625,8 @@ GameObject:
   - component: {fileID: 2001855880094400362}
   - component: {fileID: 3398439315893915450}
   - component: {fileID: 949531869897486868}
+  - component: {fileID: 1283791331597694267}
+  - component: {fileID: 175507219363881359}
   m_Layer: 5
   m_Name: QuestPanel
   m_TagString: Untagged
@@ -3693,6 +3696,33 @@ MonoBehaviour:
   m_FillOrigin: 0
   m_UseSpriteMesh: 0
   m_PixelsPerUnitMultiplier: 1
+--- !u!225 &1283791331597694267
+CanvasGroup:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 6403266544150896802}
+  m_Enabled: 1
+  m_Alpha: 1
+  m_Interactable: 1
+  m_BlocksRaycasts: 1
+  m_IgnoreParentGroups: 0
+--- !u!114 &175507219363881359
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 6403266544150896802}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: d18b2a3460150d74da46c89d8fe0069c, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::UIPanelAnimator
+  duration: 0.14
+  animateScale: 1
+  startScale: 0.94
 --- !u!1 &6459946219611883637
 GameObject:
   m_ObjectHideFlags: 0
@@ -4234,6 +4264,8 @@ GameObject:
   - component: {fileID: 5841841019794029960}
   - component: {fileID: 2300596408692753758}
   - component: {fileID: 6764437547329812117}
+  - component: {fileID: 2019100168233058082}
+  - component: {fileID: 6089966394302391055}
   m_Layer: 5
   m_Name: QuestLogPanel
   m_TagString: Untagged
@@ -4301,6 +4333,33 @@ MonoBehaviour:
   m_FillOrigin: 0
   m_UseSpriteMesh: 0
   m_PixelsPerUnitMultiplier: 1
+--- !u!225 &2019100168233058082
+CanvasGroup:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 7734643163257914449}
+  m_Enabled: 1
+  m_Alpha: 1
+  m_Interactable: 1
+  m_BlocksRaycasts: 1
+  m_IgnoreParentGroups: 0
+--- !u!114 &6089966394302391055
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 7734643163257914449}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: d18b2a3460150d74da46c89d8fe0069c, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::UIPanelAnimator
+  duration: 0.14
+  animateScale: 1
+  startScale: 0.94
 --- !u!1 &7787239676545432787
 GameObject:
   m_ObjectHideFlags: 0
@@ -4312,6 +4371,8 @@ GameObject:
   - component: {fileID: 8110003924025088451}
   - component: {fileID: 5210860127304940432}
   - component: {fileID: 8823989333025046784}
+  - component: {fileID: 5728157005786928715}
+  - component: {fileID: 7295421605587657085}
   m_Layer: 5
   m_Name: QuestDetailsPanel
   m_TagString: Untagged
@@ -4385,6 +4446,33 @@ MonoBehaviour:
   m_FillOrigin: 0
   m_UseSpriteMesh: 0
   m_PixelsPerUnitMultiplier: 1
+--- !u!225 &5728157005786928715
+CanvasGroup:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 7787239676545432787}
+  m_Enabled: 1
+  m_Alpha: 1
+  m_Interactable: 1
+  m_BlocksRaycasts: 1
+  m_IgnoreParentGroups: 0
+--- !u!114 &7295421605587657085
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 7787239676545432787}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: d18b2a3460150d74da46c89d8fe0069c, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::UIPanelAnimator
+  duration: 0.14
+  animateScale: 1
+  startScale: 0.94
 --- !u!1 &8346984853672260434
 GameObject:
   m_ObjectHideFlags: 0
