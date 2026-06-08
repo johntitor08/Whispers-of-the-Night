@@ -744,7 +744,7 @@ public class SceneEvent : MonoBehaviour, IDialoguePanelAnimator
         else
             HandleSceneTransition(endedNode);
 
-        if (Progress == SceneProgress.SceneMarket && sceneStartDialogueNodes != null && sceneStartDialogueNodes.Length > 8 && sceneStartDialogueNodes[8] != null && endedNode == sceneStartDialogueNodes[8] && MarketUI.Instance != null)
+        if (Progress == SceneProgress.SceneMarket && sceneStartDialogueNodes != null && sceneStartDialogueNodes.Length > 9 && sceneStartDialogueNodes[9] != null && endedNode == sceneStartDialogueNodes[9] && MarketUI.Instance != null)
             MarketUI.Instance.OpenMarket();
     }
 

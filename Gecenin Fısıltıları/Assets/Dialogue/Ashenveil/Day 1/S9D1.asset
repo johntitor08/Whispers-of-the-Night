@@ -15,8 +15,52 @@ MonoBehaviour:
   speakerName: Serena
   speakerPortrait: {fileID: 4637311792522910052, guid: 2ea562271e1428e4cb64a83cc25a5dd7, type: 3}
   speakerNameColor: {r: 1, g: 0.92156863, b: 0.015686275, a: 1}
-  lines: []
-  choices: []
+  lines:
+  - I will sleep.
+  - 'First, let''s relax. '
+  choices:
+  - choiceText: Sure.
+    nextNode: {fileID: 11400000, guid: 40ea12196256d21469147339f8551077, type: 2}
+    requiresItem: 0
+    requiredItem: {fileID: 0}
+    requiresStat: 0
+    requiredStat: 0
+    requiredStatValue: 0
+    requiresCurrency: 0
+    requiredCurrency: 0
+    requiredCurrencyAmount: 0
+    requiresFlag: 0
+    requiredFlag: 
+    consumeItem: 0
+    setFlag: 0
+    flagToSet: 
+    giveReward: 0
+    currencyRewards: []
+    itemRewards: []
+    experienceReward: 0
+    choiceColor: {r: 0, g: 0, b: 0, a: 0}
+    isDisabledChoice: 0
+  - choiceText: Undress.
+    nextNode: {fileID: 11400000, guid: 40ea12196256d21469147339f8551077, type: 2}
+    requiresItem: 0
+    requiredItem: {fileID: 0}
+    requiresStat: 0
+    requiredStat: 0
+    requiredStatValue: 0
+    requiresCurrency: 0
+    requiredCurrency: 0
+    requiredCurrencyAmount: 0
+    requiresFlag: 0
+    requiredFlag: 
+    consumeItem: 0
+    setFlag: 0
+    flagToSet: 
+    giveReward: 0
+    currencyRewards: []
+    itemRewards: []
+    experienceReward: 0
+    choiceColor: {r: 0, g: 0, b: 0, a: 0}
+    isDisabledChoice: 0
   autoAdvance: 0
   autoAdvanceDelay: 3
   onEnter:
@@ -25,6 +69,7 @@ MonoBehaviour:
   onExit:
     m_PersistentCalls:
       m_Calls: []
+  flagsToSetOnExit: []
   changeCameraOnEnter: 0
   cameraTargetTag: MainCamera
   backgroundImage: {fileID: 0}
