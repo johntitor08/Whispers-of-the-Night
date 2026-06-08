@@ -821,7 +821,7 @@ public class SceneEvent : MonoBehaviour, IDialoguePanelAnimator
             SetCharacter(14);
 
         if (node == scene9SecondNode && lineIndex == 0)
-            SetBackground(19);
+            SetCharacter(19);
     }
 
     public void ApplySceneProgress(SceneProgress targetProgress)
