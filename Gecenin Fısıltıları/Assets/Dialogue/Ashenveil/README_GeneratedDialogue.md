@@ -33,6 +33,42 @@ The controllers expect their `On…Complete()` methods to fire after the matchin
 
 **Sinned Guardian** — `SG_01_Opening` → `SG_02_MarenNight` (`OnMarenNightMet`) → `SG_03_Aslude` (`OnAsludeMet`) → `SG_04_Corvin` (optional, `OnCorvinOptionalSpoken`) → `SG_05_WesternEdge` (`OnWesternEdgeLearned`) → `SG_06_VossTracked` (`OnVossTracked`) → `SG_07_VossDay3` (`OnVossDay3Complete`) → `SG_08_SecondWall` (`OnSecondWallFound`/`OnSecondWallExamined`) → `SG_09_Complete` (`OnQuestComplete`).
 
+## Day 2 & Day 3 (Serena main story, English)
+
+New folders `Dialogue/Ashenveil/Day 2/` and `Day 3/` continue the Day 1 Serena storyline through to an ending, weaving in the main plot (Maren / Aslude / Voss) and refreshing the location NPCs. English only. Same `DialogueNode` format and `S#D#` scene convention as Day 1 (each `S#D1` starts a scene and chains to its follow-ups; new scenes are separate triggers).
+
+**Day 2 — "The Emptied Farms" (20 nodes).** Morning with Serena (farms taken, not killed) → Maren reveals Voss the collector → Aslude at the well (carts return Day 3) → Serena evening/romance beat (fade-to-black) → night: Voss's contract is delivered. Plus 5 location refreshes (`D2_Home1`, `D2_Market1`, `D2_Gym1`, `D2_Office1`, `D2_Church1`).
+
+**Day 3 — "The Day the Carts Stop" (24 nodes).** Dawn tension (Serena insists on coming) → Maren's reversal-clause briefing → Aslude's final intel → **Voss confrontation** (branching: make him name his price aloud, or refuse the bargain) → Serena raises the stakes mid-scene → boss hand-off → aftermath (`voss_defeated_clean`) → **Serena payoff ending** (fade-to-black). Plus 5 location refreshes (`D3_Home1` … `D3_Church1`).
+
+**Climax wiring.** The Day-3 confrontation reuses your existing flags where they fit — `reversal_clause_known`, `voss_contract_player_aware`, `voss_defeated_clean`, `elder_truth_known` — and adds a few plain story flags for day/romance progression (`day2_started`, `day3_started`, `serena_night_day2`, `serena_fights_day3`, `serena_ending`). All set via the choice `setFlag`/`flagToSet` fields, same as everything else.
+
+**Combat steps.** Where a fight belongs (Day 2 orc raid, Day 3 Voss boss), the dialogue ends and hands off — drive the actual battle through your `ScenarioManager` `ScenarioStep` (type `Combat`) or a `CombatTrigger`, with the dialogue node as the step's `dialogue`.
+
+## Day 4 — "After the Ledger" (epilogue + hook, 18 nodes)
+
+Folder `Dialogue/Ashenveil/Day 4/`. Closes the three-day arc and seeds what's next: the morning after with Serena → Maren reveals Voss was shipping his collections to a buyer (**the Hollow Court**) → Aslude traces the carts to a road off every map → a grey **Hollow envoy** at the gate (combat lead-in) → aftermath with Serena (fade-to-black) → the hook: the envoy's seal bears **Eulogy's mark**, three centuries dead, "(To be continued.)" Plus the five Day-4 location refreshes (`D4_Home1` … `D4_Church1`).
+
+New flags introduced: `new_patron_known`, `hollow_court_known`, `refused_hollow_court`, `serena_day4`, `eulogy_secret_known`, `day4_complete`. Playable via **`Ashenveil_Day4.asset`** (`ashenveil_day4`, 7 steps incl. a Hollow-vanguard fight using the **Orc** enemy) — requires `day3_complete` and lists Day 3 as a prerequisite.
+
+### Playable sequences — `ScenarioData` assets
+
+Two `ScenarioData` assets now string the scenes and fights into runnable sequences (in `Assets/Scenario/`):
+
+- **`Ashenveil_Day2.asset`** (`ashenveil_day2`) — 6 steps: morning → Maren → Aslude → **orc raid (Combat)** → Serena evening → Voss's contract. Sets `day2_complete`, grants 220 XP.
+- **`Ashenveil_Day3.asset`** (`ashenveil_day3`) — 9 steps: dawn → Maren briefing → Aslude → Voss confrontation → Serena stakes → boss lead-in → **Voss boss (Combat)** → aftermath → Serena payoff. Requires `day2_complete`, lists Day 2 as a prerequisite, sets `voss_defeated_clean` + `scenario_completed` + `day3_complete`, grants 500 XP.
+
+Each Dialogue step points at that scene's opening node (which chains to its own follow-ups). To run them: add both assets to your `ScenarioManager.availableScenarios` in the Inspector, then call `ScenarioManager.Instance.StartScenario(...)` (or trigger Day 2 when Day 1 ends).
+
+**Enemies:** two dedicated `EnemyData` assets back the fights (`Assets/Enemy/`):
+
+- **`Orc.asset`** ("Orc Raider") — HP 130, ATK 22, DEF 10, SPD 12, Aggressive AI; 70 XP / 40 gold. Used by the Day 2 raid step.
+- **`Voss.asset`** ("Voss", boss) — HP 600, ATK 48, DEF 35, SPD 18, Finisher AI, 45% special-attack chance; 500 XP / 300 gold. Used by the Day 3 boss step.
+
+Both have no sprite or loot assigned yet — drop in a sprite and (optionally) an `equipmentLootTable`/`possibleLoot` in the Inspector. Stats are a starting point; tune to your combat balance.
+
+**Maturity.** Romance beats match Day 1's directness but stop at the threshold (fade-to-black; `fadeToBlack` is set on those nodes). Edit the `lines` freely to taste.
+
 ## Notes
 
 - **Portraits are left empty** (`speakerPortrait: {fileID: 0}`) — assign Maren/Voss/Aslude/etc. sprites in the Inspector. `speakerNameColor` is set to your usual gold.

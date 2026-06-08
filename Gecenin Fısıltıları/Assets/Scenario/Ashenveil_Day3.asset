@@ -1,0 +1,197 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 2efd13eca358f8447bfcbfc1e0566171, type: 3}
+  m_Name: Ashenveil_Day3
+  m_EditorClassIdentifier: Assembly-CSharp::ScenarioData
+  scenarioID: ashenveil_day3
+  scenarioName: Day Three - The Day the Carts Stop
+  description: Climax of the three-day arc. Confront Voss at the western wall; the Serena arc pays off.
+  thumbnail: {fileID: 0}
+  requiredLevel: 1
+  requiredFlags:
+  - day2_complete
+  prerequisiteScenarios:
+  - {fileID: 11400000, guid: de2ac81e33bd4769ac67bae37c9cea81, type: 2}
+  introDialogue: {fileID: 0}
+  steps:
+  - stepName: d3_dawn
+    stepDescription: D3_S1D1 - dawn, Serena insists
+    type: 0
+    enemy: {fileID: 0}
+    dialogue: {fileID: 11400000, guid: b4a3b36ed59a4ff59d81b666c46cb993, type: 2}
+    requiredItem: {fileID: 0}
+    requiredQuantity: 1
+    targetLocationTag:
+    waitDuration: 0
+    onStepStart:
+      m_PersistentCalls:
+        m_Calls: []
+    onStepComplete:
+      m_PersistentCalls:
+        m_Calls: []
+    onCustomStepEvent:
+      m_PersistentCalls:
+        m_Calls: []
+  - stepName: d3_briefing
+    stepDescription: D3_S2D1 - Maren's reversal briefing
+    type: 0
+    enemy: {fileID: 0}
+    dialogue: {fileID: 11400000, guid: 2975d9bf2bb346e4b1326b1dfae16037, type: 2}
+    requiredItem: {fileID: 0}
+    requiredQuantity: 1
+    targetLocationTag:
+    waitDuration: 0
+    onStepStart:
+      m_PersistentCalls:
+        m_Calls: []
+    onStepComplete:
+      m_PersistentCalls:
+        m_Calls: []
+    onCustomStepEvent:
+      m_PersistentCalls:
+        m_Calls: []
+  - stepName: d3_intel
+    stepDescription: D3_S3D1 - Aslude's final intel
+    type: 0
+    enemy: {fileID: 0}
+    dialogue: {fileID: 11400000, guid: aaec7102b6094dbdb62f1a528c66071e, type: 2}
+    requiredItem: {fileID: 0}
+    requiredQuantity: 1
+    targetLocationTag:
+    waitDuration: 0
+    onStepStart:
+      m_PersistentCalls:
+        m_Calls: []
+    onStepComplete:
+      m_PersistentCalls:
+        m_Calls: []
+    onCustomStepEvent:
+      m_PersistentCalls:
+        m_Calls: []
+  - stepName: d3_confront
+    stepDescription: D3_S4D1 - Voss confrontation
+    type: 0
+    enemy: {fileID: 0}
+    dialogue: {fileID: 11400000, guid: 132057a3302344b6a97dafec5fc369b7, type: 2}
+    requiredItem: {fileID: 0}
+    requiredQuantity: 1
+    targetLocationTag:
+    waitDuration: 0
+    onStepStart:
+      m_PersistentCalls:
+        m_Calls: []
+    onStepComplete:
+      m_PersistentCalls:
+        m_Calls: []
+    onCustomStepEvent:
+      m_PersistentCalls:
+        m_Calls: []
+  - stepName: d3_stakes
+    stepDescription: D3_S5D1 - Serena raises the stakes
+    type: 0
+    enemy: {fileID: 0}
+    dialogue: {fileID: 11400000, guid: 631d1e99bd6c4396b45e902a407c136a, type: 2}
+    requiredItem: {fileID: 0}
+    requiredQuantity: 1
+    targetLocationTag:
+    waitDuration: 0
+    onStepStart:
+      m_PersistentCalls:
+        m_Calls: []
+    onStepComplete:
+      m_PersistentCalls:
+        m_Calls: []
+    onCustomStepEvent:
+      m_PersistentCalls:
+        m_Calls: []
+  - stepName: d3_bosslead
+    stepDescription: D3_S6D1 - boss lead-in
+    type: 0
+    enemy: {fileID: 0}
+    dialogue: {fileID: 11400000, guid: b35ae50394ae4cda89fb61f59568f8e5, type: 2}
+    requiredItem: {fileID: 0}
+    requiredQuantity: 1
+    targetLocationTag:
+    waitDuration: 0
+    onStepStart:
+      m_PersistentCalls:
+        m_Calls: []
+    onStepComplete:
+      m_PersistentCalls:
+        m_Calls: []
+    onCustomStepEvent:
+      m_PersistentCalls:
+        m_Calls: []
+  - stepName: d3_voss
+    stepDescription: Defeat Voss (boss)
+    type: 1
+    enemy: {fileID: 11400000, guid: e23b1e0a36b44de79f99ce78135c2b85, type: 2}
+    dialogue: {fileID: 0}
+    requiredItem: {fileID: 0}
+    requiredQuantity: 1
+    targetLocationTag:
+    waitDuration: 0
+    onStepStart:
+      m_PersistentCalls:
+        m_Calls: []
+    onStepComplete:
+      m_PersistentCalls:
+        m_Calls: []
+    onCustomStepEvent:
+      m_PersistentCalls:
+        m_Calls: []
+  - stepName: d3_aftermath
+    stepDescription: D3_S7D1 - aftermath, ledger closed
+    type: 0
+    enemy: {fileID: 0}
+    dialogue: {fileID: 11400000, guid: 4d77434484744d5c96ce28a21a9ed6ad, type: 2}
+    requiredItem: {fileID: 0}
+    requiredQuantity: 1
+    targetLocationTag:
+    waitDuration: 0
+    onStepStart:
+      m_PersistentCalls:
+        m_Calls: []
+    onStepComplete:
+      m_PersistentCalls:
+        m_Calls: []
+    onCustomStepEvent:
+      m_PersistentCalls:
+        m_Calls: []
+  - stepName: d3_payoff
+    stepDescription: D3_S8D1 - Serena payoff ending
+    type: 0
+    enemy: {fileID: 0}
+    dialogue: {fileID: 11400000, guid: f8d67f018b444039a750e15632cfe056, type: 2}
+    requiredItem: {fileID: 0}
+    requiredQuantity: 1
+    targetLocationTag:
+    waitDuration: 0
+    onStepStart:
+      m_PersistentCalls:
+        m_Calls: []
+    onStepComplete:
+      m_PersistentCalls:
+        m_Calls: []
+    onCustomStepEvent:
+      m_PersistentCalls:
+        m_Calls: []
+  outroDialogue: {fileID: 0}
+  experienceReward: 500
+  currencyRewards: []
+  itemRewards: []
+  flagsToSet:
+  - voss_defeated_clean
+  - scenario_completed
+  - day3_complete
+  canFail: 0
+  failureDialogue: {fileID: 0}

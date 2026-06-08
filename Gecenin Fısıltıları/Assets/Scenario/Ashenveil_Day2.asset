@@ -1,0 +1,139 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 2efd13eca358f8447bfcbfc1e0566171, type: 3}
+  m_Name: Ashenveil_Day2
+  m_EditorClassIdentifier: Assembly-CSharp::ScenarioData
+  scenarioID: ashenveil_day2
+  scenarioName: Day Two - The Emptied Farms
+  description: Continuation of the Serena storyline. Investigate the emptied farms, learn of Voss, repel a raid.
+  thumbnail: {fileID: 0}
+  requiredLevel: 1
+  requiredFlags: []
+  prerequisiteScenarios: []
+  introDialogue: {fileID: 0}
+  steps:
+  - stepName: d2_morning
+    stepDescription: D2_S1D1 - morning, the emptied farms
+    type: 0
+    enemy: {fileID: 0}
+    dialogue: {fileID: 11400000, guid: 88d528258cfe4b6191a2c3393b592916, type: 2}
+    requiredItem: {fileID: 0}
+    requiredQuantity: 1
+    targetLocationTag:
+    waitDuration: 0
+    onStepStart:
+      m_PersistentCalls:
+        m_Calls: []
+    onStepComplete:
+      m_PersistentCalls:
+        m_Calls: []
+    onCustomStepEvent:
+      m_PersistentCalls:
+        m_Calls: []
+  - stepName: d2_maren
+    stepDescription: D2_S2D1 - Maren reveals Voss
+    type: 0
+    enemy: {fileID: 0}
+    dialogue: {fileID: 11400000, guid: d42fc66948c5466fa130dab217882f02, type: 2}
+    requiredItem: {fileID: 0}
+    requiredQuantity: 1
+    targetLocationTag:
+    waitDuration: 0
+    onStepStart:
+      m_PersistentCalls:
+        m_Calls: []
+    onStepComplete:
+      m_PersistentCalls:
+        m_Calls: []
+    onCustomStepEvent:
+      m_PersistentCalls:
+        m_Calls: []
+  - stepName: d2_aslude
+    stepDescription: D2_S3D1 - Aslude at the well
+    type: 0
+    enemy: {fileID: 0}
+    dialogue: {fileID: 11400000, guid: c0d40145218a4b8ca4927ff9503ce5f8, type: 2}
+    requiredItem: {fileID: 0}
+    requiredQuantity: 1
+    targetLocationTag:
+    waitDuration: 0
+    onStepStart:
+      m_PersistentCalls:
+        m_Calls: []
+    onStepComplete:
+      m_PersistentCalls:
+        m_Calls: []
+    onCustomStepEvent:
+      m_PersistentCalls:
+        m_Calls: []
+  - stepName: d2_raid
+    stepDescription: Repel the orc raid on the town
+    type: 1
+    enemy: {fileID: 11400000, guid: dc0b1beedaa947298806015e48797dcd, type: 2}
+    dialogue: {fileID: 0}
+    requiredItem: {fileID: 0}
+    requiredQuantity: 1
+    targetLocationTag:
+    waitDuration: 0
+    onStepStart:
+      m_PersistentCalls:
+        m_Calls: []
+    onStepComplete:
+      m_PersistentCalls:
+        m_Calls: []
+    onCustomStepEvent:
+      m_PersistentCalls:
+        m_Calls: []
+  - stepName: d2_evening
+    stepDescription: D2_S4D1 - Serena, evening
+    type: 0
+    enemy: {fileID: 0}
+    dialogue: {fileID: 11400000, guid: 1bca8eb7afd5423db8925a070d922772, type: 2}
+    requiredItem: {fileID: 0}
+    requiredQuantity: 1
+    targetLocationTag:
+    waitDuration: 0
+    onStepStart:
+      m_PersistentCalls:
+        m_Calls: []
+    onStepComplete:
+      m_PersistentCalls:
+        m_Calls: []
+    onCustomStepEvent:
+      m_PersistentCalls:
+        m_Calls: []
+  - stepName: d2_contract
+    stepDescription: D2_S5D1 - Voss's contract delivered
+    type: 0
+    enemy: {fileID: 0}
+    dialogue: {fileID: 11400000, guid: 1a54cd5d499c45bc970db674654e7414, type: 2}
+    requiredItem: {fileID: 0}
+    requiredQuantity: 1
+    targetLocationTag:
+    waitDuration: 0
+    onStepStart:
+      m_PersistentCalls:
+        m_Calls: []
+    onStepComplete:
+      m_PersistentCalls:
+        m_Calls: []
+    onCustomStepEvent:
+      m_PersistentCalls:
+        m_Calls: []
+  outroDialogue: {fileID: 0}
+  experienceReward: 220
+  currencyRewards: []
+  itemRewards: []
+  flagsToSet:
+  - day2_complete
+  canFail: 0
+  failureDialogue: {fileID: 0}

@@ -1,0 +1,32 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 35976c5b71794394a8685d836a7e97a9, type: 3}
+  m_Name: Orc
+  m_EditorClassIdentifier: Assembly-CSharp::EnemyData
+  enemyName: Orc Raider
+  sprite: {fileID: 0}
+  description: A war-band raider used as cover for Voss's collections.
+  maxHealth: 130
+  attack: 22
+  defense: 10
+  speed: 12
+  experienceReward: 70
+  currencyReward: 40
+  possibleLoot: []
+  lootChances: []
+  isAggressive: 1
+  defendChance: 0.15
+  specialAttackChance: 0.25
+  equipmentLootTable: {fileID: 0}
+  aiPattern: 1
+  lowHealthThreshold: 0.3
+  finisherThreshold: 0.25

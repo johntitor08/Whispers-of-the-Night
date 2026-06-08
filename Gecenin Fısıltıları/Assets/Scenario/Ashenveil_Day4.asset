@@ -1,0 +1,160 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 2efd13eca358f8447bfcbfc1e0566171, type: 3}
+  m_Name: Ashenveil_Day4
+  m_EditorClassIdentifier: Assembly-CSharp::ScenarioData
+  scenarioID: ashenveil_day4
+  scenarioName: Day Four - After the Ledger
+  description: Epilogue and sequel hook. Peace, a lingering buyer (the Hollow Court), and the founder's mark returns.
+  thumbnail: {fileID: 0}
+  requiredLevel: 1
+  requiredFlags:
+  - day3_complete
+  prerequisiteScenarios:
+  - {fileID: 11400000, guid: e92e7eceab0a4fc596dedfd2e921ab53, type: 2}
+  introDialogue: {fileID: 0}
+  steps:
+  - stepName: d4_morning
+    stepDescription: D4_S1D1 - the morning after
+    type: 0
+    enemy: {fileID: 0}
+    dialogue: {fileID: 11400000, guid: 5207bf1d65854299b9c76d67826ac5dc, type: 2}
+    requiredItem: {fileID: 0}
+    requiredQuantity: 1
+    targetLocationTag:
+    waitDuration: 0
+    onStepStart:
+      m_PersistentCalls:
+        m_Calls: []
+    onStepComplete:
+      m_PersistentCalls:
+        m_Calls: []
+    onCustomStepEvent:
+      m_PersistentCalls:
+        m_Calls: []
+  - stepName: d4_maren
+    stepDescription: D4_S2D1 - Maren: Voss had a buyer
+    type: 0
+    enemy: {fileID: 0}
+    dialogue: {fileID: 11400000, guid: ccf60a4d32a54fb0b1583f17c41e61af, type: 2}
+    requiredItem: {fileID: 0}
+    requiredQuantity: 1
+    targetLocationTag:
+    waitDuration: 0
+    onStepStart:
+      m_PersistentCalls:
+        m_Calls: []
+    onStepComplete:
+      m_PersistentCalls:
+        m_Calls: []
+    onCustomStepEvent:
+      m_PersistentCalls:
+        m_Calls: []
+  - stepName: d4_aslude
+    stepDescription: D4_S3D1 - Aslude: the road off the map
+    type: 0
+    enemy: {fileID: 0}
+    dialogue: {fileID: 11400000, guid: 6bb8d2e5682341ec8a94408117380c53, type: 2}
+    requiredItem: {fileID: 0}
+    requiredQuantity: 1
+    targetLocationTag:
+    waitDuration: 0
+    onStepStart:
+      m_PersistentCalls:
+        m_Calls: []
+    onStepComplete:
+      m_PersistentCalls:
+        m_Calls: []
+    onCustomStepEvent:
+      m_PersistentCalls:
+        m_Calls: []
+  - stepName: d4_envoy
+    stepDescription: D4_S4D1 - the Hollow envoy at the gate
+    type: 0
+    enemy: {fileID: 0}
+    dialogue: {fileID: 11400000, guid: 7094a530bf9e4265b02a3e0108c3b81f, type: 2}
+    requiredItem: {fileID: 0}
+    requiredQuantity: 1
+    targetLocationTag:
+    waitDuration: 0
+    onStepStart:
+      m_PersistentCalls:
+        m_Calls: []
+    onStepComplete:
+      m_PersistentCalls:
+        m_Calls: []
+    onCustomStepEvent:
+      m_PersistentCalls:
+        m_Calls: []
+  - stepName: d4_vanguard
+    stepDescription: Repel the Hollow Court vanguard
+    type: 1
+    enemy: {fileID: 11400000, guid: dc0b1beedaa947298806015e48797dcd, type: 2}
+    dialogue: {fileID: 0}
+    requiredItem: {fileID: 0}
+    requiredQuantity: 1
+    targetLocationTag:
+    waitDuration: 0
+    onStepStart:
+      m_PersistentCalls:
+        m_Calls: []
+    onStepComplete:
+      m_PersistentCalls:
+        m_Calls: []
+    onCustomStepEvent:
+      m_PersistentCalls:
+        m_Calls: []
+  - stepName: d4_after
+    stepDescription: D4_S5D1 - aftermath with Serena
+    type: 0
+    enemy: {fileID: 0}
+    dialogue: {fileID: 11400000, guid: a21041e1ca9b4689b71aec57f05b3b8b, type: 2}
+    requiredItem: {fileID: 0}
+    requiredQuantity: 1
+    targetLocationTag:
+    waitDuration: 0
+    onStepStart:
+      m_PersistentCalls:
+        m_Calls: []
+    onStepComplete:
+      m_PersistentCalls:
+        m_Calls: []
+    onCustomStepEvent:
+      m_PersistentCalls:
+        m_Calls: []
+  - stepName: d4_hook
+    stepDescription: D4_S6D1 - Eulogy's mark (sequel hook)
+    type: 0
+    enemy: {fileID: 0}
+    dialogue: {fileID: 11400000, guid: 81d5e58874db48b7aa2d9ee52387a483, type: 2}
+    requiredItem: {fileID: 0}
+    requiredQuantity: 1
+    targetLocationTag:
+    waitDuration: 0
+    onStepStart:
+      m_PersistentCalls:
+        m_Calls: []
+    onStepComplete:
+      m_PersistentCalls:
+        m_Calls: []
+    onCustomStepEvent:
+      m_PersistentCalls:
+        m_Calls: []
+  outroDialogue: {fileID: 0}
+  experienceReward: 300
+  currencyRewards: []
+  itemRewards: []
+  flagsToSet:
+  - day4_complete
+  - hollow_court_known
+  canFail: 0
+  failureDialogue: {fileID: 0}
