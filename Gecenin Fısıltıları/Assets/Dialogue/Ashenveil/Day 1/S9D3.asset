@@ -10,20 +10,16 @@ MonoBehaviour:
   m_Enabled: 1
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: 23345ab65be3446448624519f7191c10, type: 3}
-  m_Name: NPC_Greeting
+  m_Name: S9D3
   m_EditorClassIdentifier: Assembly-CSharp::DialogueNode
-  speakerName: Village Elder
-  speakerPortrait: {fileID: 0}
-  speakerNameColor: {r: 1, g: 1, b: 1, a: 1}
+  speakerName: Serena
+  speakerPortrait: {fileID: 4637311792522910052, guid: 2ea562271e1428e4cb64a83cc25a5dd7, type: 3}
+  speakerNameColor: {r: 1, g: 0.92156863, b: 0.015686275, a: 1}
   lines:
-  - Welcome, traveler!
-  - Our village needs your help.
-  - Will you assist us?
+  - Yes sir!
   choices:
-  - choiceText: I'll help you!
-    nextNode: {fileID: 0}
-    requiresFlag: 0
-    requiredFlag: 
+  - choiceText: Good girl...
+    nextNode: {fileID: 11400000, guid: 03623044103e29d43a536fefd902571d, type: 2}
     requiresItem: 0
     requiredItem: {fileID: 0}
     requiresStat: 0
@@ -32,27 +28,8 @@ MonoBehaviour:
     requiresCurrency: 0
     requiredCurrency: 0
     requiredCurrencyAmount: 0
-    consumeItem: 0
-    setFlag: 1
-    flagToSet: quest_village_accepted
-    giveReward: 1
-    currencyRewards: []
-    itemRewards: []
-    experienceReward: 50
-    choiceColor: {r: 1, g: 1, b: 1, a: 0}
-    isDisabledChoice: 0
-  - choiceText: Sorry, I'm busy.
-    nextNode: {fileID: 0}
     requiresFlag: 0
     requiredFlag: 
-    requiresItem: 0
-    requiredItem: {fileID: 0}
-    requiresStat: 0
-    requiredStat: 0
-    requiredStatValue: 0
-    requiresCurrency: 0
-    requiredCurrency: 0
-    requiredCurrencyAmount: 0
     consumeItem: 0
     setFlag: 0
     flagToSet: 
@@ -60,7 +37,49 @@ MonoBehaviour:
     currencyRewards: []
     itemRewards: []
     experienceReward: 0
-    choiceColor: {r: 0.85660374, g: 0.108287625, b: 0.108287625, a: 0}
+    choiceColor: {r: 0, g: 0, b: 0, a: 0}
+    isDisabledChoice: 0
+  - choiceText: Oh, I'm gonna cum inside you.
+    nextNode: {fileID: 11400000, guid: 03623044103e29d43a536fefd902571d, type: 2}
+    requiresItem: 0
+    requiredItem: {fileID: 0}
+    requiresStat: 0
+    requiredStat: 0
+    requiredStatValue: 0
+    requiresCurrency: 0
+    requiredCurrency: 0
+    requiredCurrencyAmount: 0
+    requiresFlag: 0
+    requiredFlag: 
+    consumeItem: 0
+    setFlag: 0
+    flagToSet: 
+    giveReward: 0
+    currencyRewards: []
+    itemRewards: []
+    experienceReward: 0
+    choiceColor: {r: 0, g: 0, b: 0, a: 0}
+    isDisabledChoice: 0
+  - choiceText: Oh, I'm gonna cum on your stupid face.
+    nextNode: {fileID: 11400000, guid: 03623044103e29d43a536fefd902571d, type: 2}
+    requiresItem: 0
+    requiredItem: {fileID: 0}
+    requiresStat: 0
+    requiredStat: 0
+    requiredStatValue: 0
+    requiresCurrency: 0
+    requiredCurrency: 0
+    requiredCurrencyAmount: 0
+    requiresFlag: 0
+    requiredFlag: 
+    consumeItem: 0
+    setFlag: 0
+    flagToSet: 
+    giveReward: 0
+    currencyRewards: []
+    itemRewards: []
+    experienceReward: 0
+    choiceColor: {r: 0, g: 0, b: 0, a: 0}
     isDisabledChoice: 0
   autoAdvance: 0
   autoAdvanceDelay: 3
@@ -70,7 +89,10 @@ MonoBehaviour:
   onExit:
     m_PersistentCalls:
       m_Calls: []
+  flagsToSetOnExit: []
   changeCameraOnEnter: 0
-  cameraTargetTag: DialogueCamera
+  cameraTargetTag: MainCamera
   backgroundImage: {fileID: 0}
   fadeToBlack: 0
+  sceneContext: 8
+  isFinalNode: 0

@@ -40,6 +40,8 @@ public class SceneEvent : MonoBehaviour, IDialoguePanelAnimator
     private Action _currentDefeatHandler;
     private Vector2 _officeIconDefaultPos;
     public TMP_Text mapTitleText;
+    private Vector2 charRtAnchoredTransform;
+    private Vector2 charRtSizeDelta;
 
     public SceneProgress Progress
     {
@@ -65,6 +67,8 @@ public class SceneEvent : MonoBehaviour, IDialoguePanelAnimator
 
     [Header("Dialogues")]
     public DialogueNode[] sceneStartDialogueNodes;
+    public DialogueNode scene9SecondNode;
+    public DialogueNode scene9FifthNode;
 
     [Header("Enemies")]
     public EnemyData[] enemies;
@@ -499,7 +503,7 @@ public class SceneEvent : MonoBehaviour, IDialoguePanelAnimator
                 charRt.anchoredPosition = new Vector2(-260f, 450f);
                 charRt.sizeDelta = new Vector2(700f, 1200f);
                 charRt.localScale = new Vector3(0.75f, 0.75f, 0.75f);
-                SetCharacter(23);
+                SetCharacter(24);
             }
             else if (index == 11)
             {
@@ -509,7 +513,7 @@ public class SceneEvent : MonoBehaviour, IDialoguePanelAnimator
                 charRt.anchoredPosition = new Vector2(375f, 375f);
                 charRt.sizeDelta = new Vector2(75f, 75f);
                 charRt.localScale = new Vector3(10f, 10f, 10f);
-                SetCharacter(26);
+                SetCharacter(27);
             }
             else
             {
@@ -521,11 +525,11 @@ public class SceneEvent : MonoBehaviour, IDialoguePanelAnimator
                 charRt.localScale = new Vector3(10f, 10f, 10f);
 
                 if (index == 8)
-                    SetCharacter(21);
+                    SetCharacter(22);
                 else if (index == 10)
-                    SetCharacter(25);
+                    SetCharacter(26);
                 else if (index == 12)
-                    SetCharacter(28);
+                    SetCharacter(29);
             }
         }
     }
@@ -744,7 +748,7 @@ public class SceneEvent : MonoBehaviour, IDialoguePanelAnimator
         else
             HandleSceneTransition(endedNode);
 
-        if (Progress == SceneProgress.SceneMarket && sceneStartDialogueNodes != null && sceneStartDialogueNodes.Length > 8 && sceneStartDialogueNodes[8] != null && endedNode == sceneStartDialogueNodes[8] && MarketUI.Instance != null)
+        if (Progress == SceneProgress.SceneMarket && sceneStartDialogueNodes != null && sceneStartDialogueNodes.Length > 9 && sceneStartDialogueNodes[9] != null && endedNode == sceneStartDialogueNodes[9] && MarketUI.Instance != null)
             MarketUI.Instance.OpenMarket();
     }
 
@@ -818,6 +822,25 @@ public class SceneEvent : MonoBehaviour, IDialoguePanelAnimator
 
         if (node == sceneStartDialogueNodes[3] && lineIndex == 0)
             SetCharacter(14);
+
+        if (node == scene9SecondNode && lineIndex == 0)
+        {
+            SetCharacter(20);
+            SetActive(backgroundImage.gameObject, false);
+
+            if (charImage != null)
+            {
+                RectTransform rt = charImage.rectTransform;
+                charRtAnchoredTransform = rt.anchoredPosition;
+                charRtSizeDelta = rt.sizeDelta;
+                rt.anchoredPosition = new Vector2(0f, 500f);
+                rt.sizeDelta = new Vector2(100f, 100f);
+            }
+
+        }
+
+        if (node == scene9FifthNode && lineIndex == 0)
+            SetCharacter(38);
     }
 
     public void ApplySceneProgress(SceneProgress targetProgress)
@@ -866,7 +889,6 @@ public class SceneEvent : MonoBehaviour, IDialoguePanelAnimator
 
             case SceneProgress.Scene9:
                 SetBackground(7);
-                SetCharacter(15);
                 break;
 
             case SceneProgress.SceneHome:
@@ -876,22 +898,22 @@ public class SceneEvent : MonoBehaviour, IDialoguePanelAnimator
 
             case SceneProgress.SceneMarket:
                 SetBackground(12);
-                SetCharacter(28);
+                SetCharacter(29);
                 break;
 
             case SceneProgress.SceneGym:
                 SetBackground(8);
-                SetCharacter(21);
+                SetCharacter(22);
                 break;
 
             case SceneProgress.SceneOffice:
                 SetBackground(9);
-                SetCharacter(23);
+                SetCharacter(24);
                 break;
 
             case SceneProgress.SceneChurch:
                 SetBackground(10);
-                SetCharacter(25);
+                SetCharacter(26);
                 break;
         }
     }
@@ -1291,7 +1313,6 @@ public class SceneEvent : MonoBehaviour, IDialoguePanelAnimator
 
         Progress = SceneProgress.Scene9;
         SetBackground(7);
-        SetCharacter(15);
         TryStartDialogue(8);
     }
 }

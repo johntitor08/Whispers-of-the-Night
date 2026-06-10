@@ -26,11 +26,14 @@ MonoBehaviour:
   durationRounds: 3
   hasTicks: 1
   tickInterval: 2
-  tickDamage: -10
+  tickDamage: 0
+  tickHeal: 10
   statModifiers:
   - statType: 0
     amount: 5
     isPercentage: 0
+    isTemporary: 0
+    duration: 0
   canStack: 0
   maxStacks: 1
   refreshOnReapply: 1
