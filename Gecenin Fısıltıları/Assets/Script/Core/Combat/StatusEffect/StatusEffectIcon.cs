@@ -47,6 +47,10 @@ public class StatusEffectIcon : MonoBehaviour
             {
                 durationText.text = "∞";
             }
+            else if (effect.data.isRoundBased)
+            {
+                durationText.text = effect.remainingRounds.ToString();
+            }
             else
             {
                 durationText.text = Mathf.Ceil(effect.remainingDuration).ToString();
@@ -68,7 +72,13 @@ public class StatusEffectIcon : MonoBehaviour
 
         if (fillImage != null && !effect.data.isPermanent)
         {
-            float fillAmount = effect.remainingDuration / effect.data.duration;
+            float fillAmount;
+
+            if (effect.data.isRoundBased)
+                fillAmount = effect.data.durationRounds > 0 ? (float)effect.remainingRounds / effect.data.durationRounds : 0f;
+            else
+                fillAmount = effect.data.duration > 0f ? effect.remainingDuration / effect.data.duration : 0f;
+
             fillImage.fillAmount = fillAmount;
         }
     }
