@@ -16,7 +16,7 @@ MonoBehaviour:
   scenarioName: Defend the Village
   description: Help defend the village from goblin attacks
   thumbnail: {fileID: 0}
-  requiredLevel: 3
+  requiredLevel: 1
   requiredFlags: []
   prerequisiteScenarios: []
   introDialogue: {fileID: 0}
@@ -25,7 +25,7 @@ MonoBehaviour:
     stepDescription: Speak with the elder to learn more
     type: 0
     enemy: {fileID: 0}
-    dialogue: {fileID: 0}
+    dialogue: {fileID: 11400000, guid: 3600ca58235341643ad70b6c4b6627f6, type: 2}
     requiredItem: {fileID: 0}
     requiredQuantity: 0
     targetLocationTag: 
@@ -58,12 +58,12 @@ MonoBehaviour:
       m_PersistentCalls:
         m_Calls: []
   - stepName: Collect Goblin Ears
-    stepDescription: Collect 3 goblin ears as proof
+    stepDescription: Bring a goblin ear as proof
     type: 2
     enemy: {fileID: 0}
     dialogue: {fileID: 0}
-    requiredItem: {fileID: 0}
-    requiredQuantity: 3
+    requiredItem: {fileID: 11400000, guid: 8adfcf5ec71e18141851500fe76225e9, type: 2}
+    requiredQuantity: 1
     targetLocationTag: 
     waitDuration: 0
     onStepStart:

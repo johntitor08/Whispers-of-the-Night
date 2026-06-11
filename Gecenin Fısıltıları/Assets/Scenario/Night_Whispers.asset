@@ -1,0 +1,86 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 2efd13eca358f8447bfcbfc1e0566171, type: 3}
+  m_Name: Night_Whispers
+  m_EditorClassIdentifier: Assembly-CSharp::ScenarioData
+  scenarioID: night_whispers_01
+  scenarioName: Whispers at the Well
+  description: Something whispers from the old well after dark. Mirel the lamplighter
+    wants to know what.
+  thumbnail: {fileID: 0}
+  requiredLevel: 1
+  requiredFlags: []
+  prerequisiteScenarios: []
+  introDialogue: {fileID: 0}
+  steps:
+  - stepName: nw_listen
+    stepDescription: Listen at the well with Mirel
+    type: 0
+    enemy: {fileID: 0}
+    dialogue: {fileID: 11400000, guid: b8bdbafb5ba083d4989f4143768076c0, type: 2}
+    requiredItem: {fileID: 0}
+    requiredQuantity: 1
+    targetLocationTag: 
+    waitDuration: 5
+    onStepStart:
+      m_PersistentCalls:
+        m_Calls: []
+    onStepComplete:
+      m_PersistentCalls:
+        m_Calls: []
+    onCustomStepEvent:
+      m_PersistentCalls:
+        m_Calls: []
+  - stepName: nw_shade
+    stepDescription: Destroy what climbs out
+    type: 1
+    enemy: {fileID: 11400000, guid: 3a1fb2c5b17c6f74aa3a8ea237f72ee3, type: 2}
+    dialogue: {fileID: 0}
+    requiredItem: {fileID: 0}
+    requiredQuantity: 1
+    targetLocationTag: 
+    waitDuration: 5
+    onStepStart:
+      m_PersistentCalls:
+        m_Calls: []
+    onStepComplete:
+      m_PersistentCalls:
+        m_Calls: []
+    onCustomStepEvent:
+      m_PersistentCalls:
+        m_Calls: []
+  - stepName: nw_report
+    stepDescription: Tell Mirel what you found
+    type: 0
+    enemy: {fileID: 0}
+    dialogue: {fileID: 11400000, guid: ce8f517902441444297c8cd897edfb47, type: 2}
+    requiredItem: {fileID: 0}
+    requiredQuantity: 1
+    targetLocationTag: 
+    waitDuration: 5
+    onStepStart:
+      m_PersistentCalls:
+        m_Calls: []
+    onStepComplete:
+      m_PersistentCalls:
+        m_Calls: []
+    onCustomStepEvent:
+      m_PersistentCalls:
+        m_Calls: []
+  outroDialogue: {fileID: 0}
+  experienceReward: 0
+  currencyRewards: []
+  itemRewards: []
+  flagsToSet:
+  - night_whispers_done
+  canFail: 0
+  failureDialogue: {fileID: 0}
