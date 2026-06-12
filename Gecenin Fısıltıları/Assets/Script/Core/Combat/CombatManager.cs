@@ -42,9 +42,7 @@ public class CombatManager : MonoBehaviour
     public float critDamageMultiplier = 1.5f;
     public int maxDefenseBonus = 50;
     public int defenseDecayPerTurn = 2;
-    [Tooltip("Defense mitigation softcap divisor — higher = weaker defense")]
-    public float defenseSoftcap = 100f;
-    [Tooltip("Maximum damage reduction from defense (0–1)")]
+    public float defenseSoftcap = 150f;
     [Range(0f, 1f)]
     public float maxDamageReduction = 0.75f;
 
