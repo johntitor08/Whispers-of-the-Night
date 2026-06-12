@@ -169,9 +169,11 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::TimePhaseManager
   currentPhase: 0
-  autoProgress: 1
+  autoProgress: 0
   phaseDuration: 300
   timeScale: 1
+  advanceOnScenarioSteps: 1
+  stepsPerPhase: 2
   changeScreenColor: 1
   mainCamera: {fileID: 2128820643}
   nextPhaseButton: {fileID: 770706464}

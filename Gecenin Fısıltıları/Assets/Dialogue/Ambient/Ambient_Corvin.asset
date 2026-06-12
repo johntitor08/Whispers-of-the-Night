@@ -1,0 +1,59 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 257aab9c1de644b44b541cd796bb81f9, type: 3}
+  m_Name: Ambient_Corvin
+  m_EditorClassIdentifier: Assembly-CSharp::AmbientDialoguePool
+  speakerName: Corvin
+  speakerPortrait: {fileID: 0}
+  speakerNameColor: {r: 1, g: 0.8431373, b: 0, a: 1}
+  lines:
+  - text: Everything's for sale in Ashenveil. Especially the things that shouldn't
+      be.
+    requiredFlags: []
+    forbiddenFlags: []
+    minDay: 1
+    maxDay: 0
+    allowedPhases: 
+    weight: 1
+  - text: Heard the farms east of the wall emptied overnight. Bad for trade. Worse
+      for farmers.
+    requiredFlags: []
+    forbiddenFlags: []
+    minDay: 2
+    maxDay: 0
+    allowedPhases: 
+    weight: 1
+  - text: My debts are my business. Unless you're paying them.
+    requiredFlags: []
+    forbiddenFlags:
+    - corvin_debt_settled
+    minDay: 1
+    maxDay: 0
+    allowedPhases: 
+    weight: 1
+  - text: Ledger's clean between us. Feels strange, honestly.
+    requiredFlags:
+    - corvin_debt_settled
+    forbiddenFlags: []
+    minDay: 1
+    maxDay: 0
+    allowedPhases: 
+    weight: 1
+  - text: With Voss gone the buyers got quieter. Quieter isn't the same as gone.
+    requiredFlags:
+    - voss_defeated_clean
+    forbiddenFlags: []
+    minDay: 1
+    maxDay: 0
+    allowedPhases: 
+    weight: 1
+  fallbackLine: Busy. Come back with coin or news.

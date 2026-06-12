@@ -1,0 +1,64 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 257aab9c1de644b44b541cd796bb81f9, type: 3}
+  m_Name: Ambient_Aslude
+  m_EditorClassIdentifier: Assembly-CSharp::AmbientDialoguePool
+  speakerName: Aslude
+  speakerPortrait: {fileID: 0}
+  speakerNameColor: {r: 1, g: 0.8431373, b: 0, a: 1}
+  lines:
+  - text: Don't stand where the light pools. Habits like that get expensive.
+    requiredFlags: []
+    forbiddenFlags: []
+    minDay: 1
+    maxDay: 0
+    allowedPhases: 
+    weight: 1
+  - text: The Shadow Garden doesn't recruit. It collects. There's a difference.
+    requiredFlags: []
+    forbiddenFlags: []
+    minDay: 1
+    maxDay: 0
+    allowedPhases: 
+    weight: 1
+  - text: "Word travels \u2014 someone's been asking about the western wall."
+    requiredFlags: []
+    forbiddenFlags: []
+    minDay: 2
+    maxDay: 0
+    allowedPhases: 
+    weight: 1
+  - text: Voss returns when the third day turns. Be somewhere useful.
+    requiredFlags:
+    - voss_returns_day3_known
+    forbiddenFlags:
+    - voss_defeated_clean
+    minDay: 1
+    maxDay: 0
+    allowedPhases: 
+    weight: 1
+  - text: You cut him down clean. The Garden noticed. Everyone noticed.
+    requiredFlags:
+    - voss_defeated_clean
+    forbiddenFlags: []
+    minDay: 1
+    maxDay: 0
+    allowedPhases: 
+    weight: 1
+  - text: Mornings are for watching. Evenings are for moving.
+    requiredFlags: []
+    forbiddenFlags: []
+    minDay: 1
+    maxDay: 0
+    allowedPhases: 0000000002000000
+    weight: 1
+  fallbackLine: Hm. You're still here.
