@@ -43,7 +43,7 @@ public class CombatManager : MonoBehaviour
     public int maxDefenseBonus = 50;
     public int defenseDecayPerTurn = 2;
     [Tooltip("Defense mitigation softcap divisor — higher = weaker defense")]
-    public float defenseSoftcap = 100f;
+    public float defenseSoftcap = 150f;
     [Tooltip("Maximum damage reduction from defense (0–1)")]
     [Range(0f, 1f)]
     public float maxDamageReduction = 0.75f;
@@ -52,7 +52,7 @@ public class CombatManager : MonoBehaviour
     [Tooltip("Base flee success chance (0–1)")]
     [Range(0f, 1f)]
     public float baseFleeChance = 0.3f;
-    public float fleeSpeedScaling = 0.005f;
+    public float fleeSpeedScaling = 0.002f;
     public int fleeEnergyGain = 20;
     private Coroutine fleeCoroutine;
 
