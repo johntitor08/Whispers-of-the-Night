@@ -67,6 +67,10 @@ public class SceneEvent : MonoBehaviour, IDialoguePanelAnimator
     public Image charImage;
     public Sprite[] chars;
 
+    [Header("Dialogue Character Layout")]
+    public Vector2 dialogueCharacterPosition = new(0f, 0f);
+    public Vector2 dialogueCharacterSize = new(1080f, 1080f);
+
     [Header("Dialogues")]
     public DialogueNode[] sceneStartDialogueNodes;
     public DialogueNode scene9SecondNode;
@@ -739,8 +743,30 @@ public class SceneEvent : MonoBehaviour, IDialoguePanelAnimator
             charImage.gameObject.SetActive(true);
 
             if (node != null && node.characterImage != null)
+            {
                 charImage.sprite = node.characterImage;
+                ApplyDialogueCharacterLayout();
+            }
+            else
+            {
+                charImage.preserveAspect = false;
+            }
         }
+    }
+
+    void ApplyDialogueCharacterLayout()
+    {
+        if (charImage == null)
+            return;
+
+        charImage.preserveAspect = true;
+        RectTransform rt = charImage.rectTransform;
+        rt.anchorMin = new Vector2(0.5f, 0f);
+        rt.anchorMax = new Vector2(0.5f, 0f);
+        rt.pivot = new Vector2(0.5f, 0f);
+        rt.localScale = Vector3.one;
+        rt.anchoredPosition = dialogueCharacterPosition;
+        rt.sizeDelta = dialogueCharacterSize;
     }
 
     bool IsInDialogue() => DialogueManager.Instance != null && DialogueManager.Instance.IsInDialogue();
