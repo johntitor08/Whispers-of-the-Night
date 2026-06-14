@@ -16,11 +16,12 @@ MonoBehaviour:
   speakerPortrait: {fileID: 0}
   speakerNameColor: {r: 1, g: 0.92156863, b: 0.015686275, a: 1}
   lines:
-  - "Voss doesn't destroy what he takes. He collects it. People, mostly \u2014 folded into contracts and shelved."
-  - "There's a garden of shadows where he keeps them breathing."
-  - "The Guardian's debt is this: get them out before the ledger closes."
+  - "Voss doesn't destroy what he takes. He collects it. People, mostly \u2014 folded
+    into contracts and shelved."
+  - There's a garden of shadows where he keeps them breathing.
+  - 'The Guardian''s debt is this: get them out before the ledger closes.'
   choices:
-  - choiceText: "Where's the garden?"
+  - choiceText: Where's the garden?
     nextNode: {fileID: 11400000, guid: 26144da03600423a999625c6ed48c28e, type: 2}
     requiresItem: 0
     requiredItem: {fileID: 0}
@@ -31,7 +32,7 @@ MonoBehaviour:
     requiredCurrency: 0
     requiredCurrencyAmount: 0
     requiresFlag: 0
-    requiredFlag:
+    requiredFlag: 
     consumeItem: 0
     setFlag: 0
     flagToSet: 
@@ -41,7 +42,7 @@ MonoBehaviour:
     experienceReward: 0
     choiceColor: {r: 0, g: 0, b: 0, a: 1}
     isDisabledChoice: 0
-  - choiceText: "Why me?"
+  - choiceText: Why me?
     nextNode: {fileID: 11400000, guid: d56761025a774cceb61ada5b3713b5e9, type: 2}
     requiresItem: 0
     requiredItem: {fileID: 0}
@@ -52,7 +53,7 @@ MonoBehaviour:
     requiredCurrency: 0
     requiredCurrencyAmount: 0
     requiresFlag: 0
-    requiredFlag:
+    requiredFlag: 
     consumeItem: 0
     setFlag: 0
     flagToSet: 
@@ -72,7 +73,9 @@ MonoBehaviour:
       m_Calls: []
   changeCameraOnEnter: 0
   cameraTargetTag: MainCamera
+  characterImage: {fileID: 21300000, guid: a47323adc058c3945b214d83048e7157, type: 3}
   backgroundImage: {fileID: 21300000, guid: aafe7073336d29040bdfc4b607bd3e93, type: 3}
   fadeToBlack: 0
   sceneContext: 9
+  flagsToSetOnExit: []
   isFinalNode: 0

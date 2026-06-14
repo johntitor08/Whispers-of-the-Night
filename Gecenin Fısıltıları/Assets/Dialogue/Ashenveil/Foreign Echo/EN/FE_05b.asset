@@ -16,9 +16,9 @@ MonoBehaviour:
   speakerPortrait: {fileID: 0}
   speakerNameColor: {r: 1, g: 0.92156863, b: 0.015686275, a: 1}
   lines:
-  - "Done. When the Awamori come, you'll see them first."
+  - Done. When the Awamori come, you'll see them first.
   choices:
-  - choiceText: "Good."
+  - choiceText: Good.
     nextNode: {fileID: 0}
     requiresItem: 0
     requiredItem: {fileID: 0}
@@ -29,7 +29,7 @@ MonoBehaviour:
     requiredCurrency: 0
     requiredCurrencyAmount: 0
     requiresFlag: 0
-    requiredFlag:
+    requiredFlag: 
     consumeItem: 0
     setFlag: 1
     flagToSet: awamori_incoming_known
@@ -49,7 +49,9 @@ MonoBehaviour:
       m_Calls: []
   changeCameraOnEnter: 0
   cameraTargetTag: MainCamera
-  backgroundImage: {fileID: 21300000, guid: 4e47f46661cd936448c7e455d8c325aa, type: 3}
+  characterImage: {fileID: 21300000, guid: 7180c3ade59966d4baa8d3ab9321fa13, type: 3}
+  backgroundImage: {fileID: 21300000, guid: 65c940060b9165b40a776127369ff818, type: 3}
   fadeToBlack: 0
   sceneContext: 0
+  flagsToSetOnExit: []
   isFinalNode: 0

@@ -13,13 +13,18 @@ MonoBehaviour:
   m_Name: RS_Shrine
   m_EditorClassIdentifier: Assembly-CSharp::DialogueNode
   speakerName: Templeborn Record
-  speakerNameColor: {r: 0.78, g: 0.8, b: 0.85, a: 1}
   speakerPortrait: {fileID: 0}
+  speakerNameColor: {r: 0.78, g: 0.8, b: 0.85, a: 1}
   lines:
-  - "(Seventh night. The sky over Ashenveil was not red anymore — it was bleeding. Even the night had opened a vein.)"
-  - "(The towers stood empty. Wind dragged torn banners between them and rattled the chains. The city was not a city now. It was a grave that had forgotten to close.)"
-  - "(And through it, one figure kept walking. Red hair heavy with rain. A spear in her hand, its tip weeping black. Where she stepped, broken glass cracked and the shadows drew back from her.)"
-  - "(They no longer called her by her name. They called her the Red Saint. Because on the night the war began, everyone died. And she did not.)"
+  - "(Seventh night. The sky over Ashenveil was not red anymore \u2014 it was bleeding.
+    Even the night had opened a vein.)"
+  - (The towers stood empty. Wind dragged torn banners between them and rattled the
+    chains. The city was not a city now. It was a grave that had forgotten to close.)
+  - (And through it, one figure kept walking. Red hair heavy with rain. A spear in
+    her hand, its tip weeping black. Where she stepped, broken glass cracked and
+    the shadows drew back from her.)
+  - (They no longer called her by her name. They called her the Red Saint. Because
+    on the night the war began, everyone died. And she did not.)
   choices: []
   autoAdvance: 0
   autoAdvanceDelay: 3
@@ -29,10 +34,11 @@ MonoBehaviour:
   onExit:
     m_PersistentCalls:
       m_Calls: []
-  flagsToSetOnExit: []
   changeCameraOnEnter: 0
   cameraTargetTag: MainCamera
-  backgroundImage: {fileID: 2839440364188827614, guid: 23c09acdf69f7084e9bf644b2771f59c, type: 3}
+  characterImage: {fileID: 0}
+  backgroundImage: {fileID: 21300000, guid: 1a8f72384465ab84c9c69ba7a7267597, type: 3}
   fadeToBlack: 0
   sceneContext: 0
+  flagsToSetOnExit: []
   isFinalNode: 1

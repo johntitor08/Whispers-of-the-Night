@@ -16,11 +16,11 @@ MonoBehaviour:
   speakerPortrait: {fileID: 0}
   speakerNameColor: {r: 1, g: 0.92156863, b: 0.015686275, a: 1}
   lines:
-  - "The Echo-of-the-Wall has watched you since the gate."
+  - The Echo-of-the-Wall has watched you since the gate.
   - "We can offer you a token \u2014 it opens doors Voss believes are closed."
-  - "Nothing's free, of course. We'll want what you find."
+  - Nothing's free, of course. We'll want what you find.
   choices:
-  - choiceText: "Take the token."
+  - choiceText: Take the token.
     nextNode: {fileID: 11400000, guid: 9fb7b6d346f140889851c3be961e6db9, type: 2}
     requiresItem: 0
     requiredItem: {fileID: 0}
@@ -31,7 +31,7 @@ MonoBehaviour:
     requiredCurrency: 0
     requiredCurrencyAmount: 0
     requiresFlag: 0
-    requiredFlag:
+    requiredFlag: 
     consumeItem: 0
     setFlag: 1
     flagToSet: bound_archivist_eow_token
@@ -41,7 +41,7 @@ MonoBehaviour:
     experienceReward: 0
     choiceColor: {r: 0, g: 0, b: 0, a: 1}
     isDisabledChoice: 0
-  - choiceText: "I work alone."
+  - choiceText: I work alone.
     nextNode: {fileID: 0}
     requiresItem: 0
     requiredItem: {fileID: 0}
@@ -52,7 +52,7 @@ MonoBehaviour:
     requiredCurrency: 0
     requiredCurrencyAmount: 0
     requiresFlag: 0
-    requiredFlag:
+    requiredFlag: 
     consumeItem: 0
     setFlag: 1
     flagToSet: eow_watching
@@ -72,7 +72,9 @@ MonoBehaviour:
       m_Calls: []
   changeCameraOnEnter: 0
   cameraTargetTag: MainCamera
+  characterImage: {fileID: 21300000, guid: d743e301b79da7b4093b8a6e36b28e89, type: 3}
   backgroundImage: {fileID: 21300000, guid: 164606fd92b21ee42b1f277a15a752f9, type: 3}
   fadeToBlack: 0
   sceneContext: 0
+  flagsToSetOnExit: []
   isFinalNode: 0

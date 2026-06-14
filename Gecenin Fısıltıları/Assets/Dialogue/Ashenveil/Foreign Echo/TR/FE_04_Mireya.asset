@@ -16,8 +16,10 @@ MonoBehaviour:
   speakerPortrait: {fileID: 0}
   speakerNameColor: {r: 1, g: 0.92156863, b: 0.015686275, a: 1}
   lines:
-  - "Bat\u0131 mahallesine mi gidiyorsun? Sinsiler oray\u0131 bir d\u00f6ng\u00fcyle devriye gezer."
-  - "Al \u2014 zamanlamalar\u0131. Her d\u00f6ng\u00fcde k\u0131rk saniye karanl\u0131k. Onu kullan."
+  - "Bat\u0131 mahallesine mi gidiyorsun? Sinsiler oray\u0131 bir d\xF6ng\xFCyle
+    devriye gezer."
+  - "Al \u2014 zamanlamalar\u0131. Her d\xF6ng\xFCde k\u0131rk saniye karanl\u0131k.
+    Onu kullan."
   choices:
   - choiceText: "Minnettar\u0131m."
     nextNode: {fileID: 0}
@@ -30,7 +32,7 @@ MonoBehaviour:
     requiredCurrency: 0
     requiredCurrencyAmount: 0
     requiresFlag: 0
-    requiredFlag:
+    requiredFlag: 
     consumeItem: 0
     setFlag: 1
     flagToSet: lurker_patrol_data
@@ -50,7 +52,9 @@ MonoBehaviour:
       m_Calls: []
   changeCameraOnEnter: 0
   cameraTargetTag: MainCamera
+  characterImage: {fileID: 21300000, guid: 5c5f1eaa5a7f8c44fb94636401565510, type: 3}
   backgroundImage: {fileID: 21300000, guid: 4e47f46661cd936448c7e455d8c325aa, type: 3}
   fadeToBlack: 0
   sceneContext: 0
+  flagsToSetOnExit: []
   isFinalNode: 0

@@ -17,10 +17,11 @@ MonoBehaviour:
   speakerNameColor: {r: 1, g: 0.92156863, b: 0.015686275, a: 1}
   lines:
   - "The envoy carried this. Sealed in the founder's own mark \u2014 Eulogy's mark."
-  - "That's impossible. Eulogy has been dead three hundred years."
-  - "Whatever the Hollow Court is, {playerName}, it remembers the man who built this town. And it's coming home."
+  - That's impossible. Eulogy has been dead three hundred years.
+  - Whatever the Hollow Court is, {playerName}, it remembers the man who built this
+    town. And it's coming home.
   choices:
-  - choiceText: "Then we'll be ready."
+  - choiceText: Then we'll be ready.
     nextNode: {fileID: 11400000, guid: 6bb53eab85f9451dbd856e06cf9f8419, type: 2}
     requiresItem: 0
     requiredItem: {fileID: 0}
@@ -31,7 +32,7 @@ MonoBehaviour:
     requiredCurrency: 0
     requiredCurrencyAmount: 0
     requiresFlag: 0
-    requiredFlag:
+    requiredFlag: 
     consumeItem: 0
     setFlag: 1
     flagToSet: eulogy_secret_known
@@ -41,7 +42,7 @@ MonoBehaviour:
     experienceReward: 0
     choiceColor: {r: 0, g: 0, b: 0, a: 1}
     isDisabledChoice: 0
-  - choiceText: "Let it come."
+  - choiceText: Let it come.
     nextNode: {fileID: 11400000, guid: 6bb53eab85f9451dbd856e06cf9f8419, type: 2}
     requiresItem: 0
     requiredItem: {fileID: 0}
@@ -52,7 +53,7 @@ MonoBehaviour:
     requiredCurrency: 0
     requiredCurrencyAmount: 0
     requiresFlag: 0
-    requiredFlag:
+    requiredFlag: 
     consumeItem: 0
     setFlag: 0
     flagToSet: 
@@ -72,7 +73,9 @@ MonoBehaviour:
       m_Calls: []
   changeCameraOnEnter: 0
   cameraTargetTag: MainCamera
+  characterImage: {fileID: 21300000, guid: a47323adc058c3945b214d83048e7157, type: 3}
   backgroundImage: {fileID: -2090845336910408039, guid: 5b067fb0d03e72d4fb7ccf0bc42b8379, type: 3}
   fadeToBlack: 0
   sceneContext: 5
+  flagsToSetOnExit: []
   isFinalNode: 0

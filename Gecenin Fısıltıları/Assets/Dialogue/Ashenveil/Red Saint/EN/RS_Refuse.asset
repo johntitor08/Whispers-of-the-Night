@@ -13,12 +13,14 @@ MonoBehaviour:
   m_Name: RS_Refuse
   m_EditorClassIdentifier: Assembly-CSharp::DialogueNode
   speakerName: The Red Saint
-  speakerNameColor: {r: 0.72, g: 0.07, b: 0.07, a: 1}
   speakerPortrait: {fileID: 0}
+  speakerNameColor: {r: 0.72, g: 0.07, b: 0.07, a: 1}
   lines:
-  - "\"Keep your clean ledger. This door is mine.\""
-  - "(She raised the spear. Far off across the dead city, the dark host opened its eyes — one by one, a thousand cold lights waking in the ruins.)"
-  - "(And for the first time in seven days, the red moon overhead began, slowly, to move.)"
+  - '"Keep your clean ledger. This door is mine."'
+  - "(She raised the spear. Far off across the dead city, the dark host opened its
+    eyes \u2014 one by one, a thousand cold lights waking in the ruins.)"
+  - (And for the first time in seven days, the red moon overhead began, slowly, to
+    move.)
   choices: []
   autoAdvance: 0
   autoAdvanceDelay: 3
@@ -28,10 +30,11 @@ MonoBehaviour:
   onExit:
     m_PersistentCalls:
       m_Calls: []
-  flagsToSetOnExit: []
   changeCameraOnEnter: 0
   cameraTargetTag: MainCamera
-  backgroundImage: {fileID: 21300000, guid: 2b186fe1ef535244e96297e64bc4ff8a, type: 3}
+  characterImage: {fileID: 21300000, guid: 70e16d318067dfa458140aae2420b762, type: 3}
+  backgroundImage: {fileID: 21300000, guid: 3307defffcebf4d449e14aad2e2fdbc6, type: 3}
   fadeToBlack: 0
   sceneContext: 0
+  flagsToSetOnExit: []
   isFinalNode: 1

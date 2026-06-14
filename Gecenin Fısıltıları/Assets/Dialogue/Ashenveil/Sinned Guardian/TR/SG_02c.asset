@@ -16,9 +16,10 @@ MonoBehaviour:
   speakerPortrait: {fileID: 0}
   speakerNameColor: {r: 1, g: 0.92156863, b: 0.015686275, a: 1}
   lines:
-  - "\u00c7\u00fcnk\u00fc hen\u00fcz hi\u00e7bir borcun yok. Voss, yapmad\u0131\u011f\u0131n bir borca fiyat bi\u00e7emez."
+  - "\xC7\xFCnk\xFC hen\xFCz hi\xE7bir borcun yok. Voss, yapmad\u0131\u011F\u0131n
+    bir borca fiyat bi\xE7emez."
   choices:
-  - choiceText: "\u00d6yleyse b\u00f6yle tutar\u0131m."
+  - choiceText: "\xD6yleyse b\xF6yle tutar\u0131m."
     nextNode: {fileID: 0}
     requiresItem: 0
     requiredItem: {fileID: 0}
@@ -29,7 +30,7 @@ MonoBehaviour:
     requiredCurrency: 0
     requiredCurrencyAmount: 0
     requiresFlag: 0
-    requiredFlag:
+    requiredFlag: 
     consumeItem: 0
     setFlag: 1
     flagToSet: voss_collects_not_destroys_known
@@ -49,7 +50,9 @@ MonoBehaviour:
       m_Calls: []
   changeCameraOnEnter: 0
   cameraTargetTag: MainCamera
+  characterImage: {fileID: 21300000, guid: a47323adc058c3945b214d83048e7157, type: 3}
   backgroundImage: {fileID: 21300000, guid: aafe7073336d29040bdfc4b607bd3e93, type: 3}
   fadeToBlack: 0
   sceneContext: 9
+  flagsToSetOnExit: []
   isFinalNode: 0

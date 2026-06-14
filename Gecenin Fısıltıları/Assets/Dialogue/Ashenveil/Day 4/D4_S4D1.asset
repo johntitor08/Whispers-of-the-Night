@@ -16,11 +16,13 @@ MonoBehaviour:
   speakerPortrait: {fileID: 0}
   speakerNameColor: {r: 1, g: 0.92156863, b: 0.015686275, a: 1}
   lines:
-  - "(A figure in grey waits at the western gate, flanked by raiders that don't quite cast shadows.)"
-  - "\"You closed Voss's ledger. Careless. His debts pass to the Court now \u2014 and so do yours.\""
-  - "\"Stand aside, hunter, or be the first line item of a new account.\""
+  - (A figure in grey waits at the western gate, flanked by raiders that don't quite
+    cast shadows.)
+  - "\"You closed Voss's ledger. Careless. His debts pass to the Court now \u2014
+    and so do yours.\""
+  - '"Stand aside, hunter, or be the first line item of a new account."'
   choices:
-  - choiceText: "Ashenveil pays nothing."
+  - choiceText: Ashenveil pays nothing.
     nextNode: {fileID: 11400000, guid: 891ce9a18f8b48ebbe64baed6acbfd32, type: 2}
     requiresItem: 0
     requiredItem: {fileID: 0}
@@ -31,7 +33,7 @@ MonoBehaviour:
     requiredCurrency: 0
     requiredCurrencyAmount: 0
     requiresFlag: 0
-    requiredFlag:
+    requiredFlag: 
     consumeItem: 0
     setFlag: 1
     flagToSet: refused_hollow_court
@@ -41,7 +43,7 @@ MonoBehaviour:
     experienceReward: 0
     choiceColor: {r: 0, g: 0, b: 0, a: 1}
     isDisabledChoice: 0
-  - choiceText: "Who are you?"
+  - choiceText: Who are you?
     nextNode: {fileID: 11400000, guid: 891ce9a18f8b48ebbe64baed6acbfd32, type: 2}
     requiresItem: 0
     requiredItem: {fileID: 0}
@@ -52,7 +54,7 @@ MonoBehaviour:
     requiredCurrency: 0
     requiredCurrencyAmount: 0
     requiresFlag: 0
-    requiredFlag:
+    requiredFlag: 
     consumeItem: 0
     setFlag: 0
     flagToSet: 
@@ -72,7 +74,9 @@ MonoBehaviour:
       m_Calls: []
   changeCameraOnEnter: 0
   cameraTargetTag: MainCamera
+  characterImage: {fileID: 21300000, guid: 04bf067e34367964199f3ad635d46e99, type: 3}
   backgroundImage: {fileID: 21300000, guid: 2b186fe1ef535244e96297e64bc4ff8a, type: 3}
   fadeToBlack: 0
   sceneContext: 3
+  flagsToSetOnExit: []
   isFinalNode: 0

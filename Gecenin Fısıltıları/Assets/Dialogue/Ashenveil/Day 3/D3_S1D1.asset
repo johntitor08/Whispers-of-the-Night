@@ -16,11 +16,11 @@ MonoBehaviour:
   speakerPortrait: {fileID: 4637311792522910052, guid: 2ea562271e1428e4cb64a83cc25a5dd7, type: 3}
   speakerNameColor: {r: 1, g: 0.92156863, b: 0.015686275, a: 1}
   lines:
-  - "You're already dressed. You didn't sleep, did you?"
-  - "Don't answer. I know that face. It's the face from the contract."
+  - You're already dressed. You didn't sleep, did you?
+  - Don't answer. I know that face. It's the face from the contract.
   - "Whatever Voss wrote, {playerName} \u2014 I'm coming west with you. Don't argue."
   choices:
-  - choiceText: "I won't argue."
+  - choiceText: I won't argue.
     nextNode: {fileID: 11400000, guid: d12ea188ab914f9285251394678e7acc, type: 2}
     requiresItem: 0
     requiredItem: {fileID: 0}
@@ -31,7 +31,7 @@ MonoBehaviour:
     requiredCurrency: 0
     requiredCurrencyAmount: 0
     requiresFlag: 0
-    requiredFlag:
+    requiredFlag: 
     consumeItem: 0
     setFlag: 1
     flagToSet: day3_started
@@ -41,7 +41,7 @@ MonoBehaviour:
     experienceReward: 0
     choiceColor: {r: 0, g: 0, b: 0, a: 1}
     isDisabledChoice: 0
-  - choiceText: "It's too dangerous."
+  - choiceText: It's too dangerous.
     nextNode: {fileID: 11400000, guid: d12ea188ab914f9285251394678e7acc, type: 2}
     requiresItem: 0
     requiredItem: {fileID: 0}
@@ -52,7 +52,7 @@ MonoBehaviour:
     requiredCurrency: 0
     requiredCurrencyAmount: 0
     requiresFlag: 0
-    requiredFlag:
+    requiredFlag: 
     consumeItem: 0
     setFlag: 0
     flagToSet: 
@@ -72,8 +72,9 @@ MonoBehaviour:
       m_Calls: []
   changeCameraOnEnter: 0
   cameraTargetTag: MainCamera
-  characterImage: {fileID: 4637311792522910052, guid: 2ea562271e1428e4cb64a83cc25a5dd7, type: 3}
+  characterImage: {fileID: 21300000, guid: b93bb217e705f6e40bce2fc5f16f8dbb, type: 3}
   backgroundImage: {fileID: 21300000, guid: 0d9bae85dfd61d7499aa17a25d279d8b, type: 3}
   fadeToBlack: 0
   sceneContext: 0
+  flagsToSetOnExit: []
   isFinalNode: 0

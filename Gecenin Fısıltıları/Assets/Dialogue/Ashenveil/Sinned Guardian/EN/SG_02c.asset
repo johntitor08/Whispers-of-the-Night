@@ -16,9 +16,9 @@ MonoBehaviour:
   speakerPortrait: {fileID: 0}
   speakerNameColor: {r: 1, g: 0.92156863, b: 0.015686275, a: 1}
   lines:
-  - "Because you owe nothing yet. Voss can't price a debt you haven't made."
+  - Because you owe nothing yet. Voss can't price a debt you haven't made.
   choices:
-  - choiceText: "Then I'll keep it that way."
+  - choiceText: Then I'll keep it that way.
     nextNode: {fileID: 0}
     requiresItem: 0
     requiredItem: {fileID: 0}
@@ -29,7 +29,7 @@ MonoBehaviour:
     requiredCurrency: 0
     requiredCurrencyAmount: 0
     requiresFlag: 0
-    requiredFlag:
+    requiredFlag: 
     consumeItem: 0
     setFlag: 1
     flagToSet: voss_collects_not_destroys_known
@@ -49,7 +49,9 @@ MonoBehaviour:
       m_Calls: []
   changeCameraOnEnter: 0
   cameraTargetTag: MainCamera
+  characterImage: {fileID: 21300000, guid: a47323adc058c3945b214d83048e7157, type: 3}
   backgroundImage: {fileID: 21300000, guid: aafe7073336d29040bdfc4b607bd3e93, type: 3}
   fadeToBlack: 0
   sceneContext: 9
+  flagsToSetOnExit: []
   isFinalNode: 0

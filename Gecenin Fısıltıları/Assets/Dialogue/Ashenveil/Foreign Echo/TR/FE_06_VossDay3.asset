@@ -16,9 +16,11 @@ MonoBehaviour:
   speakerPortrait: {fileID: 0}
   speakerNameColor: {r: 1, g: 0.92156863, b: 0.015686275, a: 1}
   lines:
-  - "{playerName}. A\u00e7amad\u0131\u011f\u0131m o tek kap\u0131y\u0131 buldun."
-  - "D\u00fcr\u00fcst olaca\u011f\u0131m \u2014 burada bana bir \u015feye mal olmaz: o odan\u0131n i\u00e7indekini izleyemiyorum."
-  - "Gitmen gerekiyorsa gir. Ama kendin olarak \u00e7\u0131k ve frekans\u0131n\u0131 fazla soluma."
+  - "{playerName}. A\xE7amad\u0131\u011F\u0131m o tek kap\u0131y\u0131 buldun."
+  - "D\xFCr\xFCst olaca\u011F\u0131m \u2014 burada bana bir \u015Feye mal olmaz:
+    o odan\u0131n i\xE7indekini izleyemiyorum."
+  - "Gitmen gerekiyorsa gir. Ama kendin olarak \xE7\u0131k ve frekans\u0131n\u0131
+    fazla soluma."
   choices:
   - choiceText: "Beni neden uyar\u0131yorsun?"
     nextNode: {fileID: 11400000, guid: 21f34cc5a8e14219b5e4d0c3b2d8c42c, type: 2}
@@ -31,7 +33,7 @@ MonoBehaviour:
     requiredCurrency: 0
     requiredCurrencyAmount: 0
     requiresFlag: 0
-    requiredFlag:
+    requiredFlag: 
     consumeItem: 0
     setFlag: 0
     flagToSet: 
@@ -51,7 +53,9 @@ MonoBehaviour:
       m_Calls: []
   changeCameraOnEnter: 0
   cameraTargetTag: MainCamera
+  characterImage: {fileID: 21300000, guid: 5d4a050c9a97e654cb8b1a70d16695c0, type: 3}
   backgroundImage: {fileID: 21300000, guid: 2b186fe1ef535244e96297e64bc4ff8a, type: 3}
   fadeToBlack: 0
   sceneContext: 0
+  flagsToSetOnExit: []
   isFinalNode: 0

@@ -16,8 +16,9 @@ MonoBehaviour:
   speakerPortrait: {fileID: 0}
   speakerNameColor: {r: 1, g: 0.92156863, b: 0.015686275, a: 1}
   lines:
-  - "The taken are waking in the carts. Dazed, but breathing. You did it cleanly, {playerName}."
-  - "Brahma's old reversal held. The first one in this town's history to."
+  - The taken are waking in the carts. Dazed, but breathing. You did it cleanly,
+    {playerName}.
+  - Brahma's old reversal held. The first one in this town's history to.
   choices: []
   autoAdvance: 0
   autoAdvanceDelay: 3
@@ -29,7 +30,9 @@ MonoBehaviour:
       m_Calls: []
   changeCameraOnEnter: 0
   cameraTargetTag: MainCamera
+  characterImage: {fileID: 21300000, guid: a47323adc058c3945b214d83048e7157, type: 3}
   backgroundImage: {fileID: 21300000, guid: 2b186fe1ef535244e96297e64bc4ff8a, type: 3}
   fadeToBlack: 0
   sceneContext: 5
+  flagsToSetOnExit: []
   isFinalNode: 1

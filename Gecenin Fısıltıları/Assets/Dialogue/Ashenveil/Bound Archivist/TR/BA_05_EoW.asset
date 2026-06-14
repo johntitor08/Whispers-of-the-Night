@@ -17,10 +17,11 @@ MonoBehaviour:
   speakerNameColor: {r: 1, g: 0.92156863, b: 0.015686275, a: 1}
   lines:
   - "Duvar\u0131n Yank\u0131s\u0131 kap\u0131dan beri seni izliyor."
-  - "Sana bir al\u00e2met sunabiliriz \u2014 Voss'un kapal\u0131 sand\u0131\u011f\u0131 kap\u0131lar\u0131 a\u00e7ar."
-  - "Elbette bedava de\u011fil. Buldu\u011fun \u015feyi isteyece\u011fiz."
+  - "Sana bir al\xE2met sunabiliriz \u2014 Voss'un kapal\u0131 sand\u0131\u011F\u0131
+    kap\u0131lar\u0131 a\xE7ar."
+  - "Elbette bedava de\u011Fil. Buldu\u011Fun \u015Feyi isteyece\u011Fiz."
   choices:
-  - choiceText: "Al\u00e2meti al."
+  - choiceText: "Al\xE2meti al."
     nextNode: {fileID: 11400000, guid: 52bd959ab4db46dca8708614dfc1d91b, type: 2}
     requiresItem: 0
     requiredItem: {fileID: 0}
@@ -31,7 +32,7 @@ MonoBehaviour:
     requiredCurrency: 0
     requiredCurrencyAmount: 0
     requiresFlag: 0
-    requiredFlag:
+    requiredFlag: 
     consumeItem: 0
     setFlag: 1
     flagToSet: bound_archivist_eow_token
@@ -41,7 +42,7 @@ MonoBehaviour:
     experienceReward: 0
     choiceColor: {r: 0, g: 0, b: 0, a: 1}
     isDisabledChoice: 0
-  - choiceText: "Yaln\u0131z \u00e7al\u0131\u015f\u0131r\u0131m."
+  - choiceText: "Yaln\u0131z \xE7al\u0131\u015F\u0131r\u0131m."
     nextNode: {fileID: 0}
     requiresItem: 0
     requiredItem: {fileID: 0}
@@ -52,7 +53,7 @@ MonoBehaviour:
     requiredCurrency: 0
     requiredCurrencyAmount: 0
     requiresFlag: 0
-    requiredFlag:
+    requiredFlag: 
     consumeItem: 0
     setFlag: 1
     flagToSet: eow_watching
@@ -72,7 +73,9 @@ MonoBehaviour:
       m_Calls: []
   changeCameraOnEnter: 0
   cameraTargetTag: MainCamera
+  characterImage: {fileID: 21300000, guid: d743e301b79da7b4093b8a6e36b28e89, type: 3}
   backgroundImage: {fileID: 21300000, guid: 164606fd92b21ee42b1f277a15a752f9, type: 3}
   fadeToBlack: 0
   sceneContext: 0
+  flagsToSetOnExit: []
   isFinalNode: 0

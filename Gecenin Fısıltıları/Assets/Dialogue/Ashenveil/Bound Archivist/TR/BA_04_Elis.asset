@@ -16,10 +16,11 @@ MonoBehaviour:
   speakerPortrait: {fileID: 0}
   speakerNameColor: {r: 1, g: 0.92156863, b: 0.015686275, a: 1}
   lines:
-  - "Brahma'n\u0131nkisin, de\u011fil mi? Her \u015feyi \u00fc\u00e7 kez kopyalard\u0131 \u2014 korkmu\u015f bir adam\u0131n al\u0131\u015fkanl\u0131\u011f\u0131."
-  - "Al. Notlar\u0131m. \u00dc\u00e7 konum. Biri yalan s\u00f6yl\u00fcyor."
+  - "Brahma'n\u0131nkisin, de\u011Fil mi? Her \u015Feyi \xFC\xE7 kez kopyalard\u0131
+    \u2014 korkmu\u015F bir adam\u0131n al\u0131\u015Fkanl\u0131\u011F\u0131."
+  - "Al. Notlar\u0131m. \xDC\xE7 konum. Biri yalan s\xF6yl\xFCyor."
   choices:
-  - choiceText: "Te\u015fekk\u00fcrler, Elis."
+  - choiceText: "Te\u015Fekk\xFCrler, Elis."
     nextNode: {fileID: 0}
     requiresItem: 0
     requiredItem: {fileID: 0}
@@ -30,7 +31,7 @@ MonoBehaviour:
     requiredCurrency: 0
     requiredCurrencyAmount: 0
     requiresFlag: 0
-    requiredFlag:
+    requiredFlag: 
     consumeItem: 0
     setFlag: 1
     flagToSet: three_locations_known
@@ -50,7 +51,9 @@ MonoBehaviour:
       m_Calls: []
   changeCameraOnEnter: 0
   cameraTargetTag: MainCamera
-  backgroundImage: {fileID: -2640827426715783551, guid: 5803bfb099db16f4eaa8fb753dd66ef1, type: 3}
+  characterImage: {fileID: 21300000, guid: b48945be32485294dbf213f51216794f, type: 3}
+  backgroundImage: {fileID: 21300000, guid: 46d80b8e0245851419a49e78c449fbfe, type: 3}
   fadeToBlack: 0
   sceneContext: 0
+  flagsToSetOnExit: []
   isFinalNode: 0

@@ -16,11 +16,12 @@ MonoBehaviour:
   speakerPortrait: {fileID: 0}
   speakerNameColor: {r: 1, g: 0.92156863, b: 0.015686275, a: 1}
   lines:
-  - "Kuyu kurudu ama h\u00e2l\u00e2 geliyorum. Al\u0131\u015fkanl\u0131k."
-  - "Voss'un arabalar\u0131 bat\u0131ya dolu gider, bo\u015f d\u00f6ner \u2014 ama her \u00fc\u00e7\u00fcnc\u00fc g\u00fcn daha a\u011f\u0131r d\u00f6nerler."
-  - "3. g\u00fcnde d\u00f6ner. Her zaman 3. g\u00fcn."
+  - "Kuyu kurudu ama h\xE2l\xE2 geliyorum. Al\u0131\u015Fkanl\u0131k."
+  - "Voss'un arabalar\u0131 bat\u0131ya dolu gider, bo\u015F d\xF6ner \u2014 ama
+    her \xFC\xE7\xFCnc\xFC g\xFCn daha a\u011F\u0131r d\xF6nerler."
+  - "3. g\xFCnde d\xF6ner. Her zaman 3. g\xFCn."
   choices:
-  - choiceText: "Ne ta\u015f\u0131yor?"
+  - choiceText: "Ne ta\u015F\u0131yor?"
     nextNode: {fileID: 11400000, guid: 1054237647d74e2b902e473d85b4de6e, type: 2}
     requiresItem: 0
     requiredItem: {fileID: 0}
@@ -31,7 +32,7 @@ MonoBehaviour:
     requiredCurrency: 0
     requiredCurrencyAmount: 0
     requiresFlag: 0
-    requiredFlag:
+    requiredFlag: 
     consumeItem: 0
     setFlag: 0
     flagToSet: 
@@ -51,7 +52,9 @@ MonoBehaviour:
       m_Calls: []
   changeCameraOnEnter: 0
   cameraTargetTag: MainCamera
+  characterImage: {fileID: 21300000, guid: b77850f87d9e32440873cd0a1652f3e6, type: 3}
   backgroundImage: {fileID: 21300000, guid: 4b632e573cc9be741ba0216511806522, type: 3}
   fadeToBlack: 0
   sceneContext: 0
+  flagsToSetOnExit: []
   isFinalNode: 0

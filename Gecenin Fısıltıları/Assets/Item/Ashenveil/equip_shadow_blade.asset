@@ -1,0 +1,28 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f07f78e6ecf742b408872ce731dbc908, type: 3}
+  m_Name: equip_shadow_blade
+  m_EditorClassIdentifier: Assembly-CSharp::ItemData
+  itemID: equip_shadow_blade
+  itemName: Shadow Blade
+  icon: {fileID: 21300000, guid: a8b67e9f42087a64aa43d7735c81b31e, type: 3}
+  description: 'A dagger of frozen darkness. +5% damage in night scenes. [placeholder
+    - convert to EquipmentData for stats]'
+  itemType: 3
+  stackable: 0
+  maxStack: 1
+  useable: 0
+  onUse:
+    m_PersistentCalls:
+      m_Calls: []
+  basePrice: 120
+  rarity: 1

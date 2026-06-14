@@ -16,10 +16,10 @@ MonoBehaviour:
   speakerPortrait: {fileID: 4637311792522910052, guid: 2ea562271e1428e4cb64a83cc25a5dd7, type: 3}
   speakerNameColor: {r: 1, g: 0.92156863, b: 0.015686275, a: 1}
   lines:
-  - "I didn't ask to be safe. I asked to be with you."
-  - "Tomorrow we might not get the chance to say things. So I'll say it now."
+  - I didn't ask to be safe. I asked to be with you.
+  - Tomorrow we might not get the chance to say things. So I'll say it now.
   choices:
-  - choiceText: "Then say it."
+  - choiceText: Then say it.
     nextNode: {fileID: 11400000, guid: f6cc5a572c204493bc7daba85ee7e1ad, type: 2}
     requiresItem: 0
     requiredItem: {fileID: 0}
@@ -30,7 +30,7 @@ MonoBehaviour:
     requiredCurrency: 0
     requiredCurrencyAmount: 0
     requiresFlag: 0
-    requiredFlag:
+    requiredFlag: 
     consumeItem: 0
     setFlag: 0
     flagToSet: 
@@ -40,7 +40,7 @@ MonoBehaviour:
     experienceReward: 0
     choiceColor: {r: 0, g: 0, b: 0, a: 1}
     isDisabledChoice: 0
-  - choiceText: "Serena..."
+  - choiceText: Serena...
     nextNode: {fileID: 11400000, guid: f6cc5a572c204493bc7daba85ee7e1ad, type: 2}
     requiresItem: 0
     requiredItem: {fileID: 0}
@@ -51,7 +51,7 @@ MonoBehaviour:
     requiredCurrency: 0
     requiredCurrencyAmount: 0
     requiresFlag: 0
-    requiredFlag:
+    requiredFlag: 
     consumeItem: 0
     setFlag: 0
     flagToSet: 
@@ -71,8 +71,9 @@ MonoBehaviour:
       m_Calls: []
   changeCameraOnEnter: 0
   cameraTargetTag: MainCamera
-  characterImage: {fileID: 4637311792522910052, guid: 2ea562271e1428e4cb64a83cc25a5dd7, type: 3}
+  characterImage: {fileID: 21300000, guid: b93bb217e705f6e40bce2fc5f16f8dbb, type: 3}
   backgroundImage: {fileID: 21300000, guid: 7396ec4c58c49f74c9fb3446573ac33d, type: 3}
   fadeToBlack: 0
   sceneContext: 3
+  flagsToSetOnExit: []
   isFinalNode: 0

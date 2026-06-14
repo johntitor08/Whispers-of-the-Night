@@ -16,10 +16,12 @@ MonoBehaviour:
   speakerPortrait: {fileID: 0}
   speakerNameColor: {r: 1, g: 0.92156863, b: 0.015686275, a: 1}
   lines:
-  - "Haber yay\u0131l\u0131r. Yank\u0131n\u0131n pe\u015findesin \u2014 Awamori de \u00f6yle. 3. g\u00fcne kadar burada olacaklar."
-  - "Sana adil bir takas \u00f6neriyorum: onlar\u0131n rotas\u0131 kar\u015f\u0131l\u0131\u011f\u0131nda senin Axios frekans\u0131n."
+  - "Haber yay\u0131l\u0131r. Yank\u0131n\u0131n pe\u015Findesin \u2014 Awamori de
+    \xF6yle. 3. g\xFCne kadar burada olacaklar."
+  - "Sana adil bir takas \xF6neriyorum: onlar\u0131n rotas\u0131 kar\u015F\u0131l\u0131\u011F\u0131nda
+    senin Axios frekans\u0131n."
   choices:
-  - choiceText: "Frekans\u0131 payla\u015f."
+  - choiceText: "Frekans\u0131 payla\u015F."
     nextNode: {fileID: 11400000, guid: 7395c0a65d3540d5ac905543cee23923, type: 2}
     requiresItem: 0
     requiredItem: {fileID: 0}
@@ -30,7 +32,7 @@ MonoBehaviour:
     requiredCurrency: 0
     requiredCurrencyAmount: 0
     requiresFlag: 0
-    requiredFlag:
+    requiredFlag: 
     consumeItem: 0
     setFlag: 1
     flagToSet: axios_frequency_shared
@@ -51,7 +53,7 @@ MonoBehaviour:
     requiredCurrency: 0
     requiredCurrencyAmount: 0
     requiresFlag: 0
-    requiredFlag:
+    requiredFlag: 
     consumeItem: 0
     setFlag: 1
     flagToSet: awamori_incoming_known
@@ -71,7 +73,9 @@ MonoBehaviour:
       m_Calls: []
   changeCameraOnEnter: 0
   cameraTargetTag: MainCamera
-  backgroundImage: {fileID: 21300000, guid: 4e47f46661cd936448c7e455d8c325aa, type: 3}
+  characterImage: {fileID: 21300000, guid: 7180c3ade59966d4baa8d3ab9321fa13, type: 3}
+  backgroundImage: {fileID: 21300000, guid: 65c940060b9165b40a776127369ff818, type: 3}
   fadeToBlack: 0
   sceneContext: 0
+  flagsToSetOnExit: []
   isFinalNode: 0

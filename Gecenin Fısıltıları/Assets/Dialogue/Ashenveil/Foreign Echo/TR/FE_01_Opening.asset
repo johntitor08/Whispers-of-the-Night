@@ -16,11 +16,13 @@ MonoBehaviour:
   speakerPortrait: {fileID: 0}
   speakerNameColor: {r: 1, g: 0.92156863, b: 0.015686275, a: 1}
   lines:
-  - "Sen de g\u00f6rd\u00fcn \u2014 \u0131\u015f\u0131\u011fa kar\u015f\u0131 hareket eden g\u00f6lgeyi."
-  - "O bir yarat\u0131k de\u011fil. O bir yank\u0131: hi\u00e7bir \u015feyin olmamas\u0131 gereken yerde tekrar eden bir \u015fey."
+  - "Sen de g\xF6rd\xFCn \u2014 \u0131\u015F\u0131\u011Fa kar\u015F\u0131 hareket
+    eden g\xF6lgeyi."
+  - "O bir yarat\u0131k de\u011Fil. O bir yank\u0131: hi\xE7bir \u015Feyin olmamas\u0131
+    gereken yerde tekrar eden bir \u015Fey."
   - "Bu gece kap\u0131ma gel. Sessizce."
   choices:
-  - choiceText: "Orada olaca\u011f\u0131m."
+  - choiceText: "Orada olaca\u011F\u0131m."
     nextNode: {fileID: 0}
     requiresItem: 0
     requiredItem: {fileID: 0}
@@ -31,7 +33,7 @@ MonoBehaviour:
     requiredCurrency: 0
     requiredCurrencyAmount: 0
     requiresFlag: 0
-    requiredFlag:
+    requiredFlag: 
     consumeItem: 0
     setFlag: 1
     flagToSet: shadow_anomaly_seen
@@ -51,7 +53,9 @@ MonoBehaviour:
       m_Calls: []
   changeCameraOnEnter: 0
   cameraTargetTag: MainCamera
+  characterImage: {fileID: 21300000, guid: a47323adc058c3945b214d83048e7157, type: 3}
   backgroundImage: {fileID: 21300000, guid: aafe7073336d29040bdfc4b607bd3e93, type: 3}
   fadeToBlack: 0
   sceneContext: 0
+  flagsToSetOnExit: []
   isFinalNode: 0

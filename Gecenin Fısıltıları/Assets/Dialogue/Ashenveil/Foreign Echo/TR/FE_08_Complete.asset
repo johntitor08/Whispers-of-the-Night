@@ -16,11 +16,12 @@ MonoBehaviour:
   speakerPortrait: {fileID: 0}
   speakerNameColor: {r: 1, g: 0.92156863, b: 0.015686275, a: 1}
   lines:
-  - "Kendin olarak d\u00f6nd\u00fcn. Herkes d\u00f6nemez."
-  - "Anomalinin art\u0131k bir ad\u0131 var \u2014 onu y\u00fcksek sesle s\u00f6ylemeye cesaret edemesek bile."
+  - "Kendin olarak d\xF6nd\xFCn. Herkes d\xF6nemez."
+  - "Anomalinin art\u0131k bir ad\u0131 var \u2014 onu y\xFCksek sesle s\xF6ylemeye
+    cesaret edemesek bile."
   - "Dinlen, {playerName}. Yank\u0131 bekleyecek. Bu kadar bekledi zaten."
   choices:
-  - choiceText: "Bitti \u2014 \u015fimdilik."
+  - choiceText: "Bitti \u2014 \u015Fimdilik."
     nextNode: {fileID: 0}
     requiresItem: 0
     requiredItem: {fileID: 0}
@@ -31,7 +32,7 @@ MonoBehaviour:
     requiredCurrency: 0
     requiredCurrencyAmount: 0
     requiresFlag: 0
-    requiredFlag:
+    requiredFlag: 
     consumeItem: 0
     setFlag: 1
     flagToSet: chamber_interior_seen
@@ -51,7 +52,9 @@ MonoBehaviour:
       m_Calls: []
   changeCameraOnEnter: 0
   cameraTargetTag: MainCamera
+  characterImage: {fileID: 21300000, guid: a47323adc058c3945b214d83048e7157, type: 3}
   backgroundImage: {fileID: 21300000, guid: aafe7073336d29040bdfc4b607bd3e93, type: 3}
   fadeToBlack: 0
   sceneContext: 9
+  flagsToSetOnExit: []
   isFinalNode: 0

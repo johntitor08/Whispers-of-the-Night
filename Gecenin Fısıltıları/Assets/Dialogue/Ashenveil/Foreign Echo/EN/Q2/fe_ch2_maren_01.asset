@@ -30,12 +30,13 @@ MonoBehaviour:
   onExit:
     m_PersistentCalls:
       m_Calls: []
-  flagsToSetOnExit:
-  - sub_chamber_crossing_proposed
-  - signal_as_anchor_known
   changeCameraOnEnter: 0
   cameraTargetTag: MainCamera
+  characterImage: {fileID: 21300000, guid: a47323adc058c3945b214d83048e7157, type: 3}
   backgroundImage: {fileID: 21300000, guid: aafe7073336d29040bdfc4b607bd3e93, type: 3}
   fadeToBlack: 0
   sceneContext: 0
+  flagsToSetOnExit:
+  - sub_chamber_crossing_proposed
+  - signal_as_anchor_known
   isFinalNode: 0

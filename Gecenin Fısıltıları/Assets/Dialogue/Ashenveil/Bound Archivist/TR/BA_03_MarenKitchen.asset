@@ -16,9 +16,11 @@ MonoBehaviour:
   speakerPortrait: {fileID: 0}
   speakerNameColor: {r: 1, g: 0.92156863, b: 0.015686275, a: 1}
   lines:
-  - "Bir ba\u011flama kayd\u0131 iptal edilebilir \u2014 ama yaln\u0131zca ilk tan\u0131k olundu\u011fu yerde."
-  - "Eski kilise harabeleri sayfa kenarlar\u0131nda durmadan beliriyor. Oradan ba\u015fla."
-  - "Ama harabeler tan\u0131kl\u0131k etmez. Orada bulunmu\u015f birine ihtiyac\u0131n olacak."
+  - "Bir ba\u011Flama kayd\u0131 iptal edilebilir \u2014 ama yaln\u0131zca ilk tan\u0131k
+    olundu\u011Fu yerde."
+  - "Eski kilise harabeleri sayfa kenarlar\u0131nda durmadan beliriyor. Oradan ba\u015Fla."
+  - "Ama harabeler tan\u0131kl\u0131k etmez. Orada bulunmu\u015F birine ihtiyac\u0131n
+    olacak."
   choices:
   - choiceText: "Kim tan\u0131k oldu?"
     nextNode: {fileID: 11400000, guid: 5941e171540f4237a7372754bfeddb35, type: 2}
@@ -31,7 +33,7 @@ MonoBehaviour:
     requiredCurrency: 0
     requiredCurrencyAmount: 0
     requiresFlag: 0
-    requiredFlag:
+    requiredFlag: 
     consumeItem: 0
     setFlag: 0
     flagToSet: 
@@ -52,7 +54,7 @@ MonoBehaviour:
     requiredCurrency: 0
     requiredCurrencyAmount: 0
     requiresFlag: 0
-    requiredFlag:
+    requiredFlag: 
     consumeItem: 0
     setFlag: 1
     flagToSet: church_ruins_clue
@@ -72,7 +74,9 @@ MonoBehaviour:
       m_Calls: []
   changeCameraOnEnter: 0
   cameraTargetTag: MainCamera
+  characterImage: {fileID: 21300000, guid: a47323adc058c3945b214d83048e7157, type: 3}
   backgroundImage: {fileID: 21300000, guid: aafe7073336d29040bdfc4b607bd3e93, type: 3}
   fadeToBlack: 0
   sceneContext: 9
+  flagsToSetOnExit: []
   isFinalNode: 0

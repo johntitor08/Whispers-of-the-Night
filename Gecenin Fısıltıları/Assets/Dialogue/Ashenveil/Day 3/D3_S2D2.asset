@@ -16,11 +16,13 @@ MonoBehaviour:
   speakerPortrait: {fileID: 0}
   speakerNameColor: {r: 1, g: 0.92156863, b: 0.015686275, a: 1}
   lines:
-  - "You make him name his price out loud, in front of a witness. Serena can be that witness."
-  - "Once it's spoken, the contract is a thing of this world \u2014 and things of this world can break."
-  - "Then you break him, {playerName}. However you have to."
+  - You make him name his price out loud, in front of a witness. Serena can be that
+    witness.
+  - "Once it's spoken, the contract is a thing of this world \u2014 and things of
+    this world can break."
+  - Then you break him, {playerName}. However you have to.
   choices:
-  - choiceText: "We'll be ready."
+  - choiceText: We'll be ready.
     nextNode: {fileID: 11400000, guid: 7be16bb7d40d4645b650a4630af0d0ef, type: 2}
     requiresItem: 0
     requiredItem: {fileID: 0}
@@ -31,7 +33,7 @@ MonoBehaviour:
     requiredCurrency: 0
     requiredCurrencyAmount: 0
     requiresFlag: 0
-    requiredFlag:
+    requiredFlag: 
     consumeItem: 0
     setFlag: 1
     flagToSet: reversal_clause_known
@@ -51,7 +53,9 @@ MonoBehaviour:
       m_Calls: []
   changeCameraOnEnter: 0
   cameraTargetTag: MainCamera
+  characterImage: {fileID: 21300000, guid: a47323adc058c3945b214d83048e7157, type: 3}
   backgroundImage: {fileID: 21300000, guid: aafe7073336d29040bdfc4b607bd3e93, type: 3}
   fadeToBlack: 0
   sceneContext: 1
+  flagsToSetOnExit: []
   isFinalNode: 0

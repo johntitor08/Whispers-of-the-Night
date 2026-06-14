@@ -16,9 +16,10 @@ MonoBehaviour:
   speakerPortrait: {fileID: 0}
   speakerNameColor: {r: 1, g: 0.92156863, b: 0.015686275, a: 1}
   lines:
-  - "Elis'in notlar\u0131n\u0131 Voss'un a\u011fz\u0131ndan ka\u00e7\u0131rd\u0131klar\u0131yla kar\u015f\u0131la\u015ft\u0131r."
+  - "Elis'in notlar\u0131n\u0131 Voss'un a\u011Fz\u0131ndan ka\xE7\u0131rd\u0131klar\u0131yla
+    kar\u015F\u0131la\u015Ft\u0131r."
   - "Konum tek bir odaya iniyor. Ama iptal, canl\u0131 bir tan\u0131k olmadan tutmaz."
-  - "Ba\u011f\u0131 k\u0131rarken yan\u0131nda kimin duraca\u011f\u0131n\u0131 se\u00e7."
+  - "Ba\u011F\u0131 k\u0131rarken yan\u0131nda kimin duraca\u011F\u0131n\u0131 se\xE7."
   choices:
   - choiceText: "Haz\u0131r\u0131m."
     nextNode: {fileID: 0}
@@ -31,7 +32,7 @@ MonoBehaviour:
     requiredCurrency: 0
     requiredCurrencyAmount: 0
     requiresFlag: 0
-    requiredFlag:
+    requiredFlag: 
     consumeItem: 0
     setFlag: 1
     flagToSet: record_location_narrowed
@@ -51,7 +52,9 @@ MonoBehaviour:
       m_Calls: []
   changeCameraOnEnter: 0
   cameraTargetTag: MainCamera
+  characterImage: {fileID: 21300000, guid: a47323adc058c3945b214d83048e7157, type: 3}
   backgroundImage: {fileID: -2640827426715783551, guid: 5803bfb099db16f4eaa8fb753dd66ef1, type: 3}
   fadeToBlack: 0
   sceneContext: 0
+  flagsToSetOnExit: []
   isFinalNode: 0

@@ -16,11 +16,12 @@ MonoBehaviour:
   speakerPortrait: {fileID: 0}
   speakerNameColor: {r: 1, g: 0.92156863, b: 0.015686275, a: 1}
   lines:
-  - "Clever. Someone's been reading Maren's marginalia."
-  - "Fine. My price is Ashenveil's debt \u2014 paid in one life freely given. Give me the girl, and the town goes free."
-  - "There. Spoken. Does that please your little witness?"
+  - Clever. Someone's been reading Maren's marginalia.
+  - "Fine. My price is Ashenveil's debt \u2014 paid in one life freely given. Give
+    me the girl, and the town goes free."
+  - There. Spoken. Does that please your little witness?
   choices:
-  - choiceText: "The contract's spoken. Now it breaks."
+  - choiceText: The contract's spoken. Now it breaks.
     nextNode: {fileID: 11400000, guid: be6a117859d04d10a4e8dc8340001541, type: 2}
     requiresItem: 0
     requiredItem: {fileID: 0}
@@ -31,7 +32,7 @@ MonoBehaviour:
     requiredCurrency: 0
     requiredCurrencyAmount: 0
     requiresFlag: 0
-    requiredFlag:
+    requiredFlag: 
     consumeItem: 0
     setFlag: 1
     flagToSet: voss_reversal_clause_hinted
@@ -41,7 +42,7 @@ MonoBehaviour:
     experienceReward: 0
     choiceColor: {r: 0, g: 0, b: 0, a: 1}
     isDisabledChoice: 0
-  - choiceText: "Never."
+  - choiceText: Never.
     nextNode: {fileID: 11400000, guid: be6a117859d04d10a4e8dc8340001541, type: 2}
     requiresItem: 0
     requiredItem: {fileID: 0}
@@ -52,7 +53,7 @@ MonoBehaviour:
     requiredCurrency: 0
     requiredCurrencyAmount: 0
     requiresFlag: 0
-    requiredFlag:
+    requiredFlag: 
     consumeItem: 0
     setFlag: 0
     flagToSet: 
@@ -72,7 +73,9 @@ MonoBehaviour:
       m_Calls: []
   changeCameraOnEnter: 0
   cameraTargetTag: MainCamera
+  characterImage: {fileID: 21300000, guid: 5d4a050c9a97e654cb8b1a70d16695c0, type: 3}
   backgroundImage: {fileID: 21300000, guid: 2b186fe1ef535244e96297e64bc4ff8a, type: 3}
   fadeToBlack: 0
   sceneContext: 3
+  flagsToSetOnExit: []
   isFinalNode: 0

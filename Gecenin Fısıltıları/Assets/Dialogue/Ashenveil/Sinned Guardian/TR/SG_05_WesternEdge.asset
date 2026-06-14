@@ -16,11 +16,12 @@ MonoBehaviour:
   speakerPortrait: {fileID: 0}
   speakerNameColor: {r: 1, g: 0.92156863, b: 0.015686275, a: 1}
   lines:
-  - "Bat\u0131 kenar\u0131 \u00fc\u00e7 iz tutar \u2014 kuru bir a\u011fa\u00e7, e\u011fik bir direk, uymayan bir ta\u015f."
-  - "Onlar\u0131 hizala, Dragsimo'nun do\u011fusunu g\u00f6sterirler."
-  - "Arabalar\u0131n a\u011f\u0131rla\u015ft\u0131\u011f\u0131 yer oras\u0131."
+  - "Bat\u0131 kenar\u0131 \xFC\xE7 iz tutar \u2014 kuru bir a\u011Fa\xE7, e\u011Fik
+    bir direk, uymayan bir ta\u015F."
+  - "Onlar\u0131 hizala, Dragsimo'nun do\u011Fusunu g\xF6sterirler."
+  - "Arabalar\u0131n a\u011F\u0131rla\u015Ft\u0131\u011F\u0131 yer oras\u0131."
   choices:
-  - choiceText: "Onlar\u0131 takip edece\u011fim."
+  - choiceText: "Onlar\u0131 takip edece\u011Fim."
     nextNode: {fileID: 0}
     requiresItem: 0
     requiredItem: {fileID: 0}
@@ -31,7 +32,7 @@ MonoBehaviour:
     requiredCurrency: 0
     requiredCurrencyAmount: 0
     requiresFlag: 0
-    requiredFlag:
+    requiredFlag: 
     consumeItem: 0
     setFlag: 1
     flagToSet: dragsimo_east_clue
@@ -51,7 +52,9 @@ MonoBehaviour:
       m_Calls: []
   changeCameraOnEnter: 0
   cameraTargetTag: MainCamera
+  characterImage: {fileID: 21300000, guid: b77850f87d9e32440873cd0a1652f3e6, type: 3}
   backgroundImage: {fileID: 21300000, guid: 4b632e573cc9be741ba0216511806522, type: 3}
   fadeToBlack: 0
   sceneContext: 0
+  flagsToSetOnExit: []
   isFinalNode: 0

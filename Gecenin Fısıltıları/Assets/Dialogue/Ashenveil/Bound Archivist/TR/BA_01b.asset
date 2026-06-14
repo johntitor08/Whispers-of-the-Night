@@ -16,10 +16,10 @@ MonoBehaviour:
   speakerPortrait: {fileID: 0}
   speakerNameColor: {r: 1, g: 0.92156863, b: 0.015686275, a: 1}
   lines:
-  - "Bu bir ba\u011flama kayd\u0131 \u2014 yanmayan bir s\u00f6zle\u015fme."
-  - "B\u00f6yle iptal maddeleri dosyalanmaz. G\u00f6m\u00fcl\u00fcr."
+  - "Bu bir ba\u011Flama kayd\u0131 \u2014 yanmayan bir s\xF6zle\u015Fme."
+  - "B\xF6yle iptal maddeleri dosyalanmaz. G\xF6m\xFCl\xFCr."
   choices:
-  - choiceText: "\u00d6yleyse onu kaz\u0131p \u00e7\u0131kar\u0131r\u0131m."
+  - choiceText: "\xD6yleyse onu kaz\u0131p \xE7\u0131kar\u0131r\u0131m."
     nextNode: {fileID: 11400000, guid: d22564601c664bcc98cd70f4510d15a2, type: 2}
     requiresItem: 0
     requiredItem: {fileID: 0}
@@ -30,7 +30,7 @@ MonoBehaviour:
     requiredCurrency: 0
     requiredCurrencyAmount: 0
     requiresFlag: 0
-    requiredFlag:
+    requiredFlag: 
     consumeItem: 0
     setFlag: 0
     flagToSet: 
@@ -50,7 +50,9 @@ MonoBehaviour:
       m_Calls: []
   changeCameraOnEnter: 0
   cameraTargetTag: MainCamera
+  characterImage: {fileID: 21300000, guid: a47323adc058c3945b214d83048e7157, type: 3}
   backgroundImage: {fileID: 21300000, guid: aafe7073336d29040bdfc4b607bd3e93, type: 3}
   fadeToBlack: 0
   sceneContext: 9
+  flagsToSetOnExit: []
   isFinalNode: 0

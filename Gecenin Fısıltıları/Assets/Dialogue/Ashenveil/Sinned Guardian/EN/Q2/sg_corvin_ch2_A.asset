@@ -28,12 +28,13 @@ MonoBehaviour:
   onExit:
     m_PersistentCalls:
       m_Calls: []
-  flagsToSetOnExit:
-  - corvin_kessler_connection
-  - corvin_reads_kessler
   changeCameraOnEnter: 0
   cameraTargetTag: MainCamera
+  characterImage: {fileID: 21300000, guid: 8ba17fb42c2c53241933421a32bd2c91, type: 3}
   backgroundImage: {fileID: 21300000, guid: 4e47f46661cd936448c7e455d8c325aa, type: 3}
   fadeToBlack: 0
   sceneContext: 0
+  flagsToSetOnExit:
+  - corvin_kessler_connection
+  - corvin_reads_kessler
   isFinalNode: 0

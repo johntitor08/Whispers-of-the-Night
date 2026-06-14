@@ -16,11 +16,11 @@ MonoBehaviour:
   speakerPortrait: {fileID: 4637311792522910052, guid: 2ea562271e1428e4cb64a83cc25a5dd7, type: 3}
   speakerNameColor: {r: 1, g: 0.92156863, b: 0.015686275, a: 1}
   lines:
-  - "(Serena steps between you and the empty slot, voice steady.)"
-  - "I heard him say it, {playerName}. The price, out loud. That's the witness done."
+  - (Serena steps between you and the empty slot, voice steady.)
+  - I heard him say it, {playerName}. The price, out loud. That's the witness done.
   - "Now finish it \u2014 and don't you dare trade me to do it."
   choices:
-  - choiceText: "Stay behind me."
+  - choiceText: Stay behind me.
     nextNode: {fileID: 11400000, guid: 0566d4b33fba474da40b69b568febc8d, type: 2}
     requiresItem: 0
     requiredItem: {fileID: 0}
@@ -31,7 +31,7 @@ MonoBehaviour:
     requiredCurrency: 0
     requiredCurrencyAmount: 0
     requiresFlag: 0
-    requiredFlag:
+    requiredFlag: 
     consumeItem: 0
     setFlag: 0
     flagToSet: 
@@ -41,7 +41,7 @@ MonoBehaviour:
     experienceReward: 0
     choiceColor: {r: 0, g: 0, b: 0, a: 1}
     isDisabledChoice: 0
-  - choiceText: "Together, then."
+  - choiceText: Together, then.
     nextNode: {fileID: 11400000, guid: 0566d4b33fba474da40b69b568febc8d, type: 2}
     requiresItem: 0
     requiredItem: {fileID: 0}
@@ -52,7 +52,7 @@ MonoBehaviour:
     requiredCurrency: 0
     requiredCurrencyAmount: 0
     requiresFlag: 0
-    requiredFlag:
+    requiredFlag: 
     consumeItem: 0
     setFlag: 1
     flagToSet: serena_fights_day3
@@ -72,8 +72,9 @@ MonoBehaviour:
       m_Calls: []
   changeCameraOnEnter: 0
   cameraTargetTag: MainCamera
-  characterImage: {fileID: 4637311792522910052, guid: 2ea562271e1428e4cb64a83cc25a5dd7, type: 3}
+  characterImage: {fileID: 21300000, guid: b93bb217e705f6e40bce2fc5f16f8dbb, type: 3}
   backgroundImage: {fileID: 21300000, guid: 2b186fe1ef535244e96297e64bc4ff8a, type: 3}
   fadeToBlack: 0
   sceneContext: 4
+  flagsToSetOnExit: []
   isFinalNode: 0

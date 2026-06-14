@@ -16,10 +16,10 @@ MonoBehaviour:
   speakerPortrait: {fileID: 0}
   speakerNameColor: {r: 1, g: 0.92156863, b: 0.015686275, a: 1}
   lines:
-  - "{playerName}. And the girl. I did say stay home."
+  - '{playerName}. And the girl. I did say stay home.'
   - "Still \u2014 you've saved me a trip. Two signatures for the price of one threat."
   choices:
-  - choiceText: "Name your price, Voss. Out loud."
+  - choiceText: Name your price, Voss. Out loud.
     nextNode: {fileID: 11400000, guid: 19182c8963e340a2bcc6f2b33b9c860e, type: 2}
     requiresItem: 0
     requiredItem: {fileID: 0}
@@ -30,7 +30,7 @@ MonoBehaviour:
     requiredCurrency: 0
     requiredCurrencyAmount: 0
     requiresFlag: 0
-    requiredFlag:
+    requiredFlag: 
     consumeItem: 0
     setFlag: 1
     flagToSet: voss_contract_player_aware
@@ -40,7 +40,7 @@ MonoBehaviour:
     experienceReward: 0
     choiceColor: {r: 0, g: 0, b: 0, a: 1}
     isDisabledChoice: 0
-  - choiceText: "Let the farmers go."
+  - choiceText: Let the farmers go.
     nextNode: {fileID: 11400000, guid: 1debb184dd8440309467cd9d6e692b45, type: 2}
     requiresItem: 0
     requiredItem: {fileID: 0}
@@ -51,7 +51,7 @@ MonoBehaviour:
     requiredCurrency: 0
     requiredCurrencyAmount: 0
     requiresFlag: 0
-    requiredFlag:
+    requiredFlag: 
     consumeItem: 0
     setFlag: 0
     flagToSet: 
@@ -71,7 +71,9 @@ MonoBehaviour:
       m_Calls: []
   changeCameraOnEnter: 0
   cameraTargetTag: MainCamera
+  characterImage: {fileID: 21300000, guid: 5d4a050c9a97e654cb8b1a70d16695c0, type: 3}
   backgroundImage: {fileID: 21300000, guid: 2b186fe1ef535244e96297e64bc4ff8a, type: 3}
   fadeToBlack: 0
   sceneContext: 3
+  flagsToSetOnExit: []
   isFinalNode: 0

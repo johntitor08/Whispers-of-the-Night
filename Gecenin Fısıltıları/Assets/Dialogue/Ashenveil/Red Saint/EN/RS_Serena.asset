@@ -16,10 +16,16 @@ MonoBehaviour:
   speakerPortrait: {fileID: 4637311792522910052, guid: 2ea562271e1428e4cb64a83cc25a5dd7, type: 3}
   speakerNameColor: {r: 1, g: 0.92156863, b: 0.015686275, a: 1}
   lines:
-  - "You felt it too, then. Good. I've been shaking since dawn and pretending it was the cold."
-  - "It happened before, {playerName}. Eight hundred and forty-seven years ago. I wasn't there — but what I carry was. When Voss's system trembles, I tremble with it."
-  - "The thing in the record, the Red Saint — she tore Voss's contract first. Before any of us. The price was half of her own soul, and she paid it walking forward."
-  - "Read it with clear eyes. Because if the red sky is back, the same choice is coming for someone. I'd rather it not be you."
+  - You felt it too, then. Good. I've been shaking since dawn and pretending it was
+    the cold.
+  - "It happened before, {playerName}. Eight hundred and forty-seven years ago. I
+    wasn't there \u2014 but what I carry was. When Voss's system trembles, I tremble
+    with it."
+  - "The thing in the record, the Red Saint \u2014 she tore Voss's contract first.
+    Before any of us. The price was half of her own soul, and she paid it walking
+    forward."
+  - Read it with clear eyes. Because if the red sky is back, the same choice is coming
+    for someone. I'd rather it not be you.
   choices: []
   autoAdvance: 0
   autoAdvanceDelay: 3
@@ -29,11 +35,11 @@ MonoBehaviour:
   onExit:
     m_PersistentCalls:
       m_Calls: []
-  flagsToSetOnExit: []
   changeCameraOnEnter: 0
   cameraTargetTag: MainCamera
-  characterImage: {fileID: 4637311792522910052, guid: 2ea562271e1428e4cb64a83cc25a5dd7, type: 3}
+  characterImage: {fileID: 21300000, guid: b93bb217e705f6e40bce2fc5f16f8dbb, type: 3}
   backgroundImage: {fileID: 21300000, guid: 7396ec4c58c49f74c9fb3446573ac33d, type: 3}
   fadeToBlack: 0
   sceneContext: 0
+  flagsToSetOnExit: []
   isFinalNode: 1

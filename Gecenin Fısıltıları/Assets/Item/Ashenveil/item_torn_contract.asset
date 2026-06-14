@@ -1,0 +1,28 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f07f78e6ecf742b408872ce731dbc908, type: 3}
+  m_Name: item_torn_contract
+  m_EditorClassIdentifier: Assembly-CSharp::ItemData
+  itemID: item_torn_contract
+  itemName: Torn Contract
+  icon: {fileID: 21300000, guid: 63946e321dc108a4697b24fd2b27a586, type: 3}
+  description: 'A fragment of one of Voss''s contracts. The seal is always the same:
+    an open hand.'
+  itemType: 2
+  stackable: 1
+  maxStack: 3
+  useable: 0
+  onUse:
+    m_PersistentCalls:
+      m_Calls: []
+  basePrice: 0
+  rarity: 0

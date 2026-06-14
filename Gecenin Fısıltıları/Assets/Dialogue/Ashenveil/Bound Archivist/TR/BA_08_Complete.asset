@@ -16,9 +16,10 @@ MonoBehaviour:
   speakerPortrait: {fileID: 0}
   speakerNameColor: {r: 1, g: 0.92156863, b: 0.015686275, a: 1}
   lines:
-  - "Bitti. Kay\u0131t \u00e7\u00f6z\u00fcld\u00fc \u2014 ve yanmad\u0131. Teslim oldu."
-  - "Brahma art\u0131k eve d\u00f6nebilir, cesaret ederse."
-  - "Geriye tek soru kal\u0131yor, {playerName}: kap\u0131dan s\u0131radakini kimi alacaks\u0131n?"
+  - "Bitti. Kay\u0131t \xE7\xF6z\xFCld\xFC \u2014 ve yanmad\u0131. Teslim oldu."
+  - "Brahma art\u0131k eve d\xF6nebilir, cesaret ederse."
+  - "Geriye tek soru kal\u0131yor, {playerName}: kap\u0131dan s\u0131radakini kimi
+    alacaks\u0131n?"
   choices:
   - choiceText: "Duvar\u0131n Yank\u0131s\u0131'n\u0131 davet et."
     nextNode: {fileID: 11400000, guid: 426a22f76d7f4acc93aaf7b3c0949baa, type: 2}
@@ -31,7 +32,7 @@ MonoBehaviour:
     requiredCurrency: 0
     requiredCurrencyAmount: 0
     requiresFlag: 0
-    requiredFlag:
+    requiredFlag: 
     consumeItem: 0
     setFlag: 1
     flagToSet: bound_archivist_q1_eow_invited
@@ -41,7 +42,7 @@ MonoBehaviour:
     experienceReward: 0
     choiceColor: {r: 0, g: 0, b: 0, a: 1}
     isDisabledChoice: 0
-  - choiceText: "Onlar\u0131 d\u0131\u015far\u0131da tut."
+  - choiceText: "Onlar\u0131 d\u0131\u015Far\u0131da tut."
     nextNode: {fileID: 0}
     requiresItem: 0
     requiredItem: {fileID: 0}
@@ -52,7 +53,7 @@ MonoBehaviour:
     requiredCurrency: 0
     requiredCurrencyAmount: 0
     requiresFlag: 0
-    requiredFlag:
+    requiredFlag: 
     consumeItem: 0
     setFlag: 0
     flagToSet: 
@@ -72,7 +73,9 @@ MonoBehaviour:
       m_Calls: []
   changeCameraOnEnter: 0
   cameraTargetTag: MainCamera
+  characterImage: {fileID: 21300000, guid: a47323adc058c3945b214d83048e7157, type: 3}
   backgroundImage: {fileID: 21300000, guid: aafe7073336d29040bdfc4b607bd3e93, type: 3}
   fadeToBlack: 0
   sceneContext: 9
+  flagsToSetOnExit: []
   isFinalNode: 0

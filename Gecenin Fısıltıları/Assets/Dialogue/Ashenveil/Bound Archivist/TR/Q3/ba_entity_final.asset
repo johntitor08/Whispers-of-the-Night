@@ -30,13 +30,14 @@ MonoBehaviour:
   onExit:
     m_PersistentCalls:
       m_Calls: []
+  changeCameraOnEnter: 0
+  cameraTargetTag: MainCamera
+  characterImage: {fileID: 21300000, guid: a0e58c907dcd47c4d979072dc27d8dff, type: 3}
+  backgroundImage: {fileID: 21300000, guid: b7b14eb4f263d6c43ad586562aa16e3b, type: 3}
+  fadeToBlack: 0
+  sceneContext: 0
   flagsToSetOnExit:
   - entity_spoken
   - framework_closing
   - audit_acknowledged_by_source
-  changeCameraOnEnter: 0
-  cameraTargetTag: MainCamera
-  backgroundImage: {fileID: 2839440364188827614, guid: 23c09acdf69f7084e9bf644b2771f59c, type: 3}
-  fadeToBlack: 0
-  sceneContext: 0
   isFinalNode: 0

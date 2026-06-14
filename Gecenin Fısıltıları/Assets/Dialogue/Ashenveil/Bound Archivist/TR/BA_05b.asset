@@ -16,9 +16,9 @@ MonoBehaviour:
   speakerPortrait: {fileID: 0}
   speakerNameColor: {r: 1, g: 0.92156863, b: 0.015686275, a: 1}
   lines:
-  - "Ak\u0131ll\u0131ca. Al\u00e2met yaln\u0131zca senin eline cevap verir. Onu kaybetme."
+  - "Ak\u0131ll\u0131ca. Al\xE2met yaln\u0131zca senin eline cevap verir. Onu kaybetme."
   choices:
-  - choiceText: "Kaybetmem."
+  - choiceText: Kaybetmem.
     nextNode: {fileID: 0}
     requiresItem: 0
     requiredItem: {fileID: 0}
@@ -29,7 +29,7 @@ MonoBehaviour:
     requiredCurrency: 0
     requiredCurrencyAmount: 0
     requiresFlag: 0
-    requiredFlag:
+    requiredFlag: 
     consumeItem: 0
     setFlag: 1
     flagToSet: eow_watching
@@ -49,7 +49,9 @@ MonoBehaviour:
       m_Calls: []
   changeCameraOnEnter: 0
   cameraTargetTag: MainCamera
+  characterImage: {fileID: 21300000, guid: d743e301b79da7b4093b8a6e36b28e89, type: 3}
   backgroundImage: {fileID: 21300000, guid: 164606fd92b21ee42b1f277a15a752f9, type: 3}
   fadeToBlack: 0
   sceneContext: 0
+  flagsToSetOnExit: []
   isFinalNode: 0

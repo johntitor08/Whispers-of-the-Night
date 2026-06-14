@@ -16,8 +16,8 @@ MonoBehaviour:
   speakerPortrait: {fileID: 0}
   speakerNameColor: {r: 1, g: 0.92156863, b: 0.015686275, a: 1}
   lines:
-  - "He sent you a contract. That means he sees you as a party to it now."
-  - "Sleep if you can. At first light, we choose how Ashenveil answers."
+  - He sent you a contract. That means he sees you as a party to it now.
+  - Sleep if you can. At first light, we choose how Ashenveil answers.
   - "Whatever you decide tomorrow, {playerName} \u2014 decide it awake."
   choices: []
   autoAdvance: 0
@@ -30,7 +30,9 @@ MonoBehaviour:
       m_Calls: []
   changeCameraOnEnter: 0
   cameraTargetTag: MainCamera
+  characterImage: {fileID: 21300000, guid: a47323adc058c3945b214d83048e7157, type: 3}
   backgroundImage: {fileID: 21300000, guid: aafe7073336d29040bdfc4b607bd3e93, type: 3}
   fadeToBlack: 0
   sceneContext: 4
+  flagsToSetOnExit: []
   isFinalNode: 1

@@ -13,13 +13,19 @@ MonoBehaviour:
   m_Name: RS_Saint
   m_EditorClassIdentifier: Assembly-CSharp::DialogueNode
   speakerName: The Red Saint
-  speakerNameColor: {r: 0.72, g: 0.07, b: 0.07, a: 1}
   speakerPortrait: {fileID: 0}
+  speakerNameColor: {r: 0.72, g: 0.07, b: 0.07, a: 1}
   lines:
-  - "I had a name once. I gave it up the night I tore his first contract. Names are what he counts by — so I stopped being countable."
-  - "It cost me half my soul. The other half... something moved into the empty room. In mirrors my eyes go all the way black. When I sleep, the city hears a whisper that isn't mine."
-  - "But I keep walking. Because under Ashenveil there is something sealed, and if the red sky wakes it, it won't be a city that ends. It will be the whole of what's real."
-  - "So let the dark host come. Let him come behind them. I am the only door left, and I do not open."
+  - "I had a name once. I gave it up the night I tore his first contract. Names are
+    what he counts by \u2014 so I stopped being countable."
+  - It cost me half my soul. The other half... something moved into the empty room.
+    In mirrors my eyes go all the way black. When I sleep, the city hears a whisper
+    that isn't mine.
+  - But I keep walking. Because under Ashenveil there is something sealed, and if
+    the red sky wakes it, it won't be a city that ends. It will be the whole of what's
+    real.
+  - So let the dark host come. Let him come behind them. I am the only door left,
+    and I do not open.
   choices: []
   autoAdvance: 0
   autoAdvanceDelay: 3
@@ -29,10 +35,11 @@ MonoBehaviour:
   onExit:
     m_PersistentCalls:
       m_Calls: []
-  flagsToSetOnExit: []
   changeCameraOnEnter: 0
   cameraTargetTag: MainCamera
-  backgroundImage: {fileID: 2839440364188827614, guid: 23c09acdf69f7084e9bf644b2771f59c, type: 3}
+  characterImage: {fileID: 21300000, guid: 70e16d318067dfa458140aae2420b762, type: 3}
+  backgroundImage: {fileID: 21300000, guid: 1a8f72384465ab84c9c69ba7a7267597, type: 3}
   fadeToBlack: 0
   sceneContext: 0
+  flagsToSetOnExit: []
   isFinalNode: 1

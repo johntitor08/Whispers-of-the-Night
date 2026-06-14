@@ -16,11 +16,11 @@ MonoBehaviour:
   speakerPortrait: {fileID: 4637311792522910052, guid: 2ea562271e1428e4cb64a83cc25a5dd7, type: 3}
   speakerNameColor: {r: 1, g: 0.92156863, b: 0.015686275, a: 1}
   lines:
-  - "Three farms on the east road were emptied. No bodies. No blood. Just... gone."
-  - "Orcs don't take prisoners, {playerName}. They kill, they burn, they leave."
-  - "Someone else is doing the taking. And they're using the raids as cover."
+  - Three farms on the east road were emptied. No bodies. No blood. Just... gone.
+  - Orcs don't take prisoners, {playerName}. They kill, they burn, they leave.
+  - Someone else is doing the taking. And they're using the raids as cover.
   choices:
-  - choiceText: "Who would do that?"
+  - choiceText: Who would do that?
     nextNode: {fileID: 11400000, guid: a9ceadb147634554801df43b14d147b1, type: 2}
     requiresItem: 0
     requiredItem: {fileID: 0}
@@ -31,7 +31,7 @@ MonoBehaviour:
     requiredCurrency: 0
     requiredCurrencyAmount: 0
     requiresFlag: 0
-    requiredFlag:
+    requiredFlag: 
     consumeItem: 0
     setFlag: 0
     flagToSet: 
@@ -41,7 +41,7 @@ MonoBehaviour:
     experienceReward: 0
     choiceColor: {r: 0, g: 0, b: 0, a: 1}
     isDisabledChoice: 0
-  - choiceText: "We'll find them."
+  - choiceText: We'll find them.
     nextNode: {fileID: 11400000, guid: a9ceadb147634554801df43b14d147b1, type: 2}
     requiresItem: 0
     requiredItem: {fileID: 0}
@@ -52,7 +52,7 @@ MonoBehaviour:
     requiredCurrency: 0
     requiredCurrencyAmount: 0
     requiresFlag: 0
-    requiredFlag:
+    requiredFlag: 
     consumeItem: 0
     setFlag: 1
     flagToSet: day2_started
@@ -72,8 +72,9 @@ MonoBehaviour:
       m_Calls: []
   changeCameraOnEnter: 0
   cameraTargetTag: MainCamera
-  characterImage: {fileID: 4637311792522910052, guid: 2ea562271e1428e4cb64a83cc25a5dd7, type: 3}
+  characterImage: {fileID: 21300000, guid: b93bb217e705f6e40bce2fc5f16f8dbb, type: 3}
   backgroundImage: {fileID: 21300000, guid: 4e47f46661cd936448c7e455d8c325aa, type: 3}
   fadeToBlack: 0
   sceneContext: 0
+  flagsToSetOnExit: []
   isFinalNode: 0

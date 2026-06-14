@@ -16,11 +16,14 @@ MonoBehaviour:
   speakerPortrait: {fileID: 0}
   speakerNameColor: {r: 1, g: 0.92156863, b: 0.015686275, a: 1}
   lines:
-  - "3. g\u00fcn ve h\u00e2l\u00e2 buradas\u0131n. \u0130nat\u00e7\u0131."
-  - "Elimde tuttu\u011fum her \u015feyi s\u00f6zle\u015fmeyle tutar\u0131m \u2014 nefes alan \u015feyleri bile."
-  - "Ama s\u00f6zle\u015fmelerin maddeleri vard\u0131r, {playerName}. Nefes alan biri bile geri \u00e7evrilebilir \u2014 ilk imzan\u0131n nerede at\u0131ld\u0131\u011f\u0131n\u0131 bilirsen."
+  - "3. g\xFCn ve h\xE2l\xE2 buradas\u0131n. \u0130nat\xE7\u0131."
+  - "Elimde tuttu\u011Fum her \u015Feyi s\xF6zle\u015Fmeyle tutar\u0131m \u2014 nefes
+    alan \u015Feyleri bile."
+  - "Ama s\xF6zle\u015Fmelerin maddeleri vard\u0131r, {playerName}. Nefes alan biri
+    bile geri \xE7evrilebilir \u2014 ilk imzan\u0131n nerede at\u0131ld\u0131\u011F\u0131n\u0131
+    bilirsen."
   choices:
-  - choiceText: "Maddeyi s\u00f6yle."
+  - choiceText: "Maddeyi s\xF6yle."
     nextNode: {fileID: 11400000, guid: 2d7529bcc619445681c777c91e476aef, type: 2}
     requiresItem: 0
     requiredItem: {fileID: 0}
@@ -31,7 +34,7 @@ MonoBehaviour:
     requiredCurrency: 0
     requiredCurrencyAmount: 0
     requiresFlag: 0
-    requiredFlag:
+    requiredFlag: 
     consumeItem: 0
     setFlag: 0
     flagToSet: 
@@ -41,7 +44,7 @@ MonoBehaviour:
     experienceReward: 0
     choiceColor: {r: 0, g: 0, b: 0, a: 1}
     isDisabledChoice: 0
-  - choiceText: "Onu kendim bulurum."
+  - choiceText: Onu kendim bulurum.
     nextNode: {fileID: 0}
     requiresItem: 0
     requiredItem: {fileID: 0}
@@ -52,7 +55,7 @@ MonoBehaviour:
     requiredCurrency: 0
     requiredCurrencyAmount: 0
     requiresFlag: 0
-    requiredFlag:
+    requiredFlag: 
     consumeItem: 0
     setFlag: 1
     flagToSet: voss_day3_guardian
@@ -72,7 +75,9 @@ MonoBehaviour:
       m_Calls: []
   changeCameraOnEnter: 0
   cameraTargetTag: MainCamera
+  characterImage: {fileID: 21300000, guid: 5d4a050c9a97e654cb8b1a70d16695c0, type: 3}
   backgroundImage: {fileID: 21300000, guid: 2b186fe1ef535244e96297e64bc4ff8a, type: 3}
   fadeToBlack: 0
   sceneContext: 0
+  flagsToSetOnExit: []
   isFinalNode: 0

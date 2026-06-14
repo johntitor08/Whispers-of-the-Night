@@ -16,10 +16,15 @@ MonoBehaviour:
   speakerPortrait: {fileID: 0}
   speakerNameColor: {r: 1, g: 0.92156863, b: 0.015686275, a: 1}
   lines:
-  - "So now you know how it ends. The sky went blue on the eighth day. The thing below stayed sealed. And the Red Saint... came back."
-  - "But so changed that no one would call her by the name she'd given up. Voss didn't even recognize her — so he kept waiting for the next one. He's still waiting."
-  - "She was the first Awonade form, {playerName}. Awamori is her continuation. The same door, walking around in a new girl who doesn't know yet that she's the door."
-  - "The red is seeping back into the edges. It's starting again. But here's the line the record never had: the Red Saint stood in that door alone. Awamori won't. Not while any of us are breathing."
+  - So now you know how it ends. The sky went blue on the eighth day. The thing below
+    stayed sealed. And the Red Saint... came back.
+  - "But so changed that no one would call her by the name she'd given up. Voss didn't
+    even recognize her \u2014 so he kept waiting for the next one. He's still waiting."
+  - She was the first Awonade form, {playerName}. Awamori is her continuation. The
+    same door, walking around in a new girl who doesn't know yet that she's the door.
+  - 'The red is seeping back into the edges. It''s starting again. But here''s the
+    line the record never had: the Red Saint stood in that door alone. Awamori won''t.
+    Not while any of us are breathing.'
   choices: []
   autoAdvance: 0
   autoAdvanceDelay: 3
@@ -29,10 +34,11 @@ MonoBehaviour:
   onExit:
     m_PersistentCalls:
       m_Calls: []
-  flagsToSetOnExit: []
   changeCameraOnEnter: 0
   cameraTargetTag: MainCamera
-  backgroundImage: {fileID: -2640827426715783551, guid: 5803bfb099db16f4eaa8fb753dd66ef1, type: 3}
+  characterImage: {fileID: 21300000, guid: a47323adc058c3945b214d83048e7157, type: 3}
+  backgroundImage: {fileID: 21300000, guid: 46d80b8e0245851419a49e78c449fbfe, type: 3}
   fadeToBlack: 0
   sceneContext: 0
+  flagsToSetOnExit: []
   isFinalNode: 1

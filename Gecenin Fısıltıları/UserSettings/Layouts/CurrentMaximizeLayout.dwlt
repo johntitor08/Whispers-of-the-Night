@@ -24,7 +24,7 @@ MonoBehaviour:
   m_MinSize: {x: 300, y: 112}
   m_MaxSize: {x: 24288, y: 16192}
   vertical: 0
-  controlID: 22267
+  controlID: 33870
   draggingID: 0
 --- !u!114 &2
 MonoBehaviour:
@@ -153,7 +153,7 @@ MonoBehaviour:
   m_MinSize: {x: 200, y: 112}
   m_MaxSize: {x: 16192, y: 16192}
   vertical: 1
-  controlID: 22268
+  controlID: 33871
   draggingID: 0
 --- !u!114 &4
 MonoBehaviour:
@@ -179,7 +179,7 @@ MonoBehaviour:
   m_MinSize: {x: 200, y: 56}
   m_MaxSize: {x: 16192, y: 8096}
   vertical: 0
-  controlID: 22269
+  controlID: 33872
   draggingID: 0
 --- !u!114 &5
 MonoBehaviour:
@@ -200,8 +200,8 @@ MonoBehaviour:
     y: 0
     width: 317
     height: 582
-  m_MinSize: {x: 200, y: 200}
-  m_MaxSize: {x: 4000, y: 4000}
+  m_MinSize: {x: 201, y: 226}
+  m_MaxSize: {x: 4001, y: 4026}
   m_ActualView: {fileID: 6}
   m_Panes:
   - {fileID: 6}
@@ -248,10 +248,20 @@ MonoBehaviour:
   m_SceneHierarchy:
     m_TreeViewState:
       scrollPos: {x: 0, y: 0}
-      m_SelectedIDs: []
+      m_SelectedIDs:
+      - m_Data: 221232
       m_LastClickedID:
-        m_Data: 0
+        m_Data: 221232
       m_ExpandedIDs:
+      - m_Data: -272200
+      - m_Data: -244434
+      - m_Data: -235542
+      - m_Data: -234944
+      - m_Data: -217850
+      - m_Data: -217528
+      - m_Data: -211912
+      - m_Data: -211188
+      - m_Data: -205202
       - m_Data: -195184
       - m_Data: -189424
       - m_Data: -167902
@@ -265,6 +275,7 @@ MonoBehaviour:
       - m_Data: -48442
       - m_Data: -39504
       - m_Data: -1626
+      - m_Data: -12
       m_RenameOverlay:
         m_UserAcceptedRename: 0
         m_Name: 
@@ -1081,9 +1092,9 @@ MonoBehaviour:
   m_AudioPlay: 0
   m_DebugDrawModesUseInteractiveLightBakingData: 0
   m_Position:
-    m_Target: {x: 2.0279412, y: 0.40509465, z: 0.04046729}
+    m_Target: {x: 0, y: 0, z: 0}
     speed: 2
-    m_Value: {x: 2.0279412, y: 0.40509465, z: 0.04046729}
+    m_Value: {x: 0, y: 0, z: 0}
   m_RenderMode: 0
   m_CameraMode:
     drawMode: 0
@@ -1134,9 +1145,9 @@ MonoBehaviour:
     speed: 2
     m_Value: {x: 0, y: 0, z: 0, w: 1}
   m_Size:
-    m_Target: 5.9532633
+    m_Target: 10
     speed: 2
-    m_Value: 5.9532633
+    m_Value: 10
   m_Ortho:
     m_Target: 1
     speed: 2
@@ -1197,7 +1208,7 @@ MonoBehaviour:
   - {fileID: 11}
   - {fileID: 12}
   m_Selected: 0
-  m_LastSelected: 2
+  m_LastSelected: 1
 --- !u!114 &10
 MonoBehaviour:
   m_ObjectHideFlags: 52
@@ -1264,7 +1275,7 @@ MonoBehaviour:
     m_IsLocked: 0
   m_LastLocalAssetsSearchArea: 1
   m_FolderTreeState:
-    scrollPos: {x: 0, y: 303}
+    scrollPos: {x: 0, y: 415}
     m_SelectedIDs:
     - m_Data: 76992
     m_LastClickedID:
@@ -1302,6 +1313,10 @@ MonoBehaviour:
     - m_Data: 76786
     - m_Data: 76788
     - m_Data: 76790
+    - m_Data: 76924
+    - m_Data: 76940
+    - m_Data: 157216
+    - m_Data: 163778
     - m_Data: 2147483647
     m_RenameOverlay:
       m_UserAcceptedRename: 0
@@ -1367,6 +1382,10 @@ MonoBehaviour:
     - m_Data: 76786
     - m_Data: 76788
     - m_Data: 76790
+    - m_Data: 76924
+    - m_Data: 76940
+    - m_Data: 157216
+    - m_Data: 163778
     - m_Data: 2147483647
     m_RenameOverlay:
       m_UserAcceptedRename: 0
@@ -1395,10 +1414,11 @@ MonoBehaviour:
       m_Icon: {fileID: 0}
       m_ResourceFile: 
   m_ListAreaState:
-    m_SelectedInstanceIDs: []
+    m_SelectedInstanceIDs:
+    - m_Data: 221232
     m_LastClickedEntityId:
-      m_Data: 0
-    m_HadKeyboardFocusLastEvent: 1
+      m_Data: 221232
+    m_HadKeyboardFocusLastEvent: 0
     m_ExpandedInstanceIDs:
     - m_Data: 68334
     - m_Data: 68342
@@ -1502,6 +1522,8 @@ MonoBehaviour:
     - m_Data: 150152
     - m_Data: 69710
     - m_Data: 69718
+    - m_Data: 69972
+    - m_Data: 69696
     m_RenameOverlay:
       m_UserAcceptedRename: 0
       m_Name: 
@@ -1628,8 +1650,8 @@ MonoBehaviour:
     y: 0
     width: 391
     height: 933
-  m_MinSize: {x: 275, y: 50}
-  m_MaxSize: {x: 4000, y: 4000}
+  m_MinSize: {x: 276, y: 76}
+  m_MaxSize: {x: 4001, y: 4026}
   m_ActualView: {fileID: 14}
   m_Panes:
   - {fileID: 14}

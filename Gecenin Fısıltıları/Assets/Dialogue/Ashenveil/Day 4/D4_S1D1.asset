@@ -16,11 +16,12 @@ MonoBehaviour:
   speakerPortrait: {fileID: 4637311792522910052, guid: 2ea562271e1428e4cb64a83cc25a5dd7, type: 3}
   speakerNameColor: {r: 1, g: 0.92156863, b: 0.015686275, a: 1}
   lines:
-  - "Don't move yet. Three days of war earned you one slow morning."
-  - "The whole town slept past dawn for the first time in a month. Even the roosters took the hint."
-  - "...You're still listening for carts, aren't you? They're not coming, {playerName}."
+  - Don't move yet. Three days of war earned you one slow morning.
+  - The whole town slept past dawn for the first time in a month. Even the roosters
+    took the hint.
+  - ...You're still listening for carts, aren't you? They're not coming, {playerName}.
   choices:
-  - choiceText: "Old habits."
+  - choiceText: Old habits.
     nextNode: {fileID: 11400000, guid: bbfc1fbb0a674a7b83e082f39791d10f, type: 2}
     requiresItem: 0
     requiredItem: {fileID: 0}
@@ -31,7 +32,7 @@ MonoBehaviour:
     requiredCurrency: 0
     requiredCurrencyAmount: 0
     requiresFlag: 0
-    requiredFlag:
+    requiredFlag: 
     consumeItem: 0
     setFlag: 0
     flagToSet: 
@@ -41,7 +42,7 @@ MonoBehaviour:
     experienceReward: 0
     choiceColor: {r: 0, g: 0, b: 0, a: 1}
     isDisabledChoice: 0
-  - choiceText: "I can't help it."
+  - choiceText: I can't help it.
     nextNode: {fileID: 11400000, guid: bbfc1fbb0a674a7b83e082f39791d10f, type: 2}
     requiresItem: 0
     requiredItem: {fileID: 0}
@@ -52,7 +53,7 @@ MonoBehaviour:
     requiredCurrency: 0
     requiredCurrencyAmount: 0
     requiresFlag: 0
-    requiredFlag:
+    requiredFlag: 
     consumeItem: 0
     setFlag: 0
     flagToSet: 
@@ -72,8 +73,9 @@ MonoBehaviour:
       m_Calls: []
   changeCameraOnEnter: 0
   cameraTargetTag: MainCamera
-  characterImage: {fileID: 4637311792522910052, guid: 2ea562271e1428e4cb64a83cc25a5dd7, type: 3}
+  characterImage: {fileID: 21300000, guid: b93bb217e705f6e40bce2fc5f16f8dbb, type: 3}
   backgroundImage: {fileID: 21300000, guid: 0b5e274fcaf1316488c96e5e44c30d99, type: 3}
   fadeToBlack: 0
   sceneContext: 0
+  flagsToSetOnExit: []
   isFinalNode: 0

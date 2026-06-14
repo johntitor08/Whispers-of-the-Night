@@ -16,9 +16,9 @@ MonoBehaviour:
   speakerPortrait: {fileID: 0}
   speakerNameColor: {r: 1, g: 0.92156863, b: 0.015686275, a: 1}
   lines:
-  - "You came back as yourself. Not everyone does."
+  - You came back as yourself. Not everyone does.
   - "The anomaly has a name now \u2014 even if we dare not say it aloud."
-  - "Rest, {playerName}. The echo will wait. It's waited this long."
+  - Rest, {playerName}. The echo will wait. It's waited this long.
   choices:
   - choiceText: "It's over \u2014 for now."
     nextNode: {fileID: 0}
@@ -31,7 +31,7 @@ MonoBehaviour:
     requiredCurrency: 0
     requiredCurrencyAmount: 0
     requiresFlag: 0
-    requiredFlag:
+    requiredFlag: 
     consumeItem: 0
     setFlag: 1
     flagToSet: chamber_interior_seen
@@ -51,7 +51,9 @@ MonoBehaviour:
       m_Calls: []
   changeCameraOnEnter: 0
   cameraTargetTag: MainCamera
+  characterImage: {fileID: 21300000, guid: a47323adc058c3945b214d83048e7157, type: 3}
   backgroundImage: {fileID: 21300000, guid: aafe7073336d29040bdfc4b607bd3e93, type: 3}
   fadeToBlack: 0
   sceneContext: 9
+  flagsToSetOnExit: []
   isFinalNode: 0

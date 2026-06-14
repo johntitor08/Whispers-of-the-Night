@@ -16,10 +16,10 @@ MonoBehaviour:
   speakerPortrait: {fileID: 4637311792522910052, guid: 2ea562271e1428e4cb64a83cc25a5dd7, type: 3}
   speakerNameColor: {r: 1, g: 0.92156863, b: 0.015686275, a: 1}
   lines:
-  - "Stay tonight. No strategy, no orcs, no Voss."
-  - "Just you. Just me. We'll let tomorrow be tomorrow's problem."
+  - Stay tonight. No strategy, no orcs, no Voss.
+  - Just you. Just me. We'll let tomorrow be tomorrow's problem.
   choices:
-  - choiceText: "Stay."
+  - choiceText: Stay.
     nextNode: {fileID: 11400000, guid: a2c416fb0ec64f809afd323c6d7ddafc, type: 2}
     requiresItem: 0
     requiredItem: {fileID: 0}
@@ -30,7 +30,7 @@ MonoBehaviour:
     requiredCurrency: 0
     requiredCurrencyAmount: 0
     requiresFlag: 0
-    requiredFlag:
+    requiredFlag: 
     consumeItem: 0
     setFlag: 1
     flagToSet: serena_night_day2
@@ -40,7 +40,7 @@ MonoBehaviour:
     experienceReward: 0
     choiceColor: {r: 0, g: 0, b: 0, a: 1}
     isDisabledChoice: 0
-  - choiceText: "I shouldn't."
+  - choiceText: I shouldn't.
     nextNode: {fileID: 11400000, guid: a2c416fb0ec64f809afd323c6d7ddafc, type: 2}
     requiresItem: 0
     requiredItem: {fileID: 0}
@@ -51,7 +51,7 @@ MonoBehaviour:
     requiredCurrency: 0
     requiredCurrencyAmount: 0
     requiresFlag: 0
-    requiredFlag:
+    requiredFlag: 
     consumeItem: 0
     setFlag: 0
     flagToSet: 
@@ -71,8 +71,9 @@ MonoBehaviour:
       m_Calls: []
   changeCameraOnEnter: 0
   cameraTargetTag: MainCamera
-  characterImage: {fileID: 4637311792522910052, guid: 2ea562271e1428e4cb64a83cc25a5dd7, type: 3}
+  characterImage: {fileID: 21300000, guid: b93bb217e705f6e40bce2fc5f16f8dbb, type: 3}
   backgroundImage: {fileID: 8261920791570929026, guid: 80717987edbd0ce4aba4a0013d6be010, type: 3}
   fadeToBlack: 0
   sceneContext: 3
+  flagsToSetOnExit: []
   isFinalNode: 0

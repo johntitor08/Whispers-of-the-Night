@@ -16,11 +16,16 @@ MonoBehaviour:
   speakerPortrait: {fileID: 0}
   speakerNameColor: {r: 1, g: 0.92156863, b: 0.015686275, a: 1}
   lines:
-  - "Sit. The tea can wait — the sky can't."
-  - "Forty years ago I saw a color at that window I hoped to never see again. It's seeping back into the edges now. Red. Not sunset, not fire. Redsky."
-  - "It came once before, {playerName}. Eight hundred and forty-seven years ago. Ashenveil was larger then, and careless. Voss hadn't come yet. The sky bled for seven days."
-  - "The Templeborn record erased the seventh day. But it kept one figure they couldn't scrub out — a girl with no name who walked when everyone else had already died. They called her the Red Saint."
-  - "If it's starting again, you need to know how she ended. Read the record. Then come back and we'll talk about what we do differently."
+  - "Sit. The tea can wait \u2014 the sky can't."
+  - Forty years ago I saw a color at that window I hoped to never see again. It's
+    seeping back into the edges now. Red. Not sunset, not fire. Redsky.
+  - It came once before, {playerName}. Eight hundred and forty-seven years ago. Ashenveil
+    was larger then, and careless. Voss hadn't come yet. The sky bled for seven days.
+  - "The Templeborn record erased the seventh day. But it kept one figure they couldn't
+    scrub out \u2014 a girl with no name who walked when everyone else had already
+    died. They called her the Red Saint."
+  - If it's starting again, you need to know how she ended. Read the record. Then
+    come back and we'll talk about what we do differently.
   choices: []
   autoAdvance: 0
   autoAdvanceDelay: 3
@@ -30,10 +35,11 @@ MonoBehaviour:
   onExit:
     m_PersistentCalls:
       m_Calls: []
-  flagsToSetOnExit: []
   changeCameraOnEnter: 0
   cameraTargetTag: MainCamera
-  backgroundImage: {fileID: -2640827426715783551, guid: 5803bfb099db16f4eaa8fb753dd66ef1, type: 3}
+  characterImage: {fileID: 21300000, guid: a47323adc058c3945b214d83048e7157, type: 3}
+  backgroundImage: {fileID: 21300000, guid: 46d80b8e0245851419a49e78c449fbfe, type: 3}
   fadeToBlack: 0
   sceneContext: 0
+  flagsToSetOnExit: []
   isFinalNode: 1

@@ -13,14 +13,19 @@ MonoBehaviour:
   m_Name: RS_Choice
   m_EditorClassIdentifier: Assembly-CSharp::DialogueNode
   speakerName: Voss
-  speakerNameColor: {r: 0.62, g: 0.64, b: 0.72, a: 1}
   speakerPortrait: {fileID: 0}
+  speakerNameColor: {r: 0.62, g: 0.64, b: 0.72, a: 1}
   lines:
-  - "(The record's hand falters here, as if the witness leaned closer to hear.) A figure stood at the edge of the red, unhurried. The first merchant. He had come to collect what the calamity left behind."
-  - "Voss: \"You've spent half a soul holding a door. Give me the other half and I'll close it for you. The city stays bought, you stop hurting, and the thing below sleeps another age. A clean ledger.\""
-  - "(She did not lower the spear. The record offers you her choice to read aloud — the words the Saint is said to have answered with.)"
+  - (The record's hand falters here, as if the witness leaned closer to hear.) A
+    figure stood at the edge of the red, unhurried. The first merchant. He had come
+    to collect what the calamity left behind.
+  - 'Voss: "You''ve spent half a soul holding a door. Give me the other half and
+    I''ll close it for you. The city stays bought, you stop hurting, and the thing
+    below sleeps another age. A clean ledger."'
+  - "(She did not lower the spear. The record offers you her choice to read aloud
+    \u2014 the words the Saint is said to have answered with.)"
   choices:
-  - choiceText: "\"Keep your clean ledger. This door is mine.\""
+  - choiceText: '"Keep your clean ledger. This door is mine."'
     nextNode: {fileID: 11400000, guid: 92491c673bb246d7aa5e45248530321a, type: 2}
     requiresItem: 0
     requiredItem: {fileID: 0}
@@ -31,7 +36,7 @@ MonoBehaviour:
     requiredCurrency: 0
     requiredCurrencyAmount: 0
     requiresFlag: 0
-    requiredFlag:
+    requiredFlag: 
     consumeItem: 0
     setFlag: 1
     flagToSet: red_saint_held_the_line
@@ -41,7 +46,7 @@ MonoBehaviour:
     experienceReward: 0
     choiceColor: {r: 0, g: 0, b: 0, a: 1}
     isDisabledChoice: 0
-  - choiceText: "\"What does closing it really cost?\""
+  - choiceText: '"What does closing it really cost?"'
     nextNode: {fileID: 11400000, guid: 2d5267be49094ff2baff8be27f03926c, type: 2}
     requiresItem: 0
     requiredItem: {fileID: 0}
@@ -52,7 +57,7 @@ MonoBehaviour:
     requiredCurrency: 0
     requiredCurrencyAmount: 0
     requiresFlag: 0
-    requiredFlag:
+    requiredFlag: 
     consumeItem: 0
     setFlag: 1
     flagToSet: red_saint_learned_cost
@@ -70,10 +75,11 @@ MonoBehaviour:
   onExit:
     m_PersistentCalls:
       m_Calls: []
-  flagsToSetOnExit: []
   changeCameraOnEnter: 0
   cameraTargetTag: MainCamera
-  backgroundImage: {fileID: 21300000, guid: 2b186fe1ef535244e96297e64bc4ff8a, type: 3}
+  characterImage: {fileID: 21300000, guid: 5d4a050c9a97e654cb8b1a70d16695c0, type: 3}
+  backgroundImage: {fileID: 21300000, guid: 3307defffcebf4d449e14aad2e2fdbc6, type: 3}
   fadeToBlack: 0
   sceneContext: 0
+  flagsToSetOnExit: []
   isFinalNode: 0

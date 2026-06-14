@@ -17,10 +17,10 @@ MonoBehaviour:
   speakerNameColor: {r: 1, g: 0.92156863, b: 0.015686275, a: 1}
   lines:
   - "His name is Voss. He doesn't destroy what he takes \u2014 he collects it."
-  - "People, mostly. Folded into contracts and shelved like ledgers that breathe."
-  - "The farmers aren't dead. They're inventory."
+  - People, mostly. Folded into contracts and shelved like ledgers that breathe.
+  - The farmers aren't dead. They're inventory.
   choices:
-  - choiceText: "Then we get them back."
+  - choiceText: Then we get them back.
     nextNode: {fileID: 11400000, guid: 00b8da2cb0e94c67829d2c5c91454596, type: 2}
     requiresItem: 0
     requiredItem: {fileID: 0}
@@ -31,7 +31,7 @@ MonoBehaviour:
     requiredCurrency: 0
     requiredCurrencyAmount: 0
     requiresFlag: 0
-    requiredFlag:
+    requiredFlag: 
     consumeItem: 0
     setFlag: 1
     flagToSet: voss_collects_not_destroys_known
@@ -41,7 +41,7 @@ MonoBehaviour:
     experienceReward: 0
     choiceColor: {r: 0, g: 0, b: 0, a: 1}
     isDisabledChoice: 0
-  - choiceText: "Why hasn't anyone stopped him?"
+  - choiceText: Why hasn't anyone stopped him?
     nextNode: {fileID: 11400000, guid: 00b8da2cb0e94c67829d2c5c91454596, type: 2}
     requiresItem: 0
     requiredItem: {fileID: 0}
@@ -52,7 +52,7 @@ MonoBehaviour:
     requiredCurrency: 0
     requiredCurrencyAmount: 0
     requiresFlag: 0
-    requiredFlag:
+    requiredFlag: 
     consumeItem: 0
     setFlag: 0
     flagToSet: 
@@ -72,7 +72,9 @@ MonoBehaviour:
       m_Calls: []
   changeCameraOnEnter: 0
   cameraTargetTag: MainCamera
+  characterImage: {fileID: 21300000, guid: a47323adc058c3945b214d83048e7157, type: 3}
   backgroundImage: {fileID: 21300000, guid: aafe7073336d29040bdfc4b607bd3e93, type: 3}
   fadeToBlack: 0
   sceneContext: 1
+  flagsToSetOnExit: []
   isFinalNode: 0

@@ -16,9 +16,13 @@ MonoBehaviour:
   speakerPortrait: {fileID: 0}
   speakerNameColor: {r: 1, g: 0.92156863, b: 0.015686275, a: 1}
   lines:
-  - "So the young ones finally went looking for her. The watchers never stopped telling that story — we just stopped saying it where Voss could hear."
-  - "She made her last stand at the western edge, where the ground still won't grow anything. That's where she tore the contract and held the line alone."
-  - "The record will give you the words. But words leave out the cold. Read it knowing she did it with half a soul and no hand to hold. Then be grateful you have hands to hold."
+  - "So the young ones finally went looking for her. The watchers never stopped telling
+    that story \u2014 we just stopped saying it where Voss could hear."
+  - She made her last stand at the western edge, where the ground still won't grow
+    anything. That's where she tore the contract and held the line alone.
+  - The record will give you the words. But words leave out the cold. Read it knowing
+    she did it with half a soul and no hand to hold. Then be grateful you have hands
+    to hold.
   choices: []
   autoAdvance: 0
   autoAdvanceDelay: 3
@@ -28,10 +32,11 @@ MonoBehaviour:
   onExit:
     m_PersistentCalls:
       m_Calls: []
-  flagsToSetOnExit: []
   changeCameraOnEnter: 0
   cameraTargetTag: MainCamera
+  characterImage: {fileID: 21300000, guid: b77850f87d9e32440873cd0a1652f3e6, type: 3}
   backgroundImage: {fileID: 21300000, guid: 4b632e573cc9be741ba0216511806522, type: 3}
   fadeToBlack: 0
   sceneContext: 0
+  flagsToSetOnExit: []
   isFinalNode: 1
