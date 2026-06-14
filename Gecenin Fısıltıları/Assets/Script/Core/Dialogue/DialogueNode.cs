@@ -24,12 +24,12 @@ public class DialogueNode : ScriptableObject
     public UnityEvent onEnter;
     public UnityEvent onExit;
 
-    [Tooltip("Story flags set when this node is exited (for linear, choice-less beats).")]
-    public string[] flagsToSetOnExit;
-
     [Header("Camera")]
     public bool changeCameraOnEnter = false;
     public string cameraTargetTag = "MainCamera";
+
+    [Header("Character")]
+    public Sprite characterImage;
 
     [Header("Background")]
     public Sprite backgroundImage;
@@ -38,6 +38,7 @@ public class DialogueNode : ScriptableObject
     [Header("Scene")]
     public SceneProgress sceneContext = SceneProgress.Scene1;
 
+    public string[] flagsToSetOnExit;
     public bool isFinalNode;
 }
 

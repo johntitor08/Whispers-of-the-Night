@@ -735,7 +735,12 @@ public class SceneEvent : MonoBehaviour, IDialoguePanelAnimator
         SetActive(settingsIconPanel, false);
 
         if (charImage != null)
+        {
             charImage.gameObject.SetActive(true);
+
+            if (node != null && node.characterImage != null)
+                charImage.sprite = node.characterImage;
+        }
     }
 
     bool IsInDialogue() => DialogueManager.Instance != null && DialogueManager.Instance.IsInDialogue();

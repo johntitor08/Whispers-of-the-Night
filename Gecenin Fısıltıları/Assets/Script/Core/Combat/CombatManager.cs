@@ -51,6 +51,8 @@ public class CombatManager : MonoBehaviour
     public float baseFleeChance = 0.3f;
     public float fleeSpeedScaling = 0.002f;
     public int fleeEnergyGain = 20;
+    [Range(0f, 1f)]
+    public float combatEndEnergyFloorPercent = 0.6f;
     private Coroutine fleeCoroutine;
 
     [Header("Status Effects")]
@@ -745,6 +747,12 @@ public class CombatManager : MonoBehaviour
         ResetCombatVariables();
         PlayerStats.enableHealthRegen = true;
         PlayerStats.enableEnergyRegen = true;
+        int maxEnergy = PlayerStats.Get(StatType.MaxEnergy);
+        int currentEnergy = PlayerStats.Get(StatType.Energy);
+        int floorEnergy = Mathf.RoundToInt(maxEnergy * combatEndEnergyFloorPercent);
+
+        if (currentEnergy < floorEnergy)
+            PlayerStats.Modify(StatType.Energy, floorEnergy - currentEnergy);
 
         if (!PlayerStats.IsAlive())
             PlayerStats.Set(StatType.Health, 1, true);

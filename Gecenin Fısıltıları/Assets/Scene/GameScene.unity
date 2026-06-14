@@ -119,6 +119,51 @@ NavMeshSettings:
     debug:
       m_Flags: 0
   m_NavMeshData: {fileID: 0}
+--- !u!1 &10554085
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 10554087}
+  - component: {fileID: 10554086}
+  m_Layer: 0
+  m_Name: ScenarioDebug
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!114 &10554086
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 10554085}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: cb5ec313f142c014597d7a8a7e82f7ad, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::ScenarioDebug
+  scenarioID: ashenveil_day2
+--- !u!4 &10554087
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 10554085}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 0}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1 &45078570 stripped
 GameObject:
   m_CorrespondingSourceObject: {fileID: 5776545986777667405, guid: f0a1f10dab26d9745915d588d0af4675, type: 3}
@@ -256,7 +301,7 @@ MonoBehaviour:
   dialoguePanel: {fileID: 3897305062265729072}
   speakerNameText: {fileID: 3520099691911388755}
   dialogueText: {fileID: 3283747529055661323}
-  speakerPortrait: {fileID: 0}
+  speakerPortrait: {fileID: 3520099691911388758}
   backgroundImage: {fileID: 3520099691911388756}
   continueButton: {fileID: 0}
   choicesPanel: {fileID: 3520099691911388757}
@@ -1054,6 +1099,7 @@ MonoBehaviour:
   baseFleeChance: 0.3
   fleeSpeedScaling: 0.002
   fleeEnergyGain: 20
+  combatEndEnergyFloorPercent: 0.6
   stunEffect: {fileID: 11400000, guid: 487877dea690b9245af0eccf73f35ded, type: 2}
   poisonEffect: {fileID: 11400000, guid: 16e0ce3a04a49ff4c93bc5af2a4805dc, type: 2}
   stunApplyChance: 0.2
@@ -7982,6 +8028,17 @@ GameObject:
   m_CorrespondingSourceObject: {fileID: 9204122559813619063, guid: bc2436bd8d9a7904dae27d699b586547, type: 3}
   m_PrefabInstance: {fileID: 3520099691911388754}
   m_PrefabAsset: {fileID: 0}
+--- !u!114 &3520099691911388758 stripped
+MonoBehaviour:
+  m_CorrespondingSourceObject: {fileID: 4899400924513435471, guid: bc2436bd8d9a7904dae27d699b586547, type: 3}
+  m_PrefabInstance: {fileID: 3520099691911388754}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: fe87c0e1cc204ed48ad3b37840f39efc, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: UnityEngine.UI::UnityEngine.UI.Image
 --- !u!1 &3897305062265729072 stripped
 GameObject:
   m_CorrespondingSourceObject: {fileID: 1273604652085402979, guid: bc2436bd8d9a7904dae27d699b586547, type: 3}
@@ -12582,3 +12639,4 @@ SceneRoots:
   - {fileID: 1268302801}
   - {fileID: 1518996574}
   - {fileID: 330808886}
+  - {fileID: 10554087}

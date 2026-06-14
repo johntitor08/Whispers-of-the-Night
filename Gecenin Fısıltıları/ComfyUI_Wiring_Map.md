@@ -125,4 +125,3 @@ Other origin plates available to swap in: 00020/00058/00059/00073 (archives/reco
 | 26 | Church → Nun | 00054 |
 | 27 | Home → Step Sister | 00042 |
 | 29 | Market → Cashier | 00045 |
-
