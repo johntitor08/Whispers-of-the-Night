@@ -1,0 +1,144 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 2efd13eca358f8447bfcbfc1e0566171, type: 3}
+  m_Name: ashenveil_red_saint
+  m_EditorClassIdentifier: Assembly-CSharp::ScenarioData
+  scenarioID: ashenveil_red_saint
+  scenarioName: The Red Saint
+  description: As the red sky seeps back into the edges, Maren and the Templeborn record
+    tell the legend of the First Redsky 847 years ago - the nameless girl, the first
+    Awonade form, who tore Voss's first contract, lost half her soul, and held the
+    sealed door of Ashenveil alone. Awamori is her continuation.
+  thumbnail: {fileID: 0}
+  requiredLevel: 1
+  requiredFlags:
+  - hollow_court_known
+  prerequisiteScenarios: []
+  introDialogue: {fileID: 11400000, guid: a7804d92e6d34d9d99e882e5c58a1615, type: 2}
+  steps:
+  - stepName: rs_serena
+    stepDescription: RS_Serena - Serena carries the 847-year-old bond, feels it return
+    type: 0
+    enemy: {fileID: 0}
+    dialogue: {fileID: 11400000, guid: 02c0452f31704865b295f210d9590844, type: 2}
+    requiredItem: {fileID: 0}
+    requiredQuantity: 1
+    targetLocationTag:
+    waitDuration: 0
+    onStepStart:
+      m_PersistentCalls:
+        m_Calls: []
+    onStepComplete:
+      m_PersistentCalls:
+        m_Calls: []
+    onCustomStepEvent:
+      m_PersistentCalls:
+        m_Calls: []
+  - stepName: rs_aslude
+    stepDescription: RS_Aslude - watcher's tale, the western edge last stand
+    type: 0
+    enemy: {fileID: 0}
+    dialogue: {fileID: 11400000, guid: 04c62e28ab6743649c20c51adc7a17ca, type: 2}
+    requiredItem: {fileID: 0}
+    requiredQuantity: 1
+    targetLocationTag:
+    waitDuration: 0
+    onStepStart:
+      m_PersistentCalls:
+        m_Calls: []
+    onStepComplete:
+      m_PersistentCalls:
+        m_Calls: []
+    onCustomStepEvent:
+      m_PersistentCalls:
+        m_Calls: []
+  - stepName: rs_shrine
+    stepDescription: RS_Shrine - the record, burning Ashenveil, the seventh night
+    type: 0
+    enemy: {fileID: 0}
+    dialogue: {fileID: 11400000, guid: 829d805e2547491e874bbe3050b6ce94, type: 2}
+    requiredItem: {fileID: 0}
+    requiredQuantity: 1
+    targetLocationTag:
+    waitDuration: 0
+    onStepStart:
+      m_PersistentCalls:
+        m_Calls: []
+    onStepComplete:
+      m_PersistentCalls:
+        m_Calls: []
+    onCustomStepEvent:
+      m_PersistentCalls:
+        m_Calls: []
+  - stepName: rs_saint
+    stepDescription: RS_Saint - she names her price, the thing she carries
+    type: 0
+    enemy: {fileID: 0}
+    dialogue: {fileID: 11400000, guid: 3cb77e9052bb4a72b8340a0b994ca65f, type: 2}
+    requiredItem: {fileID: 0}
+    requiredQuantity: 1
+    targetLocationTag:
+    waitDuration: 0
+    onStepStart:
+      m_PersistentCalls:
+        m_Calls: []
+    onStepComplete:
+      m_PersistentCalls:
+        m_Calls: []
+    onCustomStepEvent:
+      m_PersistentCalls:
+        m_Calls: []
+  - stepName: rs_choice
+    stepDescription: RS_Choice - Voss's offer at the edge of the red (refuse/learn cost)
+    type: 0
+    enemy: {fileID: 0}
+    dialogue: {fileID: 11400000, guid: 8662763029ee493b975b6c897eb8a182, type: 2}
+    requiredItem: {fileID: 0}
+    requiredQuantity: 1
+    targetLocationTag:
+    waitDuration: 0
+    onStepStart:
+      m_PersistentCalls:
+        m_Calls: []
+    onStepComplete:
+      m_PersistentCalls:
+        m_Calls: []
+    onCustomStepEvent:
+      m_PersistentCalls:
+        m_Calls: []
+  - stepName: rs_darkhost
+    stepDescription: Hold the dark host at the western edge (the Saint's last stand)
+    type: 1
+    enemy: {fileID: 11400000, guid: dc0b1beedaa947298806015e48797dcd, type: 2}
+    dialogue: {fileID: 0}
+    requiredItem: {fileID: 0}
+    requiredQuantity: 1
+    targetLocationTag:
+    waitDuration: 0
+    onStepStart:
+      m_PersistentCalls:
+        m_Calls: []
+    onStepComplete:
+      m_PersistentCalls:
+        m_Calls: []
+    onCustomStepEvent:
+      m_PersistentCalls:
+        m_Calls: []
+  outroDialogue: {fileID: 11400000, guid: 74b3bc3f0fe94fc5bec8805193672ba3, type: 2}
+  experienceReward: 350
+  currencyRewards: []
+  itemRewards: []
+  flagsToSet:
+  - red_saint_done
+  - redsky_legend_learned
+  canFail: 0
+  failureDialogue: {fileID: 0}

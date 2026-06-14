@@ -1,0 +1,38 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 23345ab65be3446448624519f7191c10, type: 3}
+  m_Name: RS_Saint
+  m_EditorClassIdentifier: Assembly-CSharp::DialogueNode
+  speakerName: The Red Saint
+  speakerNameColor: {r: 0.72, g: 0.07, b: 0.07, a: 1}
+  speakerPortrait: {fileID: 0}
+  lines:
+  - "I had a name once. I gave it up the night I tore his first contract. Names are what he counts by — so I stopped being countable."
+  - "It cost me half my soul. The other half... something moved into the empty room. In mirrors my eyes go all the way black. When I sleep, the city hears a whisper that isn't mine."
+  - "But I keep walking. Because under Ashenveil there is something sealed, and if the red sky wakes it, it won't be a city that ends. It will be the whole of what's real."
+  - "So let the dark host come. Let him come behind them. I am the only door left, and I do not open."
+  choices: []
+  autoAdvance: 0
+  autoAdvanceDelay: 3
+  onEnter:
+    m_PersistentCalls:
+      m_Calls: []
+  onExit:
+    m_PersistentCalls:
+      m_Calls: []
+  flagsToSetOnExit: []
+  changeCameraOnEnter: 0
+  cameraTargetTag: MainCamera
+  backgroundImage: {fileID: 2839440364188827614, guid: 23c09acdf69f7084e9bf644b2771f59c, type: 3}
+  fadeToBlack: 0
+  sceneContext: 0
+  isFinalNode: 1

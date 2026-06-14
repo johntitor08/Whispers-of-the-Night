@@ -1,0 +1,38 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 23345ab65be3446448624519f7191c10, type: 3}
+  m_Name: RS_Shrine
+  m_EditorClassIdentifier: Assembly-CSharp::DialogueNode
+  speakerName: Templeborn Record
+  speakerNameColor: {r: 0.78, g: 0.8, b: 0.85, a: 1}
+  speakerPortrait: {fileID: 0}
+  lines:
+  - "(Seventh night. The sky over Ashenveil was not red anymore — it was bleeding. Even the night had opened a vein.)"
+  - "(The towers stood empty. Wind dragged torn banners between them and rattled the chains. The city was not a city now. It was a grave that had forgotten to close.)"
+  - "(And through it, one figure kept walking. Red hair heavy with rain. A spear in her hand, its tip weeping black. Where she stepped, broken glass cracked and the shadows drew back from her.)"
+  - "(They no longer called her by her name. They called her the Red Saint. Because on the night the war began, everyone died. And she did not.)"
+  choices: []
+  autoAdvance: 0
+  autoAdvanceDelay: 3
+  onEnter:
+    m_PersistentCalls:
+      m_Calls: []
+  onExit:
+    m_PersistentCalls:
+      m_Calls: []
+  flagsToSetOnExit: []
+  changeCameraOnEnter: 0
+  cameraTargetTag: MainCamera
+  backgroundImage: {fileID: 2839440364188827614, guid: 23c09acdf69f7084e9bf644b2771f59c, type: 3}
+  fadeToBlack: 0
+  sceneContext: 0
+  isFinalNode: 1

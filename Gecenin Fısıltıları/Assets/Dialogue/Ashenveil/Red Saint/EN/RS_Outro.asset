@@ -1,0 +1,38 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 23345ab65be3446448624519f7191c10, type: 3}
+  m_Name: RS_Outro
+  m_EditorClassIdentifier: Assembly-CSharp::DialogueNode
+  speakerName: Maren
+  speakerPortrait: {fileID: 0}
+  speakerNameColor: {r: 1, g: 0.92156863, b: 0.015686275, a: 1}
+  lines:
+  - "So now you know how it ends. The sky went blue on the eighth day. The thing below stayed sealed. And the Red Saint... came back."
+  - "But so changed that no one would call her by the name she'd given up. Voss didn't even recognize her — so he kept waiting for the next one. He's still waiting."
+  - "She was the first Awonade form, {playerName}. Awamori is her continuation. The same door, walking around in a new girl who doesn't know yet that she's the door."
+  - "The red is seeping back into the edges. It's starting again. But here's the line the record never had: the Red Saint stood in that door alone. Awamori won't. Not while any of us are breathing."
+  choices: []
+  autoAdvance: 0
+  autoAdvanceDelay: 3
+  onEnter:
+    m_PersistentCalls:
+      m_Calls: []
+  onExit:
+    m_PersistentCalls:
+      m_Calls: []
+  flagsToSetOnExit: []
+  changeCameraOnEnter: 0
+  cameraTargetTag: MainCamera
+  backgroundImage: {fileID: -2640827426715783551, guid: 5803bfb099db16f4eaa8fb753dd66ef1, type: 3}
+  fadeToBlack: 0
+  sceneContext: 0
+  isFinalNode: 1

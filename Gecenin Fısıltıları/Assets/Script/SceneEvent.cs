@@ -98,7 +98,6 @@ public class SceneEvent : MonoBehaviour, IDialoguePanelAnimator
     public GameObject sleepingPanel;
 
     [Header("Sleep Rules")]
-    [Tooltip("The bed only works from this phase onward, so sleeping is a decision rather than a free skip. Set to Morning to disable the restriction.")]
     public TimePhase earliestSleepPhase = TimePhase.Evening;
 
     [Header("UI Icons")]
@@ -500,7 +499,9 @@ public class SceneEvent : MonoBehaviour, IDialoguePanelAnimator
         SetActive(bathroomIcon, isHouse);
         SetActive(gardenIcon, isHouse);
         bool showChar = index >= 8 && index <= 12;
-        SetActive(charImage.gameObject, showChar);
+
+        if (!DialogueManager.Instance.IsInDialogue())
+            SetActive(charImage.gameObject, showChar);
 
         if (showChar)
         {
@@ -837,7 +838,7 @@ public class SceneEvent : MonoBehaviour, IDialoguePanelAnimator
         if (node == scene9SecondNode && lineIndex == 0)
         {
             SetCharacter(20);
-            SetActive(backgroundImage.gameObject, false);
+            SetBackground(42);
 
             if (charImage != null)
             {

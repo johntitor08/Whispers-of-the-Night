@@ -1,0 +1,37 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 23345ab65be3446448624519f7191c10, type: 3}
+  m_Name: RS_Refuse
+  m_EditorClassIdentifier: Assembly-CSharp::DialogueNode
+  speakerName: The Red Saint
+  speakerNameColor: {r: 0.72, g: 0.07, b: 0.07, a: 1}
+  speakerPortrait: {fileID: 0}
+  lines:
+  - "\"Keep your clean ledger. This door is mine.\""
+  - "(She raised the spear. Far off across the dead city, the dark host opened its eyes — one by one, a thousand cold lights waking in the ruins.)"
+  - "(And for the first time in seven days, the red moon overhead began, slowly, to move.)"
+  choices: []
+  autoAdvance: 0
+  autoAdvanceDelay: 3
+  onEnter:
+    m_PersistentCalls:
+      m_Calls: []
+  onExit:
+    m_PersistentCalls:
+      m_Calls: []
+  flagsToSetOnExit: []
+  changeCameraOnEnter: 0
+  cameraTargetTag: MainCamera
+  backgroundImage: {fileID: -7828173588407975012, guid: 2b186fe1ef535244e96297e64bc4ff8a, type: 3}
+  fadeToBlack: 0
+  sceneContext: 0
+  isFinalNode: 1

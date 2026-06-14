@@ -1,0 +1,79 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 23345ab65be3446448624519f7191c10, type: 3}
+  m_Name: RS_Choice
+  m_EditorClassIdentifier: Assembly-CSharp::DialogueNode
+  speakerName: Voss
+  speakerNameColor: {r: 0.62, g: 0.64, b: 0.72, a: 1}
+  speakerPortrait: {fileID: 0}
+  lines:
+  - "(The record's hand falters here, as if the witness leaned closer to hear.) A figure stood at the edge of the red, unhurried. The first merchant. He had come to collect what the calamity left behind."
+  - "Voss: \"You've spent half a soul holding a door. Give me the other half and I'll close it for you. The city stays bought, you stop hurting, and the thing below sleeps another age. A clean ledger.\""
+  - "(She did not lower the spear. The record offers you her choice to read aloud — the words the Saint is said to have answered with.)"
+  choices:
+  - choiceText: "\"Keep your clean ledger. This door is mine.\""
+    nextNode: {fileID: 11400000, guid: 92491c673bb246d7aa5e45248530321a, type: 2}
+    requiresItem: 0
+    requiredItem: {fileID: 0}
+    requiresStat: 0
+    requiredStat: 0
+    requiredStatValue: 0
+    requiresCurrency: 0
+    requiredCurrency: 0
+    requiredCurrencyAmount: 0
+    requiresFlag: 0
+    requiredFlag:
+    consumeItem: 0
+    setFlag: 1
+    flagToSet: red_saint_held_the_line
+    giveReward: 0
+    currencyRewards: []
+    itemRewards: []
+    experienceReward: 0
+    choiceColor: {r: 0, g: 0, b: 0, a: 1}
+    isDisabledChoice: 0
+  - choiceText: "\"What does closing it really cost?\""
+    nextNode: {fileID: 11400000, guid: 2d5267be49094ff2baff8be27f03926c, type: 2}
+    requiresItem: 0
+    requiredItem: {fileID: 0}
+    requiresStat: 0
+    requiredStat: 0
+    requiredStatValue: 0
+    requiresCurrency: 0
+    requiredCurrency: 0
+    requiredCurrencyAmount: 0
+    requiresFlag: 0
+    requiredFlag:
+    consumeItem: 0
+    setFlag: 1
+    flagToSet: red_saint_learned_cost
+    giveReward: 0
+    currencyRewards: []
+    itemRewards: []
+    experienceReward: 0
+    choiceColor: {r: 0, g: 0, b: 0, a: 1}
+    isDisabledChoice: 0
+  autoAdvance: 0
+  autoAdvanceDelay: 3
+  onEnter:
+    m_PersistentCalls:
+      m_Calls: []
+  onExit:
+    m_PersistentCalls:
+      m_Calls: []
+  flagsToSetOnExit: []
+  changeCameraOnEnter: 0
+  cameraTargetTag: MainCamera
+  backgroundImage: {fileID: -7828173588407975012, guid: 2b186fe1ef535244e96297e64bc4ff8a, type: 3}
+  fadeToBlack: 0
+  sceneContext: 0
+  isFinalNode: 0

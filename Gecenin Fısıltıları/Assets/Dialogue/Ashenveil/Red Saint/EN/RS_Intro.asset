@@ -1,0 +1,39 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 23345ab65be3446448624519f7191c10, type: 3}
+  m_Name: RS_Intro
+  m_EditorClassIdentifier: Assembly-CSharp::DialogueNode
+  speakerName: Maren
+  speakerPortrait: {fileID: 0}
+  speakerNameColor: {r: 1, g: 0.92156863, b: 0.015686275, a: 1}
+  lines:
+  - "Sit. The tea can wait — the sky can't."
+  - "Forty years ago I saw a color at that window I hoped to never see again. It's seeping back into the edges now. Red. Not sunset, not fire. Redsky."
+  - "It came once before, {playerName}. Eight hundred and forty-seven years ago. Ashenveil was larger then, and careless. Voss hadn't come yet. The sky bled for seven days."
+  - "The Templeborn record erased the seventh day. But it kept one figure they couldn't scrub out — a girl with no name who walked when everyone else had already died. They called her the Red Saint."
+  - "If it's starting again, you need to know how she ended. Read the record. Then come back and we'll talk about what we do differently."
+  choices: []
+  autoAdvance: 0
+  autoAdvanceDelay: 3
+  onEnter:
+    m_PersistentCalls:
+      m_Calls: []
+  onExit:
+    m_PersistentCalls:
+      m_Calls: []
+  flagsToSetOnExit: []
+  changeCameraOnEnter: 0
+  cameraTargetTag: MainCamera
+  backgroundImage: {fileID: -2640827426715783551, guid: 5803bfb099db16f4eaa8fb753dd66ef1, type: 3}
+  fadeToBlack: 0
+  sceneContext: 0
+  isFinalNode: 1
