@@ -43,6 +43,7 @@ public class SceneEvent : MonoBehaviour, IDialoguePanelAnimator
     private Vector2 charRtAnchoredTransform;
     private Vector2 charRtSizeDelta;
     public event System.Action<int> OnBackgroundChanged;
+    private Coroutine charFadeCoroutine;
 
     public SceneProgress Progress
     {
@@ -69,7 +70,7 @@ public class SceneEvent : MonoBehaviour, IDialoguePanelAnimator
 
     [Header("Dialogue Character Layout")]
     public Vector2 dialogueCharacterPosition = new(0f, 0f);
-    public Vector2 dialogueCharacterSize = new(1080f, 1080f);
+    public Vector2 dialogueCharacterSize = new(700f, 700f);
 
     [Header("Dialogues")]
     public DialogueNode[] sceneStartDialogueNodes;
@@ -740,18 +741,58 @@ public class SceneEvent : MonoBehaviour, IDialoguePanelAnimator
 
         if (charImage != null)
         {
-            charImage.gameObject.SetActive(true);
+            if (charFadeCoroutine != null)
+            {
+                StopCoroutine(charFadeCoroutine);
+                charFadeCoroutine = null;
+            }
 
             if (node != null && node.characterImage != null)
             {
-                charImage.sprite = node.characterImage;
-                ApplyDialogueCharacterLayout();
+                charFadeCoroutine = StartCoroutine(TransitionCharacter(node.characterImage));
             }
             else
             {
+                Color c = charImage.color;
+                charImage.color = new Color(c.r, c.g, c.b, 1f);
+                charImage.gameObject.SetActive(true);
                 charImage.preserveAspect = false;
             }
         }
+    }
+
+    IEnumerator TransitionCharacter(Sprite newSprite)
+    {
+        const float outDur = 0.18f;
+        const float inDur = 0.28f;
+        Color baseColor = charImage.color;
+
+        if (charImage.gameObject.activeInHierarchy && charImage.sprite != null)
+        {
+            float startAlpha = charImage.color.a;
+
+            for (float t = 0f; t < outDur; t += Time.deltaTime)
+            {
+                float a = Mathf.Lerp(startAlpha, 0f, t / outDur);
+                charImage.color = new Color(baseColor.r, baseColor.g, baseColor.b, a);
+                yield return null;
+            }
+        }
+
+        charImage.gameObject.SetActive(true);
+        charImage.sprite = newSprite;
+        ApplyDialogueCharacterLayout();
+        charImage.color = new Color(baseColor.r, baseColor.g, baseColor.b, 0f);
+
+        for (float t = 0f; t < inDur; t += Time.deltaTime)
+        {
+            float a = Mathf.Lerp(0f, 1f, t / inDur);
+            charImage.color = new Color(baseColor.r, baseColor.g, baseColor.b, a);
+            yield return null;
+        }
+
+        charImage.color = new Color(baseColor.r, baseColor.g, baseColor.b, 1f);
+        charFadeCoroutine = null;
     }
 
     void ApplyDialogueCharacterLayout()
@@ -787,7 +828,7 @@ public class SceneEvent : MonoBehaviour, IDialoguePanelAnimator
             iconPanelAnimator.SetTrigger(iconPanelOpenTrigger);
 
         if (charImage != null)
-            StartCoroutine(FadeOutCharacter(0.5f, endedNode));
+            charFadeCoroutine = StartCoroutine(FadeOutCharacter(0.5f, endedNode));
         else
             HandleSceneTransition(endedNode);
 
@@ -1118,6 +1159,7 @@ public class SceneEvent : MonoBehaviour, IDialoguePanelAnimator
         charImage.color = new Color(startColor.r, startColor.g, startColor.b, 0f);
         charImage.gameObject.SetActive(false);
         charImage.color = new Color(startColor.r, startColor.g, startColor.b, 1f);
+        charFadeCoroutine = null;
 
         if (endedNode != null)
             HandleSceneTransition(endedNode);

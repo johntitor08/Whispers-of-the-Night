@@ -24,6 +24,10 @@ public class DialogueManager : MonoBehaviour
     private Action onDialogueEnd;
     private Coroutine autoAdvanceCoroutine;
     private AudioSource audioSource;
+    private bool _closing;
+    private float _closingDeadline;
+    private DialogueNode _closingNode;
+    private Action _closingCallback;
     public event Action<DialogueNode> OnDialogueStart;
     public event Action<DialogueChoice> OnChoiceSelected;
     public event Action<DialogueNode> OnDialogueEnd;
@@ -76,6 +80,12 @@ public class DialogueManager : MonoBehaviour
 
     void Update()
     {
+        if (_closing && Time.unscaledTime >= _closingDeadline)
+        {
+            FinalizeClose();
+            return;
+        }
+
         if (State != DialogueState.Typing && State != DialogueState.WaitingInput)
             return;
 
@@ -405,22 +415,30 @@ public class DialogueManager : MonoBehaviour
         if (IsPanelAnimatorAlive())
             PanelAnimator.CloseDialoguePanel();
 
-        StartCoroutine(FinishDialogue(endedNode));
+        float closeDuration = IsPanelAnimatorAlive() ? PanelAnimator.DialogueCloseAnimationDuration() : 0.25f;
+        _closingNode = endedNode;
+        _closingCallback = onDialogueEnd;
+        _closingDeadline = Time.unscaledTime + Mathf.Max(closeDuration, 0f);
+        _closing = true;
     }
 
-    IEnumerator FinishDialogue(DialogueNode endedNode)
+    void FinalizeClose()
     {
-        float closeDuration = IsPanelAnimatorAlive() ? PanelAnimator.DialogueCloseAnimationDuration() : 0.25f;
+        if (!_closing)
+            return;
 
-        if (closeDuration > 0)
-            yield return new WaitForSeconds(closeDuration);
+        _closing = false;
 
         if (dialoguePanel != null)
             dialoguePanel.SetActive(false);
 
         State = DialogueState.Idle;
+        DialogueNode endedNode = _closingNode;
+        Action callback = _closingCallback;
+        _closingNode = null;
+        _closingCallback = null;
         OnDialogueEnd?.Invoke(endedNode);
-        onDialogueEnd?.Invoke();
+        callback?.Invoke();
     }
 
     void ClearChoices()

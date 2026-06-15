@@ -1,0 +1,39 @@
+{
+  "comfy_host": "http://127.0.0.1:8188",
+  "checkpoint": "JANKUTrainedNoobaiRouwei_v50.safetensors",
+  "negative": "lowres, bad anatomy, bad hands, extra fingers, missing fingers, fused fingers, distorted proportions, blurry, out of focus, jpeg artifacts, watermark, signature, username, text, logo, deformed, ugly, mutated, extra limbs, extra arms, malformed, cropped, head out of frame, cut off, duplicate, worst quality, low quality, normal quality, amateur, cluttered composition, messy background",
+  "sampler": {
+    "steps": 30,
+    "cfg": 6,
+    "sampler_name": "dpmpp_2m",
+    "scheduler": "karras",
+    "denoise": 1
+  },
+  "categories": {
+    "background": {
+      "width": 1456,
+      "height": 816,
+      "prompts": "../prompts_backgrounds.txt",
+      "order_section": "background",
+      "out": "Assets/Sprite/Scene/Background",
+      "workflow_api": "WoN_batch_backgrounds_api.json"
+    },
+    "character": {
+      "width": 832,
+      "height": 1216,
+      "prompts": "../prompts_characters.txt",
+      "order_section": "character",
+      "out": "Assets/Sprite/Scene/Character",
+      "workflow_api": "WoN_batch_characters_api.json"
+    },
+    "item": {
+      "width": 1024,
+      "height": 1024,
+      "prompts": "../prompts_items.txt",
+      "order_section": "item",
+      "out": "Assets/Sprite/Icon",
+      "workflow_api": "WoN_batch_items_api.json"
+    }
+  },
+  "filename_order": "../prompts_filename_order.txt"
+}
