@@ -18,6 +18,39 @@ public class ScenarioDebug : MonoBehaviour
     [ContextMenu("Play · Red Saint")]
     public void PlayRedSaint() => ForceStart("ashenveil_red_saint");
 
+    [ContextMenu("Play · Bound Archivist")]
+    public void PlayBoundArchivist() => ForceStart("ashenveil_bound_archivist");
+
+    [ContextMenu("Play · Bound Archivist Q2")]
+    public void PlayBoundArchivistQ2() => ForceStart("ashenveil_bound_archivist_q2");
+
+    [ContextMenu("Play · Bound Archivist Q3")]
+    public void PlayBoundArchivistQ3() => ForceStart("ashenveil_bound_archivist_q3");
+
+    [ContextMenu("Play · Foreign Echo")]
+    public void PlayForeignEcho() => ForceStart("ashenveil_foreign_echo");
+
+    [ContextMenu("Play · Foreign Echo Q2")]
+    public void PlayForeignEchoQ2() => ForceStart("ashenveil_foreign_echo_q2");
+
+    [ContextMenu("Play · Foreign Echo Q3")]
+    public void PlayForeignEchoQ3() => ForceStart("ashenveil_foreign_echo_q3");
+
+    [ContextMenu("Play · Sinned Guardian")]
+    public void PlaySinnedGuardian() => ForceStart("ashenveil_sinned_guardian");
+
+    [ContextMenu("Play · Sinned Guardian Q2")]
+    public void PlaySinnedGuardianQ2() => ForceStart("ashenveil_sinned_guardian_q2");
+
+    [ContextMenu("Play · Sinned Guardian Q3")]
+    public void PlaySinnedGuardianQ3() => ForceStart("ashenveil_sinned_guardian_q3");
+
+    [ContextMenu("Play · Awamori")]
+    public void PlayAwamori() => ForceStart("ashenveil_awamori");
+
+    [ContextMenu("Play · Eulogy")]
+    public void PlayEulogy() => ForceStart("ashenveil_eulogy");
+
     [ContextMenu("Play · Scenario By ID (field above)")]
     public void PlayByID() => ForceStart(scenarioID);
 
