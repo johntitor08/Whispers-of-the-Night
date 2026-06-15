@@ -35,5 +35,11 @@
       "workflow_api": "WoN_batch_items_api.json"
     }
   },
-  "filename_order": "../prompts_filename_order.txt"
+  "filename_order": "../prompts_filename_order.txt",
+  "scene": {
+    "source_md": "../ComfyUI_Scene_Prompts.md",
+    "json": "scene_prompts.json",
+    "character": { "width": 832, "height": 1216, "out": "Assets/Sprite/Scene/Generated/Characters" },
+    "background": { "width": 1216, "height": 832, "out": "Assets/Sprite/Scene/Generated/Backgrounds" }
+  }
 }

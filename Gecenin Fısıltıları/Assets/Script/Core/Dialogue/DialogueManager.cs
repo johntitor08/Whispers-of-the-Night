@@ -32,6 +32,7 @@ public class DialogueManager : MonoBehaviour
     public event Action<DialogueChoice> OnChoiceSelected;
     public event Action<DialogueNode> OnDialogueEnd;
     public event Action<DialogueNode, int> OnLineShown;
+    public event Action<DialogueNode> OnNodeAdvanced;
     public IDialoguePanelAnimator PanelAnimator { get; set; }
 
     [Header("UI")]
@@ -180,6 +181,7 @@ public class DialogueManager : MonoBehaviour
         {
             speakerPortrait.sprite = currentNode.speakerPortrait;
             speakerPortrait.enabled = currentNode.speakerPortrait != null;
+            speakerPortrait.preserveAspect = true;
         }
 
         if (backgroundImage != null)
@@ -375,6 +377,7 @@ public class DialogueManager : MonoBehaviour
             currentLineIndex = 0;
             currentNode.onEnter?.Invoke();
             SetupVisuals();
+            OnNodeAdvanced?.Invoke(currentNode);
             ShowLine();
         }
         else

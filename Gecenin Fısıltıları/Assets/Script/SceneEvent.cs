@@ -193,7 +193,10 @@ public class SceneEvent : MonoBehaviour, IDialoguePanelAnimator
         SetActive(iconPanel, false);
 
         if (charImage != null)
+        {
+            charImage.preserveAspect = true;
             charImage.gameObject.SetActive(false);
+        }
     }
 
     void Update()
@@ -467,7 +470,12 @@ public class SceneEvent : MonoBehaviour, IDialoguePanelAnimator
 
     public void SetCharacter(int index)
     {
-        if (charImage != null && index >= 0 && index < chars.Length && chars[index] != null)
+        if (charImage == null)
+            return;
+
+        charImage.preserveAspect = true;
+
+        if (index >= 0 && index < chars.Length && chars[index] != null)
             charImage.sprite = chars[index];
     }
 
@@ -676,6 +684,7 @@ public class SceneEvent : MonoBehaviour, IDialoguePanelAnimator
         DialogueManager.Instance.OnDialogueStart += HandleDialogueStart;
         DialogueManager.Instance.OnDialogueEnd += HandleDialogueEnd;
         DialogueManager.Instance.OnLineShown += HandleLineShown;
+        DialogueManager.Instance.OnNodeAdvanced += HandleNodeAdvanced;
         isDialogueSubscribed = true;
     }
 
@@ -687,6 +696,7 @@ public class SceneEvent : MonoBehaviour, IDialoguePanelAnimator
         DialogueManager.Instance.OnDialogueStart -= HandleDialogueStart;
         DialogueManager.Instance.OnDialogueEnd -= HandleDialogueEnd;
         DialogueManager.Instance.OnLineShown -= HandleLineShown;
+        DialogueManager.Instance.OnNodeAdvanced -= HandleNodeAdvanced;
         isDialogueSubscribed = false;
     }
 
@@ -756,9 +766,27 @@ public class SceneEvent : MonoBehaviour, IDialoguePanelAnimator
                 Color c = charImage.color;
                 charImage.color = new Color(c.r, c.g, c.b, 1f);
                 charImage.gameObject.SetActive(true);
-                charImage.preserveAspect = false;
+                charImage.preserveAspect = true;
             }
         }
+    }
+
+    void HandleNodeAdvanced(DialogueNode node)
+    {
+        if (charImage == null || node == null || node.characterImage == null)
+            return;
+
+        if (charFadeCoroutine != null)
+        {
+            StopCoroutine(charFadeCoroutine);
+            charFadeCoroutine = null;
+        }
+
+        Color c = charImage.color;
+        charImage.color = new Color(c.r, c.g, c.b, 1f);
+        charImage.gameObject.SetActive(true);
+        charImage.sprite = node.characterImage;
+        ApplyDialogueCharacterLayout();
     }
 
     IEnumerator TransitionCharacter(Sprite newSprite)

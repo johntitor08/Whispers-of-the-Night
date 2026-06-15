@@ -2,41 +2,41 @@
 """
 Whispers of the Night - ComfyUI batch image generator.
 
-Drives a local ComfyUI server over its HTTP API to (re)generate the game's
-characters / backgrounds / items from the prompt lists in Docs/, and downloads
-each result straight into the matching Assets/ folder with the project's naming
-convention (e.g. bg_dry_well_00001_.png).
+Drives a local ComfyUI server over its HTTP API to (re)generate the game's art
+and downloads each result straight into the matching Assets/ folder with the
+project's naming convention.
+
+Sources:
+  * Flat lists  (--category background|character|item) from the prompts_*.txt
+    files paired with prompts_filename_order.txt.
+  * Scene library (--category scene) parsed from ComfyUI_Scene_Prompts.md into
+    scene_prompts.json - the art-directed, per-scene/per-character prompts with
+    their own per-prompt negatives (Day-1 Serena scenes, every NPC, origin-arc
+    plates, etc.). Characters -> 832x1216, backgrounds -> 1216x832, written to
+    Assets/Sprite/Scene/Generated/ so nothing curated gets overwritten.
 
 No third-party packages required - Python 3.8+ standard library only.
 
-Prompts come from:
-  Docs/prompts_characters.txt  (one positive prompt per line)
-  Docs/prompts_backgrounds.txt
-  Docs/prompts_items.txt
-Names come from the matching section of:
-  Docs/prompts_filename_order.txt   (line N of prompts == name N of section)
-
-Two generation modes:
-  --mode simple   (default) builds a clean txt2img graph in code from config.json
-                  (checkpoint + sampler + size). Reliable, no extra custom nodes.
-  --mode api      loads an API-format workflow JSON (config.categories[*].workflow_api)
-                  exported from your real ComfyUI workflow and only patches the
-                  positive prompt, the SaveImage filename, and the seeds. Use this
-                  to keep FaceDetailer / LoRAs / any custom nodes intact.
+Two generation modes (flat categories only): --mode simple (default, builds a
+clean txt2img graph from config) or --mode api (loads an API-format workflow
+export to keep FaceDetailer etc.). Scene mode always uses the simple graph
+because each entry carries its own negative and per-type size.
 
 Examples:
-  python generate.py --category background
-  python generate.py --category all --missing
-  python generate.py --category character --only char_voss,char_maren
-  python generate.py --category background --mode api
-  python generate.py --category item --dry-run
-  python generate.py --category background --host http://127.0.0.1:8188
+  python generate.py --category scene                 # the whole scene library
+  python generate.py --category scene --reparse       # re-read the .md first
+  python generate.py --category scene --only scene_1_bg,maren_char
+  python generate.py --category background --missing
+  python generate.py --category all                   # background + character + item
+  python generate.py --category character --mode api
+  python generate.py --category scene --dry-run
 """
 
 import argparse
 import json
 import os
 import random
+import subprocess
 import sys
 import time
 import uuid
@@ -46,6 +46,7 @@ import urllib.request
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 PROJECT_ROOT = os.path.abspath(os.path.join(HERE, "..", ".."))  # the Unity project folder
+FLAT = ("background", "character", "item")
 
 
 # --------------------------------------------------------------------------- IO
@@ -56,22 +57,12 @@ def load_config():
 
 
 def read_prompts(path):
-    """Return the non-empty, stripped lines of a prompt file."""
     with open(path, "r", encoding="utf-8") as f:
         return [ln.strip() for ln in f if ln.strip()]
 
 
 def read_names(order_path, section):
-    """Parse prompts_filename_order.txt; return the ordered names of one section.
-
-    File looks like:
-        === character ===
-        01\tchar_maren
-        02\tchar_corvin
-        === background ===
-        01\tbg_redsky_burning
-        ...
-    """
+    """Ordered names of one '=== section ===' of prompts_filename_order.txt."""
     names, current = [], None
     with open(order_path, "r", encoding="utf-8") as f:
         for raw in f:
@@ -83,35 +74,58 @@ def read_names(order_path, section):
                 continue
             if current != section:
                 continue
-            # "01\tchar_maren" or "01  char_maren"
             parts = line.replace("\t", " ").split(None, 1)
             names.append(parts[1].strip() if len(parts) == 2 else parts[0].strip())
     return names
 
 
-def build_items(cfg, category):
-    """Zip prompts with names for a category -> [(name, prompt), ...]."""
+# ------------------------------------------------------------------ job collection
+
+def collect_jobs(cfg, category, reparse=False):
+    """Return [ {name, positive, negative, width, height, out_dir}, ... ]."""
+    if category == "scene":
+        return _scene_jobs(cfg, reparse)
+
     c = cfg["categories"][category]
     prompts = read_prompts(os.path.join(HERE, c["prompts"]))
     names = read_names(os.path.join(HERE, cfg["filename_order"]), c["order_section"])
     if len(prompts) != len(names):
-        print(f"WARNING [{category}]: {len(prompts)} prompts but {len(names)} names; "
-              f"pairing the first {min(len(prompts), len(names))}.", file=sys.stderr)
-    return list(zip(names, prompts))
+        print(f"WARNING [{category}]: {len(prompts)} prompts vs {len(names)} names; "
+              f"pairing first {min(len(prompts), len(names))}.", file=sys.stderr)
+    out_dir = os.path.join(PROJECT_ROOT, c["out"])
+    return [{"name": nm, "positive": pr, "negative": cfg["negative"],
+             "width": c["width"], "height": c["height"], "out_dir": out_dir}
+            for nm, pr in zip(names, prompts)]
+
+
+def _scene_jobs(cfg, reparse):
+    s = cfg["scene"]
+    json_path = os.path.join(HERE, s["json"])
+    if reparse or not os.path.exists(json_path):
+        parser = os.path.join(HERE, "parse_scene_prompts.py")
+        print(f"  (parsing {os.path.basename(s['source_md'])} -> {s['json']})")
+        subprocess.run([sys.executable, parser], check=True)
+    with open(json_path, "r", encoding="utf-8") as f:
+        entries = json.load(f)
+    jobs = []
+    for e in entries:
+        t = s[e["type"]]            # "character" / "background" block
+        jobs.append({"name": e["name"], "positive": e["positive"],
+                     "negative": e["negative"], "width": t["width"],
+                     "height": t["height"], "out_dir": os.path.join(PROJECT_ROOT, t["out"])})
+    return jobs
 
 
 # ----------------------------------------------------------------- graph builders
 
-def build_simple_graph(cfg, prompt, name, width, height):
-    """A clean txt2img API graph from config (no custom nodes)."""
+def build_simple_graph(cfg, prompt, name, width, height, negative=None):
     s = cfg["sampler"]
     return {
         "4": {"class_type": "CheckpointLoaderSimple",
               "inputs": {"ckpt_name": cfg["checkpoint"]}},
-        "5": {"class_type": "CLIPTextEncode",
-              "inputs": {"clip": ["4", 1], "text": prompt}},
+        "5": {"class_type": "CLIPTextEncode", "inputs": {"clip": ["4", 1], "text": prompt}},
         "6": {"class_type": "CLIPTextEncode",
-              "inputs": {"clip": ["4", 1], "text": cfg["negative"]}},
+              "inputs": {"clip": ["4", 1], "text": negative if negative else cfg["negative"]}},
         "7": {"class_type": "EmptyLatentImage",
               "inputs": {"width": width, "height": height, "batch_size": 1}},
         "8": {"class_type": "KSampler",
@@ -120,55 +134,37 @@ def build_simple_graph(cfg, prompt, name, width, height):
                          "steps": s["steps"], "cfg": s["cfg"],
                          "sampler_name": s["sampler_name"], "scheduler": s["scheduler"],
                          "denoise": s["denoise"]}},
-        "9": {"class_type": "VAEDecode",
-              "inputs": {"samples": ["8", 0], "vae": ["4", 2]}},
-        "10": {"class_type": "SaveImage",
-               "inputs": {"images": ["9", 0], "filename_prefix": name}},
+        "9": {"class_type": "VAEDecode", "inputs": {"samples": ["8", 0], "vae": ["4", 2]}},
+        "10": {"class_type": "SaveImage", "inputs": {"images": ["9", 0], "filename_prefix": name}},
     }
 
 
-# class types that only exist to feed prompts / preview in the UI graph and must
-# not survive into an automated run.
 _STRIP_TYPES = ("PreviewImage", "Image Comparer (rgthree)", "SaveImageWebsocket")
 _INSPIRE_HINT = ("Inspire", "LoadPromptsFromFile", "UnzipPrompt")
 
 
 def patch_api_graph(graph, prompt, name):
-    """Patch an API-format workflow: set the positive prompt + every SaveImage
-    filename, randomize seeds, and drop UI-only / prompt-loader nodes."""
-    graph = json.loads(json.dumps(graph))  # deep copy
-
-    # drop Inspire prompt-loaders and preview/compare nodes
+    graph = json.loads(json.dumps(graph))
     for nid in list(graph.keys()):
         ct = graph[nid].get("class_type", "")
         if ct in _STRIP_TYPES or any(h in ct for h in _INSPIRE_HINT):
             del graph[nid]
-
-    # find the positive CLIPTextEncode = the node feeding a sampler's "positive"
     positive_ids = set()
     for node in graph.values():
-        ins = node.get("inputs", {})
-        for key in ("positive",):
-            ref = ins.get(key)
-            if isinstance(ref, list) and len(ref) == 2 and str(ref[0]) in graph:
-                positive_ids.add(str(ref[0]))
-
+        ref = node.get("inputs", {}).get("positive")
+        if isinstance(ref, list) and len(ref) == 2 and str(ref[0]) in graph:
+            positive_ids.add(str(ref[0]))
     for nid, node in graph.items():
         ct = node.get("class_type", "")
         ins = node.setdefault("inputs", {})
-        if ct == "CLIPTextEncode" and (nid in positive_ids or "text" in ins):
-            if nid in positive_ids:
-                ins["text"] = prompt
+        if ct == "CLIPTextEncode" and nid in positive_ids:
+            ins["text"] = prompt
         if ct == "SaveImage":
             ins["filename_prefix"] = name
-        if ct in ("KSampler", "KSamplerAdvanced", "FaceDetailer", "SamplerCustom"):
-            if "seed" in ins or ct != "SamplerCustom":
-                ins["seed"] = random.randint(0, 2**63 - 1)
+        if ct in ("KSampler", "KSamplerAdvanced", "FaceDetailer"):
+            ins["seed"] = random.randint(0, 2**63 - 1)
             if "noise_seed" in ins:
                 ins["noise_seed"] = random.randint(0, 2**63 - 1)
-
-    # if no node was confidently identified as positive, fall back: any
-    # CLIPTextEncode whose text != negative gets the prompt.
     if not positive_ids:
         for node in graph.values():
             if node.get("class_type") == "CLIPTextEncode":
@@ -183,8 +179,7 @@ def load_api_workflow(path):
     if "nodes" in data and "last_node_id" in data:
         raise SystemExit(
             f"{os.path.basename(path)} is a UI workflow, not API format.\n"
-            "In ComfyUI: Settings > enable 'Dev mode', then menu > "
-            "'Save (API Format)', and point config.workflow_api at that file.")
+            "In ComfyUI: Settings > 'Dev mode', then menu > 'Save (API Format)'.")
     return data
 
 
@@ -198,8 +193,7 @@ class Comfy:
     def _req(self, path, data=None):
         url = f"{self.host}{path}"
         if data is not None:
-            body = json.dumps(data).encode("utf-8")
-            req = urllib.request.Request(url, data=body,
+            req = urllib.request.Request(url, data=json.dumps(data).encode("utf-8"),
                                          headers={"Content-Type": "application/json"})
         else:
             req = urllib.request.Request(url)
@@ -223,20 +217,20 @@ class Comfy:
             hist = self.history(pid)
             if pid in hist:
                 entry = hist[pid]
-                status = entry.get("status", {})
-                if status.get("status_str") == "error":
-                    raise RuntimeError(f"ComfyUI reported an error for {pid}: "
-                                       f"{json.dumps(status)[:400]}")
-                outputs = entry.get("outputs", {})
-                imgs = []
-                for node_out in outputs.values():
-                    for img in node_out.get("images", []):
-                        if img.get("type") == "output":
-                            imgs.append(img)
+                if entry.get("status", {}).get("status_str") == "error":
+                    raise RuntimeError(f"ComfyUI error: {json.dumps(entry['status'])[:400]}")
+                imgs = [img for out in entry.get("outputs", {}).values()
+                        for img in out.get("images", []) if img.get("type") == "output"]
                 if imgs:
                     return imgs
             time.sleep(1.5)
         raise TimeoutError(f"timed out waiting for {pid}")
+
+
+def _present(out_dir, name):
+    if not os.path.isdir(out_dir):
+        return False
+    return any(f.startswith(name) and f.lower().endswith(".png") for f in os.listdir(out_dir))
 
 
 # --------------------------------------------------------------------------- main
@@ -244,92 +238,82 @@ class Comfy:
 def main():
     cfg = load_config()
     ap = argparse.ArgumentParser(description="Batch-generate WoN art via ComfyUI.")
-    ap.add_argument("--category", required=True,
-                    choices=list(cfg["categories"].keys()) + ["all"])
+    ap.add_argument("--category", required=True, choices=list(FLAT) + ["scene", "all"])
     ap.add_argument("--mode", choices=["simple", "api"], default="simple")
     ap.add_argument("--only", default="", help="comma-separated names to (re)generate")
-    ap.add_argument("--missing", action="store_true",
-                    help="skip names that already have a file in the out folder")
-    ap.add_argument("--limit", type=int, default=0, help="cap how many to generate")
+    ap.add_argument("--missing", action="store_true", help="skip names already on disk")
+    ap.add_argument("--limit", type=int, default=0, help="cap how many to generate per category")
+    ap.add_argument("--reparse", action="store_true", help="(scene) re-parse the .md first")
     ap.add_argument("--host", default=os.environ.get("COMFY_HOST", cfg["comfy_host"]))
     ap.add_argument("--dry-run", action="store_true", help="print the plan, generate nothing")
     args = ap.parse_args()
 
     only = {n.strip() for n in args.only.split(",") if n.strip()}
-    categories = list(cfg["categories"].keys()) if args.category == "all" else [args.category]
+    categories = list(FLAT) if args.category == "all" else [args.category]
     comfy = Comfy(args.host)
+    ok = skip = fail = 0
 
-    total_ok = total_skip = total_fail = 0
     for category in categories:
-        ccfg = cfg["categories"][category]
-        out_dir = os.path.join(PROJECT_ROOT, ccfg["out"])
-        os.makedirs(out_dir, exist_ok=True)
-        items = build_items(cfg, category)
+        jobs = collect_jobs(cfg, category, args.reparse)
 
         api_graph = None
-        if args.mode == "api":
-            wf = os.path.join(HERE, ccfg["workflow_api"])
+        use_api = args.mode == "api" and category in FLAT
+        if args.mode == "api" and category == "scene":
+            print("note: scene mode always uses the simple graph (per-entry negatives).")
+        if use_api:
+            wf = os.path.join(HERE, cfg["categories"][category]["workflow_api"])
             if not os.path.exists(wf):
-                print(f"SKIP [{category}]: api mode needs {ccfg['workflow_api']} "
-                      f"(export it from ComfyUI as API format). See README.", file=sys.stderr)
+                print(f"SKIP [{category}]: api mode needs {os.path.basename(wf)} "
+                      f"(export API format from ComfyUI).", file=sys.stderr)
                 continue
             api_graph = load_api_workflow(wf)
 
-        print(f"\n=== {category}  ({len(items)} prompts -> {ccfg['out']}) ===")
-        done_in_cat = 0
-        for name, prompt in items:
+        print(f"\n=== {category}  ({len(jobs)} prompts) ===")
+        done = 0
+        for job in jobs:
+            name = job["name"]
             if only and name not in only:
                 continue
-            if args.missing and _already_present(out_dir, name):
+            if args.missing and _present(job["out_dir"], name):
                 print(f"  skip  {name} (exists)")
-                total_skip += 1
+                skip += 1
                 continue
-            if args.limit and done_in_cat >= args.limit:
+            if args.limit and done >= args.limit:
                 break
-
             if args.dry_run:
-                print(f"  plan  {name}  <- {prompt[:60]}...")
-                done_in_cat += 1
+                rel = os.path.relpath(job["out_dir"], PROJECT_ROOT)
+                print(f"  plan  {name} -> {rel}  ({job['width']}x{job['height']})")
+                done += 1
                 continue
 
-            if args.mode == "simple":
-                graph = build_simple_graph(cfg, prompt, name, ccfg["width"], ccfg["height"])
+            if use_api:
+                graph = patch_api_graph(api_graph, job["positive"], name)
             else:
-                graph = patch_api_graph(api_graph, prompt, name)
-
+                graph = build_simple_graph(cfg, job["positive"], name,
+                                           job["width"], job["height"], job["negative"])
             try:
-                pid = comfy.queue(graph)
-                imgs = comfy.wait(pid)
+                os.makedirs(job["out_dir"], exist_ok=True)
+                imgs = comfy.wait(comfy.queue(graph))
                 for img in imgs:
                     data = comfy.view(img["filename"], img.get("subfolder", ""), "output")
-                    dest = os.path.join(out_dir, img["filename"])
-                    with open(dest, "wb") as fh:
+                    with open(os.path.join(job["out_dir"], img["filename"]), "wb") as fh:
                         fh.write(data)
                     print(f"  ok    {img['filename']}")
-                total_ok += 1
-                done_in_cat += 1
+                ok += 1
+                done += 1
             except urllib.error.URLError as e:
                 print(f"  FAIL  {name}: cannot reach ComfyUI at {args.host} ({e}). "
                       f"Is the server running?", file=sys.stderr)
-                total_fail += 1
                 return 2
-            except Exception as e:  # noqa: BLE001 - report and continue the batch
+            except Exception as e:  # noqa: BLE001 - report and keep going
                 print(f"  FAIL  {name}: {e}", file=sys.stderr)
-                total_fail += 1
+                fail += 1
 
-    print(f"\nDone. ok={total_ok} skipped={total_skip} failed={total_fail}")
-    if total_ok:
-        print("New PNGs are in the Assets/ folders - switch to Unity to let it import them.\n"
-              "If they import as plain textures, set Texture Type = Sprite (2D and UI) to match.")
-    return 1 if total_fail else 0
-
-
-def _already_present(out_dir, name):
-    """True if any file in out_dir starts with the SaveImage prefix (ComfyUI
-    appends a _00001_ counter, so we match by prefix)."""
-    if not os.path.isdir(out_dir):
-        return False
-    return any(f.startswith(name) and f.lower().endswith(".png") for f in os.listdir(out_dir))
+    print(f"\nDone. ok={ok} skipped={skip} failed={fail}")
+    if ok:
+        print("New PNGs are under Assets/ - switch to Unity to import them "
+              "(set Texture Type = Sprite if they import as plain textures).")
+    return 1 if fail else 0
 
 
 if __name__ == "__main__":
