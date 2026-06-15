@@ -45,6 +45,7 @@ public class CombatManager : MonoBehaviour
     public float defenseSoftcap = 150f;
     [Range(0f, 1f)]
     public float maxDamageReduction = 0.75f;
+    public int combatEnergyRegenPerTurn = 5;
 
     [Header("Flee Settings")]
     [Range(0f, 1f)]
@@ -243,6 +244,9 @@ public class CombatManager : MonoBehaviour
     {
         if (!inCombat || combatResolved)
             return;
+
+        if (combatEnergyRegenPerTurn > 0 && PlayerStats != null)
+            PlayerStats.Modify(StatType.Energy, combatEnergyRegenPerTurn);
 
         isPlayerTurn = true;
         waitingForInput = true;

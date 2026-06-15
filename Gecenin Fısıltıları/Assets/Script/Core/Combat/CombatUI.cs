@@ -171,7 +171,10 @@ public class CombatUI : MonoBehaviour
             return;
 
         if (enemySprite != null)
+        {
             enemySprite.sprite = enemyData.sprite;
+            enemySprite.preserveAspect = true;
+        }
 
         if (enemyNameText != null)
             enemyNameText.text = enemyData.enemyName;

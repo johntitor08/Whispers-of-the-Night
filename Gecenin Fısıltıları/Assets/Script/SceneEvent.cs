@@ -484,6 +484,12 @@ public class SceneEvent : MonoBehaviour, IDialoguePanelAnimator
         if (backgroundImage != null && index >= 0 && index < bgs.Length && bgs[index] != null)
             backgroundImage.sprite = bgs[index];
 
+        if (DialogueManager.Instance != null && DialogueManager.Instance.backgroundImage != null && !DialogueManager.Instance.IsInDialogue())
+        {
+            DialogueManager.Instance.backgroundImage.enabled = false;
+            DialogueManager.Instance.backgroundImage.sprite = null;
+        }
+
         if (index == 0)
             TryStartDayScenario();
 
