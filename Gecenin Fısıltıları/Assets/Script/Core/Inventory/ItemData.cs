@@ -22,6 +22,11 @@ public class ItemData : ScriptableObject
     public bool useable;
     public UnityEvent onUse;
 
+    [Header("Reading")]
+    public bool readable;
+    [TextArea(3, 15)]
+    public string readText;
+
     [Header("Economy")]
     public int basePrice = 10;
 

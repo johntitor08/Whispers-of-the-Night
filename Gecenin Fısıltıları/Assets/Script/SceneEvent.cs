@@ -507,6 +507,8 @@ public class SceneEvent : MonoBehaviour, IDialoguePanelAnimator
             SetActive(hoverEffects[7], index == 15);
             SetActive(items[0], index == 38);
             SetActive(hoverEffects[9], index == 15);
+            SetActive(items[1], index == 14);
+            SetActive(items[2], index == 17);
         }
 
         bool isHouse = index == 11 || index == 13 || index == 14 || index == 15 || index == 16 || index == 17 || index == 20 || index == 38 || index == 39 || index == 40;
@@ -1087,6 +1089,12 @@ public class SceneEvent : MonoBehaviour, IDialoguePanelAnimator
         if (hoverEffects[9] != null)
             hoverEffects[9].GetComponent<UIHoverRegion>().OnRegionClicked += ShowPool;
 
+        if (hoverEffects[10] != null)
+            hoverEffects[10].GetComponent<UIHoverRegion>().OnRegionClicked += CollectHistoryBook;
+
+        if (hoverEffects[11] != null)
+            hoverEffects[11].GetComponent<UIHoverRegion>().OnRegionClicked += CollectApple;
+
         isHoverEffectsSubscribed = true;
     }
 
@@ -1135,6 +1143,12 @@ public class SceneEvent : MonoBehaviour, IDialoguePanelAnimator
 
         if (hoverEffects[9] != null)
             hoverEffects[9].GetComponent<UIHoverRegion>().OnRegionClicked -= ShowPool;
+
+        if (hoverEffects[10] != null)
+            hoverEffects[10].GetComponent<UIHoverRegion>().OnRegionClicked -= CollectHistoryBook;
+
+        if (hoverEffects[11] != null)
+            hoverEffects[11].GetComponent<UIHoverRegion>().OnRegionClicked -= CollectApple;
 
         isHoverEffectsSubscribed = false;
     }
@@ -1360,13 +1374,24 @@ public class SceneEvent : MonoBehaviour, IDialoguePanelAnimator
 
     public void ShowGardenHole() => SetBackground(38);
 
-    public void CollectAppleTeaSeed()
-    {
-        Destroy(items[0]);
-        Debug.Log("Apple Tea Seed is collected.");
-    }
-
     public void ShowPool() => SetBackground(39);
+
+    public void CollectAppleTeaSeed() => CollectWorldItem(0);
+
+    public void CollectHistoryBook() => CollectWorldItem(1);
+
+    public void CollectApple() => CollectWorldItem(2);
+
+    private void CollectWorldItem(int index)
+    {
+        if (items == null || index < 0 || index >= items.Length || items[index] == null)
+            return;
+
+        if (items[index].TryGetComponent<WorldItem>(out var worldItem))
+            worldItem.Collect();
+        else
+            Destroy(items[index]);
+    }
 
     public void StartCashierDialogue() => TriggerMarketScene();
 

@@ -15,8 +15,7 @@ public class ItemDetailPanel : MonoBehaviour
     public Image icon;
     public TextMeshProUGUI quantityText;
     public TextMeshProUGUI description;
-    public Button useButton;
-    public Button equipButton;
+    public Button actionButton;
     public Button closeButton;
     public UpgradeFusionButton upgradeFusionButton;
 
@@ -49,11 +48,8 @@ public class ItemDetailPanel : MonoBehaviour
         currentUpgradeLevel = upgradeLevel;
         isProcessingUse = false;
 
-        if (useButton != null)
-            useButton.interactable = false;
-
-        if (equipButton != null)
-            equipButton.interactable = false;
+        if (actionButton != null)
+            actionButton.interactable = false;
 
         if (title != null)
         {
@@ -106,25 +102,47 @@ public class ItemDetailPanel : MonoBehaviour
             closeButton.onClick.AddListener(Close);
         }
 
-        if (equipButton == null || useButton == null)
+        if (actionButton == null)
             return;
 
-        if (item.IsEquipment())
+        actionButton.gameObject.SetActive(true);
+        actionButton.onClick.RemoveAllListeners();
+        bool isReadable = item.readable && !item.IsEquipment();
+
+        if (isReadable)
         {
-            equipButton.gameObject.SetActive(true);
-            equipButton.interactable = item.useable && quantity > 0;
-            useButton.gameObject.SetActive(false);
-            equipButton.onClick.RemoveAllListeners();
-            equipButton.onClick.AddListener(UseItem);
+            SetActionButtonLabel("Read");
+            actionButton.interactable = true;
+            actionButton.onClick.AddListener(ReadItem);
         }
         else
         {
-            useButton.gameObject.SetActive(true);
-            useButton.interactable = item.useable && quantity > 0;
-            equipButton.gameObject.SetActive(false);
-            useButton.onClick.RemoveAllListeners();
-            useButton.onClick.AddListener(UseItem);
+            SetActionButtonLabel(item.IsEquipment() ? "Equip" : "Use");
+            actionButton.interactable = item.useable && quantity > 0;
+            actionButton.onClick.AddListener(UseItem);
         }
+    }
+
+    private void SetActionButtonLabel(string label)
+    {
+        if (actionButton == null)
+            return;
+
+        var text = actionButton.GetComponentInChildren<TMP_Text>(true);
+
+        if (text != null)
+            text.text = label;
+    }
+
+    public void ReadItem()
+    {
+        if (currentItem == null)
+            return;
+
+        if (ReadingPanel.Instance != null)
+            ReadingPanel.Instance.Show(currentItem.itemName, currentItem.readText, currentItem.icon);
+        else
+            Debug.LogWarning("[ItemDetailPanel] ReadingPanel.Instance is null.");
     }
 
     private void EquipEquipment(EquipmentData equipment)
@@ -145,11 +163,8 @@ public class ItemDetailPanel : MonoBehaviour
 
         isProcessingUse = true;
 
-        if (useButton != null)
-            useButton.interactable = false;
-
-        if (equipButton != null)
-            equipButton.interactable = false;
+        if (actionButton != null)
+            actionButton.interactable = false;
 
         currentItem.onUse?.Invoke();
 
@@ -173,8 +188,8 @@ public class ItemDetailPanel : MonoBehaviour
         {
             isProcessingUse = false;
 
-            if (useButton != null)
-                useButton.interactable = true;
+            if (actionButton != null)
+                actionButton.interactable = true;
 
             return;
         }
@@ -200,25 +215,16 @@ public class ItemDetailPanel : MonoBehaviour
             return;
         }
 
-        if (useButton != null && currentItem.useable)
-            useButton.interactable = true;
-
-        if (equipButton != null && currentItem.useable)
-            equipButton.interactable = true;
+        if (actionButton != null && currentItem.useable)
+            actionButton.interactable = true;
     }
 
     public void Close()
     {
-        if (useButton != null)
+        if (actionButton != null)
         {
-            useButton.onClick.RemoveAllListeners();
-            useButton.interactable = false;
-        }
-
-        if (equipButton != null)
-        {
-            equipButton.onClick.RemoveAllListeners();
-            equipButton.interactable = false;
+            actionButton.onClick.RemoveAllListeners();
+            actionButton.interactable = false;
         }
 
         if (upgradeFusionButton != null)
