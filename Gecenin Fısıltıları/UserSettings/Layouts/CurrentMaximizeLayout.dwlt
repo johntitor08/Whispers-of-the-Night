@@ -24,7 +24,7 @@ MonoBehaviour:
   m_MinSize: {x: 300, y: 112}
   m_MaxSize: {x: 24288, y: 16192}
   vertical: 0
-  controlID: 1733
+  controlID: 10229
   draggingID: 0
 --- !u!114 &2
 MonoBehaviour:
@@ -97,7 +97,7 @@ MonoBehaviour:
     m_HSlider: 0
     m_VSlider: 0
     m_IgnoreScrollWheelUntilClicked: 0
-    m_EnableMouseInput: 1
+    m_EnableMouseInput: 0
     m_EnableSliderZoomHorizontal: 0
     m_EnableSliderZoomVertical: 0
     m_UniformScale: 1
@@ -153,7 +153,7 @@ MonoBehaviour:
   m_MinSize: {x: 200, y: 112}
   m_MaxSize: {x: 16192, y: 16192}
   vertical: 1
-  controlID: 1734
+  controlID: 10230
   draggingID: 0
 --- !u!114 &4
 MonoBehaviour:
@@ -179,7 +179,7 @@ MonoBehaviour:
   m_MinSize: {x: 200, y: 56}
   m_MaxSize: {x: 16192, y: 8096}
   vertical: 0
-  controlID: 1735
+  controlID: 10231
   draggingID: 0
 --- !u!114 &5
 MonoBehaviour:
@@ -247,17 +247,22 @@ MonoBehaviour:
     m_DynamicPanelBehavior: 0
   m_SceneHierarchy:
     m_TreeViewState:
-      scrollPos: {x: 0, y: 0}
-      m_SelectedIDs: []
+      scrollPos: {x: 0, y: 265}
+      m_SelectedIDs:
+      - m_Data: -23172
       m_LastClickedID:
-        m_Data: 0
+        m_Data: -23172
       m_ExpandedIDs:
-      - m_Data: -30450
-      - m_Data: -24676
-      - m_Data: -24668
-      - m_Data: -21422
-      - m_Data: -2452
+      - m_Data: -23104
+      - m_Data: -22998
+      - m_Data: -20838
+      - m_Data: -3280
+      - m_Data: -3270
+      - m_Data: -3260
+      - m_Data: -3252
+      - m_Data: -3226
       - m_Data: -1626
+      - m_Data: 68872
       m_RenameOverlay:
         m_UserAcceptedRename: 0
         m_Name: 
@@ -1074,9 +1079,9 @@ MonoBehaviour:
   m_AudioPlay: 0
   m_DebugDrawModesUseInteractiveLightBakingData: 0
   m_Position:
-    m_Target: {x: 0, y: 0, z: 0}
+    m_Target: {x: 308.61252, y: 397.95212, z: 0.1736951}
     speed: 2
-    m_Value: {x: 0.00000013561537, y: 0.000000034851425, z: 0.000000087401816}
+    m_Value: {x: 308.61252, y: 397.95212, z: 0.1736951}
   m_RenderMode: 0
   m_CameraMode:
     drawMode: 0
@@ -1127,9 +1132,9 @@ MonoBehaviour:
     speed: 2
     m_Value: {x: 0, y: 0, z: 0, w: 1}
   m_Size:
-    m_Target: 10
+    m_Target: 52.68263
     speed: 2
-    m_Value: 9.999999
+    m_Value: 52.68263
   m_Ortho:
     m_Target: 1
     speed: 2
@@ -1240,7 +1245,7 @@ MonoBehaviour:
     m_SkipHidden: 1
     m_SearchArea: 1
     m_Folders:
-    - Assets
+    - Assets/Prefab/Item
     m_Globs: []
     m_ProductIds: 
     m_AnyWithAssetOrigin: 0
@@ -1250,20 +1255,23 @@ MonoBehaviour:
   m_ViewMode: 1
   m_StartGridSize: 64
   m_LastFolders:
-  - Assets
+  - Assets/Prefab/Item
   m_LastFoldersGridSize: -1
   m_LastProjectPath: "C:\\main\\Unity\\Whispers-of-the-Night\\Gecenin F\u0131s\u0131lt\u0131lar\u0131"
   m_LockTracker:
     m_IsLocked: 0
   m_LastLocalAssetsSearchArea: 1
   m_FolderTreeState:
-    scrollPos: {x: 0, y: 31}
+    scrollPos: {x: 0, y: 383}
     m_SelectedIDs:
-    - m_Data: 77096
+    - m_Data: 77662
     m_LastClickedID:
-      m_Data: 77096
+      m_Data: 77662
     m_ExpandedIDs:
     - m_Data: 0
+    - m_Data: 77090
+    - m_Data: 77092
+    - m_Data: 77094
     - m_Data: 77096
     - m_Data: 77098
     - m_Data: 77100
@@ -1296,9 +1304,7 @@ MonoBehaviour:
     - m_Data: 77154
     - m_Data: 77156
     - m_Data: 77158
-    - m_Data: 77160
-    - m_Data: 77162
-    - m_Data: 77164
+    - m_Data: 77340
     - m_Data: 2147483647
     m_RenameOverlay:
       m_UserAcceptedRename: 0
@@ -1333,6 +1339,9 @@ MonoBehaviour:
       m_Data: 0
     m_ExpandedIDs:
     - m_Data: 0
+    - m_Data: 77090
+    - m_Data: 77092
+    - m_Data: 77094
     - m_Data: 77096
     - m_Data: 77098
     - m_Data: 77100
@@ -1365,9 +1374,6 @@ MonoBehaviour:
     - m_Data: 77154
     - m_Data: 77156
     - m_Data: 77158
-    - m_Data: 77160
-    - m_Data: 77162
-    - m_Data: 77164
     - m_Data: 2147483647
     m_RenameOverlay:
       m_UserAcceptedRename: 0
@@ -1396,10 +1402,11 @@ MonoBehaviour:
       m_Icon: {fileID: 0}
       m_ResourceFile: 
   m_ListAreaState:
-    m_SelectedInstanceIDs: []
+    m_SelectedInstanceIDs:
+    - m_Data: -23172
     m_LastClickedEntityId:
-      m_Data: 0
-    m_HadKeyboardFocusLastEvent: 1
+      m_Data: -23172
+    m_HadKeyboardFocusLastEvent: 0
     m_ExpandedInstanceIDs:
     - m_Data: 68334
     - m_Data: 68342
