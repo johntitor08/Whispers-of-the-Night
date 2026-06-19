@@ -16,12 +16,15 @@ MonoBehaviour:
   speakerPortrait: {fileID: 4637311792522910052, guid: 2ea562271e1428e4cb64a83cc25a5dd7, type: 3}
   speakerNameColor: {r: 1, g: 0.92156863, b: 0.015686275, a: 1}
   lines:
-  - Hi, {playerName}!
-  - "My name is Serena. I live in this town. It\u2019s called Ashweil."
-  - "There are monster lairs near this town. We\u2019re looking for a hunter."
-  - "I\u2019d be happy if you joined us."
+  - "Hi, {playerName}! You came in after dark \u2014 most travelers never find Ashenveil
+    at night."
+  - I'm Serena. This is my town. Quiet, isn't it? It's always quiet here... that's
+    the first thing everyone notices. The rest takes longer.
+  - "There are monster lairs near the town, and we're looking for a hunter. But Ashenveil
+    keeps older secrets than monsters \u2014 you'll feel them soon enough."
+  - Stay a while. I'd be glad if you joined us.
   choices:
-  - choiceText: Sure.
+  - choiceText: I'll stay.
     nextNode: {fileID: 11400000, guid: f3fd501290c1b0149a330d1eb6157b2c, type: 2}
     requiresItem: 0
     requiredItem: {fileID: 0}
@@ -36,13 +39,15 @@ MonoBehaviour:
     consumeItem: 0
     setFlag: 0
     flagToSet: 
+    affinityTarget: Serena
+    affinityDelta: 10
     giveReward: 0
     currencyRewards: []
     itemRewards: []
     experienceReward: 0
     choiceColor: {r: 0, g: 0, b: 0, a: 1}
     isDisabledChoice: 0
-  - choiceText: Gotta go.
+  - choiceText: I can't stay.
     nextNode: {fileID: 0}
     requiresItem: 0
     requiredItem: {fileID: 0}
@@ -57,6 +62,8 @@ MonoBehaviour:
     consumeItem: 0
     setFlag: 0
     flagToSet: 
+    affinityTarget: 
+    affinityDelta: 0
     giveReward: 0
     currencyRewards: []
     itemRewards: []
@@ -73,7 +80,9 @@ MonoBehaviour:
       m_Calls: []
   changeCameraOnEnter: 0
   cameraTargetTag: MainCamera
+  characterImage: {fileID: 0}
   backgroundImage: {fileID: 0}
   fadeToBlack: 0
   sceneContext: 0
+  flagsToSetOnExit: []
   isFinalNode: 1

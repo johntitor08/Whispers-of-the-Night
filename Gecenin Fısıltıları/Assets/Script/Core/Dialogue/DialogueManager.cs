@@ -368,6 +368,9 @@ public class DialogueManager : MonoBehaviour
         if (choice.setFlag && !string.IsNullOrEmpty(choice.flagToSet))
             StoryFlags.Add(choice.flagToSet);
 
+        if (!string.IsNullOrEmpty(choice.affinityTarget) && choice.affinityDelta != 0 && AffinityManager.Instance != null)
+            AffinityManager.Instance.Add(choice.affinityTarget, choice.affinityDelta);
+
         currentNode.onExit?.Invoke();
         ApplyExitFlags(currentNode);
 

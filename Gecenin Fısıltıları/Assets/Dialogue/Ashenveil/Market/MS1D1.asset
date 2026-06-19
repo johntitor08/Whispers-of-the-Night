@@ -16,7 +16,9 @@ MonoBehaviour:
   speakerPortrait: {fileID: 0}
   speakerNameColor: {r: 1, g: 0.8431373, b: 0, a: 1}
   lines:
-  - Welcome! Would you like to browse our products?
+  - Welcome, traveler! Coin spends the same in dark times as in bright.
+  - Care to see the wares? Some of it you won't find anywhere else this side of the
+    road.
   choices:
   - choiceText: Yes, please.
     nextNode: {fileID: 0}
@@ -70,7 +72,9 @@ MonoBehaviour:
       m_Calls: []
   changeCameraOnEnter: 0
   cameraTargetTag: MainCamera
+  characterImage: {fileID: 0}
   backgroundImage: {fileID: 0}
   fadeToBlack: 0
   sceneContext: 8
+  flagsToSetOnExit: []
   isFinalNode: 1

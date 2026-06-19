@@ -16,8 +16,8 @@ MonoBehaviour:
   speakerPortrait: {fileID: 4637311792522910052, guid: 2ea562271e1428e4cb64a83cc25a5dd7, type: 3}
   speakerNameColor: {r: 1, g: 0.92156863, b: 0.015686275, a: 1}
   lines:
-  - I will sleep.
-  - 'First, let''s relax. '
+  - I think I'll sleep soon. The day has caught up with me.
+  - But the night's still young... stay a little. We've earned a little quiet.
   choices:
   - choiceText: Sure.
     nextNode: {fileID: 11400000, guid: 40ea12196256d21469147339f8551077, type: 2}
@@ -34,6 +34,8 @@ MonoBehaviour:
     consumeItem: 0
     setFlag: 0
     flagToSet: 
+    affinityTarget: 
+    affinityDelta: 0
     giveReward: 0
     currencyRewards: []
     itemRewards: []
@@ -55,6 +57,8 @@ MonoBehaviour:
     consumeItem: 0
     setFlag: 0
     flagToSet: 
+    affinityTarget: Serena
+    affinityDelta: 10
     giveReward: 0
     currencyRewards: []
     itemRewards: []
@@ -69,10 +73,11 @@ MonoBehaviour:
   onExit:
     m_PersistentCalls:
       m_Calls: []
-  flagsToSetOnExit: []
   changeCameraOnEnter: 0
   cameraTargetTag: MainCamera
+  characterImage: {fileID: 0}
   backgroundImage: {fileID: 0}
   fadeToBlack: 0
   sceneContext: 8
+  flagsToSetOnExit: []
   isFinalNode: 0

@@ -236,9 +236,20 @@ public class TimePhaseManager : MonoBehaviour
         UpdatePhaseButtons();
     }
 
+    public bool CanChangePhaseManually()
+    {
+        if (CombatManager.Instance != null && CombatManager.Instance.inCombat)
+            return false;
+
+        if (DialogueManager.Instance != null && DialogueManager.Instance.IsInDialogue())
+            return false;
+
+        return true;
+    }
+
     public void GoPreviousPhase()
     {
-        if (currentPhase == TimePhase.Morning || CurrencyManager.Instance == null || !CurrencyManager.Instance.Spend(previousPhaseCostType, previousPhaseCost))
+        if (!CanChangePhaseManually() || currentPhase == TimePhase.Morning || CurrencyManager.Instance == null || !CurrencyManager.Instance.Spend(previousPhaseCostType, previousPhaseCost))
             return;
 
         currentPhase = currentPhase switch
@@ -258,6 +269,9 @@ public class TimePhaseManager : MonoBehaviour
 
     public void GoNextPhase()
     {
+        if (!CanChangePhaseManually())
+            return;
+
         NextPhase();
     }
 

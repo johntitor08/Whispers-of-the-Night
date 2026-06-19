@@ -75,6 +75,7 @@
     <Compile Include="Assets\Unity.VisualScripting.Generated\VisualScripting.Core\Property Providers\PropertyProvider_Unity_Mathematics_quaternion.cs" />
     <Compile Include="Assets\Script\Core\Dialogue\AmbientDialoguePool.cs" />
     <Compile Include="Assets\Script\Core\Dialogue\DialogueManager.cs" />
+    <Compile Include="Assets\Script\Core\Audio\GameAudioManager.cs" />
     <Compile Include="Assets\Unity.VisualScripting.Generated\VisualScripting.Core\Property Providers\PropertyProvider_UnityEngine_LowLevelPhysics2D_PhysicsUserData.cs" />
     <Compile Include="Assets\Script\Core\Quest\QuestGiver.cs" />
     <Compile Include="Assets\Script\Core\TimePhase\TimePhaseManager.cs" />
@@ -90,6 +91,7 @@
     <Compile Include="Assets\Script\Core\Currency\CurrencyPickup.cs" />
     <Compile Include="Assets\Script\Core\Scenario\ScenarioManager.cs" />
     <Compile Include="Assets\Script\Core\TimePhase\PhaseLockedObject.cs" />
+    <Compile Include="Assets\Script\Core\Guide\GuideManager.cs" />
     <Compile Include="Assets\Script\Core\Quest\QuestTestRunner.cs" />
     <Compile Include="Assets\TextMesh Pro\Examples &amp; Extras\Scripts\Benchmark02.cs" />
     <Compile Include="Assets\Script\Core\Quest\QuestIds.cs" />
@@ -142,12 +144,15 @@
     <Compile Include="Assets\Unity.VisualScripting.Generated\VisualScripting.Core\Property Providers\PropertyProvider_UnityEngine_TextCore_Text_TextStyle.cs" />
     <Compile Include="Assets\Unity.VisualScripting.Generated\VisualScripting.Core\Property Providers\PropertyProvider_UnityEngine_ParticleSystem_MinMaxCurve.cs" />
     <Compile Include="Assets\Unity.VisualScripting.Generated\VisualScripting.Core\Property Providers\PropertyProvider_TMPro_TMP_TextEventHandler_CharacterSelectionEvent.cs" />
+    <Compile Include="Assets\Script\Core\Audio\UIClickSound.cs" />
+    <Compile Include="Assets\Script\Core\Guide\GuideUI.cs" />
     <Compile Include="Assets\Script\Story\VossTimeActivator.cs" />
     <Compile Include="Assets\TextMesh Pro\Examples &amp; Extras\Scripts\VertexJitter.cs" />
     <Compile Include="Assets\Script\Core\TimePhase\TimeUI.cs" />
     <Compile Include="Assets\Unity.VisualScripting.Generated\VisualScripting.Core\Property Providers\PropertyProvider_TMPro_LigatureSubstitutionRecord.cs" />
     <Compile Include="Assets\Script\Core\Helper\SerializableDictionary.cs" />
     <Compile Include="Assets\Unity.VisualScripting.Generated\VisualScripting.Core\Property Providers\PropertyProvider_TMPro_VerticalAlignmentOptions.cs" />
+    <Compile Include="Assets\Script\Core\Guide\GuideUnlocker.cs" />
     <Compile Include="Assets\Script\Core\Menu\GameMenuManager.cs" />
     <Compile Include="Assets\Script\Core\Equipment\EquipmentData.cs" />
     <Compile Include="Assets\Script\Minigame\Puzzle Game\GameUI.cs" />
@@ -167,6 +172,7 @@
     <Compile Include="Assets\Script\Core\Quest\QuestInteractTrigger.cs" />
     <Compile Include="Assets\TextMesh Pro\Examples &amp; Extras\Scripts\TMP_TextSelector_B.cs" />
     <Compile Include="Assets\Script\Core\Inventory\WorldItem.cs" />
+    <Compile Include="Assets\Script\Core\Affinity\AffinityManager.cs" />
     <Compile Include="Assets\Script\Core\Menu\UITheme.cs" />
     <Compile Include="Assets\Unity.VisualScripting.Generated\VisualScripting.Core\Property Providers\PropertyProvider_TMPro_MarkToMarkAdjustmentRecord.cs" />
     <Compile Include="Assets\Script\Core\Quest\QuestProgressTrigger.cs" />
@@ -199,8 +205,10 @@
     <Compile Include="Assets\Script\Core\Save - Load\SaveData.cs" />
     <Compile Include="Assets\Script\Core\Name\NameValidator.cs" />
     <Compile Include="Assets\TextMesh Pro\Examples &amp; Extras\Scripts\VertexShakeA.cs" />
+    <Compile Include="Assets\Script\Core\Audio\PanelMusic.cs" />
     <Compile Include="Assets\Script\Core\Shop - Market\MarketController.cs" />
     <Compile Include="Assets\Script\Core\Profile\IconSlotUI.cs" />
+    <Compile Include="Assets\Script\Core\TimePhase\PhaseBackground.cs" />
     <Compile Include="Assets\Script\Core\Inventory\InventoryManager.cs" />
     <Compile Include="Assets\Script\Story\AshenveilQuestFactory.cs" />
     <Compile Include="Assets\Script\Core\Profile\IconSelectionUI.cs" />
@@ -280,6 +288,7 @@
     <Compile Include="Assets\Script\Story\AshenveilQuestTriggerCatalog.cs" />
     <Compile Include="Assets\TextMesh Pro\Examples &amp; Extras\Scripts\DropdownSample.cs" />
     <Compile Include="Assets\TextMesh Pro\Examples &amp; Extras\Scripts\VertexColorCycler.cs" />
+    <Compile Include="Assets\Script\Core\Audio\SceneMusic.cs" />
     <Compile Include="Assets\Script\Core\Shop - Market\SellSlot.cs" />
     <Compile Include="Assets\Script\Story\BoundArchivistQuestController.cs" />
     <Compile Include="Assets\Script\Story\SinnedGuardianQuestController.cs" />
@@ -296,6 +305,7 @@
     <Compile Include="Assets\TextMesh Pro\Examples &amp; Extras\Scripts\TMP_PhoneNumberValidator.cs" />
     <Compile Include="Assets\Unity.VisualScripting.Generated\VisualScripting.Core\Property Providers\PropertyProvider_TMPro_TMP_InputField_TouchScreenKeyboardEvent.cs" />
     <Compile Include="Assets\Unity.VisualScripting.Generated\VisualScripting.Core\Property Providers\PropertyProvider_UnityEngine_TextCore_Text_UnicodeLineBreakingRules.cs" />
+    <Compile Include="Assets\Script\Core\Audio\CombatMusicHook.cs" />
     <Compile Include="Assets\Script\Core\Currency\DailyCurrencyReward.cs" />
     <Compile Include="Assets\Script\Core\Menu\UIPanelManager.cs" />
     <Compile Include="Assets\TextMesh Pro\Examples &amp; Extras\Scripts\TextConsoleSimulator.cs" />
@@ -311,6 +321,7 @@
     <Compile Include="Assets\Unity.VisualScripting.Generated\VisualScripting.Core\Property Providers\PropertyProvider_UnityEngine_TextCore_GlyphRect.cs" />
     <Compile Include="Assets\Script\Minigame\Drawing App\UI\ColorWheelUI.cs" />
     <Compile Include="Assets\TextMesh Pro\Examples &amp; Extras\Scripts\TextMeshProFloatingText.cs" />
+    <Compile Include="Assets\Script\Core\Guide\GuideEntry.cs" />
     <Compile Include="Assets\Script\Core\Dialogue\Typewriter.cs" />
     <Compile Include="Assets\Script\Story\AshenveilAssetRegistry.cs" />
     <Compile Include="Assets\Script\Core\Combat\EnemyData.cs" />

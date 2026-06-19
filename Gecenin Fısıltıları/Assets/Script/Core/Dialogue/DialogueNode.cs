@@ -66,6 +66,10 @@ public class DialogueChoice
     public bool setFlag;
     public string flagToSet;
 
+    [Header("Affinity")]
+    public string affinityTarget;
+    public int affinityDelta;
+
     [Header("Rewards")]
     public bool giveReward;
     public CurrencyReward[] currencyRewards;

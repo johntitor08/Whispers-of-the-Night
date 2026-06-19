@@ -16,7 +16,10 @@ MonoBehaviour:
   speakerPortrait: {fileID: 4637311792522910052, guid: 2ea562271e1428e4cb64a83cc25a5dd7, type: 3}
   speakerNameColor: {r: 1, g: 0.92156863, b: 0.015686275, a: 1}
   lines:
-  - This is one of the most peaceful places in town.
+  - This is one of the quietest corners of Ashenveil. Even the wind seems to lower
+    its voice here.
+  - "They say the old families sealed their promises on this very bench \u2014 back
+    when a promise still meant something."
   choices:
   - choiceText: Yeah.
     nextNode: {fileID: 11400000, guid: d3a6bcf2c6019fe4fb6bd8d7755e037f, type: 2}
@@ -33,6 +36,8 @@ MonoBehaviour:
     consumeItem: 0
     setFlag: 0
     flagToSet: 
+    affinityTarget: 
+    affinityDelta: 0
     giveReward: 0
     currencyRewards: []
     itemRewards: []
@@ -54,6 +59,8 @@ MonoBehaviour:
     consumeItem: 0
     setFlag: 0
     flagToSet: 
+    affinityTarget: Serena
+    affinityDelta: 10
     giveReward: 0
     currencyRewards: []
     itemRewards: []
@@ -70,7 +77,9 @@ MonoBehaviour:
       m_Calls: []
   changeCameraOnEnter: 0
   cameraTargetTag: MainCamera
+  characterImage: {fileID: 0}
   backgroundImage: {fileID: 0}
   fadeToBlack: 0
   sceneContext: 2
+  flagsToSetOnExit: []
   isFinalNode: 0

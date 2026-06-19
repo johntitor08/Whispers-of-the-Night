@@ -16,7 +16,8 @@ MonoBehaviour:
   speakerPortrait: {fileID: 4637311792522910052, guid: 2ea562271e1428e4cb64a83cc25a5dd7, type: 3}
   speakerNameColor: {r: 1, g: 0.92156863, b: 0.015686275, a: 1}
   lines:
-  - The sunset is beautiful.
+  - The sunset's beautiful, isn't it? Drink it in while it lasts.
+  - "Night comes fast here \u2014 and the night in Ashenveil is not like other nights."
   choices:
   - choiceText: Indeed.
     nextNode: {fileID: 0}
@@ -33,6 +34,8 @@ MonoBehaviour:
     consumeItem: 0
     setFlag: 0
     flagToSet: 
+    affinityTarget: Serena
+    affinityDelta: 5
     giveReward: 0
     currencyRewards: []
     itemRewards: []
@@ -49,7 +52,9 @@ MonoBehaviour:
       m_Calls: []
   changeCameraOnEnter: 0
   cameraTargetTag: MainCamera
+  characterImage: {fileID: 0}
   backgroundImage: {fileID: 0}
   fadeToBlack: 0
   sceneContext: 6
+  flagsToSetOnExit: []
   isFinalNode: 1

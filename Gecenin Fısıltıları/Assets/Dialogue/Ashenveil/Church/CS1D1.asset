@@ -16,7 +16,8 @@ MonoBehaviour:
   speakerPortrait: {fileID: 0}
   speakerNameColor: {r: 1, g: 0.8431373, b: 0, a: 1}
   lines:
-  - Shall we pray together?
+  - You came to the ruins. Few do, these days.
+  - The prayers don't carry the way they once did... but will you kneel with me anyway?
   choices:
   - choiceText: Sure.
     nextNode: {fileID: 0}
@@ -70,7 +71,9 @@ MonoBehaviour:
       m_Calls: []
   changeCameraOnEnter: 0
   cameraTargetTag: MainCamera
+  characterImage: {fileID: 0}
   backgroundImage: {fileID: 0}
   fadeToBlack: 0
   sceneContext: 12
+  flagsToSetOnExit: []
   isFinalNode: 1

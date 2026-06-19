@@ -195,6 +195,9 @@ public class SettingsManager : MonoBehaviour
     {
         SetMixerVolume("Master", value);
 
+        if (GameAudioManager.Instance != null)
+            GameAudioManager.Instance.SetMasterVolume(value);
+
         if (masterVolumeText != null)
             masterVolumeText.text = Mathf.Round(value * 100) + "%";
     }
@@ -203,6 +206,9 @@ public class SettingsManager : MonoBehaviour
     {
         SetMixerVolume("Music", value);
 
+        if (GameAudioManager.Instance != null)
+            GameAudioManager.Instance.SetMusicVolume(value);
+
         if (musicVolumeText != null)
             musicVolumeText.text = Mathf.Round(value * 100) + "%";
     }
@@ -210,6 +216,9 @@ public class SettingsManager : MonoBehaviour
     void OnSFXVolumeChanged(float value)
     {
         SetMixerVolume("SFX", value);
+
+        if (GameAudioManager.Instance != null)
+            GameAudioManager.Instance.SetSfxVolume(value);
 
         if (sfxVolumeText != null)
             sfxVolumeText.text = Mathf.Round(value * 100) + "%";
@@ -342,6 +351,13 @@ public class SettingsManager : MonoBehaviour
         SetMixerVolume("Master", masterVolume);
         SetMixerVolume("Music", musicVolume);
         SetMixerVolume("SFX", sfxVolume);
+
+        if (GameAudioManager.Instance != null)
+        {
+            GameAudioManager.Instance.SetMasterVolume(masterVolume);
+            GameAudioManager.Instance.SetMusicVolume(musicVolume);
+            GameAudioManager.Instance.SetSfxVolume(sfxVolume);
+        }
 
         if (masterVolumeText != null)
             masterVolumeText.text = Mathf.Round(masterVolume * 100) + "%";

@@ -16,11 +16,10 @@ MonoBehaviour:
   speakerPortrait: {fileID: 4637311792522910052, guid: 2ea562271e1428e4cb64a83cc25a5dd7, type: 3}
   speakerNameColor: {r: 1, g: 0.92156863, b: 0.015686275, a: 1}
   lines:
-  - Orcs attack our village once or twice a month. As far as we know, they have four
-    different regions and leaders. We marked these on the map.
-  - We classified them as the green, blue, yellow, and red teams. They also kidnap
-    women from the villages and r*pe them.
-  - Our plan is to raid. Can you accompany us as a knight?
+  - Orcs raid our village once or twice a month, striking out of the dark.
+  - They also kidnap women from the villages and r*pe them.
+  - "Our plan is to strike back. Come with us as a knight \u2014 I'll mark their
+    strongholds on your map when we set out."
   choices:
   - choiceText: I will join.
     nextNode: {fileID: 11400000, guid: 93b6a0af3fe7b0e41ade90a5066e7cce, type: 2}
@@ -37,6 +36,8 @@ MonoBehaviour:
     consumeItem: 0
     setFlag: 0
     flagToSet: 
+    affinityTarget: Serena
+    affinityDelta: 5
     giveReward: 0
     currencyRewards: []
     itemRewards: []
@@ -58,6 +59,8 @@ MonoBehaviour:
     consumeItem: 0
     setFlag: 0
     flagToSet: 
+    affinityTarget: 
+    affinityDelta: 0
     giveReward: 0
     currencyRewards: []
     itemRewards: []
@@ -74,7 +77,9 @@ MonoBehaviour:
       m_Calls: []
   changeCameraOnEnter: 0
   cameraTargetTag: MainCamera
+  characterImage: {fileID: 0}
   backgroundImage: {fileID: 0}
   fadeToBlack: 0
   sceneContext: 1
+  flagsToSetOnExit: []
   isFinalNode: 0

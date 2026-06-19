@@ -17,6 +17,7 @@ MonoBehaviour:
   speakerNameColor: {r: 1, g: 0.92156863, b: 0.015686275, a: 1}
   lines:
   - Your hands are warm.
+  - It's strange. The nights here chill everyone to the bone... everyone but you.
   choices:
   - choiceText: It feels so good.
     nextNode: {fileID: 11400000, guid: 156c21cae02fd6c4991bc07bf5035b5c, type: 2}
@@ -33,6 +34,8 @@ MonoBehaviour:
     consumeItem: 0
     setFlag: 0
     flagToSet: 
+    affinityTarget: Serena
+    affinityDelta: 5
     giveReward: 0
     currencyRewards: []
     itemRewards: []
@@ -54,6 +57,8 @@ MonoBehaviour:
     consumeItem: 0
     setFlag: 0
     flagToSet: 
+    affinityTarget: Serena
+    affinityDelta: 10
     giveReward: 0
     currencyRewards: []
     itemRewards: []
@@ -70,7 +75,9 @@ MonoBehaviour:
       m_Calls: []
   changeCameraOnEnter: 0
   cameraTargetTag: MainCamera
+  characterImage: {fileID: 0}
   backgroundImage: {fileID: 0}
   fadeToBlack: 0
   sceneContext: 3
+  flagsToSetOnExit: []
   isFinalNode: 0

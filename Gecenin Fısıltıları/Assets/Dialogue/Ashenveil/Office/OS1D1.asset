@@ -16,7 +16,9 @@ MonoBehaviour:
   speakerPortrait: {fileID: 0}
   speakerNameColor: {r: 1, g: 0.8431373, b: 0, a: 1}
   lines:
-  - How's the game project coming along?
+  - How's that little project of yours coming along? People talk, you know.
+  - Careful what you build in this town. Some things finish themselves once you start
+    them.
   choices:
   - choiceText: Good.
     nextNode: {fileID: 0}
@@ -70,7 +72,9 @@ MonoBehaviour:
       m_Calls: []
   changeCameraOnEnter: 0
   cameraTargetTag: MainCamera
+  characterImage: {fileID: 0}
   backgroundImage: {fileID: 0}
   fadeToBlack: 0
   sceneContext: 11
+  flagsToSetOnExit: []
   isFinalNode: 1

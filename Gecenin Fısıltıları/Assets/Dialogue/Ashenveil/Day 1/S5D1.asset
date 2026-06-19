@@ -16,9 +16,12 @@ MonoBehaviour:
   speakerPortrait: {fileID: 4637311792522910052, guid: 2ea562271e1428e4cb64a83cc25a5dd7, type: 3}
   speakerNameColor: {r: 1, g: 0.92156863, b: 0.015686275, a: 1}
   lines:
-  - Congratulations, you've defeated the Orc!
-  - If you don't have a plan, we can keep hanging out.
-  - "Hmm... Let\u2019s go to the temple!"
+  - "It's down. You fought well \u2014 better than the last hunter we put our faith
+    in."
+  - If you've nowhere to be, we could rest a while. The town breathes easier after
+    a kill.
+  - ...Or we climb to the old temple. There's something up there I've wanted to show
+    someone.
   choices:
   - choiceText: Let's go.
     nextNode: {fileID: 0}
@@ -35,6 +38,8 @@ MonoBehaviour:
     consumeItem: 0
     setFlag: 0
     flagToSet: 
+    affinityTarget: Serena
+    affinityDelta: 5
     giveReward: 0
     currencyRewards: []
     itemRewards: []
@@ -56,6 +61,8 @@ MonoBehaviour:
     consumeItem: 0
     setFlag: 0
     flagToSet: 
+    affinityTarget: 
+    affinityDelta: 0
     giveReward: 0
     currencyRewards: []
     itemRewards: []
@@ -72,7 +79,9 @@ MonoBehaviour:
       m_Calls: []
   changeCameraOnEnter: 0
   cameraTargetTag: MainCamera
+  characterImage: {fileID: 0}
   backgroundImage: {fileID: 0}
   fadeToBlack: 0
   sceneContext: 4
+  flagsToSetOnExit: []
   isFinalNode: 1
