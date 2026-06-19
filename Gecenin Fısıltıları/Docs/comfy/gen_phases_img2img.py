@@ -36,6 +36,16 @@ LOCATIONS = {
     "s5": "Assets/Sprite/Scene/Background/ChatGPT Image 3 May 2026 18_40_09.png",
     "s6": "Assets/Sprite/Scene/Background/ComfyUI_01241_.png",
     "s7": "Assets/Sprite/Scene/Background/ComfyUI_01249_.png",
+    "room13": "Assets/Sprite/Scene/Background/ComfyUI_01768_.png",
+    "room14": "Assets/Sprite/Scene/Background/ComfyUI_01769_.png",
+    "room15": "Assets/Sprite/Scene/Background/ComfyUI_01776_.png",
+    "room16": "Assets/Sprite/Scene/Background/ComfyUI_01926_.png",
+    "room17": "Assets/Sprite/Scene/Background/ComfyUI_01928_.png",
+    "room20": "Assets/Sprite/Scene/Background/ComfyUI_01931_.png",
+    "room38": "Assets/Sprite/Scene/Background/ComfyUI_02105_.png",
+    "room39": "Assets/Sprite/Scene/Background/ComfyUI_02125_.png",
+    "room40": "Assets/Sprite/Scene/Background/ComfyUI_02126_.png",
+    "room42": "Assets/Sprite/Scene/Background/ComfyUI_00166_.png",
 }
 if len(sys.argv) > 1:  # allow --only name1,name2
     only = set(sys.argv[1].split(","))
