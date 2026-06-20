@@ -1,0 +1,32 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 35976c5b71794394a8685d836a7e97a9, type: 3}
+  m_Name: ShadowGuard
+  m_EditorClassIdentifier: Assembly-CSharp::EnemyData
+  enemyName: Shadow Guard
+  sprite: {fileID: 4125360583211099543, guid: c030277cad628b0419b230d9f99e98c5, type: 3}
+  description: A spectral soldier bound to Voss's holdings.
+  maxHealth: 150
+  attack: 23
+  defense: 12
+  speed: 11
+  experienceReward: 70
+  currencyReward: 40
+  possibleLoot: []
+  lootChances: []
+  isAggressive: 1
+  defendChance: 0.25
+  specialAttackChance: 0.3
+  equipmentLootTable: {fileID: 0}
+  aiPattern: 1
+  lowHealthThreshold: 0.3
+  finisherThreshold: 0.25

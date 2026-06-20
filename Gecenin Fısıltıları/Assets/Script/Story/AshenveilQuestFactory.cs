@@ -155,7 +155,7 @@ public class AshenveilQuestFactory : MonoBehaviour
 
         q.objectives = new[]
         {
-            Collect("q01_obj1", "Bahçeden 3 Taze Elma topla", assets != null ? assets.freshApple : null, 3),
+            Collect("q01_obj1", "Bahçeden 1 Taze Elma topla", assets != null ? assets.freshApple : null, 1),
             Collect("q01_obj2", "Mutfak rafından 1 Tarçın al", assets != null ? assets.cinnamon : null, 1),
             Interact("q01_obj3", "Ocakta çayı demle"),
             Interact("q01_obj4", "Fincanı Maren'e götür")
@@ -260,7 +260,7 @@ public class AshenveilQuestFactory : MonoBehaviour
         q.objectives = new[]
         {
             Interact("q07_obj1", "Eski kilise harabesine git"),
-            Kill("q07_obj2", "Harabedeki 4 Lanetli Bekçi'yi öldür", assets != null ? assets.cursedGuard : null, 4),
+            Kill("q07_obj2", "Harabedeki 3 Lanetli Bekçi'yi öldür", assets != null ? assets.cursedGuard : null, 3),
             Interact("q07_obj3", "Kasayı aç (Eskimiş Anahtar gerekli)"),
             Collect("q07_obj4", "Kasadaki belgeyi Corvin'e getir", assets != null ? assets.corvinsDocument : null, 1)
         };
