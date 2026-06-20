@@ -88,6 +88,7 @@ GameObject:
   - component: {fileID: 6596354686798586836}
   - component: {fileID: 907221136220809997}
   - component: {fileID: 300205457372007870}
+  - component: {fileID: 4168499998360190718}
   m_Layer: 5
   m_Name: Next
   m_TagString: Untagged
@@ -221,6 +222,18 @@ MonoBehaviour:
   pulseAmount: 0.1
   hoverSound: {fileID: 0}
   clickSound: {fileID: 0}
+--- !u!114 &4168499998360190718
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1536261658886375160}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ecd66b0588d913041b01a08000339dc5, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::UIClickSound
 --- !u!1 &2941551013100305257
 GameObject:
   m_ObjectHideFlags: 0
@@ -912,8 +925,8 @@ MonoBehaviour:
   m_fontMaterials: []
   m_fontColor32:
     serializedVersion: 2
-    rgba: 4294967295
-  m_fontColor: {r: 1, g: 1, b: 1, a: 1}
+    rgba: 4290962159
+  m_fontColor: {r: 0.9372549, g: 0.8862745, b: 0.7607843, a: 1}
   m_enableVertexGradient: 0
   m_colorMode: 3
   m_fontColorGradient:
@@ -1049,8 +1062,8 @@ MonoBehaviour:
   m_fontMaterials: []
   m_fontColor32:
     serializedVersion: 2
-    rgba: 4294967295
-  m_fontColor: {r: 1, g: 1, b: 1, a: 1}
+    rgba: 4290962159
+  m_fontColor: {r: 0.9372549, g: 0.8862745, b: 0.7607843, a: 1}
   m_enableVertexGradient: 0
   m_colorMode: 3
   m_fontColorGradient:
@@ -1200,6 +1213,7 @@ GameObject:
   - component: {fileID: 1854323763356590222}
   - component: {fileID: 3283336612266467752}
   - component: {fileID: 3123443325859738480}
+  - component: {fileID: 4233275507558336771}
   m_Layer: 5
   m_Name: Back
   m_TagString: Untagged
@@ -1333,3 +1347,15 @@ MonoBehaviour:
   pulseAmount: 0.1
   hoverSound: {fileID: 0}
   clickSound: {fileID: 0}
+--- !u!114 &4233275507558336771
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 7810546156072305378}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ecd66b0588d913041b01a08000339dc5, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::UIClickSound

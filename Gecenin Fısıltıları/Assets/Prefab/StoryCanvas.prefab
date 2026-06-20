@@ -369,6 +369,7 @@ GameObject:
   - component: {fileID: 5234625209534942825}
   - component: {fileID: 8402443047590963753}
   - component: {fileID: 4292364349257328142}
+  - component: {fileID: 1927138872913663471}
   m_Layer: 5
   m_Name: OriginCButton
   m_TagString: Untagged
@@ -502,6 +503,18 @@ MonoBehaviour:
   pulseAmount: 0.1
   hoverSound: {fileID: 0}
   clickSound: {fileID: 0}
+--- !u!114 &1927138872913663471
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 515920407357071682}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ecd66b0588d913041b01a08000339dc5, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::UIClickSound
 --- !u!1 &851407151657369219
 GameObject:
   m_ObjectHideFlags: 0
@@ -803,6 +816,7 @@ GameObject:
   - component: {fileID: 5574629463969547225}
   - component: {fileID: 6074159638785553456}
   - component: {fileID: 9211095044151454731}
+  - component: {fileID: 281270408303534368}
   m_Layer: 5
   m_Name: StoryPanel
   m_TagString: Untagged
@@ -871,6 +885,19 @@ MonoBehaviour:
   m_FillOrigin: 0
   m_UseSpriteMesh: 0
   m_PixelsPerUnitMultiplier: 1
+--- !u!114 &281270408303534368
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2080194518838554643}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 0939ed8517a705e42b6eccd9fe41e250, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::PanelDim
+  darkness: 0.7
 --- !u!1 &2772276423343981411
 GameObject:
   m_ObjectHideFlags: 0
@@ -1021,6 +1048,7 @@ GameObject:
   - component: {fileID: 8811310897581578640}
   - component: {fileID: 3975196218128125181}
   - component: {fileID: 2663469227468126833}
+  - component: {fileID: 2246510422333470205}
   m_Layer: 5
   m_Name: ContinueButton
   m_TagString: Untagged
@@ -1154,6 +1182,18 @@ MonoBehaviour:
   pulseAmount: 0.1
   hoverSound: {fileID: 0}
   clickSound: {fileID: 0}
+--- !u!114 &2246510422333470205
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 3507826575816134249}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ecd66b0588d913041b01a08000339dc5, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::UIClickSound
 --- !u!1 &3531232032174014682
 GameObject:
   m_ObjectHideFlags: 0
@@ -1244,6 +1284,7 @@ GameObject:
   - component: {fileID: 1371025215457133423}
   - component: {fileID: 8865057871554109629}
   - component: {fileID: 7013687038735207589}
+  - component: {fileID: 8441765887358485004}
   m_Layer: 5
   m_Name: ContinueButton
   m_TagString: Untagged
@@ -1377,6 +1418,18 @@ MonoBehaviour:
   pulseAmount: 0.1
   hoverSound: {fileID: 0}
   clickSound: {fileID: 0}
+--- !u!114 &8441765887358485004
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 3972587109228523984}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ecd66b0588d913041b01a08000339dc5, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::UIClickSound
 --- !u!1 &4154947364969760854
 GameObject:
   m_ObjectHideFlags: 0
@@ -1949,6 +2002,7 @@ GameObject:
   - component: {fileID: 1276971533686476385}
   - component: {fileID: 198095975873693684}
   - component: {fileID: 1467097117048799520}
+  - component: {fileID: 2636212142599778153}
   m_Layer: 5
   m_Name: OriginAButton
   m_TagString: Untagged
@@ -2082,6 +2136,18 @@ MonoBehaviour:
   pulseAmount: 0.1
   hoverSound: {fileID: 0}
   clickSound: {fileID: 0}
+--- !u!114 &2636212142599778153
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 5025664596651915954}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ecd66b0588d913041b01a08000339dc5, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::UIClickSound
 --- !u!1 &5043884028539629222
 GameObject:
   m_ObjectHideFlags: 0
@@ -2375,6 +2441,7 @@ GameObject:
   - component: {fileID: 4431309564184639749}
   - component: {fileID: 1425361022824657362}
   - component: {fileID: 8839194405966674848}
+  - component: {fileID: 6566357380195534185}
   m_Layer: 5
   m_Name: OriginBButton
   m_TagString: Untagged
@@ -2508,6 +2575,18 @@ MonoBehaviour:
   pulseAmount: 0.1
   hoverSound: {fileID: 0}
   clickSound: {fileID: 0}
+--- !u!114 &6566357380195534185
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 5514746018993809222}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ecd66b0588d913041b01a08000339dc5, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::UIClickSound
 --- !u!1 &6270617540202571136
 GameObject:
   m_ObjectHideFlags: 0
@@ -2876,6 +2955,7 @@ GameObject:
   - component: {fileID: 5997202585480500473}
   - component: {fileID: 2144998188526770426}
   - component: {fileID: 6915982395727343362}
+  - component: {fileID: 6298158931790243311}
   m_Layer: 5
   m_Name: ContinueButton
   m_TagString: Untagged
@@ -3009,6 +3089,18 @@ MonoBehaviour:
   pulseAmount: 0.1
   hoverSound: {fileID: 0}
   clickSound: {fileID: 0}
+--- !u!114 &6298158931790243311
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 7891978693252060839}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ecd66b0588d913041b01a08000339dc5, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::UIClickSound
 --- !u!1 &8609922276441447303
 GameObject:
   m_ObjectHideFlags: 0

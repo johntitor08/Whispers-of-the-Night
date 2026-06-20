@@ -52,8 +52,10 @@
     <Compile Include="Assets\Script\Core\Stat\StatType.cs" />
     <Compile Include="Assets\Script\Core\Combat\EnemyLoot.cs" />
     <Compile Include="Assets\Script\Core\Dialogue\DialogueNode.cs" />
+    <Compile Include="Assets\Script\Core\UIEffect\PanelDim.cs" />
     <Compile Include="Assets\TextMesh Pro\Examples &amp; Extras\Scripts\TMP_TextEventHandler.cs" />
     <Compile Include="Assets\Script\Core\Quest\QuestRewardUI.cs" />
+    <Compile Include="Assets\Script\Core\UIEffect\UIPanelAnimator.cs" />
     <Compile Include="Assets\Script\Core\Inventory\ItemDatabase.cs" />
     <Compile Include="Assets\Script\Story\OriginManager.cs" />
     <Compile Include="Assets\Unity.VisualScripting.Generated\VisualScripting.Core\Property Providers\PropertyProvider_UnityEngine_TextCore_Glyph.cs" />
@@ -139,6 +141,8 @@
     <Compile Include="Assets\Script\Core\Save - Load\SaveUI.cs" />
     <Compile Include="Assets\Script\Story\AshenveilQuestChainDebug.cs" />
     <Compile Include="Assets\TextMesh Pro\Examples &amp; Extras\Scripts\VertexShakeB.cs" />
+    <Compile Include="Assets\Script\Core\UIEffect\UIThemeApplier.cs" />
+    <Compile Include="Assets\Script\Core\UIEffect\UIPanelManager.cs" />
     <Compile Include="Assets\Unity.VisualScripting.Generated\VisualScripting.Core\Property Providers\PropertyProvider_UnityEngine_Rendering_IRenderPipelineResources.cs" />
     <Compile Include="Assets\Script\Core\Quest\QuestTrackerEntry.cs" />
     <Compile Include="Assets\Unity.VisualScripting.Generated\VisualScripting.Core\Property Providers\PropertyProvider_UnityEngine_TextCore_Text_TextStyle.cs" />
@@ -173,7 +177,6 @@
     <Compile Include="Assets\TextMesh Pro\Examples &amp; Extras\Scripts\TMP_TextSelector_B.cs" />
     <Compile Include="Assets\Script\Core\Inventory\WorldItem.cs" />
     <Compile Include="Assets\Script\Core\Affinity\AffinityManager.cs" />
-    <Compile Include="Assets\Script\Core\Menu\UITheme.cs" />
     <Compile Include="Assets\Unity.VisualScripting.Generated\VisualScripting.Core\Property Providers\PropertyProvider_TMPro_MarkToMarkAdjustmentRecord.cs" />
     <Compile Include="Assets\Script\Core\Quest\QuestProgressTrigger.cs" />
     <Compile Include="Assets\TextMesh Pro\Examples &amp; Extras\Scripts\SkewTextExample.cs" />
@@ -274,7 +277,6 @@
     <Compile Include="Assets\Script\Core\Currency\CurrencyNotificationUI.cs" />
     <Compile Include="Assets\Script\Core\Inventory\RewardItemUI.cs" />
     <Compile Include="Assets\Script\Minigame\Drawing App\IO\SaveManager.cs" />
-    <Compile Include="Assets\Script\Core\Menu\UIPanelAnimator.cs" />
     <Compile Include="Assets\Script\Minigame\Drawing App\Audio\AudioManager.cs" />
     <Compile Include="Assets\Script\Story\ScenarioDebug.cs" />
     <Compile Include="Assets\Script\Core\Menu\SettingsRevertGuard.cs" />
@@ -308,7 +310,7 @@
     <Compile Include="Assets\Unity.VisualScripting.Generated\VisualScripting.Core\Property Providers\PropertyProvider_UnityEngine_TextCore_Text_UnicodeLineBreakingRules.cs" />
     <Compile Include="Assets\Script\Core\Audio\CombatMusicHook.cs" />
     <Compile Include="Assets\Script\Core\Currency\DailyCurrencyReward.cs" />
-    <Compile Include="Assets\Script\Core\Menu\UIPanelManager.cs" />
+    <Compile Include="Assets\Script\Core\UIEffect\UITheme.cs" />
     <Compile Include="Assets\TextMesh Pro\Examples &amp; Extras\Scripts\TextConsoleSimulator.cs" />
     <Compile Include="Assets\TextMesh Pro\Examples &amp; Extras\Scripts\TeleType.cs" />
     <Compile Include="Assets\Unity.VisualScripting.Generated\VisualScripting.Core\Property Providers\PropertyProvider_UnityEngine_UIElements_FilterParameterDeclaration.cs" />
@@ -330,7 +332,6 @@
     <Compile Include="Assets\Script\Core\Inventory\ItemData.cs" />
     <Compile Include="Assets\Script\Core\Profile\ProfileIconDatabase.cs" />
     <Compile Include="Assets\Script\Minigame\Drawing App\IO\UndoRedoManager.cs" />
-    <Compile Include="Assets\Script\Core\Menu\UIThemeApplier.cs" />
     <Compile Include="Assets\Script\Story\AshenveilVossWeakPoint.cs" />
     <Compile Include="Assets\Script\Core\Quest\QuestTalkTrigger.cs" />
     <Compile Include="Assets\Script\Core\Quest\QuestPlayerTriggerBase.cs" />

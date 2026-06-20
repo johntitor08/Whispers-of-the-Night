@@ -164,6 +164,7 @@ GameObject:
   - component: {fileID: 5400518384180119488}
   - component: {fileID: 6541266965368524588}
   - component: {fileID: 1921423583279740361}
+  - component: {fileID: 2104341935640468187}
   m_Layer: 5
   m_Name: CurrencyPanel
   m_TagString: Untagged
@@ -256,9 +257,22 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: d18b2a3460150d74da46c89d8fe0069c, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::UIPanelAnimator
-  duration: 0.14
+  duration: 0.15
   animateScale: 1
-  startScale: 0.94
+  startScale: 0.95
+--- !u!114 &2104341935640468187
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1214743165184462429}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 0939ed8517a705e42b6eccd9fe41e250, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::PanelDim
+  darkness: 0.7
 --- !u!1 &1265919336292467099
 GameObject:
   m_ObjectHideFlags: 0

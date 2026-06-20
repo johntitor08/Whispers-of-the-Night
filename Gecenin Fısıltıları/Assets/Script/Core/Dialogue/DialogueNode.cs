@@ -70,6 +70,11 @@ public class DialogueChoice
     public string affinityTarget;
     public int affinityDelta;
 
+    [Header("Affinity Requirement")]
+    public bool requiresAffinity;
+    public string affinityCharacter;
+    public int requiredAffinity;
+
     [Header("Rewards")]
     public bool giveReward;
     public CurrencyReward[] currencyRewards;
