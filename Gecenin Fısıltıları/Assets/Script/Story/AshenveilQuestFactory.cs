@@ -101,6 +101,7 @@ public class AshenveilQuestFactory : MonoBehaviour
         q.canFail = canFail;
         q.trackObjectives = true;
         q.showOnMap = true;
+        q.icon = Resources.Load<Sprite>("QuestIcons/" + id);
         return q;
     }
 

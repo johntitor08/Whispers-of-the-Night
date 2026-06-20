@@ -9,7 +9,7 @@ MonoBehaviour:
   m_GameObject: {fileID: 0}
   m_Enabled: 1
   m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: f07f78e6ecf742b408872ce731dbc908, type: 3}
+  m_Script: {fileID: 11500000, guid: f6c55cf1aef2f1a42ae62bd31f7e9305, type: 3}
   m_Name: equip_shadow_blade
   m_EditorClassIdentifier: Assembly-CSharp::ItemData
   itemID: equip_shadow_blade
@@ -24,5 +24,19 @@ MonoBehaviour:
   onUse:
     m_PersistentCalls:
       m_Calls: []
+  readable: 0
+  readText: 
   basePrice: 120
   rarity: 1
+  slot: 0
+  damageBonus: 20
+  defenseBonus: 0
+  primaryStat: 9
+  primaryStatBonus: 4
+  secondaryStat: 5
+  secondaryStatBonus: 3
+  requiredLevel: 7
+  requiredStat: 0
+  requiredStatValue: 0
+  setData: {fileID: 0}
+  maxUpgradeLevel: 5
