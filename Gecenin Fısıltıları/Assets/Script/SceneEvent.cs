@@ -512,6 +512,7 @@ public class SceneEvent : MonoBehaviour, IDialoguePanelAnimator
             SetActive(hoverEffects[9], index == 15);
             SetActive(items[1], index == 14);
             SetActive(items[2], index == 17);
+            SetActive(items[3], index == 17);
         }
 
         bool isHouse = index == 11 || index == 13 || index == 14 || index == 15 || index == 16 || index == 17 || index == 20 || index == 38 || index == 39 || index == 40;
@@ -1098,6 +1099,9 @@ public class SceneEvent : MonoBehaviour, IDialoguePanelAnimator
         if (hoverEffects[11] != null)
             hoverEffects[11].GetComponent<UIHoverRegion>().OnRegionClicked += CollectApple;
 
+        if (hoverEffects[12] != null)
+            hoverEffects[12].GetComponent<UIHoverRegion>().OnRegionClicked += CollectCinnamon;
+
         isHoverEffectsSubscribed = true;
     }
 
@@ -1152,6 +1156,9 @@ public class SceneEvent : MonoBehaviour, IDialoguePanelAnimator
 
         if (hoverEffects[11] != null)
             hoverEffects[11].GetComponent<UIHoverRegion>().OnRegionClicked -= CollectApple;
+
+        if (hoverEffects[12] != null)
+            hoverEffects[12].GetComponent<UIHoverRegion>().OnRegionClicked -= CollectCinnamon;
 
         isHoverEffectsSubscribed = false;
     }
@@ -1388,6 +1395,8 @@ public class SceneEvent : MonoBehaviour, IDialoguePanelAnimator
     public void CollectHistoryBook() => CollectWorldItem(1);
 
     public void CollectApple() => CollectWorldItem(2);
+
+    public void CollectCinnamon() => CollectWorldItem(3);
 
     private void CollectWorldItem(int index)
     {

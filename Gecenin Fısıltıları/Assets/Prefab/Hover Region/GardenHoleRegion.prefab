@@ -16,6 +16,7 @@ GameObject:
   - component: {fileID: 1999688081038580935}
   - component: {fileID: 8208281499917062998}
   - component: {fileID: -8300820905751581805}
+  - component: {fileID: 145648262639236264}
   m_Layer: 0
   m_Name: GardenHoleRegion
   m_TagString: Untagged
@@ -105,8 +106,8 @@ SpriteShapeRenderer:
   - {fileID: 21300000, guid: 608e61deb05c54660bebf5a4dd2ee02d, type: 3}
   - {fileID: 21300000, guid: 608e61deb05c54660bebf5a4dd2ee02d, type: 3}
   m_LocalAABB:
-    m_Center: {x: 27.390312, y: -13.261066, z: 0}
-    m_Extent: {x: 103.45621, y: 31.559181, z: 0}
+    m_Center: {x: 28.709068, y: -11.017555, z: 0}
+    m_Extent: {x: 108.78415, y: 33.737278, z: 0}
   m_SpriteSortPoint: 0
 --- !u!114 &8785194516336223073
 MonoBehaviour:
@@ -123,7 +124,7 @@ MonoBehaviour:
   m_Spline:
     m_IsOpenEnded: 0
     m_ControlPoints:
-    - position: {x: -76.15336, y: 2.7510355, z: 0.00022888184}
+    - position: {x: -72.12952, y: -16.724155, z: -0.031763513}
       leftTangent: {x: 0, y: 0, z: 0}
       rightTangent: {x: 0, y: 0, z: 0}
       mode: 0
@@ -131,7 +132,7 @@ MonoBehaviour:
       spriteIndex: 0
       corner: 1
       m_CornerMode: 1
-    - position: {x: -77.833084, y: -2.4485877, z: 0.00022888184}
+    - position: {x: -73.681465, y: -22.16506, z: -0.054007072}
       leftTangent: {x: 0, y: 0, z: 0}
       rightTangent: {x: 0, y: 0, z: 0}
       mode: 0
@@ -139,7 +140,7 @@ MonoBehaviour:
       spriteIndex: 0
       corner: 1
       m_CornerMode: 1
-    - position: {x: -74.192314, y: -15.783762, z: 0.00022888184}
+    - position: {x: -71.55597, y: -24.338055, z: -0.05730241}
       leftTangent: {x: 0, y: 0, z: 0}
       rightTangent: {x: 0, y: 0, z: 0}
       mode: 0
@@ -147,7 +148,23 @@ MonoBehaviour:
       spriteIndex: 0
       corner: 1
       m_CornerMode: 1
-    - position: {x: -75.76972, y: -33.550583, z: 0.00022888184}
+    - position: {x: -72.715775, y: -28.764086, z: -0.058950085}
+      leftTangent: {x: 0, y: 0, z: 0}
+      rightTangent: {x: 0, y: 0, z: 0}
+      mode: 0
+      height: 1
+      spriteIndex: 0
+      corner: 1
+      m_CornerMode: 1
+    - position: {x: -72.421875, y: -36.385605, z: -0.04164954}
+      leftTangent: {x: 0, y: 0, z: 0}
+      rightTangent: {x: 0, y: 0, z: 0}
+      mode: 0
+      height: 1
+      spriteIndex: 0
+      corner: 1
+      m_CornerMode: 1
+    - position: {x: -77.05734, y: -39.02295, z: -0.046592552}
       leftTangent: {x: 0, y: 0, z: 0}
       rightTangent: {x: 0, y: 0, z: 0}
       mode: 0
@@ -195,7 +212,7 @@ MonoBehaviour:
       spriteIndex: 0
       corner: 1
       m_CornerMode: 1
-    - position: {x: 39.730606, y: 20.322683, z: 0.00022888184}
+    - position: {x: 41.584908, y: 22.372156, z: -0.1149709}
       leftTangent: {x: 0, y: 0, z: 0}
       rightTangent: {x: 0, y: 0, z: 0}
       mode: 0
@@ -203,7 +220,7 @@ MonoBehaviour:
       spriteIndex: 0
       corner: 1
       m_CornerMode: 1
-    - position: {x: -59.352036, y: 20.303926, z: 0.00022888184}
+    - position: {x: -57.983746, y: 22.45412, z: -0.047416385}
       leftTangent: {x: 0, y: 0, z: 0}
       rightTangent: {x: 0, y: 0, z: 0}
       mode: 0
@@ -211,7 +228,47 @@ MonoBehaviour:
       spriteIndex: 0
       corner: 1
       m_CornerMode: 1
-    - position: {x: -63.60977, y: 11.825796, z: 0.00022888184}
+    - position: {x: -71.26722, y: 21.935709, z: -0.14627665}
+      leftTangent: {x: 0, y: 0, z: 0}
+      rightTangent: {x: 0, y: 0, z: 0}
+      mode: 0
+      height: 1
+      spriteIndex: 0
+      corner: 1
+      m_CornerMode: 1
+    - position: {x: -72.55487, y: 19.199526, z: -0.12485693}
+      leftTangent: {x: 0, y: 0, z: 0}
+      rightTangent: {x: 0, y: 0, z: 0}
+      mode: 0
+      height: 1
+      spriteIndex: 0
+      corner: 1
+      m_CornerMode: 1
+    - position: {x: -78.027145, y: 16.302431, z: -0.13721445}
+      leftTangent: {x: 0, y: 0, z: 0}
+      rightTangent: {x: 0, y: 0, z: 0}
+      mode: 0
+      height: 1
+      spriteIndex: 0
+      corner: 1
+      m_CornerMode: 1
+    - position: {x: -77.70524, y: -5.265144, z: -0.09602268}
+      leftTangent: {x: 0, y: 0, z: 0}
+      rightTangent: {x: 0, y: 0, z: 0}
+      mode: 0
+      height: 1
+      spriteIndex: 0
+      corner: 1
+      m_CornerMode: 1
+    - position: {x: -73.58878, y: -7.9712887, z: -0.05730241}
+      leftTangent: {x: 0, y: 0, z: 0}
+      rightTangent: {x: 0, y: 0, z: 0}
+      mode: 0
+      height: 1
+      spriteIndex: 0
+      corner: 1
+      m_CornerMode: 1
+    - position: {x: -78.51002, y: -15.405104, z: -0.04988789}
       leftTangent: {x: 0, y: 0, z: 0}
       rightTangent: {x: 0, y: 0, z: 0}
       mode: 0
@@ -241,18 +298,28 @@ MonoBehaviour:
   m_Creator: {fileID: 0}
   m_Modifiers: []
   m_ColliderSegment:
-  - {x: -64.36727, y: 7.685291}
-  - {x: -73.280655, y: 3.4181602}
-  - {x: -75.21689, y: -3.68009}
-  - {x: -72.311745, y: -14.149656}
-  - {x: -75.78619, y: -44.569984}
-  - {x: 77.00202, y: -44.154015}
-  - {x: 130.5043, y: -44.008392}
-  - {x: 120.38616, y: -38.06243}
-  - {x: 116.91813, y: -31.933998}
-  - {x: 39.56259, y: 17.952942}
-  - {x: -58.02994, y: 17.961739}
-  - {x: -64.36727, y: 7.685291}
+  - {x: -72.13024, y: -16.724516}
+  - {x: -73.681984, y: -22.165056}
+  - {x: -71.55646, y: -24.337929}
+  - {x: -72.71627, y: -28.764105}
+  - {x: -72.422386, y: -36.385365}
+  - {x: -77.0578, y: -39.022736}
+  - {x: -79.67839, y: -44.47834}
+  - {x: -3.1243768, y: -44.459267}
+  - {x: 60.505623, y: -44.44348}
+  - {x: 137.1624, y: -44.424507}
+  - {x: 120.802345, y: -37.02201}
+  - {x: 120.48034, y: -32.781097}
+  - {x: 99.23264, y: -17.161415}
+  - {x: 41.58519, y: 22.372568}
+  - {x: -57.98377, y: 22.45462}
+  - {x: -71.26746, y: 21.936201}
+  - {x: -72.55511, y: 19.199968}
+  - {x: -78.02766, y: 16.302725}
+  - {x: -77.70574, y: -5.2651515}
+  - {x: -73.589386, y: -7.971489}
+  - {x: -78.510864, y: -15.405477}
+  - {x: -72.13024, y: -16.724516}
   m_ShadowSegment: []
 --- !u!222 &6691972644949233133
 CanvasRenderer:
@@ -275,6 +342,8 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::UIHoverRegion
   hoverShape: {fileID: 8718715956353998089}
+  spriteShapeController: {fileID: 0}
+  hoverCollider: {fileID: 0}
   maxAlpha: 0.4
   fadeSpeed: 8
 --- !u!114 &1999688081038580935
@@ -397,9 +466,21 @@ PolygonCollider2D:
   m_AutoTiling: 0
   m_Points:
     m_Paths:
-    - - {x: 27.390312, y: 90.195145}
-      - {x: -71.00239, y: 18.708658}
-      - {x: -33.419712, y: -96.95891}
-      - {x: 88.200356, y: -96.95889}
-      - {x: 125.783005, y: 18.708673}
+    - - {x: 27.390371, y: 90.19514}
+      - {x: -71.00232, y: 18.708656}
+      - {x: -33.419647, y: -96.95889}
+      - {x: 88.20041, y: -96.95888}
+      - {x: 125.783066, y: 18.708672}
   m_UseDelaunayMesh: 1
+--- !u!114 &145648262639236264
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 7605471540844769931}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ecd66b0588d913041b01a08000339dc5, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::UIClickSound

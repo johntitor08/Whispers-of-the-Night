@@ -16,6 +16,7 @@ GameObject:
   - component: {fileID: 6004408558071094883}
   - component: {fileID: 1782603253596837572}
   - component: {fileID: -2397347424929969316}
+  - component: {fileID: 8787838581106375252}
   m_Layer: 0
   m_Name: BedHoverRegion
   m_TagString: Untagged
@@ -681,6 +682,8 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::UIHoverRegion
   hoverShape: {fileID: 8456374121742523161}
+  spriteShapeController: {fileID: 9094183144166342178}
+  hoverCollider: {fileID: -2397347424929969316}
   maxAlpha: 0.4
   fadeSpeed: 8
 --- !u!114 &6004408558071094883
@@ -787,7 +790,7 @@ PolygonCollider2D:
   m_CallbackLayers:
     serializedVersion: 2
     m_Bits: 4294967295
-  m_IsTrigger: 0
+  m_IsTrigger: 1
   m_UsedByEffector: 0
   m_CompositeOperation: 0
   m_CompositeOrder: 0
@@ -809,3 +812,15 @@ PolygonCollider2D:
       - {x: 131.50732, y: -125.69093}
       - {x: 200.91669, y: 87.92927}
   m_UseDelaunayMesh: 1
+--- !u!114 &8787838581106375252
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 4127270172803381973}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ecd66b0588d913041b01a08000339dc5, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::UIClickSound
