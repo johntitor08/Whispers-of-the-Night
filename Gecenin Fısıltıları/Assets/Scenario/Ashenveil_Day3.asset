@@ -14,11 +14,13 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::ScenarioData
   scenarioID: ashenveil_day3
   scenarioName: Day Three - The Day the Carts Stop
-  description: Climax of the three-day arc. Confront Voss at the western wall; the Serena arc pays off.
+  description: Climax of the three-day arc. Confront Voss at the western wall; the
+    Serena arc pays off.
   thumbnail: {fileID: 0}
   requiredLevel: 1
   requiredFlags:
   - day2_complete
+  - q09_voss_warehouse_found
   prerequisiteScenarios:
   - {fileID: 11400000, guid: de2ac81e33bd4769ac67bae37c9cea81, type: 2}
   introDialogue: {fileID: 0}
@@ -30,7 +32,7 @@ MonoBehaviour:
     dialogue: {fileID: 11400000, guid: b4a3b36ed59a4ff59d81b666c46cb993, type: 2}
     requiredItem: {fileID: 0}
     requiredQuantity: 1
-    targetLocationTag:
+    targetLocationTag: 
     waitDuration: 0
     onStepStart:
       m_PersistentCalls:
@@ -48,7 +50,7 @@ MonoBehaviour:
     dialogue: {fileID: 11400000, guid: 2975d9bf2bb346e4b1326b1dfae16037, type: 2}
     requiredItem: {fileID: 0}
     requiredQuantity: 1
-    targetLocationTag:
+    targetLocationTag: 
     waitDuration: 0
     onStepStart:
       m_PersistentCalls:
@@ -66,7 +68,7 @@ MonoBehaviour:
     dialogue: {fileID: 11400000, guid: aaec7102b6094dbdb62f1a528c66071e, type: 2}
     requiredItem: {fileID: 0}
     requiredQuantity: 1
-    targetLocationTag:
+    targetLocationTag: 
     waitDuration: 0
     onStepStart:
       m_PersistentCalls:
@@ -84,7 +86,7 @@ MonoBehaviour:
     dialogue: {fileID: 11400000, guid: 132057a3302344b6a97dafec5fc369b7, type: 2}
     requiredItem: {fileID: 0}
     requiredQuantity: 1
-    targetLocationTag:
+    targetLocationTag: 
     waitDuration: 0
     onStepStart:
       m_PersistentCalls:
@@ -102,7 +104,7 @@ MonoBehaviour:
     dialogue: {fileID: 11400000, guid: 631d1e99bd6c4396b45e902a407c136a, type: 2}
     requiredItem: {fileID: 0}
     requiredQuantity: 1
-    targetLocationTag:
+    targetLocationTag: 
     waitDuration: 0
     onStepStart:
       m_PersistentCalls:
@@ -120,7 +122,7 @@ MonoBehaviour:
     dialogue: {fileID: 11400000, guid: b35ae50394ae4cda89fb61f59568f8e5, type: 2}
     requiredItem: {fileID: 0}
     requiredQuantity: 1
-    targetLocationTag:
+    targetLocationTag: 
     waitDuration: 0
     onStepStart:
       m_PersistentCalls:
@@ -138,7 +140,7 @@ MonoBehaviour:
     dialogue: {fileID: 0}
     requiredItem: {fileID: 0}
     requiredQuantity: 1
-    targetLocationTag:
+    targetLocationTag: 
     waitDuration: 0
     onStepStart:
       m_PersistentCalls:
@@ -156,7 +158,7 @@ MonoBehaviour:
     dialogue: {fileID: 11400000, guid: 4d77434484744d5c96ce28a21a9ed6ad, type: 2}
     requiredItem: {fileID: 0}
     requiredQuantity: 1
-    targetLocationTag:
+    targetLocationTag: 
     waitDuration: 0
     onStepStart:
       m_PersistentCalls:
@@ -174,7 +176,7 @@ MonoBehaviour:
     dialogue: {fileID: 11400000, guid: f8d67f018b444039a750e15632cfe056, type: 2}
     requiredItem: {fileID: 0}
     requiredQuantity: 1
-    targetLocationTag:
+    targetLocationTag: 
     waitDuration: 0
     onStepStart:
       m_PersistentCalls:

@@ -125,7 +125,7 @@ public class AshenveilQuestFactory : MonoBehaviour
         isOptional = optional
     };
 
-    static QuestObjective Collect(string id, string desc, ItemData item, int count, bool consume = true) => new()
+    static QuestObjective Collect(string id, string desc, ItemData item, int count, bool consume = false) => new()
     {
         objectiveID = id,
         description = desc,
