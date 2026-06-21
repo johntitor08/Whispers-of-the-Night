@@ -14,20 +14,20 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::StatusEffectData
   effectType: 9
   effectName: Regeneration
-  icon: {fileID: 0}
+  icon: {fileID: 21300000, guid: 5d208020d8845094eb14506785f253fd, type: 3}
   description: "Canland\u0131r\u0131r"
   effectColor: {r: 0, g: 1, b: 0, a: 0.49019608}
   particleEffectPrefab: {fileID: 0}
   applySound: {fileID: 0}
   tickSound: {fileID: 0}
-  duration: 20
+  duration: 3
   isPermanent: 0
-  isRoundBased: 0
+  isRoundBased: 1
   durationRounds: 3
   hasTicks: 1
   tickInterval: 2
   tickDamage: 0
-  tickHeal: 10
+  tickHeal: 8
   statModifiers:
   - statType: 0
     amount: 5

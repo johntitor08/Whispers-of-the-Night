@@ -85,7 +85,7 @@ public class AshenveilQuestFactory : MonoBehaviour
                 QuestManager.Instance.StartQuest(q);
     }
 
-    static QuestData Make(string id, string name, string desc, QuestType type, string[] requiredFlags = null, string[] flagsOnStart = null, string[] flagsOnComplete = null, bool hasTimeLimit = false, float timeLimitSeconds = 0f, bool canFail = false)
+    QuestData Make(string id, string name, string desc, QuestType type, string[] requiredFlags = null, string[] flagsOnStart = null, string[] flagsOnComplete = null, bool hasTimeLimit = false, float timeLimitSeconds = 0f, bool canFail = false)
     {
         var q = ScriptableObject.CreateInstance<QuestData>();
         q.questID = id;
@@ -101,7 +101,7 @@ public class AshenveilQuestFactory : MonoBehaviour
         q.canFail = canFail;
         q.trackObjectives = true;
         q.showOnMap = true;
-        q.icon = Resources.Load<Sprite>("QuestIcons/" + id);
+        q.icon = assets != null ? assets.GetQuestIcon(id) : null;
         return q;
     }
 
@@ -162,8 +162,8 @@ public class AshenveilQuestFactory : MonoBehaviour
             Interact("q01_obj4", "Fincanı Maren'e götür")
         };
 
-        q.itemRewards = assets != null ? new[] { assets.appleTea } : new ItemData[0];
-        q.itemRewardQuantities = new[] { 1 };
+        q.itemRewards = assets != null ? new ItemData[] { assets.appleTea, assets.marenNecklace } : new ItemData[0];
+        q.itemRewardQuantities = new[] { 1, 1 };
         q.experienceReward = 50;
         return q;
     }
@@ -181,8 +181,8 @@ public class AshenveilQuestFactory : MonoBehaviour
             Talk("q02_obj5", "İhtiyar Corvin ile konuş")
         };
 
-        q.itemRewards = assets != null ? new[] { assets.rustedKey } : new ItemData[0];
-        q.itemRewardQuantities = new[] { 1 };
+        q.itemRewards = assets != null ? new ItemData[] { assets.rustedKey, assets.blacksmithApron } : new ItemData[0];
+        q.itemRewardQuantities = new[] { 1, 1 };
         q.experienceReward = 80;
         return q;
     }
@@ -198,8 +198,8 @@ public class AshenveilQuestFactory : MonoBehaviour
             Interact("q03_obj3", "Ahırın arkasındaki kutuyu bul")
         };
 
-        q.itemRewards = assets != null ? new[] { assets.missingContract } : new ItemData[0];
-        q.itemRewardQuantities = new[] { 1 };
+        q.itemRewards = assets != null ? new ItemData[] { assets.missingContract, assets.villageCoat } : new ItemData[0];
+        q.itemRewardQuantities = new[] { 1, 1 };
         q.experienceReward = 60;
         return q;
     }

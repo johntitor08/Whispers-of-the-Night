@@ -22,12 +22,17 @@ MonoBehaviour:
   speed: 18
   experienceReward: 500
   currencyReward: 300
-  possibleLoot: []
-  lootChances: []
+  possibleLoot:
+  - {fileID: 11400000, guid: d9ed64ec2ed64b548b891bc70c4151b3, type: 2}
+  lootChances:
+  - 1
   isAggressive: 1
   defendChance: 0.25
   specialAttackChance: 0.45
-  equipmentLootTable: {fileID: 0}
+  equipmentLootTable: {fileID: 11400000, guid: cde2987a123377d43b108a32fabddc88, type: 2}
+  combatAbility: {fileID: 11400000, guid: e53d136bfb68fb940899aeb4b4580fe5, type: 2}
+  abilityChance: 0.4
+  abilityTargetsSelf: 0
   aiPattern: 3
   lowHealthThreshold: 0.35
   finisherThreshold: 0.3

@@ -24,13 +24,18 @@ MonoBehaviour:
   possibleLoot:
   - {fileID: 11400000, guid: 4a103015f6e17cb4981ddf7d2f528732, type: 2}
   - {fileID: 11400000, guid: ac3a0bc272c629040a6873a4a2d9a7d2, type: 2}
+  - {fileID: 11400000, guid: d9ed64ec2ed64b548b891bc70c4151b3, type: 2}
   lootChances:
   - 0.2
   - 0.3
+  - 0.25
   isAggressive: 1
   defendChance: 0.2
   specialAttackChance: 0.3
   equipmentLootTable: {fileID: 11400000, guid: 6d6eb1cfc865cfd4b87d8e7492eb5045, type: 2}
+  combatAbility: {fileID: 11400000, guid: 79e3578e9f3ce2142a01627fff18a9ce, type: 2}
+  abilityChance: 0.25
+  abilityTargetsSelf: 0
   aiPattern: 0
   lowHealthThreshold: 0.3
   finisherThreshold: 0.25

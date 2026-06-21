@@ -14,21 +14,26 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::StatusEffectData
   effectType: 7
   effectName: Strength
-  icon: {fileID: 0}
+  icon: {fileID: 21300000, guid: 6106e17afb5b23c41947b69726e68dc2, type: 3}
   description: "G\xFC\xE7lendirir"
   effectColor: {r: 1, g: 0.40188688, b: 0, a: 0.49019608}
   particleEffectPrefab: {fileID: 0}
   applySound: {fileID: 0}
   tickSound: {fileID: 0}
-  duration: 15
+  duration: 3
   isPermanent: 0
-  hasTicks: 1
+  isRoundBased: 1
+  durationRounds: 3
+  hasTicks: 0
   tickInterval: 1
   tickDamage: 5
+  tickHeal: 0
   statModifiers:
   - statType: 5
     amount: 10
     isPercentage: 0
+    isTemporary: 0
+    duration: 0
   canStack: 0
   maxStacks: 1
   refreshOnReapply: 1
@@ -36,5 +41,5 @@ MonoBehaviour:
   isDebuff: 0
   preventActions: 0
   preventMovement: 0
-  damageMultiplier: 1.5
+  damageMultiplier: 1.25
   damageReduction: 0

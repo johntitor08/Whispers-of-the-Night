@@ -23,11 +23,15 @@ MonoBehaviour:
   onUse:
     m_PersistentCalls:
       m_Calls: []
+  readable: 0
+  readText: 
   basePrice: 1000
   rarity: 2
-  slot: 0
+  slot: 1
   damageBonus: 0
   defenseBonus: 30
+  onHitEffect: {fileID: 0}
+  onHitChance: 0
   primaryStat: 0
   primaryStatBonus: 0
   secondaryStat: 0
@@ -36,3 +40,4 @@ MonoBehaviour:
   requiredStat: 0
   requiredStatValue: 0
   setData: {fileID: 11400000, guid: 9dff564058fb95940a3c8f0365175a35, type: 2}
+  maxUpgradeLevel: 5

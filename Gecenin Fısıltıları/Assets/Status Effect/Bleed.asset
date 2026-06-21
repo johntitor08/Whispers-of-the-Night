@@ -14,7 +14,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::StatusEffectData
   effectType: 1
   effectName: Bleed
-  icon: {fileID: 0}
+  icon: {fileID: 21300000, guid: 63334524faf75414c8f47e23a4954e88, type: 3}
   description: "Kanat\u0131r."
   effectColor: {r: 0.7660377, g: 0.1791548, b: 0.13730857, a: 0.49019608}
   particleEffectPrefab: {fileID: 0}
@@ -22,9 +22,12 @@ MonoBehaviour:
   tickSound: {fileID: 0}
   duration: 8
   isPermanent: 0
+  isRoundBased: 0
+  durationRounds: 3
   hasTicks: 1
   tickInterval: 1
   tickDamage: 3
+  tickHeal: 0
   statModifiers: []
   canStack: 1
   maxStacks: 3
