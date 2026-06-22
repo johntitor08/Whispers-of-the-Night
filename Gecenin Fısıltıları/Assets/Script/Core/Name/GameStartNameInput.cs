@@ -384,6 +384,11 @@ public class GameStartNameInput : MonoBehaviour
 
         hasStarted = true;
 
+        // NOTE: saving is intentionally NOT enabled here. The name is only set in
+        // memory; the first save is written once an origin is chosen
+        // (OriginManager.SelectOrigin enables saving). Otherwise quitting on the
+        // origin/story selection screen would leave a save with no origin and
+        // Continue would skip selection straight into the opening dialogue.
         if (ProfileManager.Instance != null)
         {
             ProfileManager.Instance.SetPlayerName(playerName);
@@ -450,6 +455,8 @@ public class GameStartNameInput : MonoBehaviour
     {
         if (SaveSystem.HasSaveFile())
         {
+            SaveSystem.SavingEnabled = true;
+
             if (nameInputPanel != null)
                 nameInputPanel.SetActive(false);
 

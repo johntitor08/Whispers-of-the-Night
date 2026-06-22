@@ -4231,6 +4231,10 @@ MonoBehaviour:
     sprite: {fileID: 21300000, guid: 29c3a8ef0b67d8f448a5fe24eb18da8c, type: 3}
   - index: 11
     sprite: {fileID: 21300000, guid: faaf4221ee866b94294a510debf5a941, type: 3}
+  - index: 17
+    sprite: {fileID: 21300000, guid: 0530e76e81d329b42ac5dfc2f6322cfb, type: 3}
+  - index: 14
+    sprite: {fileID: 21300000, guid: 651002f659bb98a45be528cc3afff460, type: 3}
   questLocationBackgrounds:
   - name: bg_apple_garden
     sprite: {fileID: 4676968593727510210, guid: 3b513a8acea596748a466a593ecc8bc3, type: 3}
@@ -4304,8 +4308,8 @@ MonoBehaviour:
   - {fileID: -4333003105197216042, guid: 8675986f2695a7b43be5d62104df8100, type: 3}
   - {fileID: -2411910855832624600, guid: b1cc5141fc62cbc41b8d08052f46407c, type: 3}
   - {fileID: -7857564396180379272, guid: ddb3cd6692baa6543afda65fff95c96d, type: 3}
-  dialogueCharacterPosition: {x: 0, y: 0}
-  dialogueCharacterSize: {x: 700, y: 700}
+  dialogueCharacterPosition: {x: 0, y: -350}
+  dialogueCharacterSize: {x: 900, y: 1300}
   sceneStartDialogueNodes:
   - {fileID: 11400000, guid: cd41f428ab56e5848bd387e39ed15f52, type: 2}
   - {fileID: 11400000, guid: ce5e662665972c94db36dfb4e8267602, type: 2}
@@ -13532,6 +13536,10 @@ PrefabInstance:
       value: 1
       objectReference: {fileID: 0}
     - target: {fileID: 3705211261630786592, guid: 8a5785bc8ef90e54196cdac9d350c778, type: 3}
+      propertyPath: m_IsActive
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 3919785950806856446, guid: 8a5785bc8ef90e54196cdac9d350c778, type: 3}
       propertyPath: m_IsActive
       value: 0
       objectReference: {fileID: 0}
