@@ -24,7 +24,7 @@ MonoBehaviour:
   m_MinSize: {x: 300, y: 112}
   m_MaxSize: {x: 24288, y: 16192}
   vertical: 0
-  controlID: 75
+  controlID: 554
   draggingID: 0
 --- !u!114 &2
 MonoBehaviour:
@@ -153,7 +153,7 @@ MonoBehaviour:
   m_MinSize: {x: 200, y: 112}
   m_MaxSize: {x: 16192, y: 16192}
   vertical: 1
-  controlID: 76
+  controlID: 555
   draggingID: 0
 --- !u!114 &4
 MonoBehaviour:
@@ -179,7 +179,7 @@ MonoBehaviour:
   m_MinSize: {x: 200, y: 56}
   m_MaxSize: {x: 16192, y: 8096}
   vertical: 0
-  controlID: 77
+  controlID: 556
   draggingID: 0
 --- !u!114 &5
 MonoBehaviour:
@@ -200,8 +200,8 @@ MonoBehaviour:
     y: 0
     width: 321
     height: 603
-  m_MinSize: {x: 201, y: 226}
-  m_MaxSize: {x: 4001, y: 4026}
+  m_MinSize: {x: 200, y: 200}
+  m_MaxSize: {x: 4000, y: 4000}
   m_ActualView: {fileID: 6}
   m_Panes:
   - {fileID: 6}
@@ -249,12 +249,11 @@ MonoBehaviour:
     m_TreeViewState:
       scrollPos: {x: 0, y: 0}
       m_SelectedIDs:
-      - m_Data: 79202
+      - m_Data: 68824
       m_LastClickedID:
-        m_Data: 0
+        m_Data: 68824
       m_ExpandedIDs:
-      - m_Data: -9574
-      - m_Data: -8740
+      - m_Data: -7436
       - m_Data: -1626
       m_RenameOverlay:
         m_UserAcceptedRename: 0
@@ -1072,9 +1071,9 @@ MonoBehaviour:
   m_AudioPlay: 0
   m_DebugDrawModesUseInteractiveLightBakingData: 0
   m_Position:
-    m_Target: {x: 0, y: 0, z: 90}
+    m_Target: {x: 0, y: 0, z: 0}
     speed: 2
-    m_Value: {x: 0, y: 0, z: 90}
+    m_Value: {x: 0, y: 0, z: 0}
   m_RenderMode: 0
   m_CameraMode:
     drawMode: 0
@@ -1125,9 +1124,9 @@ MonoBehaviour:
     speed: 2
     m_Value: {x: 0, y: 0, z: 0, w: 1}
   m_Size:
-    m_Target: 10.196901
+    m_Target: 10
     speed: 2
-    m_Value: 10.196901
+    m_Value: 10
   m_Ortho:
     m_Target: 1
     speed: 2
@@ -1238,7 +1237,7 @@ MonoBehaviour:
     m_SkipHidden: 1
     m_SearchArea: 1
     m_Folders:
-    - Assets/Scene
+    - Assets/Sprite/Scene/Background
     m_Globs: []
     m_ProductIds: 
     m_AnyWithAssetOrigin: 0
@@ -1248,18 +1247,18 @@ MonoBehaviour:
   m_ViewMode: 1
   m_StartGridSize: 65
   m_LastFolders:
-  - Assets/Scene
+  - Assets/Sprite/Scene/Background
   m_LastFoldersGridSize: 65
   m_LastProjectPath: "C:\\main\\Unity\\Whispers-of-the-Night\\Gecenin F\u0131s\u0131lt\u0131lar\u0131"
   m_LockTracker:
     m_IsLocked: 0
   m_LastLocalAssetsSearchArea: 1
   m_FolderTreeState:
-    scrollPos: {x: 0, y: 468}
+    scrollPos: {x: 0, y: 1316}
     m_SelectedIDs:
-    - m_Data: 79056
+    - m_Data: 79176
     m_LastClickedID:
-      m_Data: 79056
+      m_Data: 79176
     m_ExpandedIDs:
     - m_Data: 0
     - m_Data: 78786
@@ -1366,6 +1365,7 @@ MonoBehaviour:
     - m_Data: 78850
     - m_Data: 78852
     - m_Data: 78854
+    - m_Data: 2147483647
     m_RenameOverlay:
       m_UserAcceptedRename: 0
       m_Name: 
@@ -1394,9 +1394,9 @@ MonoBehaviour:
       m_ResourceFile: 
   m_ListAreaState:
     m_SelectedInstanceIDs:
-    - m_Data: 79202
+    - m_Data: 68824
     m_LastClickedEntityId:
-      m_Data: 79202
+      m_Data: 68824
     m_HadKeyboardFocusLastEvent: 1
     m_ExpandedInstanceIDs:
     - m_Data: 68334
@@ -1580,6 +1580,23 @@ MonoBehaviour:
     - m_Data: 70432
     - m_Data: 673436
     - m_Data: 77118
+    - m_Data: 70752
+    - m_Data: 70750
+    - m_Data: 70756
+    - m_Data: 70730
+    - m_Data: 70722
+    - m_Data: 70720
+    - m_Data: 70718
+    - m_Data: 70716
+    - m_Data: 70714
+    - m_Data: 70712
+    - m_Data: 70706
+    - m_Data: 70704
+    - m_Data: 70724
+    - m_Data: 70774
+    - m_Data: 70772
+    - m_Data: 79836
+    - m_Data: 70726
     m_RenameOverlay:
       m_UserAcceptedRename: 0
       m_Name: 
@@ -1606,7 +1623,7 @@ MonoBehaviour:
       m_Icon: {fileID: 0}
       m_ResourceFile: 
     m_NewAssetIndexInList: -1
-    m_ScrollPosition: {x: 0, y: 0}
+    m_ScrollPosition: {x: 0, y: 520}
     m_GridSize: 65
   m_SkipHiddenPackages: 1
   m_DirectoriesAreaWidth: 202
@@ -1759,7 +1776,7 @@ MonoBehaviour:
     m_PrefName: Preview_InspectorPreview
   m_LastInspectedObjectEntityId:
     m_Data: 0
-  m_LastVerticalScrollValue: 0
+  m_LastVerticalScrollValue: 648
   m_GlobalObjectId: 
   m_InspectorMode: 0
   m_LockTracker:
