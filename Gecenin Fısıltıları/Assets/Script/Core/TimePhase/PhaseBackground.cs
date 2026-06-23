@@ -2,11 +2,6 @@ using System.Collections.Generic;
 using UnityEngine;
 using UnityEngine.UI;
 
-// Swaps the scene background to the time-of-day variant of the CURRENT location.
-// Each PhaseSet is one location's 4 sprites. The component watches the background Image:
-// if its current sprite belongs to a set, it keeps it on the sprite matching the current TimePhase.
-// This composes cleanly with SceneEvent.SetBackground (location) without fighting it — when the
-// background isn't one of the known variants (a location with no set), it does nothing.
 public class PhaseBackground : MonoBehaviour
 {
     [System.Serializable]
@@ -30,7 +25,6 @@ public class PhaseBackground : MonoBehaviour
         };
     }
 
-    [Tooltip("The scene background Image (BackgroundCanvas/bg).")]
     public Image background;
     public List<PhaseSet> sets = new();
 
@@ -47,6 +41,7 @@ public class PhaseBackground : MonoBehaviour
                 continue;
 
             var want = set.For(TimePhaseManager.Instance.currentPhase);
+
             if (want != null && cur != want)
                 background.sprite = want;
 
