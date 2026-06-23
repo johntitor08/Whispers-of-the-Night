@@ -1547,7 +1547,11 @@ public class SceneEvent : MonoBehaviour, IDialoguePanelAnimator
 
         if (questLocationBackgrounds != null)
             foreach (var qb in questLocationBackgrounds)
-                if (qb.name == bgName) { spr = qb.sprite; break; }
+                if (qb.name == bgName)
+                {
+                    spr = qb.sprite;
+                    break;
+                }
 
         if (spr == null)
             return;
