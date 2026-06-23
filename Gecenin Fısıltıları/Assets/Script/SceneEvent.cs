@@ -46,6 +46,7 @@ public class SceneEvent : MonoBehaviour, IDialoguePanelAnimator
     private Coroutine charFadeCoroutine;
     public GameObject townNpc;
     private float _items1DefaultY;
+    private int _lastCharIndex = -1;
 
     public SceneProgress Progress
     {
@@ -62,18 +63,52 @@ public class SceneEvent : MonoBehaviour, IDialoguePanelAnimator
         }
     }
 
-    [Header("Backgrounds")]
-    public Image backgroundImage;
-    public Sprite[] bgs;
-    public NightBackground[] nightBackgrounds;
-    public NightBackground[] eveningBackgrounds;
-    private int _lastBgIndex = -1;
+    [System.Serializable]
+    public struct BackgroundEntry
+    {
+        public string name;
+        public Sprite morning;
+        public Sprite noon;
+        public Sprite evening;
+        public Sprite night;
+
+        public readonly Sprite Resolve(TimePhase phase)
+        {
+            Sprite s = phase switch
+            {
+                TimePhase.Morning => morning,
+                TimePhase.Noon => noon,
+                TimePhase.Evening => evening,
+                TimePhase.Night => night,
+                _ => morning
+            };
+
+            return s != null ? s : morning;
+        }
+    }
 
     [System.Serializable]
-    public struct NightBackground
+    public struct CharacterEntry
     {
-        public int index;
-        public Sprite sprite;
+        public string name;
+        public Sprite morning;
+        public Sprite noon;
+        public Sprite evening;
+        public Sprite night;
+
+        public readonly Sprite Resolve(TimePhase phase)
+        {
+            Sprite s = phase switch
+            {
+                TimePhase.Morning => morning,
+                TimePhase.Noon => noon,
+                TimePhase.Evening => evening,
+                TimePhase.Night => night,
+                _ => morning
+            };
+
+            return s != null ? s : morning;
+        }
     }
 
     [System.Serializable]
@@ -83,12 +118,17 @@ public class SceneEvent : MonoBehaviour, IDialoguePanelAnimator
         public Sprite sprite;
     }
 
+    [Header("Backgrounds")]
+    public Image backgroundImage;
+    public BackgroundEntry[] backgrounds;
+    private int _lastBgIndex = -1;
+
     [Header("Quest Location Backgrounds")]
     public NamedBackground[] questLocationBackgrounds;
 
     [Header("Characters")]
     public Image charImage;
-    public Sprite[] chars;
+    public CharacterEntry[] characters;
 
     [Header("Dialogue Character Layout")]
     public Vector2 dialogueCharacterPosition = new(0f, 0f);
@@ -501,20 +541,26 @@ public class SceneEvent : MonoBehaviour, IDialoguePanelAnimator
 
     public void SetCharacter(int index)
     {
+        _lastCharIndex = index;
+
         if (charImage == null)
             return;
 
         charImage.preserveAspect = true;
 
-        if (index >= 0 && index < chars.Length && chars[index] != null)
-            charImage.sprite = chars[index];
+        if (index >= 0 && index < characters.Length)
+        {
+            TimePhase phase = TimePhaseManager.Instance != null ? TimePhaseManager.Instance.currentPhase : TimePhase.Morning;
+            Sprite s = characters[index].Resolve(phase);
+            if (s != null) charImage.sprite = s;
+        }
     }
 
     public void SetBackground(int index)
     {
         _lastBgIndex = index;
 
-        if (backgroundImage != null && index >= 0 && index < bgs.Length && bgs[index] != null)
+        if (backgroundImage != null && index >= 0 && index < backgrounds.Length)
             backgroundImage.sprite = ResolveBg(index);
 
         if (DialogueManager.Instance != null && DialogueManager.Instance.backgroundImage != null && !DialogueManager.Instance.IsInDialogue())
@@ -612,22 +658,11 @@ public class SceneEvent : MonoBehaviour, IDialoguePanelAnimator
 
     private Sprite ResolveBg(int index)
     {
-        if (index < 0 || bgs == null || index >= bgs.Length)
+        if (index < 0 || backgrounds == null || index >= backgrounds.Length)
             return null;
 
         TimePhase phase = TimePhaseManager.Instance != null ? TimePhaseManager.Instance.currentPhase : TimePhase.Morning;
-
-        if (phase == TimePhase.Night && nightBackgrounds != null)
-            foreach (var nb in nightBackgrounds)
-                if (nb.index == index && nb.sprite != null)
-                    return nb.sprite;
-
-        if (phase == TimePhase.Evening && eveningBackgrounds != null)
-            foreach (var eb in eveningBackgrounds)
-                if (eb.index == index && eb.sprite != null)
-                    return eb.sprite;
-
-        return bgs[index];
+        return backgrounds[index].Resolve(phase);
     }
 
     public void SetMap(int index)
@@ -1022,7 +1057,6 @@ public class SceneEvent : MonoBehaviour, IDialoguePanelAnimator
                 rt.anchoredPosition = new Vector2(0f, 500f);
                 rt.sizeDelta = new Vector2(100f, 100f);
             }
-
         }
 
         if (node == scene9FifthNode && lineIndex == 0)
@@ -1277,6 +1311,13 @@ public class SceneEvent : MonoBehaviour, IDialoguePanelAnimator
 
             if (resolved != null)
                 backgroundImage.sprite = resolved;
+        }
+
+        if (charImage != null && charImage.gameObject.activeSelf && _lastCharIndex >= 0 && characters != null && _lastCharIndex < characters.Length)
+        {
+            TimePhase phase = TimePhaseManager.Instance != null ? TimePhaseManager.Instance.currentPhase : TimePhase.Morning;
+            Sprite s = characters[_lastCharIndex].Resolve(phase);
+            if (s != null) charImage.sprite = s;
         }
 
         if (_lastBgIndex == 15 && hoverEffects != null && hoverEffects.Length >= 10)
