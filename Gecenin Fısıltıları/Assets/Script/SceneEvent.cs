@@ -37,6 +37,10 @@ public class SceneEvent : MonoBehaviour, IDialoguePanelAnimator
     private Action _currentDefeatHandler;
     private int _lastBgIndex = -1;
     private int _lastCharIndex = -1;
+    private bool dayScenarioPending;
+    private bool _sceneWantsCharacter;
+    private bool _doorClicked;
+    private TimePhase _lastObservedPhase = TimePhase.Morning;
     private float _items1DefaultY;
     private Vector2 _officeIconDefaultPos;
     private Vector2 charRtAnchoredTransform;
@@ -554,7 +558,12 @@ public class SceneEvent : MonoBehaviour, IDialoguePanelAnimator
             Sprite s = characters[index].Resolve(phase);
 
             if (s != null)
+            {
                 charImage.sprite = s;
+                _sceneWantsCharacter = true;
+                if (DialogueManager.Instance != null && DialogueManager.Instance.IsInDialogue())
+                    charImage.gameObject.SetActive(true);
+            }
         }
     }
 
@@ -580,7 +589,7 @@ public class SceneEvent : MonoBehaviour, IDialoguePanelAnimator
 
         if (hoverEffects != null && hoverEffects.Length >= 6)
         {
-            SetActive(hoverEffects[0], index == 0 && Progress == SceneProgress.Scene1 && IsMorningOrNoon());
+            SetActive(hoverEffects[0], !_doorClicked && index == 0 && Progress == SceneProgress.Scene1 && IsMorningOrNoon());
             SetActive(hoverEffects[1], index == 12);
             SetActive(hoverEffects[2], index == 10);
             SetActive(hoverEffects[3], index == 11);
@@ -611,6 +620,11 @@ public class SceneEvent : MonoBehaviour, IDialoguePanelAnimator
         SetActive(bathroomIcon, isHouse);
         SetActive(gardenIcon, isHouse);
         bool showChar = index >= 8 && index <= 12;
+
+        if (index == 11 && (IsNight() || IsEvening()))
+            showChar = false;
+
+        _sceneWantsCharacter = showChar;
 
         if (!DialogueManager.Instance.IsInDialogue())
             SetActive(charImage.gameObject, showChar);
@@ -872,12 +886,16 @@ public class SceneEvent : MonoBehaviour, IDialoguePanelAnimator
             {
                 charFadeCoroutine = StartCoroutine(TransitionCharacter(node.characterImage));
             }
-            else
+            else if (_sceneWantsCharacter)
             {
                 Color c = charImage.color;
                 charImage.color = new Color(c.r, c.g, c.b, 1f);
                 charImage.gameObject.SetActive(true);
                 charImage.preserveAspect = true;
+            }
+            else
+            {
+                charImage.gameObject.SetActive(false);
             }
         }
     }
@@ -1162,7 +1180,7 @@ public class SceneEvent : MonoBehaviour, IDialoguePanelAnimator
         }
 
         if (hoverEffects[0] != null)
-            hoverEffects[0].GetComponent<UIHoverRegion>().OnRegionClicked += TriggerScene2;
+            hoverEffects[0].GetComponent<UIHoverRegion>().OnRegionClicked += OnDoorClicked;
 
         if (hoverEffects[1] != null)
             hoverEffects[1].GetComponent<UIHoverRegion>().OnRegionClicked += StartCashierDialogue;
@@ -1223,7 +1241,7 @@ public class SceneEvent : MonoBehaviour, IDialoguePanelAnimator
         _hoverHideActions.Clear();
 
         if (hoverEffects[0] != null)
-            hoverEffects[0].GetComponent<UIHoverRegion>().OnRegionClicked -= TriggerScene2;
+            hoverEffects[0].GetComponent<UIHoverRegion>().OnRegionClicked -= OnDoorClicked;
 
         if (hoverEffects[1] != null)
             hoverEffects[1].GetComponent<UIHoverRegion>().OnRegionClicked -= StartCashierDialogue;
@@ -1302,8 +1320,13 @@ public class SceneEvent : MonoBehaviour, IDialoguePanelAnimator
 
     private bool IsMorningOrNoon() => TimePhaseManager.Instance != null && (TimePhaseManager.Instance.currentPhase == TimePhase.Morning || TimePhaseManager.Instance.currentPhase == TimePhase.Noon);
 
-    private void OnPhaseChanged(TimePhase _)
+    private void OnPhaseChanged(TimePhase newPhase)
     {
+        if (_lastObservedPhase == TimePhase.Night && newPhase == TimePhase.Morning)
+            dayScenarioPending = true;
+
+        _lastObservedPhase = newPhase;
+
         if (mapPanel != null && mapPanel.activeSelf)
             SetMap(currentMapIndex);
 
@@ -1313,6 +1336,15 @@ public class SceneEvent : MonoBehaviour, IDialoguePanelAnimator
 
             if (resolved != null)
                 backgroundImage.sprite = resolved;
+        }
+
+        if (_lastBgIndex == 11 && charImage != null && DialogueManager.Instance != null && !DialogueManager.Instance.IsInDialogue())
+        {
+            bool showHomeChar = !IsNight() && !IsEvening();
+            SetActive(charImage.gameObject, showHomeChar);
+
+            if (showHomeChar)
+                SetCharacter(27);
         }
 
         if (charImage != null && charImage.gameObject.activeSelf && _lastCharIndex >= 0 && characters != null && _lastCharIndex < characters.Length)
@@ -1337,7 +1369,7 @@ public class SceneEvent : MonoBehaviour, IDialoguePanelAnimator
         }
 
         if (_lastBgIndex == 0 && hoverEffects != null && hoverEffects.Length >= 1 && hoverEffects[0] != null)
-            SetActive(hoverEffects[0], Progress == SceneProgress.Scene1 && IsMorningOrNoon());
+            SetActive(hoverEffects[0], !_doorClicked && Progress == SceneProgress.Scene1 && IsMorningOrNoon());
 
         if (_lastBgIndex == 14 && items != null && items.Length > 1 && items[1] != null && items[1].TryGetComponent<RectTransform>(out var item1PhaseRt))
         {
@@ -1500,25 +1532,38 @@ public class SceneEvent : MonoBehaviour, IDialoguePanelAnimator
 
     private void TryStartDayScenario()
     {
-        if (TimeUI.Instance == null || ScenarioManager.Instance == null)
+        if (ScenarioManager.Instance == null || !dayScenarioPending || ScenarioManager.Instance.IsScenarioActive())
             return;
 
-        int day = TimeUI.Instance.GetCurrentDay();
+        ScenarioData scenario = GetNextDayScenario();
 
-        if (day < 2)
+        if (scenario == null)
             return;
 
-        string startedFlag = QuestFlags.DayStarted(day);
+        dayScenarioPending = false;
+        ScenarioManager.Instance.StartScenario(scenario);
+    }
 
-        if (StoryFlags.Has(startedFlag))
-            return;
+    private ScenarioData GetNextDayScenario()
+    {
+        ScenarioManager sm = ScenarioManager.Instance;
 
-        ScenarioData scenario = ScenarioManager.Instance.GetScenarioByID($"ashenveil_day{day}");
+        if (sm == null || sm.availableScenarios == null)
+            return null;
 
-        if (scenario == null || !ScenarioManager.Instance.CanStartScenario(scenario))
-            return;
+        foreach (ScenarioData scenario in sm.availableScenarios)
+        {
+            if (scenario == null || string.IsNullOrEmpty(scenario.scenarioID) || !scenario.scenarioID.StartsWith("ashenveil_day"))
+                continue;
 
-        StoryFlags.Add(startedFlag);
+            if (sm.IsScenarioCompleted(scenario.scenarioID))
+                continue;
+
+            if (sm.CanStartScenario(scenario))
+                return scenario;
+        }
+
+        return null;
     }
 
     IEnumerator ShowSleepingPanelAfterDelay(float delay)
@@ -1617,6 +1662,16 @@ public class SceneEvent : MonoBehaviour, IDialoguePanelAnimator
     {
         Progress = SceneProgress.SceneChurch;
         TryStartDialogue(10);
+    }
+
+    private void OnDoorClicked()
+    {
+        _doorClicked = true;
+
+        if (hoverEffects != null && hoverEffects.Length > 0)
+            SetActive(hoverEffects[0], false);
+
+        TriggerScene2();
     }
 
     public void TriggerScene2()
