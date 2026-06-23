@@ -27,26 +27,27 @@ public class SceneEvent : MonoBehaviour, IDialoguePanelAnimator
 {
     public static SceneEvent Instance { get; private set; }
     private SceneProgress progress = SceneProgress.Scene1;
-    private int currentMapIndex = 0;
-    private int _validMapCursor = 0;
+    private int currentMapIndex;
+    private int _validMapCursor;
     private static readonly int[] validMapIndices = { 6, 8, 13 };
-    public ItemDatabase itemDatabase;
     private bool isDialogueSubscribed;
     private bool isHoverEffectsSubscribed;
-    public GameObject[] hoverEffects;
-    public GameObject[] items;
-    private readonly List<System.Action> _hoverHideActions = new();
+    private readonly List<Action> _hoverHideActions = new();
     private Action<EnemyData> _currentVictoryHandler;
     private Action _currentDefeatHandler;
+    private int _lastBgIndex = -1;
+    private int _lastCharIndex = -1;
+    private float _items1DefaultY;
     private Vector2 _officeIconDefaultPos;
-    public TMP_Text mapTitleText;
     private Vector2 charRtAnchoredTransform;
     private Vector2 charRtSizeDelta;
-    public event System.Action<int> OnBackgroundChanged;
     private Coroutine charFadeCoroutine;
+    public event Action<int> OnBackgroundChanged;
+    public ItemDatabase itemDatabase;
+    public TMP_Text mapTitleText;
     public GameObject townNpc;
-    private float _items1DefaultY;
-    private int _lastCharIndex = -1;
+    public GameObject[] hoverEffects;
+    public GameObject[] items;
 
     public SceneProgress Progress
     {
@@ -72,7 +73,7 @@ public class SceneEvent : MonoBehaviour, IDialoguePanelAnimator
         public Sprite evening;
         public Sprite night;
 
-        public readonly Sprite Resolve(TimePhase phase)
+        public Sprite Resolve(TimePhase phase)
         {
             Sprite s = phase switch
             {
@@ -96,7 +97,7 @@ public class SceneEvent : MonoBehaviour, IDialoguePanelAnimator
         public Sprite evening;
         public Sprite night;
 
-        public readonly Sprite Resolve(TimePhase phase)
+        public Sprite Resolve(TimePhase phase)
         {
             Sprite s = phase switch
             {
@@ -121,7 +122,6 @@ public class SceneEvent : MonoBehaviour, IDialoguePanelAnimator
     [Header("Backgrounds")]
     public Image backgroundImage;
     public BackgroundEntry[] backgrounds;
-    private int _lastBgIndex = -1;
 
     [Header("Quest Location Backgrounds")]
     public NamedBackground[] questLocationBackgrounds;
@@ -552,7 +552,9 @@ public class SceneEvent : MonoBehaviour, IDialoguePanelAnimator
         {
             TimePhase phase = TimePhaseManager.Instance != null ? TimePhaseManager.Instance.currentPhase : TimePhase.Morning;
             Sprite s = characters[index].Resolve(phase);
-            if (s != null) charImage.sprite = s;
+
+            if (s != null)
+                charImage.sprite = s;
         }
     }
 
@@ -1317,7 +1319,9 @@ public class SceneEvent : MonoBehaviour, IDialoguePanelAnimator
         {
             TimePhase phase = TimePhaseManager.Instance != null ? TimePhaseManager.Instance.currentPhase : TimePhase.Morning;
             Sprite s = characters[_lastCharIndex].Resolve(phase);
-            if (s != null) charImage.sprite = s;
+
+            if (s != null)
+                charImage.sprite = s;
         }
 
         if (_lastBgIndex == 15 && hoverEffects != null && hoverEffects.Length >= 10)
