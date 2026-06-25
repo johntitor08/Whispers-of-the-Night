@@ -721,6 +721,9 @@ public class SceneEvent : MonoBehaviour, IDialoguePanelAnimator
 
         DialogueManager.Instance.backgroundImage.enabled = false;
         DialogueManager.Instance.backgroundImage.sprite = null;
+
+        if (backgroundImage != null && backgroundImage.color != Color.white)
+            backgroundImage.color = Color.white;
     }
 
     public void SetMap(int index)
@@ -910,6 +913,40 @@ public class SceneEvent : MonoBehaviour, IDialoguePanelAnimator
         SetActive(settingsIconPanel, false);
         HideAllPanels();
         SetActive(houseIconsPanel, false);
+        bool isFinaleCutscene = node != null && node.name.StartsWith("Finale_");
+
+        if (DialogueManager.Instance != null && DialogueManager.Instance.backgroundImage != null)
+            DialogueManager.Instance.backgroundImage.preserveAspect = isFinaleCutscene;
+
+        if (backgroundImage != null)
+        {
+            if (isFinaleCutscene)
+            {
+                backgroundImage.enabled = true;
+                backgroundImage.color = Color.black;
+            }
+            else if (backgroundImage.color != Color.white)
+            {
+                backgroundImage.color = Color.white;
+            }
+        }
+
+        if (isFinaleCutscene)
+        {
+            if (charFadeCoroutine != null)
+            {
+                StopCoroutine(charFadeCoroutine);
+                charFadeCoroutine = null;
+            }
+
+            _charFadingOut = false;
+            _sceneCharacterActive = false;
+
+            if (charImage != null)
+                charImage.gameObject.SetActive(false);
+
+            return;
+        }
 
         if (charImage != null)
         {
