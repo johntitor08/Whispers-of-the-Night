@@ -16,10 +16,11 @@ MonoBehaviour:
   speakerPortrait: {fileID: 0}
   speakerNameColor: {r: 1, g: 0.92156863, b: 0.015686275, a: 1}
   lines:
-  - "You're going west again. I can see it. Don't make me the sister who waited and lost."
-  - "...Bring her too. The one you talk about in your sleep. Bring everyone home."
+  - You're going west again. I can see it. Don't make me the sister who waited and
+    lost.
+  - ...Bring her too. The one you talk about in your sleep. Bring everyone home.
   choices:
-  - choiceText: "All of us. I promise."
+  - choiceText: All of us. I promise.
     nextNode: {fileID: 0}
     requiresItem: 0
     requiredItem: {fileID: 0}
@@ -30,17 +31,22 @@ MonoBehaviour:
     requiredCurrency: 0
     requiredCurrencyAmount: 0
     requiresFlag: 0
-    requiredFlag:
+    requiredFlag: 
     consumeItem: 0
     setFlag: 1
     flagToSet: serena_ending
+    affinityTarget: 
+    affinityDelta: 0
+    requiresAffinity: 0
+    affinityCharacter: 
+    requiredAffinity: 0
     giveReward: 0
     currencyRewards: []
     itemRewards: []
     experienceReward: 0
     choiceColor: {r: 0, g: 0, b: 0, a: 1}
     isDisabledChoice: 0
-  - choiceText: "I'll come back."
+  - choiceText: I'll come back.
     nextNode: {fileID: 0}
     requiresItem: 0
     requiredItem: {fileID: 0}
@@ -51,10 +57,15 @@ MonoBehaviour:
     requiredCurrency: 0
     requiredCurrencyAmount: 0
     requiresFlag: 0
-    requiredFlag:
+    requiredFlag: 
     consumeItem: 0
     setFlag: 0
     flagToSet: 
+    affinityTarget: 
+    affinityDelta: 0
+    requiresAffinity: 0
+    affinityCharacter: 
+    requiredAffinity: 0
     giveReward: 0
     currencyRewards: []
     itemRewards: []
@@ -71,7 +82,9 @@ MonoBehaviour:
       m_Calls: []
   changeCameraOnEnter: 0
   cameraTargetTag: MainCamera
+  characterImage: {fileID: -2184923361381664752, guid: 285dddc5f550ee145ac7f08f8b8d85b5, type: 3}
   backgroundImage: {fileID: 0}
   fadeToBlack: 0
   sceneContext: 9
+  flagsToSetOnExit: []
   isFinalNode: 1

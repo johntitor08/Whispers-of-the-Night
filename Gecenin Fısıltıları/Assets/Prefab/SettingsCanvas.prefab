@@ -591,6 +591,7 @@ GameObject:
   - component: {fileID: 9007438878610834303}
   - component: {fileID: 3503629062029741842}
   - component: {fileID: 3328279884391515744}
+  - component: {fileID: 222555417457718717}
   m_Layer: 5
   m_Name: ResetButton
   m_TagString: Untagged
@@ -696,7 +697,7 @@ MonoBehaviour:
     m_SelectedTrigger: Selected
     m_DisabledTrigger: Disabled
   m_Interactable: 1
-  m_TargetGraphic: {fileID: 9007438878610834303}
+  m_TargetGraphic: {fileID: 6532117521414113831}
   m_OnClick:
     m_PersistentCalls:
       m_Calls: []
@@ -712,6 +713,30 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: ecd66b0588d913041b01a08000339dc5, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::UIClickSound
+--- !u!114 &222555417457718717
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 561158231921458354}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: d3f96de4e0d76d943a230a0721212bec, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::ClickableIcon
+  enableHoverEffect: 1
+  enableClickEffect: 1
+  enablePulseEffect: 0
+  hoverScale: 1.15
+  hoverDuration: 0.2
+  hoverTintColor: {r: 1, g: 1, b: 0.8, a: 1}
+  clickScale: 0.9
+  clickDuration: 0.1
+  pulseSpeed: 2
+  pulseAmount: 0.1
+  hoverSound: {fileID: 0}
+  clickSound: {fileID: 0}
 --- !u!1 &808957645751371683
 GameObject:
   m_ObjectHideFlags: 0
@@ -1502,6 +1527,7 @@ GameObject:
   - component: {fileID: 2725926768157965064}
   - component: {fileID: 5617368607162040179}
   - component: {fileID: 551200634962685048}
+  - component: {fileID: 444619507054687541}
   m_Layer: 5
   m_Name: SettingsPanelButton
   m_TagString: Untagged
@@ -1635,6 +1661,30 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: ecd66b0588d913041b01a08000339dc5, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::UIClickSound
+--- !u!114 &444619507054687541
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1200036223088516939}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: d3f96de4e0d76d943a230a0721212bec, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::ClickableIcon
+  enableHoverEffect: 1
+  enableClickEffect: 1
+  enablePulseEffect: 0
+  hoverScale: 1.15
+  hoverDuration: 0.2
+  hoverTintColor: {r: 1, g: 1, b: 0.8, a: 1}
+  clickScale: 0.9
+  clickDuration: 0.1
+  pulseSpeed: 2
+  pulseAmount: 0.1
+  hoverSound: {fileID: 0}
+  clickSound: {fileID: 0}
 --- !u!1 &1284392015917926911
 GameObject:
   m_ObjectHideFlags: 0
@@ -2450,6 +2500,7 @@ GameObject:
   - component: {fileID: 1825120845842944389}
   - component: {fileID: 6049534118681262061}
   - component: {fileID: 4133317053838535086}
+  - component: {fileID: 2974913181924492560}
   m_Layer: 5
   m_Name: CloseButton
   m_TagString: Untagged
@@ -2583,6 +2634,30 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: ecd66b0588d913041b01a08000339dc5, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::UIClickSound
+--- !u!114 &2974913181924492560
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1977497309243155138}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: d3f96de4e0d76d943a230a0721212bec, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::ClickableIcon
+  enableHoverEffect: 1
+  enableClickEffect: 1
+  enablePulseEffect: 0
+  hoverScale: 1.15
+  hoverDuration: 0.2
+  hoverTintColor: {r: 1, g: 1, b: 0.8, a: 1}
+  clickScale: 0.9
+  clickDuration: 0.1
+  pulseSpeed: 2
+  pulseAmount: 0.1
+  hoverSound: {fileID: 0}
+  clickSound: {fileID: 0}
 --- !u!1 &2127708982614286369
 GameObject:
   m_ObjectHideFlags: 0
@@ -3628,6 +3703,7 @@ GameObject:
   - component: {fileID: 6532117521414113831}
   - component: {fileID: 86004702005787495}
   - component: {fileID: 8791068807248331121}
+  - component: {fileID: 5782719974098720393}
   m_Layer: 5
   m_Name: CloseButton
   m_TagString: Untagged
@@ -3749,6 +3825,30 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: ecd66b0588d913041b01a08000339dc5, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::UIClickSound
+--- !u!114 &5782719974098720393
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 3215914765602527722}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: d3f96de4e0d76d943a230a0721212bec, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::ClickableIcon
+  enableHoverEffect: 1
+  enableClickEffect: 1
+  enablePulseEffect: 0
+  hoverScale: 1.15
+  hoverDuration: 0.2
+  hoverTintColor: {r: 1, g: 1, b: 0.8, a: 1}
+  clickScale: 0.9
+  clickDuration: 0.1
+  pulseSpeed: 2
+  pulseAmount: 0.1
+  hoverSound: {fileID: 0}
+  clickSound: {fileID: 0}
 --- !u!1 &3392707043623440398
 GameObject:
   m_ObjectHideFlags: 0
@@ -4074,6 +4174,7 @@ GameObject:
   - component: {fileID: 39095759207260897}
   - component: {fileID: 5329093669311991481}
   - component: {fileID: 6630160016653439858}
+  - component: {fileID: 4639662826909289010}
   m_Layer: 5
   m_Name: ApplyButton
   m_TagString: Untagged
@@ -4195,6 +4296,30 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: ecd66b0588d913041b01a08000339dc5, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::UIClickSound
+--- !u!114 &4639662826909289010
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 3709972079622914694}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: d3f96de4e0d76d943a230a0721212bec, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::ClickableIcon
+  enableHoverEffect: 1
+  enableClickEffect: 1
+  enablePulseEffect: 0
+  hoverScale: 1.15
+  hoverDuration: 0.2
+  hoverTintColor: {r: 1, g: 1, b: 0.8, a: 1}
+  clickScale: 0.9
+  clickDuration: 0.1
+  pulseSpeed: 2
+  pulseAmount: 0.1
+  hoverSound: {fileID: 0}
+  clickSound: {fileID: 0}
 --- !u!1 &3780524948507922502
 GameObject:
   m_ObjectHideFlags: 0
@@ -5216,6 +5341,7 @@ GameObject:
   - component: {fileID: 4505863068941970738}
   - component: {fileID: 775484801171076396}
   - component: {fileID: 7023287957652418151}
+  - component: {fileID: 3447281585892464865}
   m_Layer: 5
   m_Name: SavePanelButton
   m_TagString: Untagged
@@ -5337,6 +5463,30 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: ecd66b0588d913041b01a08000339dc5, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::UIClickSound
+--- !u!114 &3447281585892464865
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 4724475376760826918}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: d3f96de4e0d76d943a230a0721212bec, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::ClickableIcon
+  enableHoverEffect: 1
+  enableClickEffect: 1
+  enablePulseEffect: 0
+  hoverScale: 1.15
+  hoverDuration: 0.2
+  hoverTintColor: {r: 1, g: 1, b: 0.8, a: 1}
+  clickScale: 0.9
+  clickDuration: 0.1
+  pulseSpeed: 2
+  pulseAmount: 0.1
+  hoverSound: {fileID: 0}
+  clickSound: {fileID: 0}
 --- !u!1 &4745247566044230078
 GameObject:
   m_ObjectHideFlags: 0
