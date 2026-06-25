@@ -2308,6 +2308,11 @@ Transform:
   m_Children: []
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!1 &603313964 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 2483575215034843463, guid: f09bdd32ac0d5784a9d3a4c1f7a59047, type: 3}
+  m_PrefabInstance: {fileID: 734686724}
+  m_PrefabAsset: {fileID: 0}
 --- !u!1 &619394800
 GameObject:
   m_ObjectHideFlags: 0
@@ -4458,7 +4463,7 @@ MonoBehaviour:
     morning: {fileID: -1926420593536556195, guid: 394221183b54a5a4a81cc3bba36039f9, type: 3}
     noon: {fileID: 0}
     evening: {fileID: 21300000, guid: 260f6dfd49b3c8e4f9740af128c63cd0, type: 3}
-    night: {fileID: 21300000, guid: ec8e98c6be2e0fa43b65e579082f4de3, type: 3}
+    night: {fileID: 21300000, guid: 9711278aac1685144a3ee27b282c250b, type: 3}
   - name: Scene2
     morning: {fileID: 21300000, guid: 870f21cc86bc0ce4595d1c7f1786c053, type: 3}
     noon: {fileID: 0}
@@ -4467,8 +4472,8 @@ MonoBehaviour:
   - name: Scene3
     morning: {fileID: -8265145332487562854, guid: 910306c780a7d5f4b9716da4d4b4e8ac, type: 3}
     noon: {fileID: 0}
-    evening: {fileID: 0}
-    night: {fileID: 0}
+    evening: {fileID: 21300000, guid: 59099a8d5d40db140a521be48e27dbcc, type: 3}
+    night: {fileID: 21300000, guid: adc5d18fd3b07c745b035e88c6419b54, type: 3}
   - name: Scene4_5
     morning: {fileID: -2883847753499572955, guid: d7d80d393afd22942813b78abd078094, type: 3}
     noon: {fileID: 0}
@@ -5028,6 +5033,9 @@ MonoBehaviour:
     visibleOnBackgrounds: 11000000
   - name: Cinnamon
     item: {fileID: 467821759}
+    visibleOnBackgrounds: 11000000
+  - name: Teapot
+    item: {fileID: 603313964}
     visibleOnBackgrounds: 11000000
   dialogueCharacterPosition: {x: 0, y: 0}
   dialogueCharacterSize: {x: 700, y: 700}
