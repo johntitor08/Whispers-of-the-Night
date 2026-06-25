@@ -24,7 +24,7 @@ MonoBehaviour:
   m_MinSize: {x: 300, y: 112}
   m_MaxSize: {x: 24288, y: 16192}
   vertical: 0
-  controlID: 3275
+  controlID: 8486
   draggingID: 0
 --- !u!114 &2
 MonoBehaviour:
@@ -153,7 +153,7 @@ MonoBehaviour:
   m_MinSize: {x: 200, y: 112}
   m_MaxSize: {x: 16192, y: 16192}
   vertical: 1
-  controlID: 3276
+  controlID: 8487
   draggingID: 0
 --- !u!114 &4
 MonoBehaviour:
@@ -179,7 +179,7 @@ MonoBehaviour:
   m_MinSize: {x: 200, y: 56}
   m_MaxSize: {x: 16192, y: 8096}
   vertical: 0
-  controlID: 3277
+  controlID: 8488
   draggingID: 0
 --- !u!114 &5
 MonoBehaviour:
@@ -248,11 +248,20 @@ MonoBehaviour:
   m_SceneHierarchy:
     m_TreeViewState:
       scrollPos: {x: 0, y: 0}
-      m_SelectedIDs:
-      - m_Data: 48938
+      m_SelectedIDs: []
       m_LastClickedID:
         m_Data: 0
       m_ExpandedIDs:
+      - m_Data: -199038
+      - m_Data: -161354
+      - m_Data: -149842
+      - m_Data: -142890
+      - m_Data: -130294
+      - m_Data: -123942
+      - m_Data: -123776
+      - m_Data: -117442
+      - m_Data: -116618
+      - m_Data: -107210
       - m_Data: -55520
       - m_Data: -52178
       - m_Data: -41326
@@ -1076,9 +1085,9 @@ MonoBehaviour:
   m_AudioPlay: 0
   m_DebugDrawModesUseInteractiveLightBakingData: 0
   m_Position:
-    m_Target: {x: 0, y: 0, z: 0}
+    m_Target: {x: 0.8398434, y: -0.39374983, z: 0.004500015}
     speed: 2
-    m_Value: {x: 0, y: 0, z: 0}
+    m_Value: {x: 0.8398434, y: -0.39374983, z: 0.004500015}
   m_RenderMode: 0
   m_CameraMode:
     drawMode: 0
@@ -1129,9 +1138,9 @@ MonoBehaviour:
     speed: 2
     m_Value: {x: 0, y: 0, z: 0, w: 1}
   m_Size:
-    m_Target: 10
+    m_Target: 9.55
     speed: 2
-    m_Value: 10
+    m_Value: 9.55
   m_Ortho:
     m_Target: 1
     speed: 2
@@ -1175,7 +1184,7 @@ MonoBehaviour:
   m_Enabled: 1
   m_EditorHideFlags: 1
   m_Script: {fileID: 12006, guid: 0000000000000000e000000000000000, type: 0}
-  m_Name: UVCSWindow
+  m_Name: ProjectBrowser
   m_EditorClassIdentifier: 
   m_Children: []
   m_Position:
@@ -1184,15 +1193,15 @@ MonoBehaviour:
     y: 602
     width: 1551
     height: 331
-  m_MinSize: {x: 601, y: 376}
-  m_MaxSize: {x: 4001, y: 4026}
-  m_ActualView: {fileID: 12}
+  m_MinSize: {x: 231, y: 276}
+  m_MaxSize: {x: 10001, y: 10026}
+  m_ActualView: {fileID: 10}
   m_Panes:
   - {fileID: 10}
   - {fileID: 11}
   - {fileID: 12}
-  m_Selected: 2
-  m_LastSelected: 0
+  m_Selected: 0
+  m_LastSelected: 2
 --- !u!114 &10
 MonoBehaviour:
   m_ObjectHideFlags: 52
@@ -1242,7 +1251,7 @@ MonoBehaviour:
     m_SkipHidden: 1
     m_SearchArea: 1
     m_Folders:
-    - Assets
+    - Assets/Scene
     m_Globs: []
     m_ProductIds: 
     m_AnyWithAssetOrigin: 0
@@ -1252,18 +1261,18 @@ MonoBehaviour:
   m_ViewMode: 1
   m_StartGridSize: 65
   m_LastFolders:
-  - Assets
+  - Assets/Scene
   m_LastFoldersGridSize: 65
   m_LastProjectPath: "C:\\main\\Unity\\Whispers-of-the-Night\\Gecenin F\u0131s\u0131lt\u0131lar\u0131"
   m_LockTracker:
     m_IsLocked: 0
   m_LastLocalAssetsSearchArea: 1
   m_FolderTreeState:
-    scrollPos: {x: 0, y: 31}
+    scrollPos: {x: 0, y: 467}
     m_SelectedIDs:
-    - m_Data: 72918
+    - m_Data: 73150
     m_LastClickedID:
-      m_Data: 72918
+      m_Data: 73150
     m_ExpandedIDs:
     - m_Data: 0
     - m_Data: 72918
@@ -1398,10 +1407,9 @@ MonoBehaviour:
       m_Icon: {fileID: 0}
       m_ResourceFile: 
   m_ListAreaState:
-    m_SelectedInstanceIDs:
-    - m_Data: 48938
+    m_SelectedInstanceIDs: []
     m_LastClickedEntityId:
-      m_Data: 48938
+      m_Data: 0
     m_HadKeyboardFocusLastEvent: 1
     m_ExpandedInstanceIDs:
     - m_Data: 68334
@@ -1413,7 +1421,6 @@ MonoBehaviour:
     - m_Data: 61230
     - m_Data: 61234
     - m_Data: 61232
-    - m_Data: 65264
     - m_Data: 66632
     - m_Data: 86798
     - m_Data: 63562
@@ -1671,10 +1678,50 @@ MonoBehaviour:
     - m_Data: 79832
     - m_Data: 65038
     - m_Data: 65034
-    - m_Data: 65010
     - m_Data: 65006
     - m_Data: 64998
+    - m_Data: 65204
+    - m_Data: 65258
+    - m_Data: 65264
+    - m_Data: 65248
+    - m_Data: 65224
+    - m_Data: 65208
+    - m_Data: 65196
+    - m_Data: 65180
+    - m_Data: 65166
+    - m_Data: 65152
+    - m_Data: 65138
+    - m_Data: 65134
+    - m_Data: 65130
+    - m_Data: 65128
+    - m_Data: 65122
+    - m_Data: 65118
+    - m_Data: 65114
+    - m_Data: 65108
+    - m_Data: 65100
+    - m_Data: 65106
+    - m_Data: 65104
+    - m_Data: 65102
+    - m_Data: 65098
+    - m_Data: 65078
+    - m_Data: 65084
+    - m_Data: 65086
+    - m_Data: 65080
+    - m_Data: 65082
+    - m_Data: 65074
+    - m_Data: 65076
+    - m_Data: 65064
+    - m_Data: 65062
+    - m_Data: 65056
+    - m_Data: 65052
+    - m_Data: 65050
+    - m_Data: 65048
+    - m_Data: 65022
+    - m_Data: 65010
+    - m_Data: 64992
     - m_Data: 64994
+    - m_Data: 64996
+    - m_Data: 79578
     m_RenameOverlay:
       m_UserAcceptedRename: 0
       m_Name: 

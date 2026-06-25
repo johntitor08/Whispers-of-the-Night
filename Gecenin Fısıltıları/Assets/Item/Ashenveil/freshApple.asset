@@ -9,9 +9,9 @@ MonoBehaviour:
   m_GameObject: {fileID: 0}
   m_Enabled: 1
   m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: f07f78e6ecf742b408872ce731dbc908, type: 3}
+  m_Script: {fileID: 11500000, guid: a640afaa7da23334fa8b68b6e062f183, type: 3}
   m_Name: freshApple
-  m_EditorClassIdentifier: Assembly-CSharp::ItemData
+  m_EditorClassIdentifier: Assembly-CSharp::StatModifierItem
   itemID: fresh_apple
   itemName: Fresh Apple
   icon: {fileID: 5315637282073368596, guid: ceda590607387d043a39f5dbd2829984, type: 3}
@@ -19,9 +19,14 @@ MonoBehaviour:
   itemType: 0
   stackable: 1
   maxStack: 99
-  useable: 0
+  useable: 1
   onUse:
     m_PersistentCalls:
       m_Calls: []
+  readable: 0
+  readText: 
   basePrice: 10
   rarity: 0
+  targetStat: 0
+  modifyAmount: 15
+  modifyMaxStat: 0

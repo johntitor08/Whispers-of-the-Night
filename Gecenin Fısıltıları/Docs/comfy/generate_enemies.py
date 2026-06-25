@@ -26,19 +26,19 @@ from generate import Comfy, build_simple_graph, load_config, PROJECT_ROOT
 OUT_DIR = os.path.join(PROJECT_ROOT, "Assets", "Sprite", "Scene", "Character")
 WIDTH, HEIGHT = 832, 1216
 
-# Voss reuses his canonical character look (prompts_characters.txt line 3 / char_voss).
-# NOTE: the noobai/anime checkpoint heavily weights 1boy/1girl booru tags - without an
-# explicit male tag it renders Voss as a woman, so lead with "1boy, adult man".
+# Voss must MATCH the canonical STORY sprite char_voss_00001_ (guid 5d4a050c...), which the
+# 28 story dialogue nodes display: a striking gothic WOMAN, not the old male combat sprite.
 VOSS = (
-    "1boy, adult man, male focus, masculine, "
+    "1girl, woman, adult woman, female, "
     "masterpiece, best quality, highly detailed, anime visual novel art, "
     "semi-realistic anime style, soft cinematic lighting, painterly rendering, "
-    "slim ageless man looking 40, short slicked-back dark hair, perfectly upright symmetrical posture, sharp chin, "
-    "high cheekbones, near-black eyes, faint unsettling cold smile, no wrinkles, "
-    "long dark crimson-black coat with open-palm buttons, dark vest, cold white shirt, "
-    "black gloves, wide-brimmed hat tilted forward, holding a contract ledger, "
-    "very high contrast, menacing collector villain, single character, full body, "
-    "standing, looking at viewer, plain flat background"
+    "tall elegant striking woman, pale skin, long straight flowing white hair with a black "
+    "streak, cold crimson eyes, faint cruel composed smile, a wide-brimmed cavalier hat, "
+    "crimson-red top and white underside brim, sleek black high-collared bodysuit, a long "
+    "dark coat with deep crimson-red lining draped over the shoulders, black gloves, black "
+    "leggings, heeled boots, holding a white wax-sealed ledger book, cold elegant gothic "
+    "femme-fatale villain, composed authoritative posture, very high contrast, single "
+    "character, full body, standing, looking at viewer, plain flat background"
 )
 
 # New prompt - the Day-2 raid brute, styled to match the game's dark-fantasy enemies.
@@ -87,7 +87,7 @@ def main():
             continue
         neg = cfg["negative"]
         if name == "enemy_voss":
-            neg = "1girl, woman, female, breasts, feminine, long hair, makeup, " + neg
+            neg = "1boy, man, male, masculine, beard, stubble, short hair, broad shoulders, " + neg
         graph = build_simple_graph(cfg, job["positive"], name + "_raw", WIDTH, HEIGHT, neg)
         try:
             print(f"generating {name} ({WIDTH}x{HEIGHT}) ...")
