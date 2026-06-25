@@ -204,6 +204,7 @@ public class SceneEvent : MonoBehaviour, IDialoguePanelAnimator
     public DialogueNode[] sceneStartDialogueNodes;
     public DialogueNode scene9SecondNode;
     public DialogueNode scene9FifthNode;
+    public DialogueNode finaleCutsceneNode;
 
     [Header("Enemies")]
     public EnemyData[] enemies;
@@ -641,12 +642,7 @@ public class SceneEvent : MonoBehaviour, IDialoguePanelAnimator
         if (backgroundImage != null && index >= 0 && index < backgrounds.Length)
             backgroundImage.sprite = ResolveBg(index);
 
-        if (DialogueManager.Instance != null && DialogueManager.Instance.backgroundImage != null && !DialogueManager.Instance.IsInDialogue())
-        {
-            DialogueManager.Instance.backgroundImage.enabled = false;
-            DialogueManager.Instance.backgroundImage.sprite = null;
-        }
-
+        ClearDialogueBackgroundIfExploring();
         SetActive(townNpc, index == 0);
 
         if (index == 0)
@@ -716,6 +712,15 @@ public class SceneEvent : MonoBehaviour, IDialoguePanelAnimator
 
         TimePhase phase = TimePhaseManager.Instance != null ? TimePhaseManager.Instance.currentPhase : TimePhase.Morning;
         return backgrounds[index].Resolve(phase);
+    }
+
+    private void ClearDialogueBackgroundIfExploring()
+    {
+        if (DialogueManager.Instance == null || DialogueManager.Instance.backgroundImage == null || DialogueManager.Instance.IsInDialogue())
+            return;
+
+        DialogueManager.Instance.backgroundImage.enabled = false;
+        DialogueManager.Instance.backgroundImage.sprite = null;
     }
 
     public void SetMap(int index)
@@ -1147,6 +1152,7 @@ public class SceneEvent : MonoBehaviour, IDialoguePanelAnimator
             iconPanelAnimator.SetTrigger(iconPanelOpenTrigger);
 
         ApplyHouseIconVisibility(IsHouseBackground(_lastBgIndex));
+        ClearDialogueBackgroundIfExploring();
     }
 
     void HandleDialogueEnd(DialogueNode endedNode)
@@ -1572,7 +1578,9 @@ public class SceneEvent : MonoBehaviour, IDialoguePanelAnimator
                 backgroundImage.sprite = resolved;
         }
 
-        if (_lastBgIndex == 11 && charImage != null && DialogueManager.Instance != null && !DialogueManager.Instance.IsInDialogue())
+        ClearDialogueBackgroundIfExploring();
+
+        if (_lastBgIndex == 11 && _sceneCharacterActive && charImage != null && DialogueManager.Instance != null && !DialogueManager.Instance.IsInDialogue())
         {
             bool showHomeChar = !IsNight() && !IsEvening();
             SetActive(charImage.gameObject, showHomeChar);
@@ -1581,7 +1589,7 @@ public class SceneEvent : MonoBehaviour, IDialoguePanelAnimator
                 SetCharacter(27);
         }
 
-        if (charImage != null && charImage.gameObject.activeSelf && _lastCharIndex >= 0 && characters != null && _lastCharIndex < characters.Length)
+        if (_sceneCharacterActive && charImage != null && charImage.gameObject.activeSelf && _lastCharIndex >= 0 && characters != null && _lastCharIndex < characters.Length)
         {
             TimePhase phase = TimePhaseManager.Instance != null ? TimePhaseManager.Instance.currentPhase : TimePhase.Morning;
             Sprite s = characters[_lastCharIndex].Resolve(phase);
@@ -1765,10 +1773,48 @@ public class SceneEvent : MonoBehaviour, IDialoguePanelAnimator
         ScenarioData scenario = GetNextDayScenario();
 
         if (scenario == null)
+        {
+            TryPlayFinaleCutscene();
             return;
+        }
 
         dayScenarioPending = false;
         ScenarioManager.Instance.StartScenario(scenario);
+    }
+
+    private void TryPlayFinaleCutscene()
+    {
+        const string finaleFlag = "ashenveil_finale_shown";
+
+        if (finaleCutsceneNode == null || DialogueManager.Instance == null || StoryFlags.Has(finaleFlag) || !AllDayScenariosCompleted())
+            return;
+
+        dayScenarioPending = false;
+        StoryFlags.Add(finaleFlag);
+        DialogueManager.Instance.StartDialogue(finaleCutsceneNode);
+    }
+
+    private bool AllDayScenariosCompleted()
+    {
+        ScenarioManager sm = ScenarioManager.Instance;
+
+        if (sm == null || sm.availableScenarios == null)
+            return false;
+
+        bool anyDayScenario = false;
+
+        foreach (ScenarioData scenario in sm.availableScenarios)
+        {
+            if (scenario == null || string.IsNullOrEmpty(scenario.scenarioID) || !scenario.scenarioID.StartsWith("ashenveil_day"))
+                continue;
+
+            anyDayScenario = true;
+
+            if (!sm.IsScenarioCompleted(scenario.scenarioID))
+                return false;
+        }
+
+        return anyDayScenario;
     }
 
     private ScenarioData GetNextDayScenario()
@@ -1801,6 +1847,15 @@ public class SceneEvent : MonoBehaviour, IDialoguePanelAnimator
     {
         if (ForegroundNotifier.Instance != null)
             ForegroundNotifier.Instance.ShowMessage(message, seconds);
+    }
+
+    public void StartMapCombat(EnemyData enemy)
+    {
+        if (enemy == null || CombatManager.Instance == null || CombatManager.Instance.inCombat)
+            return;
+
+        HideAllPanels();
+        CombatManager.Instance.StartCombat(enemy);
     }
 
     public void ShowGardenHole() => SetBackground(38);

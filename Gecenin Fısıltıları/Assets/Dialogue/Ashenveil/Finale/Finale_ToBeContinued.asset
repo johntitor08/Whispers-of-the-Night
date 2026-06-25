@@ -1,0 +1,43 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 23345ab65be3446448624519f7191c10, type: 3}
+  m_Name: Finale_ToBeContinued
+  m_EditorClassIdentifier: Assembly-CSharp::DialogueNode
+  speakerName: 
+  speakerPortrait: {fileID: 0}
+  speakerNameColor: {r: 0.85, g: 0.1, b: 0.1, a: 1}
+  lines:
+  - "Geceyi delen bir nefes... y\xFCzy\u0131llard\u0131r m\xFCh\xFCrl\xFC olan \u015Fey
+    k\u0131p\u0131rdand\u0131."
+  - "K\xFCllerin alt\u0131nda bir \u0131\u015F\u0131k do\u011Fdu \u2014 k\u0131z\u0131l
+    ve a\xE7."
+  - "K\u0131z\u0131l g\xF6zler ilk kez araland\u0131, ve karanl\u0131k onlar\u0131
+    tan\u0131d\u0131."
+  - "Hik\xE2ye burada bitmiyor."
+  - Devam edecek...
+  choices: []
+  autoAdvance: 0
+  autoAdvanceDelay: 3
+  onEnter:
+    m_PersistentCalls:
+      m_Calls: []
+  onExit:
+    m_PersistentCalls:
+      m_Calls: []
+  changeCameraOnEnter: 0
+  cameraTargetTag: MainCamera
+  characterImage: {fileID: 0}
+  backgroundImage: {fileID: 0}
+  fadeToBlack: 1
+  sceneContext: 0
+  flagsToSetOnExit: []
+  isFinalNode: 1
