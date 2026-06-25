@@ -140,7 +140,8 @@ public class SceneEvent : MonoBehaviour, IDialoguePanelAnimator
         SleepToNextDay,
         ShowGardenHole,
         ShowPool,
-        CollectItem
+        CollectItem,
+        OpenStove
     }
 
     [System.Serializable]
@@ -1452,6 +1453,10 @@ public class SceneEvent : MonoBehaviour, IDialoguePanelAnimator
             case HoverAction.CollectItem:
                 CollectWorldItem(entry.worldItemIndex);
                 break;
+
+            case HoverAction.OpenStove:
+                OpenStove(entry.worldItemIndex);
+                break;
         }
     }
 
@@ -1840,6 +1845,11 @@ public class SceneEvent : MonoBehaviour, IDialoguePanelAnimator
             worldItem.Collect();
         else
             Destroy(worldItems[index].item);
+    }
+
+    public void OpenStove(int index)
+    {
+
     }
 
     private void OnDoorClicked()
