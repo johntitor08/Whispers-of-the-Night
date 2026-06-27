@@ -174,6 +174,7 @@ public class SceneEvent : MonoBehaviour, IDialoguePanelAnimator
         public int questProgressAmount;
         public string questLocationName;
         public EnemyData questEnemy;
+        public ItemData questGrantItem;
     }
 
     [System.Serializable]
@@ -193,6 +194,11 @@ public class SceneEvent : MonoBehaviour, IDialoguePanelAnimator
         public MapGroup group;
         public PhaseCondition interactablePhase;
         public Vector2 interactableOffset;
+
+        [Header("Quest travel")]
+        public string questID;
+        public string questObjectiveID;
+        public string travelToLocation;
     }
 
     [System.Serializable]
@@ -437,7 +443,20 @@ public class SceneEvent : MonoBehaviour, IDialoguePanelAnimator
 
         if (mapLocations != null)
             foreach (var loc in mapLocations)
+            {
                 SetActive(loc.icon, false);
+
+                if (loc.icon != null && !string.IsNullOrEmpty(loc.travelToLocation))
+                {
+                    Button questIconButton = loc.icon.GetComponentInChildren<Button>(true);
+
+                    if (questIconButton != null)
+                    {
+                        string target = loc.travelToLocation;
+                        questIconButton.onClick.AddListener(() => ShowQuestLocation(target));
+                    }
+                }
+            }
 
         if (roomIcons != null)
             foreach (var room in roomIcons)
@@ -814,6 +833,10 @@ public class SceneEvent : MonoBehaviour, IDialoguePanelAnimator
                 continue;
 
             bool visible = group.HasValue && loc.group == group.Value;
+
+            if (!string.IsNullOrEmpty(loc.questID))
+                visible = visible && IsQuestIconActive(loc);
+
             SetActive(loc.icon, visible);
 
             if (!visible)
@@ -1663,7 +1686,10 @@ public class SceneEvent : MonoBehaviour, IDialoguePanelAnimator
                 break;
 
             case HoverAction.QuestInteract:
-                if (QuestManager.Instance != null)
+                if (entry.questGrantItem != null && InventoryManager.Instance != null)
+                    InventoryManager.Instance.AddItem(entry.questGrantItem);
+
+                if (QuestManager.Instance != null && !string.IsNullOrEmpty(entry.questObjectiveTag))
                     QuestManager.Instance.NotifyObjectInteracted(entry.questObjectiveTag, Mathf.Max(1, entry.questProgressAmount));
 
                 break;
@@ -1706,6 +1732,30 @@ public class SceneEvent : MonoBehaviour, IDialoguePanelAnimator
 
     private static bool IsQuestObjectiveAction(HoverAction a) => a == HoverAction.QuestTalk || a == HoverAction.QuestInteract || a == HoverAction.QuestCombat;
 
+    private bool IsQuestIconActive(MapLocationEntry loc)
+    {
+        if (string.IsNullOrEmpty(loc.questID) || QuestManager.Instance == null || !QuestManager.Instance.IsQuestActive(loc.questID))
+            return false;
+
+        if (string.IsNullOrEmpty(loc.questObjectiveID))
+            return true;
+
+        foreach (var rawId in loc.questObjectiveID.Split(','))
+        {
+            string id = rawId.Trim();
+
+            if (id.Length == 0)
+                continue;
+
+            var objState = QuestManager.Instance.GetObjectiveState(loc.questID, id);
+
+            if (objState == null || !objState.isCompleted)
+                return true;
+        }
+
+        return false;
+    }
+
     private void ApplyHoverVisibility(int bgIndex)
     {
         if (hoverRegions == null)
@@ -1716,7 +1766,7 @@ public class SceneEvent : MonoBehaviour, IDialoguePanelAnimator
             if (entry.region == null)
                 continue;
 
-            bool isQuestLocationRegion = !string.IsNullOrEmpty(entry.questLocationName) && IsQuestObjectiveAction(entry.action);
+            bool isQuestLocationRegion = !string.IsNullOrEmpty(entry.questLocationName) && (IsQuestObjectiveAction(entry.action) || entry.action == HoverAction.ReturnToTown);
             bool visible;
 
             if (isQuestLocationRegion)
@@ -2224,11 +2274,24 @@ public class SceneEvent : MonoBehaviour, IDialoguePanelAnimator
         if (objective == null || objective.isCompleted)
             return;
 
-        QuestManager.Instance.UpdateObjectiveProgress(questID, brewObjectiveID, 1);
-        ItemData tea = ItemDatabase.Instance != null ? ItemDatabase.Instance.GetByID("apple_tea") : null;
+        var inv = InventoryManager.Instance;
+        var db = ItemDatabase.Instance;
+        ItemData apple = db != null ? db.GetByID("fresh_apple") : null;
+        ItemData cinnamon = db != null ? db.GetByID("cinnamon") : null;
 
-        if (tea != null && InventoryManager.Instance != null)
-            InventoryManager.Instance.AddItem(tea);
+        if (inv == null || apple == null || cinnamon == null || inv.GetTotalQuantity("fresh_apple") <= 0 || inv.GetTotalQuantity("cinnamon") <= 0)
+        {
+            ShowForegroundMessage("You need a Fresh Apple and Cinnamon to brew the tea.", 3f);
+            return;
+        }
+
+        inv.RemoveItem(apple);
+        inv.RemoveItem(cinnamon);
+        QuestManager.Instance.UpdateObjectiveProgress(questID, brewObjectiveID, 1);
+        ItemData tea = db.GetByID("apple_tea");
+
+        if (tea != null)
+            inv.AddItem(tea);
 
         ShowForegroundMessage("The tea is brewed — you got a cup of apple tea.", 3f);
     }
