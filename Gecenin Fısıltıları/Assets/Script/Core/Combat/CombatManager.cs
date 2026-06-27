@@ -14,6 +14,7 @@ public class CombatManager : MonoBehaviour
     public event Action<bool> OnTurnChanged;
     public event Action<EnemyData> OnCombatVictory;
     public event Action OnCombatDefeat;
+    public event Action OnCombatFled;
     private PlayerBuffManager PlayerBuffs => PlayerBuffManager.Instance;
     private PlayerStats PlayerStats => PlayerStats.Instance;
     private EquipmentManager Equipment => EquipmentManager.Instance;
@@ -647,7 +648,6 @@ public class CombatManager : MonoBehaviour
                 break;
 
             default:
-
                 RandomDecision();
                 break;
         }
@@ -673,7 +673,7 @@ public class CombatManager : MonoBehaviour
 
     private void AggressiveDecision(float enemyHp)
     {
-        if (enemyHp < currentEnemy.lowHealthThreshold)
+        if (enemyHp < currentEnemy.lowHealthThreshold && UnityEngine.Random.value < currentEnemy.defendChance)
             Defend();
         else
             SpecialAttackOrAttack();
@@ -681,7 +681,9 @@ public class CombatManager : MonoBehaviour
 
     private void DefensiveDecision(float enemyHp)
     {
-        if (enemyHp < 0.5f)
+        float defendOdds = enemyHp < 0.5f ? Mathf.Clamp01(currentEnemy.defendChance + 0.35f) : currentEnemy.defendChance;
+
+        if (UnityEngine.Random.value < defendOdds)
             Defend();
         else
             Attack();
@@ -809,6 +811,7 @@ public class CombatManager : MonoBehaviour
 
     IEnumerator HandleFleeAfterDelay(float delay)
     {
+        OnCombatFled?.Invoke();
         OnCombatEnded?.Invoke();
         yield return WaitFor(delay);
         EndCombatInternal();
@@ -836,13 +839,6 @@ public class CombatManager : MonoBehaviour
         Log($"Remaining gold: {gold}");
         OnCombatDefeat?.Invoke();
         OnCombatEnded?.Invoke();
-
-        if (PlayerStats != null && !PlayerStats.IsAlive())
-            PlayerStats.Set(StatType.Health, 1, true);
-
-        if (ProfileUI.Instance != null)
-            ProfileUI.Instance.RefreshAll();
-
         yield return _waitForSeconds2;
         EndCombatInternal();
     }

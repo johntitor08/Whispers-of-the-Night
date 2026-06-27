@@ -219,10 +219,7 @@ public class ScenarioManager : MonoBehaviour
     {
         if (step.enemy != null && CombatManager.Instance != null)
         {
-            CombatManager.Instance.OnCombatVictory -= OnCombatVictory;
-            CombatManager.Instance.OnCombatDefeat -= OnCombatDefeat;
-            CombatManager.Instance.OnCombatVictory += OnCombatVictory;
-            CombatManager.Instance.OnCombatDefeat += OnCombatDefeat;
+            SubscribeCombatHandlers();
             CombatManager.Instance.StartCombat(step.enemy);
         }
         else
@@ -231,10 +228,34 @@ public class ScenarioManager : MonoBehaviour
         }
     }
 
+    void SubscribeCombatHandlers()
+    {
+        var cm = CombatManager.Instance;
+
+        if (cm == null)
+            return;
+
+        UnsubscribeCombatHandlers();
+        cm.OnCombatVictory += OnCombatVictory;
+        cm.OnCombatDefeat += OnCombatDefeat;
+        cm.OnCombatFled += OnCombatFled;
+    }
+
+    void UnsubscribeCombatHandlers()
+    {
+        var cm = CombatManager.Instance;
+
+        if (cm == null)
+            return;
+
+        cm.OnCombatVictory -= OnCombatVictory;
+        cm.OnCombatDefeat -= OnCombatDefeat;
+        cm.OnCombatFled -= OnCombatFled;
+    }
+
     void OnCombatVictory(EnemyData defeated)
     {
-        CombatManager.Instance.OnCombatVictory -= OnCombatVictory;
-        CombatManager.Instance.OnCombatDefeat -= OnCombatDefeat;
+        UnsubscribeCombatHandlers();
         activeCoroutine = StartCoroutine(CompleteAfterCombatCloses(currentStepIndex));
     }
 
@@ -256,13 +277,19 @@ public class ScenarioManager : MonoBehaviour
 
     void OnCombatDefeat()
     {
-        CombatManager.Instance.OnCombatVictory -= OnCombatVictory;
-        CombatManager.Instance.OnCombatDefeat -= OnCombatDefeat;
-        Debug.Log($"[ScenarioManager] Combat defeat during scenario '{(currentScenario != null ? currentScenario.scenarioID : null)}'. Restarting scenario from the beginning.");
-        activeCoroutine = StartCoroutine(RestartScenarioAfterCombatCloses());
+        UnsubscribeCombatHandlers();
+        Debug.Log($"[ScenarioManager] Combat defeat during scenario '{(currentScenario != null ? currentScenario.scenarioID : null)}'. Retrying the combat.");
+        activeCoroutine = StartCoroutine(RestartScenarioAfterCombatCloses(fromBeginning: false));
     }
 
-    IEnumerator RestartScenarioAfterCombatCloses()
+    void OnCombatFled()
+    {
+        UnsubscribeCombatHandlers();
+        Debug.Log($"[ScenarioManager] Fled combat during scenario '{(currentScenario != null ? currentScenario.scenarioID : null)}'. Restarting scenario from the beginning.");
+        activeCoroutine = StartCoroutine(RestartScenarioAfterCombatCloses(fromBeginning: true));
+    }
+
+    IEnumerator RestartScenarioAfterCombatCloses(bool fromBeginning)
     {
         var cm = CombatManager.Instance;
 
@@ -279,7 +306,9 @@ public class ScenarioManager : MonoBehaviour
 
         if (isScenarioActive && currentScenario != null)
         {
-            currentStepIndex = 0;
+            if (fromBeginning)
+                currentStepIndex = 0;
+
             StartNextStep();
         }
     }
@@ -384,12 +413,7 @@ public class ScenarioManager : MonoBehaviour
 
     void FinalizeScenario()
     {
-        if (CombatManager.Instance != null)
-        {
-            CombatManager.Instance.OnCombatVictory -= OnCombatVictory;
-            CombatManager.Instance.OnCombatDefeat -= OnCombatDefeat;
-        }
-
+        UnsubscribeCombatHandlers();
         OnScenarioComplete?.Invoke(currentScenario);
         currentScenario = null;
         currentStepIndex = 0;
@@ -404,13 +428,7 @@ public class ScenarioManager : MonoBehaviour
             return;
 
         StopActiveCoroutine();
-
-        if (CombatManager.Instance != null)
-        {
-            CombatManager.Instance.OnCombatVictory -= OnCombatVictory;
-            CombatManager.Instance.OnCombatDefeat -= OnCombatDefeat;
-        }
-
+        UnsubscribeCombatHandlers();
         var aborted = currentScenario;
         currentScenario = null;
         currentStepIndex = 0;
