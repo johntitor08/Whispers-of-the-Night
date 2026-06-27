@@ -15,11 +15,13 @@ MonoBehaviour:
   itemID: apple_tea
   itemName: Apple Tea
   icon: {fileID: 2857876112513756310, guid: 3155f658b240bac46a603841d270e39e, type: 3}
-  description: 
+  description: Maren'e götürmek için demlenmiş sıcak bir fincan elma çayı. Envanterden
+    "Kullan" ile teslim et.
   itemType: 0
   stackable: 1
   maxStack: 99
-  useable: 0
+  useable: 1
+  consumeOnUse: 0
   onUse:
     m_PersistentCalls:
       m_Calls: []
