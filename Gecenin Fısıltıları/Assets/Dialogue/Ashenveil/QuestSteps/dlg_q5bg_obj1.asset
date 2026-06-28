@@ -1,0 +1,37 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 23345ab65be3446448624519f7191c10, type: 3}
+  m_Name: dlg_q5bg_obj1
+  m_EditorClassIdentifier: Assembly-CSharp::DialogueNode
+  speakerName: Miller
+  speakerPortrait: {fileID: 0}
+  speakerNameColor: {r: 1, g: 0.8431373, b: 0, a: 1}
+  lines:
+  - "A cave to the east \u2014 that's where they took them."
+  - Please, bring them home.
+  choices: []
+  autoAdvance: 0
+  autoAdvanceDelay: 3
+  onEnter:
+    m_PersistentCalls:
+      m_Calls: []
+  onExit:
+    m_PersistentCalls:
+      m_Calls: []
+  changeCameraOnEnter: 0
+  cameraTargetTag: MainCamera
+  characterImage: {fileID: 21300000, guid: cc1eb20eaac92534ab0900d74d3991a7, type: 3}
+  backgroundImage: {fileID: -1551515977795265992, guid: 0a9c114547a28a74cb2846bb42e368c9, type: 3}
+  fadeToBlack: 0
+  sceneContext: 0
+  flagsToSetOnExit: []
+  isFinalNode: 0

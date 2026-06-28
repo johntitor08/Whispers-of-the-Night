@@ -1,0 +1,37 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 23345ab65be3446448624519f7191c10, type: 3}
+  m_Name: dlg_q9bg_obj1
+  m_EditorClassIdentifier: Assembly-CSharp::DialogueNode
+  speakerName: Voss
+  speakerPortrait: {fileID: 0}
+  speakerNameColor: {r: 1, g: 0.8431373, b: 0, a: 1}
+  lines:
+  - Out so late? The gate's no place to linger.
+  - ...Why do you look at me like that?
+  choices: []
+  autoAdvance: 0
+  autoAdvanceDelay: 3
+  onEnter:
+    m_PersistentCalls:
+      m_Calls: []
+  onExit:
+    m_PersistentCalls:
+      m_Calls: []
+  changeCameraOnEnter: 0
+  cameraTargetTag: MainCamera
+  characterImage: {fileID: 21300000, guid: 560278ec94cafc84e9c31d68fb2d15a3, type: 3}
+  backgroundImage: {fileID: 3525182298758007140, guid: a8bb264684fdd334e8d3db4d914ab2f6, type: 3}
+  fadeToBlack: 0
+  sceneContext: 0
+  flagsToSetOnExit: []
+  isFinalNode: 0

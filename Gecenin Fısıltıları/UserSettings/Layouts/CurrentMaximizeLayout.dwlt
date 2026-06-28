@@ -24,7 +24,7 @@ MonoBehaviour:
   m_MinSize: {x: 300, y: 112}
   m_MaxSize: {x: 24288, y: 16192}
   vertical: 0
-  controlID: 15383
+  controlID: 18716
   draggingID: 0
 --- !u!114 &2
 MonoBehaviour:
@@ -153,7 +153,7 @@ MonoBehaviour:
   m_MinSize: {x: 200, y: 112}
   m_MaxSize: {x: 16192, y: 16192}
   vertical: 1
-  controlID: 15384
+  controlID: 18717
   draggingID: 0
 --- !u!114 &4
 MonoBehaviour:
@@ -179,7 +179,7 @@ MonoBehaviour:
   m_MinSize: {x: 200, y: 56}
   m_MaxSize: {x: 16192, y: 8096}
   vertical: 0
-  controlID: 15385
+  controlID: 18718
   draggingID: 0
 --- !u!114 &5
 MonoBehaviour:
@@ -200,8 +200,8 @@ MonoBehaviour:
     y: 0
     width: 321
     height: 602
-  m_MinSize: {x: 200, y: 200}
-  m_MaxSize: {x: 4000, y: 4000}
+  m_MinSize: {x: 201, y: 226}
+  m_MaxSize: {x: 4001, y: 4026}
   m_ActualView: {fileID: 6}
   m_Panes:
   - {fileID: 6}
@@ -248,10 +248,18 @@ MonoBehaviour:
   m_SceneHierarchy:
     m_TreeViewState:
       scrollPos: {x: 0, y: 0}
-      m_SelectedIDs: []
+      m_SelectedIDs:
+      - m_Data: 74286
       m_LastClickedID:
         m_Data: 0
       m_ExpandedIDs:
+      - m_Data: -778580
+      - m_Data: -769584
+      - m_Data: -752912
+      - m_Data: -752892
+      - m_Data: -750610
+      - m_Data: -750602
+      - m_Data: -750572
       - m_Data: -728612
       - m_Data: -703130
       - m_Data: -688780
@@ -269,10 +277,15 @@ MonoBehaviour:
       - m_Data: -12056
       - m_Data: -1652
       - m_Data: 154856
+      - m_Data: 510572
+      - m_Data: 510760
+      - m_Data: 510992
+      - m_Data: 511152
+      - m_Data: 511300
       m_RenameOverlay:
         m_UserAcceptedRename: 0
-        m_Name: 
-        m_OriginalName: 
+        m_Name: MapPanel
+        m_OriginalName: MapPanel
         m_EditFieldRect:
           serializedVersion: 2
           x: 0
@@ -280,10 +293,10 @@ MonoBehaviour:
           width: 0
           height: 0
         m_UserData:
-          m_Data: 0
+          m_Data: 511300
         m_IsWaitingForDelay: 0
         m_IsRenaming: 0
-        m_OriginalEventType: 11
+        m_OriginalEventType: 0
         m_IsRenamingFilename: 0
         m_TrimLeadingAndTrailingWhitespace: 0
         m_ClientGUIView: {fileID: 5}
@@ -1085,9 +1098,9 @@ MonoBehaviour:
   m_AudioPlay: 0
   m_DebugDrawModesUseInteractiveLightBakingData: 0
   m_Position:
-    m_Target: {x: -0.81231743, y: -0.9449878, z: 1663.1338}
+    m_Target: {x: 493.5, y: 277.5, z: 0}
     speed: 2
-    m_Value: {x: -0.81231743, y: -0.9449878, z: 1663.1338}
+    m_Value: {x: 493.5, y: 277.5, z: 0}
   m_RenderMode: 0
   m_CameraMode:
     drawMode: 0
@@ -1138,9 +1151,9 @@ MonoBehaviour:
     speed: 2
     m_Value: {x: 0, y: 0, z: 0, w: 1}
   m_Size:
-    m_Target: 6.169633
+    m_Target: 567.5204
     speed: 2
-    m_Value: 6.169633
+    m_Value: 567.5204
   m_Ortho:
     m_Target: 1
     speed: 2
@@ -1201,7 +1214,7 @@ MonoBehaviour:
   - {fileID: 11}
   - {fileID: 12}
   m_Selected: 0
-  m_LastSelected: 2
+  m_LastSelected: 1
 --- !u!114 &10
 MonoBehaviour:
   m_ObjectHideFlags: 52
@@ -1251,7 +1264,7 @@ MonoBehaviour:
     m_SkipHidden: 1
     m_SearchArea: 1
     m_Folders:
-    - Assets
+    - Assets/Scene
     m_Globs: []
     m_ProductIds: 
     m_AnyWithAssetOrigin: 0
@@ -1261,18 +1274,18 @@ MonoBehaviour:
   m_ViewMode: 1
   m_StartGridSize: 65
   m_LastFolders:
-  - Assets
+  - Assets/Scene
   m_LastFoldersGridSize: 65
   m_LastProjectPath: "C:\\main\\Unity\\Whispers-of-the-Night\\Gecenin F\u0131s\u0131lt\u0131lar\u0131"
   m_LockTracker:
     m_IsLocked: 0
   m_LastLocalAssetsSearchArea: 1
   m_FolderTreeState:
-    scrollPos: {x: 0, y: 31}
+    scrollPos: {x: 0, y: 499}
     m_SelectedIDs:
-    - m_Data: 73076
+    - m_Data: 73344
     m_LastClickedID:
-      m_Data: 73076
+      m_Data: 73344
     m_ExpandedIDs:
     - m_Data: 0
     - m_Data: 73076
@@ -1310,7 +1323,6 @@ MonoBehaviour:
     - m_Data: 73140
     - m_Data: 73142
     - m_Data: 73144
-    - m_Data: 276512
     - m_Data: 2147483647
     m_RenameOverlay:
       m_UserAcceptedRename: 0
@@ -1408,9 +1420,10 @@ MonoBehaviour:
       m_Icon: {fileID: 0}
       m_ResourceFile: 
   m_ListAreaState:
-    m_SelectedInstanceIDs: []
+    m_SelectedInstanceIDs:
+    - m_Data: 74286
     m_LastClickedEntityId:
-      m_Data: 0
+      m_Data: 74286
     m_HadKeyboardFocusLastEvent: 1
     m_ExpandedInstanceIDs:
     - m_Data: 68334
@@ -1741,8 +1754,8 @@ MonoBehaviour:
     - m_Data: 65222
     m_RenameOverlay:
       m_UserAcceptedRename: 0
-      m_Name: SceneEvent
-      m_OriginalName: SceneEvent
+      m_Name: 
+      m_OriginalName: 
       m_EditFieldRect:
         serializedVersion: 2
         x: 0
@@ -1750,10 +1763,10 @@ MonoBehaviour:
         width: 0
         height: 0
       m_UserData:
-        m_Data: 21110
+        m_Data: 0
       m_IsWaitingForDelay: 0
       m_IsRenaming: 0
-      m_OriginalEventType: 0
+      m_OriginalEventType: 11
       m_IsRenamingFilename: 1
       m_TrimLeadingAndTrailingWhitespace: 0
       m_ClientGUIView: {fileID: 9}
