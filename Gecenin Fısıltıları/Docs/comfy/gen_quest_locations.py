@@ -36,6 +36,7 @@ JOBS = [
     ("bg_cave", "a dark damp rocky cave interior, jagged stone walls, faint cold blue light, scattered boulders, a flat stone floor, ominous"),
     ("bg_church_ruins", "an old ruined stone chapel interior, crumbling arches and broken pillars, overgrown ivy, shattered stained glass window, moody light, cracked stone floor"),
     ("bg_village_gate", "a medieval village entrance gate at night, a wooden gate in a stone wall, a dirt road leading in, a hanging lantern, moonlight, ground road"),
+    ("bg_forest", "a sunlit woodland forest clearing, tall trees and wild apple trees heavy with red apples, dappled golden light through leaves, a soft grassy mossy forest floor, a winding dirt path, peaceful"),
 ]
 
 
