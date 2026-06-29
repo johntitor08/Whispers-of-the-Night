@@ -53554,6 +53554,7 @@ MonoBehaviour:
   timePanel: {fileID: 770706465}
   settingsPanel: {fileID: 8798672115776499088}
   savePanel: {fileID: 860172011}
+  minigameLauncherPanel: {fileID: 2452434078746854508}
   profilePanel: {fileID: 2388009510677104835}
   inventoryPanel: {fileID: 6951560192318252924}
   shopPanel: {fileID: 2406450613633862526}
@@ -53828,6 +53829,7 @@ MonoBehaviour:
   closeCombatMapButton: {fileID: 6325985728856098007}
   timePanelAnimator: {fileID: 770706466}
   iconPanelAnimator: {fileID: 6664457938530020181}
+  minigameLauncherPanelAnimator: {fileID: 2452434078746854507}
   dialoguePanelAnimator: {fileID: 3897305062265729076}
   timePanelOpenTrigger: TimePanelOpened
   timePanelCloseTrigger: TimePanelClosed
@@ -53835,6 +53837,8 @@ MonoBehaviour:
   iconPanelCloseTrigger: IconPanelClosed
   dialoguePanelOpenTrigger: DialoguePanelOpened
   dialoguePanelCloseTrigger: DialoguePanelClosed
+  minigameLauncherPanelOpenTrigger: MinigameLauncherPanelOpened
+  minigameLauncherPanelCloseTrigger: MinigameLauncherPanelClosed
   dialogueCloseFallbackDuration: 0.25
   closeOtherPanelsOnOpen: 1
   allowMultiplePanels: 0
@@ -61423,6 +61427,10 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 0}
     m_Modifications:
+    - target: {fileID: 560845476348382305, guid: 08aa2312daefd76479052e1bec24e712, type: 3}
+      propertyPath: m_IsActive
+      value: 1
+      objectReference: {fileID: 0}
     - target: {fileID: 1305947839939795225, guid: 08aa2312daefd76479052e1bec24e712, type: 3}
       propertyPath: m_Pivot.x
       value: 0
@@ -61588,6 +61596,16 @@ PrefabInstance:
     m_AddedGameObjects: []
     m_AddedComponents: []
   m_SourcePrefab: {fileID: 100100000, guid: 08aa2312daefd76479052e1bec24e712, type: 3}
+--- !u!95 &2452434078746854507 stripped
+Animator:
+  m_CorrespondingSourceObject: {fileID: 683820257405254002, guid: 08aa2312daefd76479052e1bec24e712, type: 3}
+  m_PrefabInstance: {fileID: 2452434078746854506}
+  m_PrefabAsset: {fileID: 0}
+--- !u!1 &2452434078746854508 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 560845476348382305, guid: 08aa2312daefd76479052e1bec24e712, type: 3}
+  m_PrefabInstance: {fileID: 2452434078746854506}
+  m_PrefabAsset: {fileID: 0}
 --- !u!1001 &3049210355570852457
 PrefabInstance:
   m_ObjectHideFlags: 0
