@@ -239,6 +239,7 @@
     <Compile Include="Assets\TextMesh Pro\Examples &amp; Extras\Scripts\ChatController.cs" />
     <Compile Include="Assets\Script\Core\Equipment\Fusion\FusionUI.cs" />
     <Compile Include="Assets\Script\Core\Stat\EnemyStats.cs" />
+    <Compile Include="Assets\Unity.VisualScripting.Generated\VisualScripting.Core\AotStubs.cs" />
     <Compile Include="Assets\Script\Story\AshenveilQuestMapRegions.cs" />
     <Compile Include="Assets\Script\Core\UIEffect\CircleOutlineOnHit.cs" />
     <Compile Include="Assets\Unity.VisualScripting.Generated\VisualScripting.Core\Property Providers\PropertyProvider_UnityEngine_UI_FontData.cs" />
@@ -1865,9 +1866,9 @@
   </ItemGroup>
   <ItemGroup>
     <ProjectReference Include="com.rlabrecque.steamworks.net.editor.csproj" />
+    <ProjectReference Include="Gentleland.Utils.SteampunkUI.Editor.csproj" />
     <ProjectReference Include="com.rlabrecque.steamworks.net.csproj" />
     <ProjectReference Include="Gentleland.SteampunkUI.DemoAndExample.csproj" />
-    <ProjectReference Include="Gentleland.Utils.SteampunkUI.csproj" />
   </ItemGroup>
   <Import Project="Sdk.targets" Sdk="Microsoft.NET.Sdk" />
   <ItemGroup>
