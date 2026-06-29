@@ -15,14 +15,17 @@ MonoBehaviour:
   itemID: health_potion
   itemName: Health Potion
   icon: {fileID: 21300000, guid: c8746b3175534dd4e97a795e9ab3eb25, type: 3}
-  description: "25 puan sa\u011Fl\u0131k art\u0131r\u0131r."
+  description: Restores 25 health.
   itemType: 0
   stackable: 1
   maxStack: 99
   useable: 1
+  consumeOnUse: 1
   onUse:
     m_PersistentCalls:
       m_Calls: []
+  readable: 0
+  readText: 
   basePrice: 25
   rarity: 0
   targetStat: 0

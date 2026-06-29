@@ -15,20 +15,25 @@ MonoBehaviour:
   itemID: 11
   itemName: Amulet of Vitality
   icon: {fileID: 435176100054209568, guid: f0f16aa50a808fd4ba9ff3ffdfe02850, type: 3}
-  description: "Ya\u015Fam enerjisiyle titre\u015Fen bu t\u0131ls\u0131m, takan ki\u015Finin
-    bedenini s\xFCrekli olarak besler ve hayatta kalma g\xFCc\xFCn\xFC art\u0131r\u0131r."
+  description: Vibrating with life energy, this amulet continually nourishes the
+    wearer's body and bolsters their will to survive.
   itemType: 3
   stackable: 0
   maxStack: 1
   useable: 1
+  consumeOnUse: 1
   onUse:
     m_PersistentCalls:
       m_Calls: []
+  readable: 0
+  readText: 
   basePrice: 150
   rarity: 0
   slot: 3
   damageBonus: 0
   defenseBonus: 0
+  onHitEffect: {fileID: 0}
+  onHitChance: 0
   primaryStat: 1
   primaryStatBonus: 20
   secondaryStat: 0
@@ -37,3 +42,4 @@ MonoBehaviour:
   requiredStat: 0
   requiredStatValue: 0
   setData: {fileID: 11400000, guid: f58725857f614714f9b7ca00b6df95ef, type: 2}
+  maxUpgradeLevel: 5

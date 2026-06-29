@@ -16,11 +16,11 @@ MonoBehaviour:
   speakerPortrait: {fileID: 0}
   speakerNameColor: {r: 0.8, g: 0.8, b: 0.8, a: 1}
   lines:
-  - "[You stand before the dream gate. Behind you, Okinawa \u2014 fourteen years
-    of shore, sunrises, the Axios layer."
-  - 'Before you: the wrong frequency. The new frequency. The call.'
-  - Chico settles on your shoulder. "Ready." One word. Enough.
-  - You cross.
+  - "[R\xFCya kap\u0131s\u0131 \xF6n\xFCnde duruyorsun. Arkanda Okinawa \u2014 on
+    d\xF6rt y\u0131ll\u0131k k\u0131y\u0131, g\xFCn do\u011Fumlar\u0131, Axios katman\u0131."
+  - "\xD6n\xFCnde: yanl\u0131\u015F frekans. Yeni frekans. \xC7a\u011Fr\u0131."
+  - "Chico omzuna konuyor. \"Haz\u0131r.\" Bir kelime. Yeterli."
+  - "Ge\xE7iyorsun."
   choices: []
   autoAdvance: 0
   autoAdvanceDelay: 3
@@ -30,13 +30,14 @@ MonoBehaviour:
   onExit:
     m_PersistentCalls:
       m_Calls: []
+  changeCameraOnEnter: 0
+  cameraTargetTag: MainCamera
+  characterImage: {fileID: 0}
+  backgroundImage: {fileID: 21300000, guid: 164606fd92b21ee42b1f277a15a752f9, type: 3}
+  fadeToBlack: 0
+  sceneContext: 0
   flagsToSetOnExit:
   - dream_gate_passed
   - ashenveil_destination_set
   - awamori_ch1_transition
-  changeCameraOnEnter: 0
-  cameraTargetTag: MainCamera
-  backgroundImage: {fileID: 21300000, guid: 164606fd92b21ee42b1f277a15a752f9, type: 3}
-  fadeToBlack: 0
-  sceneContext: 0
   isFinalNode: 0

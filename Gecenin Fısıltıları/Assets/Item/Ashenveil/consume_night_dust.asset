@@ -9,19 +9,25 @@ MonoBehaviour:
   m_GameObject: {fileID: 0}
   m_Enabled: 1
   m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: f07f78e6ecf742b408872ce731dbc908, type: 3}
+  m_Script: {fileID: 11500000, guid: 8a07f46a78dc0ab4d898a6b53820a478, type: 3}
   m_Name: consume_night_dust
-  m_EditorClassIdentifier: Assembly-CSharp::ItemData
+  m_EditorClassIdentifier: Assembly-CSharp::ConsumableBuffItem
   itemID: consume_night_dust
   itemName: Night Dust
   icon: {fileID: 21300000, guid: a8dc4f767794b0f45b13125ec30bc90f, type: 3}
-  description: Dust left by Shadow Lurkers. 60s invisibility (out of combat) + speed.
+  description: Dust left by Shadow Lurkers. Cloaks you in shadow for your next 2 fights
+    — enemies strike you for 30% less.
   itemType: 0
   stackable: 1
   maxStack: 20
-  useable: 0
+  useable: 1
   onUse:
     m_PersistentCalls:
       m_Calls: []
+  questObjectiveOnUse:
   basePrice: 25
   rarity: 1
+  buffType: 3
+  damageReduction: 0.3
+  damageMultiplier: 1
+  fights: 2

@@ -15,20 +15,24 @@ MonoBehaviour:
   itemID: 12
   itemName: Lucky Charm
   icon: {fileID: 8241939806058604563, guid: ad790a0a563ef244a8cd07c718814fd2, type: 3}
-  description: "Ta\u015F\u0131yan\u0131n kaderini hafif\xE7e kendi lehine b\xFCken
-    eski bir t\u0131ls\u0131m."
+  description: An old charm that gently bends the bearer's fate in their favor.
   itemType: 3
   stackable: 0
   maxStack: 1
   useable: 1
+  consumeOnUse: 1
   onUse:
     m_PersistentCalls:
       m_Calls: []
+  readable: 0
+  readText: 
   basePrice: 200
   rarity: 0
   slot: 3
   damageBonus: 0
   defenseBonus: 0
+  onHitEffect: {fileID: 0}
+  onHitChance: 0
   primaryStat: 1
   primaryStatBonus: 20
   secondaryStat: 0
@@ -37,3 +41,4 @@ MonoBehaviour:
   requiredStat: 0
   requiredStatValue: 0
   setData: {fileID: 0}
+  maxUpgradeLevel: 5

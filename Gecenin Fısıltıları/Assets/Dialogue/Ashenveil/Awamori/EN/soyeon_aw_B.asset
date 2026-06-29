@@ -12,13 +12,13 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 23345ab65be3446448624519f7191c10, type: 3}
   m_Name: soyeon_aw_B
   m_EditorClassIdentifier: Assembly-CSharp::DialogueNode
-  speakerName: Soyeon (voice)
+  speakerName: Soyeon (ses)
   speakerPortrait: {fileID: 0}
   speakerNameColor: {r: 0.5294118, g: 0.80784315, b: 0.92156863, a: 1}
   lines:
-  - "There is always danger. But this danger does not choose you. It is not for someone
-    unready \u2014 it is for you."
-  - A Xevelyr hears danger before the frequency. Trust that.
+  - "Tehlike her zaman var. Ama bu tehlike seni se\xE7miyor. Seni haz\u0131r olmayan
+    biri i\xE7in de\u011Fil, sen i\xE7in."
+  - "Xevelyr, tehlikeyi frekanstan \xF6nce duyar. G\xFCven buna."
   choices: []
   autoAdvance: 0
   autoAdvanceDelay: 3
@@ -28,12 +28,13 @@ MonoBehaviour:
   onExit:
     m_PersistentCalls:
       m_Calls: []
-  flagsToSetOnExit:
-  - soyeon_heard
-  - xevelyr_danger_sense
   changeCameraOnEnter: 0
   cameraTargetTag: MainCamera
+  characterImage: {fileID: 0}
   backgroundImage: {fileID: 21300000, guid: dfe8fd4ee2ce32e4d8f097e7cfe92a6a, type: 3}
   fadeToBlack: 0
   sceneContext: 0
+  flagsToSetOnExit:
+  - soyeon_heard
+  - xevelyr_danger_sense
   isFinalNode: 0

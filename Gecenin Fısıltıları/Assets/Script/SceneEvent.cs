@@ -1761,10 +1761,35 @@ public class SceneEvent : MonoBehaviour, IDialoguePanelAnimator
         if (entry.questEnemy == null || CombatManager.Instance == null || CombatManager.Instance.inCombat)
             return;
 
+        GameObject region = entry.region;
+
         PlayQuestDialogueThen(entry, () =>
         {
-            if (CombatManager.Instance != null && !CombatManager.Instance.inCombat)
-                CombatManager.Instance.StartCombat(entry.questEnemy);
+            if (CombatManager.Instance == null || CombatManager.Instance.inCombat)
+                return;
+
+            Action onDefeat = null;
+            Action<EnemyData> onVictory = null;
+
+            void Cleanup()
+            {
+                CombatManager.Instance.OnCombatDefeat -= onDefeat;
+                CombatManager.Instance.OnCombatVictory -= onVictory;
+            }
+
+            onDefeat = () =>
+            {
+                Cleanup();
+
+                if (region != null)
+                    region.SetActive(true);
+            };
+
+            onVictory = (_) => Cleanup();
+
+            CombatManager.Instance.OnCombatDefeat += onDefeat;
+            CombatManager.Instance.OnCombatVictory += onVictory;
+            CombatManager.Instance.StartCombat(entry.questEnemy);
         });
     }
 

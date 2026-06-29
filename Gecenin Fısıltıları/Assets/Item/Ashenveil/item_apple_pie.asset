@@ -9,9 +9,9 @@ MonoBehaviour:
   m_GameObject: {fileID: 0}
   m_Enabled: 1
   m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: f07f78e6ecf742b408872ce731dbc908, type: 3}
+  m_Script: {fileID: 11500000, guid: a640afaa7da23334fa8b68b6e062f183, type: 3}
   m_Name: item_apple_pie
-  m_EditorClassIdentifier: Assembly-CSharp::ItemData
+  m_EditorClassIdentifier: Assembly-CSharp::StatModifierItem
   itemID: item_apple_pie
   itemName: Apple Pie
   icon: {fileID: 21300000, guid: db5661a38893ee24dbb222b546c78fa5, type: 3}
@@ -19,9 +19,12 @@ MonoBehaviour:
   itemType: 0
   stackable: 0
   maxStack: 1
-  useable: 0
+  useable: 1
   onUse:
     m_PersistentCalls:
       m_Calls: []
   basePrice: 40
   rarity: 1
+  targetStat: 0
+  modifyAmount: 60
+  modifyMaxStat: 0

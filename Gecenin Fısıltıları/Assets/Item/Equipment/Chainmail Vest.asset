@@ -15,21 +15,25 @@ MonoBehaviour:
   itemID: 7
   itemName: Chainmail Vest
   icon: {fileID: 137527636750445957, guid: 4167acb0d2e232146ac9b958a495e780, type: 3}
-  description: "Birbirine kenetlenmi\u015F \xE7elik halkalardan \xF6r\xFClm\xFC\u015F
-    bu yelek, darbeleri da\u011F\u0131tarak fiziksel hasar\u0131 azalt\u0131r. A\u011F\u0131r
-    de\u011Fil ama g\xFCven vericidir."
+  description: Woven from interlocking steel rings, this vest scatters blows to reduce
+    physical damage. Light, yet reassuring.
   itemType: 3
   stackable: 0
   maxStack: 1
   useable: 1
+  consumeOnUse: 1
   onUse:
     m_PersistentCalls:
       m_Calls: []
+  readable: 0
+  readText: 
   basePrice: 175
   rarity: 0
   slot: 1
   damageBonus: 0
   defenseBonus: 15
+  onHitEffect: {fileID: 0}
+  onHitChance: 0
   primaryStat: 8
   primaryStatBonus: 5
   secondaryStat: 0
@@ -38,3 +42,4 @@ MonoBehaviour:
   requiredStat: 0
   requiredStatValue: 0
   setData: {fileID: 11400000, guid: f58725857f614714f9b7ca00b6df95ef, type: 2}
+  maxUpgradeLevel: 5
