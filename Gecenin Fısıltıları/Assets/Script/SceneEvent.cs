@@ -237,6 +237,7 @@ public class SceneEvent : MonoBehaviour, IDialoguePanelAnimator
     public DialogueNode scene9SecondNode;
     public DialogueNode scene9FifthNode;
     public DialogueNode finaleCutsceneNode;
+    public DialogueNode marenTeaDialogue;
     public DialogueNode marenDeliveryNode;
 
     [Header("Enemies")]
@@ -2323,7 +2324,28 @@ public class SceneEvent : MonoBehaviour, IDialoguePanelAnimator
         ApplyHouseIconVisibility(false);
 
         if (bgName == "bg_templeborn_archives")
-            DeliverTeaToMaren();
+            StartTeaHandIn();
+    }
+
+    private void StartTeaHandIn()
+    {
+        if (QuestManager.Instance == null || !QuestManager.Instance.IsQuestActive("q01_bir_fincan_huzur"))
+            return;
+
+        var objective = QuestManager.Instance.GetObjectiveState("q01_bir_fincan_huzur", "q01_obj4");
+
+        if (objective == null || objective.isCompleted)
+            return;
+
+        bool hasCup = InventoryManager.Instance != null && InventoryManager.Instance.GetTotalQuantity("apple_tea") > 0;
+
+        if (hasCup && marenTeaDialogue != null && DialogueManager.Instance != null)
+        {
+            DialogueManager.Instance.StartDialogue(marenTeaDialogue, DeliverTeaToMaren);
+            return;
+        }
+
+        DeliverTeaToMaren();
     }
 
     public void CollectAppleTeaSeed() => CollectWorldItem(WorldItemIndex.AppleTeaSeed);
