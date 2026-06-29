@@ -1,0 +1,40 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 23345ab65be3446448624519f7191c10, type: 3}
+  m_Name: RS_Intro
+  m_EditorClassIdentifier: Assembly-CSharp::DialogueNode
+  speakerName: Maren
+  speakerPortrait: {fileID: 0}
+  speakerNameColor: {r: 1, g: 0.92156863, b: 0.015686275, a: 1}
+  lines:
+  - "Otur. Çay bekleyebilir — ama gökyüzü bekleyemez."
+  - "Kırk yıl önce şu pencerede bir daha görmemeyi umduğum bir renk gördüm. Şimdi yeniden kenarlardan sızıyor. Kırmızı. Gün batımı değil, ateş değil. Kızılgök."
+  - "Bir kez daha gelmişti, {playerName}. Sekiz yüz kırk yedi yıl önce. Ashenveil o zaman daha büyük ve dikkatsizdi. Voss daha gelmemişti. Gökyüzü yedi gün boyunca kanadı."
+  - "Tapınakdoğumlu kayıt yedinci günü sildi. Ama silemedikleri tek bir figürü tuttu — herkes çoktan ölmüşken yürüyen, adı olmayan bir kız. Ona Kızıl Aziz dediler."
+  - "Eğer yeniden başlıyorsa, onun nasıl bittiğini bilmen gerek. Kaydı oku. Sonra geri gel, neyi farklı yapacağımızı konuşuruz."
+  choices: []
+  autoAdvance: 0
+  autoAdvanceDelay: 3
+  onEnter:
+    m_PersistentCalls:
+      m_Calls: []
+  onExit:
+    m_PersistentCalls:
+      m_Calls: []
+  changeCameraOnEnter: 0
+  cameraTargetTag: MainCamera
+  characterImage: {fileID: 21300000, guid: a47323adc058c3945b214d83048e7157, type: 3}
+  backgroundImage: {fileID: 21300000, guid: 46d80b8e0245851419a49e78c449fbfe, type: 3}
+  fadeToBlack: 0
+  sceneContext: 0
+  flagsToSetOnExit: []
+  isFinalNode: 1

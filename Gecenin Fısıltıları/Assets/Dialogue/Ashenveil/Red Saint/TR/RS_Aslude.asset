@@ -1,0 +1,38 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 23345ab65be3446448624519f7191c10, type: 3}
+  m_Name: RS_Aslude
+  m_EditorClassIdentifier: Assembly-CSharp::DialogueNode
+  speakerName: Aslude
+  speakerPortrait: {fileID: 0}
+  speakerNameColor: {r: 1, g: 0.92156863, b: 0.015686275, a: 1}
+  lines:
+  - "Demek gençler sonunda onu aramaya koyuldu. Gözcüler o hikâyeyi anlatmayı hiç bırakmadı — sadece Voss'un duyabileceği yerde söylemeyi bıraktık."
+  - "Son direnişini, toprağın hâlâ hiçbir şey bitirmediği batı kıyısında verdi. Sözleşmeyi orada yırttı ve hattı tek başına tuttu."
+  - "Kayıt sana kelimeleri verir. Ama kelimeler soğuğu atlar. Onu, yarım bir ruhla ve tutacak hiçbir el olmadan yaptığını bilerek oku. Sonra tutacak ellerin olduğu için şükret."
+  choices: []
+  autoAdvance: 0
+  autoAdvanceDelay: 3
+  onEnter:
+    m_PersistentCalls:
+      m_Calls: []
+  onExit:
+    m_PersistentCalls:
+      m_Calls: []
+  changeCameraOnEnter: 0
+  cameraTargetTag: MainCamera
+  characterImage: {fileID: 21300000, guid: b77850f87d9e32440873cd0a1652f3e6, type: 3}
+  backgroundImage: {fileID: 21300000, guid: 4b632e573cc9be741ba0216511806522, type: 3}
+  fadeToBlack: 0
+  sceneContext: 0
+  flagsToSetOnExit: []
+  isFinalNode: 1

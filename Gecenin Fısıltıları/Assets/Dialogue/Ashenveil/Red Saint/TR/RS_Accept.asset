@@ -1,0 +1,39 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 23345ab65be3446448624519f7191c10, type: 3}
+  m_Name: RS_Accept
+  m_EditorClassIdentifier: Assembly-CSharp::DialogueNode
+  speakerName: The Red Saint
+  speakerPortrait: {fileID: 0}
+  speakerNameColor: {r: 0.72, g: 0.07, b: 0.07, a: 1}
+  lines:
+  - "\"Onu kapatmanın gerçek bedeli nedir?\""
+  - "Voss ona gerçeği söyledi, çünkü gerçek olan daha zalim teklifti: aşağıdaki şeyi mühürlemek için, tüm felaketi kendi içine alması gerekiyordu — tutulmamış her söz, yedi günlük kızıllığın tamamı — ve hiç kimse bunu yapıp kendisi olarak geri dönmemişti."
+  - "\"O hâlde kendim olarak dönmem,\" dedi. \"Hâlâ o kapıda durabilen geriye ne kaldıysa o olarak dönerim.\""
+  - "(Tek başına ellerini kanayan göğe açtı ve kızıllığı göğsüne çekmeye başladı. Kayıt burada bitiyor. Yedinci gün silindi — ama o silinmedi.)"
+  choices: []
+  autoAdvance: 0
+  autoAdvanceDelay: 3
+  onEnter:
+    m_PersistentCalls:
+      m_Calls: []
+  onExit:
+    m_PersistentCalls:
+      m_Calls: []
+  changeCameraOnEnter: 0
+  cameraTargetTag: MainCamera
+  characterImage: {fileID: 21300000, guid: 70e16d318067dfa458140aae2420b762, type: 3}
+  backgroundImage: {fileID: 21300000, guid: 3307defffcebf4d449e14aad2e2fdbc6, type: 3}
+  fadeToBlack: 0
+  sceneContext: 0
+  flagsToSetOnExit: []
+  isFinalNode: 1

@@ -1,0 +1,39 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 23345ab65be3446448624519f7191c10, type: 3}
+  m_Name: RS_Saint
+  m_EditorClassIdentifier: Assembly-CSharp::DialogueNode
+  speakerName: The Red Saint
+  speakerPortrait: {fileID: 0}
+  speakerNameColor: {r: 0.72, g: 0.07, b: 0.07, a: 1}
+  lines:
+  - "Bir zamanlar bir adım vardı. Onun ilk sözleşmesini yırttığım gece ondan vazgeçtim. İsimler onun saydığı şeylerdir — ben de sayılabilir olmaktan çıktım."
+  - "Bana ruhumun yarısına mal oldu. Diğer yarısına... boş odaya bir şey yerleşti. Aynalarda gözlerim tamamen kararıyor. Uyuduğumda şehir bana ait olmayan bir fısıltı duyuyor."
+  - "Ama yürümeye devam ediyorum. Çünkü Ashenveil'in altında mühürlü bir şey var ve kızıl gök onu uyandırırsa, sona erecek olan bir şehir olmayacak. Gerçek olan her şey olacak."
+  - "O yüzden karanlık ordu gelsin. O da onların ardından gelsin. Geriye kalan tek kapı benim ve ben açılmam."
+  choices: []
+  autoAdvance: 0
+  autoAdvanceDelay: 3
+  onEnter:
+    m_PersistentCalls:
+      m_Calls: []
+  onExit:
+    m_PersistentCalls:
+      m_Calls: []
+  changeCameraOnEnter: 0
+  cameraTargetTag: MainCamera
+  characterImage: {fileID: 21300000, guid: 70e16d318067dfa458140aae2420b762, type: 3}
+  backgroundImage: {fileID: 21300000, guid: 1a8f72384465ab84c9c69ba7a7267597, type: 3}
+  fadeToBlack: 0
+  sceneContext: 0
+  flagsToSetOnExit: []
+  isFinalNode: 1

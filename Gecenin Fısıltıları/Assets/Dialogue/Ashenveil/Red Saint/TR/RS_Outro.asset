@@ -1,0 +1,39 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 23345ab65be3446448624519f7191c10, type: 3}
+  m_Name: RS_Outro
+  m_EditorClassIdentifier: Assembly-CSharp::DialogueNode
+  speakerName: Maren
+  speakerPortrait: {fileID: 0}
+  speakerNameColor: {r: 1, g: 0.92156863, b: 0.015686275, a: 1}
+  lines:
+  - "İşte artık nasıl bittiğini biliyorsun. Gök sekizinci gün maviye döndü. Aşağıdaki şey mühürlü kaldı. Ve Kızıl Aziz... geri döndü."
+  - "Ama o kadar değişmişti ki kimse onu vazgeçtiği adıyla çağırmadı. Voss onu tanımadı bile — bu yüzden bir sonrakini beklemeye devam etti. Hâlâ bekliyor."
+  - "O ilk Awonade biçimiydi, {playerName}. Awamori onun devamı. Aynı kapı, henüz kapı olduğunu bilmeyen yeni bir kızın içinde dolaşıyor."
+  - "Kızıllık yeniden kenarlardan sızıyor. Yeniden başlıyor. Ama kaydın hiç sahip olmadığı şu satır: Kızıl Aziz o kapıda tek başına durdu. Awamori durmayacak. İçimizden biri nefes aldığı sürece olmaz."
+  choices: []
+  autoAdvance: 0
+  autoAdvanceDelay: 3
+  onEnter:
+    m_PersistentCalls:
+      m_Calls: []
+  onExit:
+    m_PersistentCalls:
+      m_Calls: []
+  changeCameraOnEnter: 0
+  cameraTargetTag: MainCamera
+  characterImage: {fileID: 21300000, guid: a47323adc058c3945b214d83048e7157, type: 3}
+  backgroundImage: {fileID: 21300000, guid: 46d80b8e0245851419a49e78c449fbfe, type: 3}
+  fadeToBlack: 0
+  sceneContext: 0
+  flagsToSetOnExit: []
+  isFinalNode: 1

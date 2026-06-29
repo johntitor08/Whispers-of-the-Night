@@ -1,0 +1,39 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 23345ab65be3446448624519f7191c10, type: 3}
+  m_Name: RS_Shrine
+  m_EditorClassIdentifier: Assembly-CSharp::DialogueNode
+  speakerName: Templeborn Record
+  speakerPortrait: {fileID: 0}
+  speakerNameColor: {r: 0.78, g: 0.8, b: 0.85, a: 1}
+  lines:
+  - "(Yedinci gece. Ashenveil'in üzerindeki gök artık kırmızı değildi — kanıyordu. Gece bile bir damar açmıştı.)"
+  - "(Kuleler bomboştu. Rüzgâr yırtık sancakları aralarında sürükledi ve zincirleri takırdattı. Şehir artık şehir değildi. Kapanmayı unutmuş bir mezardı.)"
+  - "(Ve onun içinden bir figür yürümeye devam etti. Yağmurla ağırlaşmış kızıl saçlar. Elinde, ucu siyah damlayan bir mızrak. Bastığı yerde kırık camlar çatırdadı ve gölgeler ondan geri çekildi.)"
+  - "(Artık ona adıyla seslenmiyorlardı. Ona Kızıl Aziz diyorlardı. Çünkü savaşın başladığı gece herkes öldü. O ölmedi.)"
+  choices: []
+  autoAdvance: 0
+  autoAdvanceDelay: 3
+  onEnter:
+    m_PersistentCalls:
+      m_Calls: []
+  onExit:
+    m_PersistentCalls:
+      m_Calls: []
+  changeCameraOnEnter: 0
+  cameraTargetTag: MainCamera
+  characterImage: {fileID: 0}
+  backgroundImage: {fileID: 21300000, guid: 1a8f72384465ab84c9c69ba7a7267597, type: 3}
+  fadeToBlack: 0
+  sceneContext: 0
+  flagsToSetOnExit: []
+  isFinalNode: 1
