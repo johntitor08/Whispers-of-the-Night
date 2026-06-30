@@ -7016,7 +7016,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: UnityEngine.UI::UnityEngine.UI.Image
   m_Material: {fileID: 0}
   m_Color: {r: 1, g: 1, b: 1, a: 1}
-  m_RaycastTarget: 1
+  m_RaycastTarget: 0
   m_RaycastPadding: {x: 0, y: 0, z: 0, w: 0}
   m_Maskable: 1
   m_OnCullStateChanged:
@@ -31422,7 +31422,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: UnityEngine.UI::UnityEngine.UI.Image
   m_Material: {fileID: 0}
   m_Color: {r: 1, g: 1, b: 1, a: 1}
-  m_RaycastTarget: 1
+  m_RaycastTarget: 0
   m_RaycastPadding: {x: 0, y: 0, z: 0, w: 0}
   m_Maskable: 1
   m_OnCullStateChanged:
@@ -38952,7 +38952,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: UnityEngine.UI::UnityEngine.UI.Image
   m_Material: {fileID: 0}
   m_Color: {r: 1, g: 1, b: 1, a: 1}
-  m_RaycastTarget: 1
+  m_RaycastTarget: 0
   m_RaycastPadding: {x: 0, y: 0, z: 0, w: 0}
   m_Maskable: 1
   m_OnCullStateChanged:
@@ -53563,36 +53563,52 @@ MonoBehaviour:
   questLocationBackgrounds:
   - name: bg_apple_garden
     sprite: {fileID: 4676968593727510210, guid: 3b513a8acea596748a466a593ecc8bc3, type: 3}
+    eveningSprite: {fileID: 21300000, guid: 409d1d39047eff643b6cf437b6330e1a, type: 3}
   - name: bg_maren_kitchen
     sprite: {fileID: 3670456849365601720, guid: 13eba42e342cf56479c105fb43a6021a, type: 3}
+    eveningSprite: {fileID: 21300000, guid: 4f7ac1b9682f7fd40adec212e6e37a3d, type: 3}
   - name: bg_blacksmith_home
     sprite: {fileID: 6602807772497889107, guid: 4d8db8b6d9f5b594285a6b307bc581ff, type: 3}
+    eveningSprite: {fileID: 21300000, guid: 39963ce154cac5543840fc6afe8f7963, type: 3}
   - name: bg_baker_home
     sprite: {fileID: 3802154625854782294, guid: 8b21d7642d4d99a42801b51fe92e700a, type: 3}
+    eveningSprite: {fileID: 21300000, guid: a2fa3cbdba137f747bc32a07ae78810e, type: 3}
   - name: bg_healer_home
     sprite: {fileID: -8056781667942899137, guid: fc2385e72ed34454aa2cf0bd011d7428, type: 3}
+    eveningSprite: {fileID: 21300000, guid: 2c5a4af85e08a3b43bcd9db0716580f8, type: 3}
   - name: bg_village_fields
     sprite: {fileID: 1013889644945071730, guid: 617e69b19d661534aa37c50a8aab0058, type: 3}
+    eveningSprite: {fileID: 21300000, guid: 666cb4fa70788bd4d828087a5f64f6c1, type: 3}
   - name: bg_village_square
     sprite: {fileID: -1240891258866844092, guid: d13491cefab75e84cb575820f02f9d77, type: 3}
+    eveningSprite: {fileID: 21300000, guid: a43f358d4fcfedd4a8618e48f29a9610, type: 3}
   - name: bg_barn
     sprite: {fileID: 7162391131565116902, guid: 9e78ecd7d5aa3e440b5bda9101a58090, type: 3}
+    eveningSprite: {fileID: 21300000, guid: 6eca863d3eb88b641a9b3206403bf817, type: 3}
   - name: bg_village_mill
     sprite: {fileID: -1551515977795265992, guid: 0a9c114547a28a74cb2846bb42e368c9, type: 3}
+    eveningSprite: {fileID: 21300000, guid: abfe2449be251c44b96314cf9ea92fdc, type: 3}
   - name: bg_cave
     sprite: {fileID: -4738276755940220327, guid: b16ea4c13d5b2bf42b6fc55540e138f5, type: 3}
+    eveningSprite: {fileID: 21300000, guid: 06db288d805ba4e468a2b19c57fb1a44, type: 3}
   - name: bg_church_ruins
     sprite: {fileID: 8716973899314806515, guid: 4afc4fcad676df84d906cf3cbe76f600, type: 3}
+    eveningSprite: {fileID: 21300000, guid: 8d3d14bff0251d447931b3256e6002c3, type: 3}
   - name: bg_village_gate
     sprite: {fileID: 3525182298758007140, guid: a8bb264684fdd334e8d3db4d914ab2f6, type: 3}
+    eveningSprite: {fileID: 21300000, guid: 48c88d4bf3d40004a99e65bb572804f6, type: 3}
   - name: bg_voss_stall
     sprite: {fileID: 21300000, guid: de26c327e1aecad4faf737c8faae925c, type: 3}
+    eveningSprite: {fileID: 21300000, guid: a61f565d7925821469057eb1e32412e3, type: 3}
   - name: bg_voss_warehouse
     sprite: {fileID: 21300000, guid: ed1697b2cedca1a4d98b3bd159105a99, type: 3}
+    eveningSprite: {fileID: 21300000, guid: a2263c1fa035b1946bae458c4b73ba55, type: 3}
   - name: bg_templeborn_archives
     sprite: {fileID: 21300000, guid: 46d80b8e0245851419a49e78c449fbfe, type: 3}
+    eveningSprite: {fileID: 21300000, guid: 427883605399cf54ab3295fa51f646b0, type: 3}
   - name: bg_forest
     sprite: {fileID: 3301354838493240256, guid: ed775ef6bf497b2449a754f0d830aa45, type: 3}
+    eveningSprite: {fileID: 21300000, guid: 75b9211da58e36145b53adb58b3ff230, type: 3}
   charImage: {fileID: 1499985085}
   characters:
   - name: char00
