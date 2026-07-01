@@ -300,6 +300,20 @@ CanvasRenderer:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 117685344}
   m_CullTransparentMesh: 1
+--- !u!114 &336097840
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 336097832}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 2cb605dcf95e9a4499d4e8ef2d4fea32, type: 3}
+  m_Name:
+  m_EditorClassIdentifier:
+  en: Continue
+  tr: Devam Et
 --- !u!1 &336097832
 GameObject:
   m_ObjectHideFlags: 0
@@ -311,6 +325,7 @@ GameObject:
   - component: {fileID: 336097833}
   - component: {fileID: 336097835}
   - component: {fileID: 336097834}
+  - component: {fileID: 336097840}
   m_Layer: 5
   m_Name: Text (TMP)
   m_TagString: Untagged
@@ -437,6 +452,20 @@ CanvasRenderer:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 336097832}
   m_CullTransparentMesh: 1
+--- !u!114 &368578140
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 368578135}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 2cb605dcf95e9a4499d4e8ef2d4fea32, type: 3}
+  m_Name:
+  m_EditorClassIdentifier:
+  en: New Game
+  tr: Yeni Oyun
 --- !u!1 &368578135
 GameObject:
   m_ObjectHideFlags: 0
@@ -448,6 +477,7 @@ GameObject:
   - component: {fileID: 368578136}
   - component: {fileID: 368578138}
   - component: {fileID: 368578137}
+  - component: {fileID: 368578140}
   m_Layer: 5
   m_Name: Text (TMP)
   m_TagString: Untagged
@@ -2165,6 +2195,20 @@ MonoBehaviour:
   pulseAmount: 0.1
   hoverSound: {fileID: 0}
   clickSound: {fileID: 0}
+--- !u!114 &1197126820
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1197126811}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 2cb605dcf95e9a4499d4e8ef2d4fea32, type: 3}
+  m_Name:
+  m_EditorClassIdentifier:
+  en: Quit
+  tr: Çıkış
 --- !u!1 &1197126811
 GameObject:
   m_ObjectHideFlags: 0
@@ -2176,6 +2220,7 @@ GameObject:
   - component: {fileID: 1197126812}
   - component: {fileID: 1197126814}
   - component: {fileID: 1197126813}
+  - component: {fileID: 1197126820}
   m_Layer: 5
   m_Name: Text (TMP)
   m_TagString: Untagged
