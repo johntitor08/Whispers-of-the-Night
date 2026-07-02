@@ -18,8 +18,13 @@ MonoBehaviour:
   lines:
   - YOU'RE SO SWEET.
   - Let's join hands.
+  speakerNameTR: 
+  linesTR:
+  - "\xC7OK TATLISIN."
+  - "El ele tutu\u015Fal\u0131m."
   choices:
   - choiceText: Oh...
+    choiceTextTR: Ah...
     nextNode: {fileID: 0}
     requiresItem: 0
     requiredItem: {fileID: 0}
@@ -34,6 +39,11 @@ MonoBehaviour:
     consumeItem: 0
     setFlag: 0
     flagToSet: 
+    affinityTarget: 
+    affinityDelta: 0
+    requiresAffinity: 0
+    affinityCharacter: 
+    requiredAffinity: 0
     giveReward: 0
     currencyRewards: []
     itemRewards: []
@@ -50,7 +60,9 @@ MonoBehaviour:
       m_Calls: []
   changeCameraOnEnter: 0
   cameraTargetTag: MainCamera
+  characterImage: {fileID: 0}
   backgroundImage: {fileID: 0}
   fadeToBlack: 0
   sceneContext: 2
+  flagsToSetOnExit: []
   isFinalNode: 1

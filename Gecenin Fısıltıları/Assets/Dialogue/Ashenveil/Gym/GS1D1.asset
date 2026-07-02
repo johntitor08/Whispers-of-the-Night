@@ -18,8 +18,14 @@ MonoBehaviour:
   lines:
   - A hunter is only as sharp as their last drill.
   - Care to train before the next raid? The orcs won't wait for you to be ready.
+  speakerNameTR: "Antren\xF6r"
+  linesTR:
+  - "Bir avc\u0131 son idman\u0131 kadar keskindir."
+  - "Bir sonraki bask\u0131ndan \xF6nce antrenman yapal\u0131m m\u0131? Orklar haz\u0131r
+    olman\u0131 beklemez."
   choices:
   - choiceText: Sure.
+    choiceTextTR: Olur.
     nextNode: {fileID: 0}
     requiresItem: 0
     requiredItem: {fileID: 0}
@@ -34,6 +40,11 @@ MonoBehaviour:
     consumeItem: 0
     setFlag: 0
     flagToSet: 
+    affinityTarget: 
+    affinityDelta: 0
+    requiresAffinity: 0
+    affinityCharacter: 
+    requiredAffinity: 0
     giveReward: 0
     currencyRewards: []
     itemRewards: []
@@ -41,6 +52,7 @@ MonoBehaviour:
     choiceColor: {r: 0, g: 0, b: 0, a: 0}
     isDisabledChoice: 0
   - choiceText: I feel tired.
+    choiceTextTR: Yorgun hissediyorum.
     nextNode: {fileID: 0}
     requiresItem: 0
     requiredItem: {fileID: 0}
@@ -55,6 +67,11 @@ MonoBehaviour:
     consumeItem: 0
     setFlag: 0
     flagToSet: 
+    affinityTarget: 
+    affinityDelta: 0
+    requiresAffinity: 0
+    affinityCharacter: 
+    requiredAffinity: 0
     giveReward: 0
     currencyRewards: []
     itemRewards: []

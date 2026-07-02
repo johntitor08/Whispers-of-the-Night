@@ -18,8 +18,15 @@ MonoBehaviour:
   lines:
   - The sunset's beautiful, isn't it? Drink it in while it lasts.
   - "Night comes fast here \u2014 and the night in Ashenveil is not like other nights."
+  speakerNameTR: 
+  linesTR:
+  - "G\xFCn bat\u0131m\u0131 \xE7ok g\xFCzel, de\u011Fil mi? S\xFCrerken tad\u0131n\u0131
+    \xE7\u0131kar."
+  - "Burada gece h\u0131zl\u0131 gelir \u2014 ve Ashenveil'in gecesi di\u011Fer gecelere
+    benzemez."
   choices:
   - choiceText: Indeed.
+    choiceTextTR: "Ger\xE7ekten."
     nextNode: {fileID: 0}
     requiresItem: 0
     requiredItem: {fileID: 0}
@@ -36,6 +43,9 @@ MonoBehaviour:
     flagToSet: 
     affinityTarget: Serena
     affinityDelta: 5
+    requiresAffinity: 0
+    affinityCharacter: 
+    requiredAffinity: 0
     giveReward: 0
     currencyRewards: []
     itemRewards: []

@@ -14,20 +14,31 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::EquipmentData
   itemID: 10
   itemName: Ring of Strength
+  itemNameTR: "G\xFC\xE7 Y\xFCz\xFC\u011F\xFC"
   icon: {fileID: 7153720510121403368, guid: ff20e92dff19d974aa370e8ae5cc46b4, type: 3}
-  description: A heavy band etched with runes of might. It lends the wearer a giant's resolve.
+  description: A heavy band etched with runes of might. It lends the wearer a giant's
+    resolve.
+  descriptionTR: "Kudret r\xFCnleriyle i\u015Flenmi\u015F a\u011F\u0131r bir halka.
+    Takana bir devin g\xFCc\xFCn\xFC \xF6d\xFCn\xE7 verir."
   itemType: 3
   stackable: 0
   maxStack: 1
   useable: 1
+  consumeOnUse: 1
   onUse:
     m_PersistentCalls:
       m_Calls: []
+  questObjectiveOnUse: 
+  readable: 0
+  readText: 
+  readTextTR: 
   basePrice: 300
   rarity: 1
   slot: 3
   damageBonus: 0
   defenseBonus: 0
+  onHitEffect: {fileID: 0}
+  onHitChance: 0
   primaryStat: 5
   primaryStatBonus: 15
   secondaryStat: 0
@@ -36,3 +47,4 @@ MonoBehaviour:
   requiredStat: 0
   requiredStatValue: 0
   setData: {fileID: 0}
+  maxUpgradeLevel: 5

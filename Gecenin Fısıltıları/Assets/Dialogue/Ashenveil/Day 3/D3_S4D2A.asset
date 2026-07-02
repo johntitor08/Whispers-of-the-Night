@@ -20,8 +20,16 @@ MonoBehaviour:
   - "Fine. My price is Ashenveil's debt \u2014 paid in one life freely given. Give
     me the girl, and the town goes free."
   - There. Spoken. Does that please your little witness?
+  speakerNameTR: 
+  linesTR:
+  - "Zekice. Biri Maren'in kenar notlar\u0131n\u0131 okumu\u015F."
+  - "Peki. Bedelim Ashenveil'in borcu \u2014 \xF6zg\xFCrce verilen bir canla \xF6denir.
+    K\u0131z\u0131 bana ver, kasaba \xF6zg\xFCr kals\u0131n."
+  - "\u0130\u015Fte. S\xF6ylendi. Bu k\xFC\xE7\xFCk tan\u0131\u011F\u0131n\u0131
+    memnun etti mi?"
   choices:
   - choiceText: The contract's spoken. Now it breaks.
+    choiceTextTR: "S\xF6zle\u015Fme s\xF6ylendi. \u015Eimdi k\u0131r\u0131l\u0131r."
     nextNode: {fileID: 11400000, guid: be6a117859d04d10a4e8dc8340001541, type: 2}
     requiresItem: 0
     requiredItem: {fileID: 0}
@@ -36,6 +44,11 @@ MonoBehaviour:
     consumeItem: 0
     setFlag: 1
     flagToSet: voss_reversal_clause_hinted
+    affinityTarget: 
+    affinityDelta: 0
+    requiresAffinity: 0
+    affinityCharacter: 
+    requiredAffinity: 0
     giveReward: 0
     currencyRewards: []
     itemRewards: []
@@ -43,6 +56,7 @@ MonoBehaviour:
     choiceColor: {r: 0, g: 0, b: 0, a: 1}
     isDisabledChoice: 0
   - choiceText: Never.
+    choiceTextTR: Asla.
     nextNode: {fileID: 11400000, guid: be6a117859d04d10a4e8dc8340001541, type: 2}
     requiresItem: 0
     requiredItem: {fileID: 0}
@@ -57,6 +71,11 @@ MonoBehaviour:
     consumeItem: 0
     setFlag: 0
     flagToSet: 
+    affinityTarget: 
+    affinityDelta: 0
+    requiresAffinity: 0
+    affinityCharacter: 
+    requiredAffinity: 0
     giveReward: 0
     currencyRewards: []
     itemRewards: []

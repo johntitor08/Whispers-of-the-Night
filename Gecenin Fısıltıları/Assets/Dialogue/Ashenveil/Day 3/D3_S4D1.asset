@@ -18,8 +18,14 @@ MonoBehaviour:
   lines:
   - '{playerName}. And the girl. I did say stay home.'
   - "Still \u2014 you've saved me a trip. Two signatures for the price of one threat."
+  speakerNameTR: 
+  linesTR:
+  - "{playerName}. Ve k\u0131z. Evde kal demi\u015Ftim."
+  - "Yine de \u2014 bana bir yolculuk kazand\u0131rd\u0131n. Bir tehdidin bedeline
+    iki imza."
   choices:
   - choiceText: Name your price, Voss. Out loud.
+    choiceTextTR: "Bedelini s\xF6yle Voss. Y\xFCksek sesle."
     nextNode: {fileID: 11400000, guid: 19182c8963e340a2bcc6f2b33b9c860e, type: 2}
     requiresItem: 0
     requiredItem: {fileID: 0}
@@ -46,6 +52,7 @@ MonoBehaviour:
     choiceColor: {r: 0, g: 0, b: 0, a: 1}
     isDisabledChoice: 0
   - choiceText: Let the farmers go.
+    choiceTextTR: "\xC7ift\xE7ileri b\u0131rak."
     nextNode: {fileID: 11400000, guid: 1debb184dd8440309467cd9d6e692b45, type: 2}
     requiresItem: 0
     requiredItem: {fileID: 0}

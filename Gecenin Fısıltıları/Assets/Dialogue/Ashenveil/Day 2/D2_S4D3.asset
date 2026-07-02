@@ -18,8 +18,13 @@ MonoBehaviour:
   lines:
   - Stay tonight. No strategy, no orcs, no Voss.
   - Just you. Just me. We'll let tomorrow be tomorrow's problem.
+  speakerNameTR: 
+  linesTR:
+  - Bu gece kal. Strateji yok, ork yok, Voss yok.
+  - "Sadece sen. Sadece ben. Yar\u0131n yar\u0131n\u0131n sorunu olsun."
   choices:
   - choiceText: Stay.
+    choiceTextTR: Kal.
     nextNode: {fileID: 11400000, guid: a2c416fb0ec64f809afd323c6d7ddafc, type: 2}
     requiresItem: 0
     requiredItem: {fileID: 0}
@@ -46,6 +51,7 @@ MonoBehaviour:
     choiceColor: {r: 0, g: 0, b: 0, a: 1}
     isDisabledChoice: 0
   - choiceText: I shouldn't.
+    choiceTextTR: "Kalmamal\u0131y\u0131m."
     nextNode: {fileID: 11400000, guid: a2c416fb0ec64f809afd323c6d7ddafc, type: 2}
     requiresItem: 0
     requiredItem: {fileID: 0}

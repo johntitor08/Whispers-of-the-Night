@@ -14,17 +14,24 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::EquipmentData
   itemID: 1
   itemName: Rusty Dagger
+  itemNameTR: "Pasl\u0131 Han\xE7er"
   icon: {fileID: 21300000, guid: 5207b893e0f176a4286128028f34abe1, type: 3}
-  description: A pitted, neglected dagger. It still bites, barely, but it beats bare fists.
+  description: A pitted, neglected dagger. It still bites, barely, but it beats bare
+    fists.
+  descriptionTR: "\xC7ukurla\u015Fm\u0131\u015F, ihmal edilmi\u015F bir han\xE7er.
+    Zar zor da olsa h\xE2l\xE2 \u0131s\u0131r\u0131r; \xE7\u0131plak elden iyidir."
   itemType: 3
   stackable: 0
   maxStack: 1
   useable: 1
+  consumeOnUse: 1
   onUse:
     m_PersistentCalls:
       m_Calls: []
+  questObjectiveOnUse: 
   readable: 0
   readText: 
+  readTextTR: 
   basePrice: 350
   rarity: 1
   slot: 0

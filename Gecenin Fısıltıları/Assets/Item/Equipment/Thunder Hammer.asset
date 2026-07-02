@@ -14,17 +14,25 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::EquipmentData
   itemID: 5
   itemName: Thunder Hammer
+  itemNameTR: "G\xF6k G\xFCr\xFClt\xFCs\xFC \xC7ekici"
   icon: {fileID: 5795288754853782100, guid: 36e2e9f3734a0004db97f8689e792978, type: 3}
-  description: A massive warhammer crackling with stormlight. Its fall lands like a thunderclap.
+  description: A massive warhammer crackling with stormlight. Its fall lands like
+    a thunderclap.
+  descriptionTR: "F\u0131rt\u0131na \u0131\u015F\u0131\u011F\u0131yla \xE7at\u0131rdayan
+    devasa bir sava\u015F \xE7ekici. D\xFC\u015F\xFC\u015F\xFC bir y\u0131ld\u0131r\u0131m
+    gibi iner."
   itemType: 3
   stackable: 0
   maxStack: 1
   useable: 1
+  consumeOnUse: 1
   onUse:
     m_PersistentCalls:
       m_Calls: []
+  questObjectiveOnUse: 
   readable: 0
   readText: 
+  readTextTR: 
   basePrice: 500
   rarity: 2
   slot: 0

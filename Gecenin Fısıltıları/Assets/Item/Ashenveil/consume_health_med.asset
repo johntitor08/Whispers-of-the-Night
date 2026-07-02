@@ -14,15 +14,22 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::StatModifierItem
   itemID: consume_health_med
   itemName: Health Potion (Medium)
+  itemNameTR: "Sa\u011Fl\u0131k \u0130ksiri (Orta)"
   icon: {fileID: 21300000, guid: 0388da3bdcd7c7f499f1155174ae788d, type: 3}
   description: An older recipe. +80 HP. Longer ingredient list, longer effect.
+  descriptionTR: Eski bir tarif. +80 CAN. Daha uzun malzeme listesi, daha uzun etki.
   itemType: 0
   stackable: 1
   maxStack: 10
   useable: 1
+  consumeOnUse: 1
   onUse:
     m_PersistentCalls:
       m_Calls: []
+  questObjectiveOnUse: 
+  readable: 0
+  readText: 
+  readTextTR: 
   basePrice: 30
   rarity: 1
   targetStat: 0

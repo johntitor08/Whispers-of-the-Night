@@ -14,15 +14,23 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::ItemData
   itemID: cinnamon
   itemName: Cinnamon
+  itemNameTR: "Tar\xE7\u0131n"
   icon: {fileID: 5249424202986463328, guid: 473a456dd477c414cbaf8f85cb57949c, type: 3}
-  description: A curl of fragrant dried bark. A single pinch warms a kitchen —
-    and every apple pie worth eating.
+  description: "A curl of fragrant dried bark. A single pinch warms a kitchen \u2014
+    and every apple pie worth eating."
+  descriptionTR: "Bir tutam kokulu kuru kabuk. Tek bir \xE7imdik bir mutfa\u011F\u0131
+    \u0131s\u0131t\u0131r \u2014 ve dahas\u0131n\u0131."
   itemType: 0
   stackable: 1
   maxStack: 99
   useable: 0
+  consumeOnUse: 1
   onUse:
     m_PersistentCalls:
       m_Calls: []
+  questObjectiveOnUse: 
+  readable: 0
+  readText: 
+  readTextTR: 
   basePrice: 10
   rarity: 0

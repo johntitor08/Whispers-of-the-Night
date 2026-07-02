@@ -19,8 +19,16 @@ MonoBehaviour:
   - (Voss falls. The three lights gutter out; the fourth slot closes, unsigned.)
   - Impossible... the ledger was... clean...
   - (The carts outside go silent. Somewhere east, three farms exhale.)
+  speakerNameTR: 
+  linesTR:
+  - "(Voss d\xFC\u015Fer. \xDC\xE7 \u0131\u015F\u0131k s\xF6ner; d\xF6rd\xFCnc\xFC
+    yuva imzas\u0131z kapan\u0131r.)"
+  - "\u0130mk\xE2ns\u0131z... defter... temizdi..."
+  - "(D\u0131\u015Far\u0131daki arabalar susar. Do\u011Fuda bir yerde, \xFC\xE7 \xE7iftlik
+    nefes verir.)"
   choices:
   - choiceText: It's over.
+    choiceTextTR: Bitti.
     nextNode: {fileID: 11400000, guid: 94493d2ce20c490783d5200a8c91a742, type: 2}
     requiresItem: 0
     requiredItem: {fileID: 0}
@@ -35,6 +43,11 @@ MonoBehaviour:
     consumeItem: 0
     setFlag: 1
     flagToSet: voss_defeated_clean
+    affinityTarget: 
+    affinityDelta: 0
+    requiresAffinity: 0
+    affinityCharacter: 
+    requiredAffinity: 0
     giveReward: 0
     currencyRewards: []
     itemRewards: []

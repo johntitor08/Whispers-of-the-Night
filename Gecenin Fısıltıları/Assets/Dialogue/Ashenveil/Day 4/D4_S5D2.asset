@@ -18,8 +18,14 @@ MonoBehaviour:
   lines:
   - Then not tonight. Tonight you're mine, and the Hollow Court can wait its turn.
   - Come here. Let the west keep till morning.
+  speakerNameTR: 
+  linesTR:
+  - "O halde bu gece de\u011Fil. Bu gece benimsin, Bo\u015F Saray s\u0131ras\u0131n\u0131
+    bekleyebilir."
+  - "Buraya gel. B\u0131rak bat\u0131 sabaha kadar beklesin."
   choices:
   - choiceText: Come here.
+    choiceTextTR: Buraya gel.
     nextNode: {fileID: 11400000, guid: 879908ffe32a4419a5b8b2bda11b9baf, type: 2}
     requiresItem: 0
     requiredItem: {fileID: 0}
@@ -46,6 +52,7 @@ MonoBehaviour:
     choiceColor: {r: 0, g: 0, b: 0, a: 1}
     isDisabledChoice: 0
   - choiceText: Always.
+    choiceTextTR: Her zaman.
     nextNode: {fileID: 11400000, guid: 879908ffe32a4419a5b8b2bda11b9baf, type: 2}
     requiresItem: 0
     requiredItem: {fileID: 0}

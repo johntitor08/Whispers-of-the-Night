@@ -18,6 +18,11 @@ MonoBehaviour:
   lines:
   - To keep the town safe, we need to develop a defense strategy against these creatures.
   - If you have time, knock on the door and come see me.
+  speakerNameTR: 
+  linesTR:
+  - "Kasabay\u0131 g\xFCvende tutmak i\xE7in bu yarat\u0131klara kar\u015F\u0131
+    bir savunma stratejisi geli\u015Ftirmemiz gerek."
+  - "Vaktin olursa kap\u0131y\u0131 \xE7al ve beni g\xF6rmeye gel."
   choices: []
   autoAdvance: 0
   autoAdvanceDelay: 3
@@ -29,7 +34,9 @@ MonoBehaviour:
       m_Calls: []
   changeCameraOnEnter: 0
   cameraTargetTag: MainCamera
+  characterImage: {fileID: 0}
   backgroundImage: {fileID: 0}
   fadeToBlack: 0
   sceneContext: 0
+  flagsToSetOnExit: []
   isFinalNode: 1

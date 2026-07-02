@@ -14,22 +14,30 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::ItemData
   itemID: equip_sealed_armor
   itemName: Sealed Armor
+  itemNameTR: "M\xFCh\xFCrl\xFC Z\u0131rh"
   icon: {fileID: 21300000, guid: 241f7c0d0280de448b97970632dc64e2, type: 3}
   description: 'Covered in broken open-hand seals. Released. [placeholder - EquipmentData]'
+  descriptionTR: "K\u0131r\u0131lm\u0131\u015F a\xE7\u0131k el m\xFCh\xFCrleriyle
+    kapl\u0131. Serbest b\u0131rak\u0131ld\u0131. [placeholder - EquipmentData]"
   itemType: 3
   stackable: 0
   maxStack: 1
   useable: 0
+  consumeOnUse: 1
   onUse:
     m_PersistentCalls:
       m_Calls: []
+  questObjectiveOnUse: 
   readable: 0
   readText: 
+  readTextTR: 
   basePrice: 400
   rarity: 3
   slot: 1
   damageBonus: 0
   defenseBonus: 18
+  onHitEffect: {fileID: 0}
+  onHitChance: 0
   primaryStat: 8
   primaryStatBonus: 6
   secondaryStat: 1

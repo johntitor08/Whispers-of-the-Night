@@ -16,10 +16,17 @@ MonoBehaviour:
   speakerPortrait: {fileID: 0}
   speakerNameColor: {r: 1, g: 0.92156863, b: 0.015686275, a: 1}
   lines:
-  - "Council's calling you a hero now that it's safe to. Funny how that works."
-  - "The record's written, {playerName}. Whatever comes next off that western road \u2014 it'll show you stood first."
+  - Council's calling you a hero now that it's safe to. Funny how that works.
+  - "The record's written, {playerName}. Whatever comes next off that western road
+    \u2014 it'll show you stood first."
+  speakerNameTR: Memur
+  linesTR:
+  - "Art\u0131k g\xFCvenli oldu\u011Funa g\xF6re meclis sana kahraman diyor. Ne komik."
+  - "Kay\u0131t yaz\u0131ld\u0131 {playerName}. O bat\u0131 yolundan sonra ne gelirse
+    gelsin \u2014 \xF6nce senin durdu\u011Funu g\xF6sterecek."
   choices:
-  - choiceText: "Let them write it."
+  - choiceText: Let them write it.
+    choiceTextTR: "B\u0131rak yazs\u0131nlar."
     nextNode: {fileID: 0}
     requiresItem: 0
     requiredItem: {fileID: 0}
@@ -30,10 +37,15 @@ MonoBehaviour:
     requiredCurrency: 0
     requiredCurrencyAmount: 0
     requiresFlag: 0
-    requiredFlag:
+    requiredFlag: 
     consumeItem: 0
     setFlag: 0
     flagToSet: 
+    affinityTarget: 
+    affinityDelta: 0
+    requiresAffinity: 0
+    affinityCharacter: 
+    requiredAffinity: 0
     giveReward: 0
     currencyRewards: []
     itemRewards: []
@@ -50,7 +62,9 @@ MonoBehaviour:
       m_Calls: []
   changeCameraOnEnter: 0
   cameraTargetTag: MainCamera
+  characterImage: {fileID: 0}
   backgroundImage: {fileID: 0}
   fadeToBlack: 0
   sceneContext: 11
+  flagsToSetOnExit: []
   isFinalNode: 1

@@ -14,20 +14,31 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::EquipmentData
   itemID: 2
   itemName: Iron Sword
+  itemNameTR: "Demir K\u0131l\u0131\xE7"
   icon: {fileID: 21300000, guid: 3998ec0f384e69340966cc490acac1f1, type: 3}
-  description: A dependable blade of forged iron. Plain work, but it has ended its share of fights.
+  description: A dependable blade of forged iron. Plain work, but it has ended its
+    share of fights.
+  descriptionTR: "D\xF6vme demirden g\xFCvenilir bir k\u0131l\u0131\xE7. Sade bir
+    i\u015F, ama nice d\xF6v\xFC\u015F\xFC bitirmi\u015Ftir."
   itemType: 3
   stackable: 0
   maxStack: 1
   useable: 1
+  consumeOnUse: 1
   onUse:
     m_PersistentCalls:
       m_Calls: []
+  questObjectiveOnUse: 
+  readable: 0
+  readText: 
+  readTextTR: 
   basePrice: 200
   rarity: 0
   slot: 0
   damageBonus: 15
   defenseBonus: 0
+  onHitEffect: {fileID: 0}
+  onHitChance: 0
   primaryStat: 0
   primaryStatBonus: 0
   secondaryStat: 0

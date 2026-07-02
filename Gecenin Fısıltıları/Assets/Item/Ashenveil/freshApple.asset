@@ -14,17 +14,22 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::StatModifierItem
   itemID: fresh_apple
   itemName: Fresh Apple
+  itemNameTR: Taze Elma
   icon: {fileID: 5315637282073368596, guid: ceda590607387d043a39f5dbd2829984, type: 3}
   description: 
+  descriptionTR: 
   itemType: 0
   stackable: 1
   maxStack: 99
   useable: 1
+  consumeOnUse: 1
   onUse:
     m_PersistentCalls:
       m_Calls: []
+  questObjectiveOnUse: 
   readable: 0
   readText: 
+  readTextTR: 
   basePrice: 10
   rarity: 0
   targetStat: 0

@@ -14,15 +14,23 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::ItemData
   itemID: item_missing_contract
   itemName: Missing Contract
+  itemNameTR: "Kay\u0131p S\xF6zle\u015Fme"
   icon: {fileID: 21300000, guid: d6e90e022c14e444c81a29cd7513f029, type: 3}
   description: Stolen from the healer's home. The seal is a closed fist, not an open
     hand.
+  descriptionTR: "\u015Eifac\u0131n\u0131n evinden \xE7al\u0131nd\u0131. M\xFCh\xFCr
+    a\xE7\u0131k bir avu\xE7 de\u011Fil, kapal\u0131 bir yumruk."
   itemType: 2
   stackable: 0
   maxStack: 1
   useable: 0
+  consumeOnUse: 1
   onUse:
     m_PersistentCalls:
       m_Calls: []
+  questObjectiveOnUse: 
+  readable: 0
+  readText: 
+  readTextTR: 
   basePrice: 0
   rarity: 0

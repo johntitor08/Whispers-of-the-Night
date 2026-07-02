@@ -19,8 +19,15 @@ MonoBehaviour:
   - Welcome, traveler! Coin spends the same in dark times as in bright.
   - Care to see the wares? Some of it you won't find anywhere else this side of the
     road.
+  speakerNameTR: Kasiyer
+  linesTR:
+  - "Ho\u015F geldin yolcu! Para karanl\u0131k zamanlarda da ayd\u0131nl\u0131k zamanlardaki
+    gibi ge\xE7er."
+  - "Mallar\u0131 g\xF6rmek ister misin? Baz\u0131lar\u0131n\u0131 yolun bu taraf\u0131nda
+    ba\u015Fka hi\xE7bir yerde bulamazs\u0131n."
   choices:
   - choiceText: Yes, please.
+    choiceTextTR: "Evet, l\xFCtfen."
     nextNode: {fileID: 0}
     requiresItem: 0
     requiredItem: {fileID: 0}
@@ -35,6 +42,11 @@ MonoBehaviour:
     consumeItem: 0
     setFlag: 0
     flagToSet: 
+    affinityTarget: 
+    affinityDelta: 0
+    requiresAffinity: 0
+    affinityCharacter: 
+    requiredAffinity: 0
     giveReward: 0
     currencyRewards: []
     itemRewards: []
@@ -42,6 +54,7 @@ MonoBehaviour:
     choiceColor: {r: 0, g: 0, b: 0, a: 0}
     isDisabledChoice: 0
   - choiceText: No, thanks.
+    choiceTextTR: "Hay\u0131r, te\u015Fekk\xFCrler."
     nextNode: {fileID: 11400000, guid: cab2840987130564486c55c22eaa94b4, type: 2}
     requiresItem: 0
     requiredItem: {fileID: 0}
@@ -56,6 +69,11 @@ MonoBehaviour:
     consumeItem: 0
     setFlag: 0
     flagToSet: 
+    affinityTarget: 
+    affinityDelta: 0
+    requiresAffinity: 0
+    affinityCharacter: 
+    requiredAffinity: 0
     giveReward: 0
     currencyRewards: []
     itemRewards: []

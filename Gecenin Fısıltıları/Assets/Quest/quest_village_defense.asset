@@ -14,7 +14,10 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::QuestData
   questID: quest_village_defense
   questName: Defend the Village
+  questNameTR: "K\xF6y\xFC Savun"
   description: Help the elder drive off the goblin raiders.
+  descriptionTR: "\u0130htiyar\u0131n goblin ak\u0131nc\u0131lar\u0131n\u0131 p\xFCsk\xFCrtmesine
+    yard\u0131m et."
   icon: {fileID: 702808957547395473, guid: 774e07a5330bf8e479abfa9095c11bc5, type: 3}
   questType: 1
   difficulty: 0
@@ -36,6 +39,7 @@ MonoBehaviour:
     currencyAmount: 100
     objectiveID: Talk to Village Elder
     description: Speak with the elder
+    descriptionTR: "\u0130htiyarla konu\u015F"
     type: 7
     targetEnemy: {fileID: 0}
     targetCount: 1
@@ -59,6 +63,7 @@ MonoBehaviour:
     currencyAmount: 100
     objectiveID: Defeat the Goblins
     description: Fight off the goblin attackers
+    descriptionTR: "Goblin sald\u0131rganlar\u0131 p\xFCsk\xFCrt"
     type: 7
     targetEnemy: {fileID: 0}
     targetCount: 1
@@ -82,6 +87,7 @@ MonoBehaviour:
     currencyAmount: 100
     objectiveID: Collect Goblin Ears
     description: Bring a goblin ear as proof
+    descriptionTR: "Kan\u0131t olarak bir goblin kula\u011F\u0131 getir"
     type: 7
     targetEnemy: {fileID: 0}
     targetCount: 1

@@ -21,8 +21,17 @@ MonoBehaviour:
   - "\"You closed Voss's ledger. Careless. His debts pass to the Court now \u2014
     and so do yours.\""
   - '"Stand aside, hunter, or be the first line item of a new account."'
+  speakerNameTR: "Bo\u015F Saray El\xE7isi"
+  linesTR:
+  - "(Gri giyimli bir fig\xFCr bat\u0131 kap\u0131s\u0131nda bekliyor, tam olarak
+    g\xF6lge d\xFC\u015F\xFCrmeyen ak\u0131nc\u0131larla \xE7evrili.)"
+  - "\"Voss'un defterini kapatt\u0131n. Dikkatsizce. Bor\xE7lar\u0131 art\u0131k
+    Saray'a ge\xE7iyor \u2014 seninkiler de.\""
+  - "\"\xC7ekil avc\u0131, yoksa yeni bir hesab\u0131n ilk kalem sat\u0131r\u0131
+    ol.\""
   choices:
   - choiceText: Ashenveil pays nothing.
+    choiceTextTR: "Ashenveil hi\xE7bir \u015Fey \xF6demez."
     nextNode: {fileID: 11400000, guid: 891ce9a18f8b48ebbe64baed6acbfd32, type: 2}
     requiresItem: 0
     requiredItem: {fileID: 0}
@@ -37,6 +46,11 @@ MonoBehaviour:
     consumeItem: 0
     setFlag: 1
     flagToSet: refused_hollow_court
+    affinityTarget: 
+    affinityDelta: 0
+    requiresAffinity: 0
+    affinityCharacter: 
+    requiredAffinity: 0
     giveReward: 0
     currencyRewards: []
     itemRewards: []
@@ -44,6 +58,7 @@ MonoBehaviour:
     choiceColor: {r: 0, g: 0, b: 0, a: 1}
     isDisabledChoice: 0
   - choiceText: Who are you?
+    choiceTextTR: Sen kimsin?
     nextNode: {fileID: 11400000, guid: 891ce9a18f8b48ebbe64baed6acbfd32, type: 2}
     requiresItem: 0
     requiredItem: {fileID: 0}
@@ -58,6 +73,11 @@ MonoBehaviour:
     consumeItem: 0
     setFlag: 0
     flagToSet: 
+    affinityTarget: 
+    affinityDelta: 0
+    requiresAffinity: 0
+    affinityCharacter: 
+    requiredAffinity: 0
     giveReward: 0
     currencyRewards: []
     itemRewards: []

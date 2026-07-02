@@ -19,8 +19,15 @@ MonoBehaviour:
   - Morning, {playerName}. You sleep like someone with a clear conscience.
   - The orcs were quiet last night. Too quiet.
   - "Walk with me \u2014 there's something you need to see before the others wake."
+  speakerNameTR: 
+  linesTR:
+  - "G\xFCnayd\u0131n {playerName}. Vicdan\u0131 rahat biri gibi uyuyorsun."
+  - "Orklar d\xFCn gece sessizdi. Fazla sessiz."
+  - "Benimle y\xFCr\xFC \u2014 di\u011Ferleri uyanmadan g\xF6rmen gereken bir \u015Fey
+    var."
   choices:
   - choiceText: Lead the way.
+    choiceTextTR: "Yol g\xF6ster."
     nextNode: {fileID: 11400000, guid: 57cd18f0c4e04d32a5258aa49bd73bf1, type: 2}
     requiresItem: 0
     requiredItem: {fileID: 0}
@@ -47,6 +54,7 @@ MonoBehaviour:
     choiceColor: {r: 0, g: 0, b: 0, a: 1}
     isDisabledChoice: 0
   - choiceText: What happened?
+    choiceTextTR: Ne oldu?
     nextNode: {fileID: 11400000, guid: 57cd18f0c4e04d32a5258aa49bd73bf1, type: 2}
     requiresItem: 0
     requiredItem: {fileID: 0}

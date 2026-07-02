@@ -21,8 +21,16 @@ MonoBehaviour:
     clauses."
   - 'There''s a reversal. It only works where the first signature was made: the western
     wall.'
+  speakerNameTR: 
+  linesTR:
+  - "Bug\xFCn arabalar \xF6yle ya da b\xF6yle duracak. Dikkatle dinle."
+  - "Voss her \u015Feyi s\xF6zle\u015Fmeyle tutuyor \u2014 insanlar\u0131 bile. Ama
+    s\xF6zle\u015Fmelerin maddeleri olur."
+  - "Bir geri alma var. Sadece ilk imzan\u0131n at\u0131ld\u0131\u011F\u0131 yerde
+    i\u015Fler: bat\u0131 surunda."
   choices:
   - choiceText: How do I trigger it?
+    choiceTextTR: "Nas\u0131l tetiklerim?"
     nextNode: {fileID: 11400000, guid: 5f9f62fd87f14b82aff423feecd42ed0, type: 2}
     requiresItem: 0
     requiredItem: {fileID: 0}
@@ -37,6 +45,11 @@ MonoBehaviour:
     consumeItem: 0
     setFlag: 0
     flagToSet: 
+    affinityTarget: 
+    affinityDelta: 0
+    requiresAffinity: 0
+    affinityCharacter: 
+    requiredAffinity: 0
     giveReward: 0
     currencyRewards: []
     itemRewards: []
@@ -44,6 +57,7 @@ MonoBehaviour:
     choiceColor: {r: 0, g: 0, b: 0, a: 1}
     isDisabledChoice: 0
   - choiceText: And if it fails?
+    choiceTextTR: "Ya ba\u015Far\u0131s\u0131z olursa?"
     nextNode: {fileID: 11400000, guid: 5f9f62fd87f14b82aff423feecd42ed0, type: 2}
     requiresItem: 0
     requiredItem: {fileID: 0}
@@ -58,6 +72,11 @@ MonoBehaviour:
     consumeItem: 0
     setFlag: 0
     flagToSet: 
+    affinityTarget: 
+    affinityDelta: 0
+    requiresAffinity: 0
+    affinityCharacter: 
+    requiredAffinity: 0
     giveReward: 0
     currencyRewards: []
     itemRewards: []

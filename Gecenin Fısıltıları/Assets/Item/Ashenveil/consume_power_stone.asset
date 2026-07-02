@@ -14,16 +14,23 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::ConsumableBuffItem
   itemID: consume_power_stone
   itemName: Power Stone
+  itemNameTR: "G\xFC\xE7 Ta\u015F\u0131"
   icon: {fileID: 21300000, guid: 81c1a2fa34a4ab64cb09a152f1259fff, type: 3}
   description: A glowing rune-stone older than the church. +30% ATK for 2 fights.
+  descriptionTR: "Kiliseden daha eski, par\u0131ldayan bir r\xFCn ta\u015F\u0131.
+    2 d\xF6v\xFC\u015F boyunca +%30 SALDIRI."
   itemType: 0
   stackable: 1
   maxStack: 20
   useable: 1
+  consumeOnUse: 1
   onUse:
     m_PersistentCalls:
       m_Calls: []
-  questObjectiveOnUse:
+  questObjectiveOnUse: 
+  readable: 0
+  readText: 
+  readTextTR: 
   basePrice: 35
   rarity: 1
   buffType: 2

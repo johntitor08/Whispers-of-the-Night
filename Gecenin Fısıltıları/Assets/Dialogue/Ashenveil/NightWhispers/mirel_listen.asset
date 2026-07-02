@@ -19,6 +19,12 @@ MonoBehaviour:
   - Stand by the well and listen... there. Louder tonight. Like someone counting
     names.
   - "Wait \u2014 the lamplight... something is climbing OUT. Look out!"
+  speakerNameTR: Fenerci Mirel
+  linesTR:
+  - "Kuyunun yan\u0131nda dur ve dinle... i\u015Fte. Bu gece daha y\xFCksek. Sanki
+    biri isim say\u0131yor."
+  - "Dur \u2014 fener \u0131\u015F\u0131\u011F\u0131... bir \u015Fey DI\u015EARI
+    t\u0131rman\u0131yor. Dikkat et!"
   choices: []
   autoAdvance: 0
   autoAdvanceDelay: 3
@@ -28,10 +34,11 @@ MonoBehaviour:
   onExit:
     m_PersistentCalls:
       m_Calls: []
-  flagsToSetOnExit: []
   changeCameraOnEnter: 0
   cameraTargetTag: MainCamera
+  characterImage: {fileID: 0}
   backgroundImage: {fileID: 0}
   fadeToBlack: 0
   sceneContext: 0
+  flagsToSetOnExit: []
   isFinalNode: 1

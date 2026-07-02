@@ -17,8 +17,12 @@ MonoBehaviour:
   speakerNameColor: {r: 1, g: 0.92156863, b: 0.015686275, a: 1}
   lines:
   - Thank you sir!
+  speakerNameTR: 
+  linesTR:
+  - "Te\u015Fekk\xFCrler efendim!"
   choices:
   - choiceText: Suck my dick.
+    choiceTextTR: Aletimi yala.
     nextNode: {fileID: 11400000, guid: 7d19b843cd081d841a1f1d0d96abba3b, type: 2}
     requiresItem: 0
     requiredItem: {fileID: 0}
@@ -33,6 +37,11 @@ MonoBehaviour:
     consumeItem: 0
     setFlag: 0
     flagToSet: 
+    affinityTarget: 
+    affinityDelta: 0
+    requiresAffinity: 0
+    affinityCharacter: 
+    requiredAffinity: 0
     giveReward: 0
     currencyRewards: []
     itemRewards: []
@@ -47,10 +56,11 @@ MonoBehaviour:
   onExit:
     m_PersistentCalls:
       m_Calls: []
-  flagsToSetOnExit: []
   changeCameraOnEnter: 0
   cameraTargetTag: MainCamera
+  characterImage: {fileID: 0}
   backgroundImage: {fileID: 0}
   fadeToBlack: 0
   sceneContext: 8
+  flagsToSetOnExit: []
   isFinalNode: 0

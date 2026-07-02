@@ -20,8 +20,16 @@ MonoBehaviour:
   - That's impossible. Eulogy has been dead three hundred years.
   - Whatever the Hollow Court is, {playerName}, it remembers the man who built this
     town. And it's coming home.
+  speakerNameTR: 
+  linesTR:
+  - "El\xE7i bunu ta\u015F\u0131yordu. Kurucunun kendi m\xFChr\xFCyle m\xFCh\xFCrl\xFC
+    \u2014 Eulogy'nin m\xFChr\xFC."
+  - "Bu imk\xE2ns\u0131z. Eulogy \xFC\xE7 y\xFCz y\u0131ld\u0131r \xF6l\xFC."
+  - "Bo\u015F Saray her neyse {playerName}, bu kasabay\u0131 kuran adam\u0131 hat\u0131rl\u0131yor.
+    Ve eve geliyor."
   choices:
   - choiceText: Then we'll be ready.
+    choiceTextTR: "O halde haz\u0131r olaca\u011F\u0131z."
     nextNode: {fileID: 11400000, guid: 6bb53eab85f9451dbd856e06cf9f8419, type: 2}
     requiresItem: 0
     requiredItem: {fileID: 0}
@@ -48,6 +56,7 @@ MonoBehaviour:
     choiceColor: {r: 0, g: 0, b: 0, a: 1}
     isDisabledChoice: 0
   - choiceText: Let it come.
+    choiceTextTR: "B\u0131rak gelsin."
     nextNode: {fileID: 11400000, guid: 6bb53eab85f9451dbd856e06cf9f8419, type: 2}
     requiresItem: 0
     requiredItem: {fileID: 0}

@@ -14,20 +14,31 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::EquipmentData
   itemID: 6
   itemName: Leather Armor
+  itemNameTR: "Deri Z\u0131rh"
   icon: {fileID: -6654792513303826699, guid: e8d4151e1cb055843ae5d9db1fa25ab0, type: 3}
-  description: Boiled leather hardened over a flame. Light, quiet, and enough to turn a glancing blow.
+  description: Boiled leather hardened over a flame. Light, quiet, and enough to
+    turn a glancing blow.
+  descriptionTR: "Ate\u015Fte sertle\u015Ftirilmi\u015F ha\u015Flanm\u0131\u015F
+    deri. Hafif, sessiz ve bir darbeyi savu\u015Fturmaya yeter."
   itemType: 3
   stackable: 0
   maxStack: 1
   useable: 1
+  consumeOnUse: 1
   onUse:
     m_PersistentCalls:
       m_Calls: []
+  questObjectiveOnUse: 
+  readable: 0
+  readText: 
+  readTextTR: 
   basePrice: 175
   rarity: 0
   slot: 1
   damageBonus: 0
   defenseBonus: 5
+  onHitEffect: {fileID: 0}
+  onHitChance: 0
   primaryStat: 8
   primaryStatBonus: 5
   secondaryStat: 9

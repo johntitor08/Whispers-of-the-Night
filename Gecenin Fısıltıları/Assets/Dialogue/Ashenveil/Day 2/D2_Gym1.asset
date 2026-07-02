@@ -16,10 +16,16 @@ MonoBehaviour:
   speakerPortrait: {fileID: 0}
   speakerNameColor: {r: 1, g: 0.92156863, b: 0.015686275, a: 1}
   lines:
-  - "You'll want your wind tomorrow, not just your arm. Big days break the unprepared."
+  - You'll want your wind tomorrow, not just your arm. Big days break the unprepared.
   - "Run the wall with me. Free of charge \u2014 call it civic duty."
+  speakerNameTR: "Antren\xF6r"
+  linesTR:
+  - "Yar\u0131n sadece koluna de\u011Fil, nefesine de ihtiyac\u0131n olacak. B\xFCy\xFCk
+    g\xFCnler haz\u0131rl\u0131ks\u0131zlar\u0131 k\u0131rar."
+  - "Benimle surda ko\u015F. Bedava \u2014 buna vatanda\u015Fl\u0131k g\xF6revi de."
   choices:
-  - choiceText: "Let's run."
+  - choiceText: Let's run.
+    choiceTextTR: "Ko\u015Fal\u0131m."
     nextNode: {fileID: 0}
     requiresItem: 0
     requiredItem: {fileID: 0}
@@ -30,17 +36,23 @@ MonoBehaviour:
     requiredCurrency: 0
     requiredCurrencyAmount: 0
     requiresFlag: 0
-    requiredFlag:
+    requiredFlag: 
     consumeItem: 0
     setFlag: 0
     flagToSet: 
+    affinityTarget: 
+    affinityDelta: 0
+    requiresAffinity: 0
+    affinityCharacter: 
+    requiredAffinity: 0
     giveReward: 0
     currencyRewards: []
     itemRewards: []
     experienceReward: 0
     choiceColor: {r: 0, g: 0, b: 0, a: 1}
     isDisabledChoice: 0
-  - choiceText: "No time today."
+  - choiceText: No time today.
+    choiceTextTR: "Bug\xFCn vakit yok."
     nextNode: {fileID: 0}
     requiresItem: 0
     requiredItem: {fileID: 0}
@@ -51,10 +63,15 @@ MonoBehaviour:
     requiredCurrency: 0
     requiredCurrencyAmount: 0
     requiresFlag: 0
-    requiredFlag:
+    requiredFlag: 
     consumeItem: 0
     setFlag: 0
     flagToSet: 
+    affinityTarget: 
+    affinityDelta: 0
+    requiresAffinity: 0
+    affinityCharacter: 
+    requiredAffinity: 0
     giveReward: 0
     currencyRewards: []
     itemRewards: []
@@ -71,7 +88,9 @@ MonoBehaviour:
       m_Calls: []
   changeCameraOnEnter: 0
   cameraTargetTag: MainCamera
+  characterImage: {fileID: 0}
   backgroundImage: {fileID: 0}
   fadeToBlack: 0
   sceneContext: 10
+  flagsToSetOnExit: []
   isFinalNode: 1

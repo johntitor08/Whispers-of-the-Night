@@ -14,15 +14,23 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::ItemData
   itemID: apple_tea_seed
   itemName: Apple Tea Seed
+  itemNameTR: "Elma \xC7ay\u0131 Tohumu"
   icon: {fileID: 6565463965810259562, guid: bf25231885d413c439cfd9e609c3d6d8, type: 3}
-  description: A glossy seed saved from a ripe apple. Steeped slowly, it brews
-    the warm apple tea that keeps the cold Ashenveil nights at bay.
+  description: A glossy seed saved from a ripe apple. Steeped slowly, it brews the
+    warm apple tea that keeps the cold Ashenveil nights at bay.
+  descriptionTR: "Olgun bir elmadan saklanm\u0131\u015F parlak bir tohum. A\u011F\u0131r
+    a\u011F\u0131r demlenince, s\u0131cak \xE7ay\u0131 verir."
   itemType: 0
   stackable: 1
   maxStack: 99
   useable: 0
+  consumeOnUse: 1
   onUse:
     m_PersistentCalls:
       m_Calls: []
+  questObjectiveOnUse: 
+  readable: 0
+  readText: 
+  readTextTR: 
   basePrice: 10
   rarity: 0

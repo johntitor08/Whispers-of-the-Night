@@ -14,14 +14,22 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::ItemData
   itemID: goblin_ear
   itemName: Goblin Ear
+  itemNameTR: "Goblin Kula\u011F\u0131"
   icon: {fileID: 21300000, guid: 24719b3956dd4084480726593d610639, type: 3}
   description: Grisly proof of a slain goblin. The village elder asked for this.
+  descriptionTR: "\xD6ld\xFCr\xFClen bir goblinden kalan \xFCrk\xFCt\xFCc\xFC bir
+    kan\u0131t. K\xF6y\xFCn ihtiyar\u0131 bunu istemi\u015Fti."
   itemType: 1
   stackable: 1
   maxStack: 99
   useable: 0
+  consumeOnUse: 1
   onUse:
     m_PersistentCalls:
       m_Calls: []
+  questObjectiveOnUse: 
+  readable: 0
+  readText: 
+  readTextTR: 
   basePrice: 5
   rarity: 0

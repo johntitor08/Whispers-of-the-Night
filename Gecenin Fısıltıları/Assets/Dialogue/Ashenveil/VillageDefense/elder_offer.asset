@@ -18,8 +18,15 @@ MonoBehaviour:
   lines:
   - Traveler... thank the lights you came. Goblins raid our village every night now.
   - We are farmers, not fighters. Will you help us drive them off?
+  speakerNameTR: "K\xF6y \u0130htiyar\u0131"
+  linesTR:
+  - "Yolcu... geldi\u011Fin i\xE7in \u0131\u015F\u0131klara \u015F\xFCk\xFCr. Goblinler
+    art\u0131k her gece k\xF6y\xFCm\xFCze bask\u0131n yap\u0131yor."
+  - "Biz \xE7ift\xE7iyiz, sava\u015F\xE7\u0131 de\u011Fil. Onlar\u0131 p\xFCsk\xFCrtmemize
+    yard\u0131m eder misin?"
   choices:
   - choiceText: I will defend the village.
+    choiceTextTR: "K\xF6y\xFC savunaca\u011F\u0131m."
     nextNode: {fileID: 0}
     requiresItem: 0
     requiredItem: {fileID: 0}
@@ -34,6 +41,11 @@ MonoBehaviour:
     consumeItem: 0
     setFlag: 1
     flagToSet: village_defense_start
+    affinityTarget: 
+    affinityDelta: 0
+    requiresAffinity: 0
+    affinityCharacter: 
+    requiredAffinity: 0
     giveReward: 0
     currencyRewards: []
     itemRewards: []
@@ -41,6 +53,7 @@ MonoBehaviour:
     choiceColor: {r: 0, g: 0, b: 0, a: 1}
     isDisabledChoice: 0
   - choiceText: Not now.
+    choiceTextTR: "\u015Eimdi olmaz."
     nextNode: {fileID: 0}
     requiresItem: 0
     requiredItem: {fileID: 0}
@@ -55,6 +68,11 @@ MonoBehaviour:
     consumeItem: 0
     setFlag: 0
     flagToSet: 
+    affinityTarget: 
+    affinityDelta: 0
+    requiresAffinity: 0
+    affinityCharacter: 
+    requiredAffinity: 0
     giveReward: 0
     currencyRewards: []
     itemRewards: []
@@ -69,10 +87,11 @@ MonoBehaviour:
   onExit:
     m_PersistentCalls:
       m_Calls: []
-  flagsToSetOnExit: []
   changeCameraOnEnter: 0
   cameraTargetTag: MainCamera
+  characterImage: {fileID: 0}
   backgroundImage: {fileID: 0}
   fadeToBlack: 0
   sceneContext: 0
+  flagsToSetOnExit: []
   isFinalNode: 0

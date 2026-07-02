@@ -17,8 +17,12 @@ MonoBehaviour:
   speakerNameColor: {r: 1, g: 0.92156863, b: 0.015686275, a: 1}
   lines:
   - Oh, yes... Keep going...
+  speakerNameTR: 
+  linesTR:
+  - Ah, evet... Devam et...
   choices:
   - choiceText: Did you like it, baby?
+    choiceTextTR: "Be\u011Fendin mi bebe\u011Fim?"
     nextNode: {fileID: 11400000, guid: 5bf5ad87767a0d14a991ce12e19ac596, type: 2}
     requiresItem: 0
     requiredItem: {fileID: 0}
@@ -33,6 +37,11 @@ MonoBehaviour:
     consumeItem: 0
     setFlag: 0
     flagToSet: 
+    affinityTarget: 
+    affinityDelta: 0
+    requiresAffinity: 0
+    affinityCharacter: 
+    requiredAffinity: 0
     giveReward: 0
     currencyRewards: []
     itemRewards: []
@@ -40,6 +49,7 @@ MonoBehaviour:
     choiceColor: {r: 0, g: 0, b: 0, a: 0}
     isDisabledChoice: 0
   - choiceText: Did you like it, bitch?
+    choiceTextTR: "Be\u011Fendin mi orospu?"
     nextNode: {fileID: 11400000, guid: 5bf5ad87767a0d14a991ce12e19ac596, type: 2}
     requiresItem: 0
     requiredItem: {fileID: 0}
@@ -54,6 +64,11 @@ MonoBehaviour:
     consumeItem: 0
     setFlag: 0
     flagToSet: 
+    affinityTarget: 
+    affinityDelta: 0
+    requiresAffinity: 0
+    affinityCharacter: 
+    requiredAffinity: 0
     giveReward: 0
     currencyRewards: []
     itemRewards: []
@@ -68,10 +83,11 @@ MonoBehaviour:
   onExit:
     m_PersistentCalls:
       m_Calls: []
-  flagsToSetOnExit: []
   changeCameraOnEnter: 0
   cameraTargetTag: MainCamera
+  characterImage: {fileID: 0}
   backgroundImage: {fileID: 0}
   fadeToBlack: 0
   sceneContext: 8
+  flagsToSetOnExit: []
   isFinalNode: 0

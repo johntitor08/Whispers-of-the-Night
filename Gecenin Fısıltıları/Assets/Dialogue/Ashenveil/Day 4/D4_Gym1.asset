@@ -16,10 +16,17 @@ MonoBehaviour:
   speakerPortrait: {fileID: 0}
   speakerNameColor: {r: 1, g: 0.92156863, b: 0.015686275, a: 1}
   lines:
-  - "Take the easy day. You earned it."
-  - "...But word at the gate says grey men on the western road. When you're ready, we drill harder than ever."
+  - Take the easy day. You earned it.
+  - ...But word at the gate says grey men on the western road. When you're ready,
+    we drill harder than ever.
+  speakerNameTR: "Antren\xF6r"
+  linesTR:
+  - "Kolay g\xFCn\xFCn tad\u0131n\u0131 \xE7\u0131kar. Hak ettin."
+  - "...Ama kap\u0131daki s\xF6ylentiye g\xF6re bat\u0131 yolunda gri adamlar var.
+    Haz\u0131r oldu\u011Funda her zamankinden sert \xE7al\u0131\u015F\u0131r\u0131z."
   choices:
-  - choiceText: "I'll be back for it."
+  - choiceText: I'll be back for it.
+    choiceTextTR: "Onun i\xE7in d\xF6nece\u011Fim."
     nextNode: {fileID: 0}
     requiresItem: 0
     requiredItem: {fileID: 0}
@@ -30,10 +37,15 @@ MonoBehaviour:
     requiredCurrency: 0
     requiredCurrencyAmount: 0
     requiresFlag: 0
-    requiredFlag:
+    requiredFlag: 
     consumeItem: 0
     setFlag: 0
     flagToSet: 
+    affinityTarget: 
+    affinityDelta: 0
+    requiresAffinity: 0
+    affinityCharacter: 
+    requiredAffinity: 0
     giveReward: 0
     currencyRewards: []
     itemRewards: []
@@ -50,7 +62,9 @@ MonoBehaviour:
       m_Calls: []
   changeCameraOnEnter: 0
   cameraTargetTag: MainCamera
+  characterImage: {fileID: 0}
   backgroundImage: {fileID: 0}
   fadeToBlack: 0
   sceneContext: 10
+  flagsToSetOnExit: []
   isFinalNode: 1

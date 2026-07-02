@@ -21,6 +21,13 @@ MonoBehaviour:
     not learn at night.
   - Take this for your trouble. And if the whispers ever return... you'll hear them
     first.
+  speakerNameTR: Fenerci Mirel
+  linesTR:
+  - "Sessiz... Haftalard\u0131r ilk kez kuyu sessiz."
+  - "Eski kemikler eski f\u0131s\u0131lt\u0131lara cevap veriyordu. Ama sayan kimdi?
+    Onu gece \xF6\u011Frenmek istemem."
+  - "Zahmetin i\xE7in bunu al. Ve f\u0131s\u0131lt\u0131lar geri d\xF6nerse... \xF6nce
+    sen duyars\u0131n."
   choices: []
   autoAdvance: 0
   autoAdvanceDelay: 3
@@ -30,10 +37,11 @@ MonoBehaviour:
   onExit:
     m_PersistentCalls:
       m_Calls: []
-  flagsToSetOnExit: []
   changeCameraOnEnter: 0
   cameraTargetTag: MainCamera
+  characterImage: {fileID: 0}
   backgroundImage: {fileID: 0}
   fadeToBlack: 0
   sceneContext: 0
+  flagsToSetOnExit: []
   isFinalNode: 1

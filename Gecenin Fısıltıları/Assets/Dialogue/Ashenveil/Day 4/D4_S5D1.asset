@@ -19,8 +19,15 @@ MonoBehaviour:
   - They bled grey. Did you see it? Whatever sent them isn't human.
   - "We won today. But you've got that look \u2014 the one that means you're already
     walking west in your head."
+  speakerNameTR: 
+  linesTR:
+  - "Gri kanad\u0131lar. G\xF6rd\xFCn m\xFC? Onlar\u0131 g\xF6nderen her neyse insan
+    de\u011Fil."
+  - "Bug\xFCn kazand\u0131k. Ama o bak\u0131\u015F\u0131n var \u2014 zaten kafanda
+    bat\u0131ya y\xFCr\xFCyorsun demek olan bak\u0131\u015F."
   choices:
   - choiceText: I have to end it properly.
+    choiceTextTR: "Bunu d\xFCzg\xFCnce bitirmeliyim."
     nextNode: {fileID: 11400000, guid: ea1eaf8fe7b1412c835426517cbce11f, type: 2}
     requiresItem: 0
     requiredItem: {fileID: 0}
@@ -47,6 +54,7 @@ MonoBehaviour:
     choiceColor: {r: 0, g: 0, b: 0, a: 1}
     isDisabledChoice: 0
   - choiceText: Not tonight.
+    choiceTextTR: "Bu gece de\u011Fil."
     nextNode: {fileID: 11400000, guid: ea1eaf8fe7b1412c835426517cbce11f, type: 2}
     requiresItem: 0
     requiredItem: {fileID: 0}

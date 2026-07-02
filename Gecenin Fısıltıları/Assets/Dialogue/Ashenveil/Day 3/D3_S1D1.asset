@@ -19,8 +19,14 @@ MonoBehaviour:
   - You're already dressed. You didn't sleep, did you?
   - Don't answer. I know that face. It's the face from the contract.
   - "Whatever Voss wrote, {playerName} \u2014 I'm coming west with you. Don't argue."
+  speakerNameTR: 
+  linesTR:
+  - "\xC7oktan giyinmi\u015Fsin. Uyumad\u0131n, de\u011Fil mi?"
+  - "Cevap verme. O y\xFCz\xFC tan\u0131yorum. S\xF6zle\u015Fmedeki y\xFCz."
+  - "Voss ne yazd\u0131ysa {playerName} \u2014 bat\u0131ya seninle geliyorum. Tart\u0131\u015Fma."
   choices:
   - choiceText: I won't argue.
+    choiceTextTR: "Tart\u0131\u015Fmayaca\u011F\u0131m."
     nextNode: {fileID: 11400000, guid: d12ea188ab914f9285251394678e7acc, type: 2}
     requiresItem: 0
     requiredItem: {fileID: 0}
@@ -47,6 +53,7 @@ MonoBehaviour:
     choiceColor: {r: 0, g: 0, b: 0, a: 1}
     isDisabledChoice: 0
   - choiceText: It's too dangerous.
+    choiceTextTR: "\xC7ok tehlikeli."
     nextNode: {fileID: 11400000, guid: d12ea188ab914f9285251394678e7acc, type: 2}
     requiresItem: 0
     requiredItem: {fileID: 0}

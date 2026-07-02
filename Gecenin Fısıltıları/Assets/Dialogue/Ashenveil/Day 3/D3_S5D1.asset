@@ -19,8 +19,15 @@ MonoBehaviour:
   - (Serena steps between you and the empty slot, voice steady.)
   - I heard him say it, {playerName}. The price, out loud. That's the witness done.
   - "Now finish it \u2014 and don't you dare trade me to do it."
+  speakerNameTR: 
+  linesTR:
+  - "(Serena seninle bo\u015F yuvan\u0131n aras\u0131na giriyor, sesi sa\u011Flam.)"
+  - "Onu s\xF6ylerken duydum {playerName}. Bedeli, y\xFCksek sesle. Tan\u0131kl\u0131k
+    tamam."
+  - "\u015Eimdi bitir onu \u2014 ve sak\u0131n bunu yapmak i\xE7in beni takas etme."
   choices:
   - choiceText: Stay behind me.
+    choiceTextTR: Arkamda dur.
     nextNode: {fileID: 11400000, guid: 0566d4b33fba474da40b69b568febc8d, type: 2}
     requiresItem: 0
     requiredItem: {fileID: 0}
@@ -47,6 +54,7 @@ MonoBehaviour:
     choiceColor: {r: 0, g: 0, b: 0, a: 1}
     isDisabledChoice: 0
   - choiceText: Together, then.
+    choiceTextTR: Birlikte o zaman.
     nextNode: {fileID: 11400000, guid: 0566d4b33fba474da40b69b568febc8d, type: 2}
     requiresItem: 0
     requiredItem: {fileID: 0}

@@ -4341,6 +4341,7 @@ GameObject:
   - component: {fileID: 166390277}
   - component: {fileID: 166390279}
   - component: {fileID: 166390278}
+  - component: {fileID: 166390280}
   m_Layer: 0
   m_Name: Label
   m_TagString: Untagged
@@ -4467,6 +4468,20 @@ CanvasRenderer:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 166390276}
   m_CullTransparentMesh: 1
+--- !u!114 &166390280
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 166390276}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 2cb605dcf95e9a4499d4e8ef2d4fea32, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::LocalizedText
+  en: Lamplighter Mirel
+  tr: Fenerci Mirel
 --- !u!1 &181701984
 GameObject:
   m_ObjectHideFlags: 0
@@ -4829,12 +4844,12 @@ GameObject:
   - component: {fileID: 189202327}
   - component: {fileID: 189202326}
   m_Layer: 0
-  m_Name: DiversionsPanel
+  m_Name: MinigamesPanel
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
-  m_IsActive: 1
+  m_IsActive: 0
 --- !u!114 &189202326
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -9105,6 +9120,7 @@ GameObject:
   - component: {fileID: 310092966}
   - component: {fileID: 310092968}
   - component: {fileID: 310092967}
+  - component: {fileID: 310092969}
   m_Layer: 5
   m_Name: Text (TMP)
   m_TagString: Untagged
@@ -9231,6 +9247,20 @@ CanvasRenderer:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 310092965}
   m_CullTransparentMesh: 1
+--- !u!114 &310092969
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 310092965}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 2cb605dcf95e9a4499d4e8ef2d4fea32, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::LocalizedText
+  en: Close
+  tr: Kapat
 --- !u!1 &315885539
 GameObject:
   m_ObjectHideFlags: 0
@@ -11117,6 +11147,7 @@ GameObject:
   - component: {fileID: 399625895}
   - component: {fileID: 399625897}
   - component: {fileID: 399625896}
+  - component: {fileID: 399625898}
   m_Layer: 5
   m_Name: MinigameText
   m_TagString: Untagged
@@ -11243,6 +11274,20 @@ CanvasRenderer:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 399625894}
   m_CullTransparentMesh: 1
+--- !u!114 &399625898
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 399625894}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 2cb605dcf95e9a4499d4e8ef2d4fea32, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::LocalizedText
+  en: Minigame
+  tr: Mini Oyun
 --- !u!1 &401739272
 GameObject:
   m_ObjectHideFlags: 0
@@ -12722,7 +12767,9 @@ MonoBehaviour:
   enemyStats: {fileID: 440340211}
   defaultActions:
   - actionName: Attack
+    actionNameTR: "Sald\u0131r\u0131"
     description: 
+    descriptionTR: 
     icon: {fileID: -7116866859286904220, guid: 9c991861115b09c42a09ea6044a3a37d, type: 3}
     baseDamage: 10
     scalingStat: 5
@@ -12741,13 +12788,16 @@ MonoBehaviour:
     applyBuff: 0
     buffId: 
     buffDisplayName: 
+    buffDisplayNameTR: 
     buffType: 0
     buffDamageMultiplier: 1
     buffDamageReduction: 0
     buffDuration: 5
     buffIcon: {fileID: 0}
   - actionName: Heavy Strike
+    actionNameTR: "A\u011F\u0131r Darbe"
     description: 
+    descriptionTR: 
     icon: {fileID: 6947320822860488607, guid: 2488c65b2bb4dd243af5b79bd2f1e73c, type: 3}
     baseDamage: 25
     scalingStat: 5
@@ -12766,13 +12816,16 @@ MonoBehaviour:
     applyBuff: 0
     buffId: 
     buffDisplayName: 
+    buffDisplayNameTR: 
     buffType: 0
     buffDamageMultiplier: 1
     buffDamageReduction: 0
     buffDuration: 5
     buffIcon: {fileID: 0}
   - actionName: Defend
+    actionNameTR: Savun
     description: 
+    descriptionTR: 
     icon: {fileID: -23935749777935817, guid: b885e63efdaad5949970e4f23f412f03, type: 3}
     baseDamage: 0
     scalingStat: 5
@@ -12791,13 +12844,16 @@ MonoBehaviour:
     applyBuff: 0
     buffId: 
     buffDisplayName: 
+    buffDisplayNameTR: 
     buffType: 0
     buffDamageMultiplier: 1
     buffDamageReduction: 0
     buffDuration: 5
     buffIcon: {fileID: 0}
   - actionName: Flee
+    actionNameTR: "Ka\xE7"
     description: 
+    descriptionTR: 
     icon: {fileID: -4671326195139424907, guid: fdd182f5ca7eb0b4c9195b27d63bc63a, type: 3}
     baseDamage: 0
     scalingStat: 5
@@ -12816,6 +12872,7 @@ MonoBehaviour:
     applyBuff: 0
     buffId: 
     buffDisplayName: 
+    buffDisplayNameTR: 
     buffType: 0
     buffDamageMultiplier: 1
     buffDamageReduction: 0
@@ -15381,6 +15438,7 @@ GameObject:
   - component: {fileID: 690160605}
   - component: {fileID: 690160607}
   - component: {fileID: 690160606}
+  - component: {fileID: 690160608}
   m_Layer: 5
   m_Name: Text (TMP)
   m_TagString: Untagged
@@ -15507,6 +15565,20 @@ CanvasRenderer:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 690160604}
   m_CullTransparentMesh: 1
+--- !u!114 &690160608
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 690160604}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 2cb605dcf95e9a4499d4e8ef2d4fea32, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::LocalizedText
+  en: Drawing Board
+  tr: "\xC7izim Tahtas\u0131"
 --- !u!1 &693909825
 GameObject:
   m_ObjectHideFlags: 0
@@ -31684,6 +31756,7 @@ GameObject:
   - component: {fileID: 1319950097}
   - component: {fileID: 1319950099}
   - component: {fileID: 1319950098}
+  - component: {fileID: 1319950100}
   m_Layer: 5
   m_Name: DiversionsTitle
   m_TagString: Untagged
@@ -31810,6 +31883,20 @@ CanvasRenderer:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1319950096}
   m_CullTransparentMesh: 1
+--- !u!114 &1319950100
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1319950096}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 2cb605dcf95e9a4499d4e8ef2d4fea32, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::LocalizedText
+  en: Diversions
+  tr: "E\u011Flenceler"
 --- !u!1 &1326730911
 GameObject:
   m_ObjectHideFlags: 0
@@ -39574,6 +39661,7 @@ GameObject:
   - component: {fileID: 1521761192}
   - component: {fileID: 1521761194}
   - component: {fileID: 1521761193}
+  - component: {fileID: 1521761195}
   m_Layer: 5
   m_Name: Text (TMP)
   m_TagString: Untagged
@@ -39700,6 +39788,20 @@ CanvasRenderer:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1521761191}
   m_CullTransparentMesh: 1
+--- !u!114 &1521761195
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1521761191}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 2cb605dcf95e9a4499d4e8ef2d4fea32, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::LocalizedText
+  en: Jigsaw Puzzle
+  tr: Yapboz
 --- !u!1 &1529251036
 GameObject:
   m_ObjectHideFlags: 0
@@ -57197,6 +57299,7 @@ GameObject:
   - component: {fileID: 2110055264}
   - component: {fileID: 2110055266}
   - component: {fileID: 2110055265}
+  - component: {fileID: 2110055267}
   m_Layer: 0
   m_Name: Label
   m_TagString: Untagged
@@ -57323,6 +57426,20 @@ CanvasRenderer:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 2110055263}
   m_CullTransparentMesh: 1
+--- !u!114 &2110055267
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2110055263}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 2cb605dcf95e9a4499d4e8ef2d4fea32, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::LocalizedText
+  en: Village Elder
+  tr: "K\xF6y \u0130htiyar\u0131"
 --- !u!114 &2113487552
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -63332,8 +63449,148 @@ PrefabInstance:
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
-    m_AddedComponents: []
+    m_AddedComponents:
+    - targetCorrespondingSourceObject: {fileID: 4154947364969760854, guid: cb0cb21f9adc5e348b535fcf96625f4f, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 3049210355570852465}
+    - targetCorrespondingSourceObject: {fileID: 391584872150431655, guid: cb0cb21f9adc5e348b535fcf96625f4f, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 3049210355570852463}
+    - targetCorrespondingSourceObject: {fileID: 5178740243266281073, guid: cb0cb21f9adc5e348b535fcf96625f4f, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 3049210355570852462}
+    - targetCorrespondingSourceObject: {fileID: 4601657685206965078, guid: cb0cb21f9adc5e348b535fcf96625f4f, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 3049210355570852464}
   m_SourcePrefab: {fileID: 100100000, guid: cb0cb21f9adc5e348b535fcf96625f4f, type: 3}
+--- !u!1 &3049210355570852458 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 5178740243266281073, guid: cb0cb21f9adc5e348b535fcf96625f4f, type: 3}
+  m_PrefabInstance: {fileID: 3049210355570852457}
+  m_PrefabAsset: {fileID: 0}
+--- !u!1 &3049210355570852459 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 391584872150431655, guid: cb0cb21f9adc5e348b535fcf96625f4f, type: 3}
+  m_PrefabInstance: {fileID: 3049210355570852457}
+  m_PrefabAsset: {fileID: 0}
+--- !u!1 &3049210355570852460 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 4601657685206965078, guid: cb0cb21f9adc5e348b535fcf96625f4f, type: 3}
+  m_PrefabInstance: {fileID: 3049210355570852457}
+  m_PrefabAsset: {fileID: 0}
+--- !u!1 &3049210355570852461 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 4154947364969760854, guid: cb0cb21f9adc5e348b535fcf96625f4f, type: 3}
+  m_PrefabInstance: {fileID: 3049210355570852457}
+  m_PrefabAsset: {fileID: 0}
+--- !u!114 &3049210355570852462
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 3049210355570852458}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 2cb605dcf95e9a4499d4e8ef2d4fea32, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::LocalizedText
+  en: "Story B - The Foreign Echo:\n\nYou arrived in Ashenveil from a dimension you
+    can no longer name. The crossing left you fractured - you exist between spaces,
+    hearing whispers no one else can. You don't know why Ashenveil pulled you here.
+    But every whisper carries the same name: Voss. A stranger in every world - which
+    makes you the only one who can see the system from outside.\n\nWhisper: \"You
+    are not from here. That is exactly why you matter.\"\n\nStats: SPD 90 \xB7 MANA
+    80 \xB7 ATK 55 \xB7 HP 40"
+  tr: "K\xF6ken B - Yabanc\u0131 Yank\u0131:\n\nArt\u0131k ad\u0131n\u0131 koyamad\u0131\u011F\u0131n
+    bir boyuttan Ashenveil'e geldin. Ge\xE7i\u015F seni par\xE7alad\u0131 \u2014
+    mek\xE2nlar aras\u0131nda var oluyorsun, ba\u015Fkas\u0131n\u0131n duyamad\u0131\u011F\u0131
+    f\u0131s\u0131lt\u0131lar\u0131 duyuyorsun. Ashenveil'in seni buraya neden \xE7ekti\u011Fini
+    bilmiyorsun. Ama her f\u0131s\u0131lt\u0131 ayn\u0131 ad\u0131 ta\u015F\u0131yor:
+    Voss. Her d\xFCnyada bir yabanc\u0131 \u2014 bu da seni sistemi d\u0131\u015Far\u0131dan
+    g\xF6rebilen tek ki\u015Fi yap\u0131yor.\n\nF\u0131s\u0131lt\u0131: \"Bural\u0131
+    de\u011Filsin. \u0130\u015Fte tam da bu y\xFCzden \xF6nemlisin.\"\n\n\u0130statistikler:
+    SPD 90 \xB7 MANA 80 \xB7 ATK 55 \xB7 HP 40"
+--- !u!114 &3049210355570852463
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 3049210355570852459}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 2cb605dcf95e9a4499d4e8ef2d4fea32, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::LocalizedText
+  en: "Story A - The Bound Archivist:\n\nYou were a keeper of records in Eyes of
+    Wisdom's archive - until a sealed contract file bore your name. Not as author.
+    As subject. Voss signed you into his system before you were born. You carry the
+    archive's knowledge and its deepest secret: the location of Voss's first contract.\n\nWhisper:
+    \"Every record has a keeper. Every keeper has a price.\"\n\nStats: MANA 90 \xB7
+    RP 85 \xB7 ATK 45 \xB7 HP 55"
+  tr: "K\xF6ken A - Ba\u011Fl\u0131 Ar\u015Fivci:\n\nEyes of Wisdom'\u0131n ar\u015Fivinde
+    bir kay\u0131t bek\xE7isiydin \u2014 ta ki m\xFCh\xFCrl\xFC bir s\xF6zle\u015Fme
+    dosyas\u0131 senin ad\u0131n\u0131 ta\u015F\u0131yana dek. Yazar olarak de\u011Fil.
+    Konu olarak. Voss seni do\u011Fmadan \xF6nce sistemine imzalad\u0131. Ar\u015Fivin
+    bilgisini ve en derin s\u0131rr\u0131n\u0131 ta\u015F\u0131yorsun: Voss'un ilk
+    s\xF6zle\u015Fmesinin yerini.\n\nF\u0131s\u0131lt\u0131: \"Her kayd\u0131n bir
+    bek\xE7isi vard\u0131r. Her bek\xE7inin bir bedeli.\"\n\n\u0130statistikler:
+    MANA 90 \xB7 RP 85 \xB7 ATK 45 \xB7 HP 55"
+--- !u!114 &3049210355570852464
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 3049210355570852460}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 2cb605dcf95e9a4499d4e8ef2d4fea32, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::LocalizedText
+  en: "Story C - The Sinned Guardian:\n\nYou were Ashenveil's protector - until you
+    made a deal with Voss to save the village from plague. The village survived.
+    Three families did not. You chose them. Shadow Garden recruited you not for your
+    strength - but for your guilt.\n\nWhisper: \"The ones you gave away - they are
+    still out there. Voss does not destroy. He collects.\" - Maren\n\nStats: HP 85
+    \xB7 ATK 80 \xB7 DEF 65 \xB7 MANA 35"
+  tr: "K\xF6ken C - G\xFCnahk\xE2r Muhaf\u0131z:\n\nAshenveil'in koruyucusuydun \u2014
+    ta ki k\xF6y\xFC vebadan kurtarmak i\xE7in Voss'la bir anla\u015Fma yapana dek.
+    K\xF6y hayatta kald\u0131. \xDC\xE7 aile kalmad\u0131. Onlar\u0131 sen se\xE7tin.
+    Shadow Garden seni g\xFCc\xFCn i\xE7in de\u011Fil \u2014 su\xE7lulu\u011Fun i\xE7in
+    toplad\u0131.\n\nF\u0131s\u0131lt\u0131: \"Verdi\u011Fin ki\u015Filer \u2014
+    h\xE2l\xE2 d\u0131\u015Far\u0131dalar. Voss yok etmez. Toplar.\" - Maren\n\n\u0130statistikler:
+    HP 85 \xB7 ATK 80 \xB7 DEF 65 \xB7 MANA 35"
+--- !u!114 &3049210355570852465
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 3049210355570852461}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 2cb605dcf95e9a4499d4e8ef2d4fea32, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::LocalizedText
+  en: "The world has no name, but it has rules. Once, the world listened to human
+    words and held them binding. After a long period known as the Great Silence,
+    a mysterious figure named Voss introduced a binding \"Contract System\" to shape
+    reality. But in this new order, every gain demands a hidden, soul-consuming price
+    paid in Axios energy. In Whispers of the Night, players navigate the foggy paths
+    of Ashenveil. At the start of the game, you must choose your origin, determining
+    how you perceive the whispers and how you will face Voss\u2019s inescapable system."
+  tr: "D\xFCnyan\u0131n bir ad\u0131 yok ama kurallar\u0131 var. Bir zamanlar d\xFCnya
+    insan s\xF6zlerini dinler ve onlar\u0131 ba\u011Flay\u0131c\u0131 tutard\u0131.
+    B\xFCy\xFCk Sessizlik olarak bilinen uzun bir d\xF6nemin ard\u0131ndan, Voss
+    ad\u0131nda gizemli bir fig\xFCr ger\xE7ekli\u011Fi \u015Fekillendirmek i\xE7in
+    ba\u011Flay\u0131c\u0131 bir \"S\xF6zle\u015Fme Sistemi\" getirdi. Ama bu yeni
+    d\xFCzende her kazan\xE7, Axios enerjisiyle \xF6denen gizli, ruh t\xFCketen bir
+    bedel ister. Whispers of the Night'ta oyuncular Ashenveil'in sisli yollar\u0131nda
+    ilerler. Oyunun ba\u015F\u0131nda k\xF6kenini se\xE7melisin; bu, f\u0131s\u0131lt\u0131lar\u0131
+    nas\u0131l alg\u0131lad\u0131\u011F\u0131n\u0131 ve Voss'un ka\xE7\u0131n\u0131lmaz
+    sistemiyle nas\u0131l y\xFCzle\u015Fece\u011Fini belirler."
 --- !u!1001 &3118180884494587116
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -63728,7 +63985,10 @@ PrefabInstance:
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
-    m_AddedComponents: []
+    m_AddedComponents:
+    - targetCorrespondingSourceObject: {fileID: 7059579235923308500, guid: bc2436bd8d9a7904dae27d699b586547, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 3520099691911388759}
   m_SourcePrefab: {fileID: 100100000, guid: bc2436bd8d9a7904dae27d699b586547, type: 3}
 --- !u!114 &3520099691911388755 stripped
 MonoBehaviour:
@@ -63741,6 +64001,11 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: f4688fdb7df04437aeb418b961361dc5, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Unity.TextMeshPro::TMPro.TextMeshProUGUI
+--- !u!1 &3520099691911388756 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 7059579235923308500, guid: bc2436bd8d9a7904dae27d699b586547, type: 3}
+  m_PrefabInstance: {fileID: 3520099691911388754}
+  m_PrefabAsset: {fileID: 0}
 --- !u!1 &3520099691911388757 stripped
 GameObject:
   m_CorrespondingSourceObject: {fileID: 9204122559813619063, guid: bc2436bd8d9a7904dae27d699b586547, type: 3}
@@ -63757,6 +64022,20 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: fe87c0e1cc204ed48ad3b37840f39efc, type: 3}
   m_Name: 
   m_EditorClassIdentifier: UnityEngine.UI::UnityEngine.UI.Image
+--- !u!114 &3520099691911388759
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 3520099691911388756}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 2cb605dcf95e9a4499d4e8ef2d4fea32, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::LocalizedText
+  en: Start Dialogue
+  tr: "Diyalo\u011Fu Ba\u015Flat"
 --- !u!1 &3647514261189030627 stripped
 GameObject:
   m_CorrespondingSourceObject: {fileID: 3801649541667121169, guid: 191b14ffbbd9fdc4094b2996db90ed6c, type: 3}

@@ -17,9 +17,16 @@ MonoBehaviour:
   speakerNameColor: {r: 1, g: 0.92156863, b: 0.015686275, a: 1}
   lines:
   - "Trade's moving again \u2014 the east farms are sending grain by week's end."
-  - "First sack's yours, on the house. A town remembers who saved its supper."
+  - First sack's yours, on the house. A town remembers who saved its supper.
+  speakerNameTR: Kasiyer
+  linesTR:
+  - "Ticaret yeniden hareketleniyor \u2014 do\u011Fu \xE7iftlikleri hafta sonuna
+    tah\u0131l g\xF6nderiyor."
+  - "\u0130lk \xE7uval senin, benden. Kasaba ak\u015Fam yeme\u011Fini kimin kurtard\u0131\u011F\u0131n\u0131
+    hat\u0131rlar."
   choices:
-  - choiceText: "Much appreciated."
+  - choiceText: Much appreciated.
+    choiceTextTR: "\xC7ok te\u015Fekk\xFCrler."
     nextNode: {fileID: 0}
     requiresItem: 0
     requiredItem: {fileID: 0}
@@ -30,10 +37,15 @@ MonoBehaviour:
     requiredCurrency: 0
     requiredCurrencyAmount: 0
     requiresFlag: 0
-    requiredFlag:
+    requiredFlag: 
     consumeItem: 0
     setFlag: 0
     flagToSet: 
+    affinityTarget: 
+    affinityDelta: 0
+    requiresAffinity: 0
+    affinityCharacter: 
+    requiredAffinity: 0
     giveReward: 0
     currencyRewards: []
     itemRewards: []
@@ -50,7 +62,9 @@ MonoBehaviour:
       m_Calls: []
   changeCameraOnEnter: 0
   cameraTargetTag: MainCamera
+  characterImage: {fileID: 0}
   backgroundImage: {fileID: 0}
   fadeToBlack: 0
   sceneContext: 8
+  flagsToSetOnExit: []
   isFinalNode: 1

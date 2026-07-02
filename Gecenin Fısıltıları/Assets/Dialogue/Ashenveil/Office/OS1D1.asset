@@ -19,8 +19,14 @@ MonoBehaviour:
   - How's that little project of yours coming along? People talk, you know.
   - Careful what you build in this town. Some things finish themselves once you start
     them.
+  speakerNameTR: Memur
+  linesTR:
+  - "O k\xFC\xE7\xFCk projen nas\u0131l gidiyor? \u0130nsanlar konu\u015Fuyor, biliyorsun."
+  - "Bu kasabada ne in\u015Fa etti\u011Fine dikkat et. Baz\u0131 \u015Feyler bir
+    kez ba\u015Flad\u0131n m\u0131 kendi kendini bitirir."
   choices:
   - choiceText: Good.
+    choiceTextTR: "\u0130yi."
     nextNode: {fileID: 0}
     requiresItem: 0
     requiredItem: {fileID: 0}
@@ -35,6 +41,11 @@ MonoBehaviour:
     consumeItem: 0
     setFlag: 0
     flagToSet: 
+    affinityTarget: 
+    affinityDelta: 0
+    requiresAffinity: 0
+    affinityCharacter: 
+    requiredAffinity: 0
     giveReward: 0
     currencyRewards: []
     itemRewards: []
@@ -42,6 +53,7 @@ MonoBehaviour:
     choiceColor: {r: 0, g: 0, b: 0, a: 0}
     isDisabledChoice: 0
   - choiceText: "I wasn\u2019t really interested."
+    choiceTextTR: "Pek ilgilenmemi\u015Ftim."
     nextNode: {fileID: 0}
     requiresItem: 0
     requiredItem: {fileID: 0}
@@ -56,6 +68,11 @@ MonoBehaviour:
     consumeItem: 0
     setFlag: 0
     flagToSet: 
+    affinityTarget: 
+    affinityDelta: 0
+    requiresAffinity: 0
+    affinityCharacter: 
+    requiredAffinity: 0
     giveReward: 0
     currencyRewards: []
     itemRewards: []

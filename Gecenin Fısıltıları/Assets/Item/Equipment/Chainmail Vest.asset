@@ -14,9 +14,13 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::EquipmentData
   itemID: 7
   itemName: Chainmail Vest
+  itemNameTR: "Zincir Z\u0131rh Yele\u011Fi"
   icon: {fileID: 137527636750445957, guid: 4167acb0d2e232146ac9b958a495e780, type: 3}
   description: Woven from interlocking steel rings, this vest scatters blows to reduce
     physical damage. Light, yet reassuring.
+  descriptionTR: "Birbirine kenetlenmi\u015F \xE7elik halkalardan \xF6r\xFClm\xFC\u015F
+    bu yelek, darbeleri da\u011F\u0131tarak fiziksel hasar\u0131 azalt\u0131r. A\u011F\u0131r
+    de\u011Fil ama g\xFCven vericidir."
   itemType: 3
   stackable: 0
   maxStack: 1
@@ -25,8 +29,10 @@ MonoBehaviour:
   onUse:
     m_PersistentCalls:
       m_Calls: []
+  questObjectiveOnUse: 
   readable: 0
   readText: 
+  readTextTR: 
   basePrice: 175
   rarity: 0
   slot: 1

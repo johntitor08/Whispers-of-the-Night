@@ -17,8 +17,12 @@ MonoBehaviour:
   speakerNameColor: {r: 1, g: 0.92156863, b: 0.015686275, a: 1}
   lines:
   - Let's go fishing together one day.
+  speakerNameTR: 
+  linesTR:
+  - "Bir g\xFCn birlikte bal\u0131\u011Fa gidelim."
   choices:
   - choiceText: Sure.
+    choiceTextTR: Olur.
     nextNode: {fileID: 11400000, guid: 1f6c8760bfe52a54da7c547a1496af2a, type: 2}
     requiresItem: 0
     requiredItem: {fileID: 0}
@@ -33,6 +37,11 @@ MonoBehaviour:
     consumeItem: 0
     setFlag: 0
     flagToSet: 
+    affinityTarget: 
+    affinityDelta: 0
+    requiresAffinity: 0
+    affinityCharacter: 
+    requiredAffinity: 0
     giveReward: 0
     currencyRewards: []
     itemRewards: []
@@ -40,6 +49,7 @@ MonoBehaviour:
     choiceColor: {r: 0, g: 0, b: 0, a: 0}
     isDisabledChoice: 0
   - choiceText: When?
+    choiceTextTR: Ne zaman?
     nextNode: {fileID: 11400000, guid: 1f6c8760bfe52a54da7c547a1496af2a, type: 2}
     requiresItem: 0
     requiredItem: {fileID: 0}
@@ -54,6 +64,11 @@ MonoBehaviour:
     consumeItem: 0
     setFlag: 0
     flagToSet: 
+    affinityTarget: 
+    affinityDelta: 0
+    requiresAffinity: 0
+    affinityCharacter: 
+    requiredAffinity: 0
     giveReward: 0
     currencyRewards: []
     itemRewards: []
@@ -70,7 +85,9 @@ MonoBehaviour:
       m_Calls: []
   changeCameraOnEnter: 0
   cameraTargetTag: MainCamera
+  characterImage: {fileID: 0}
   backgroundImage: {fileID: 0}
   fadeToBlack: 0
   sceneContext: 2
+  flagsToSetOnExit: []
   isFinalNode: 0

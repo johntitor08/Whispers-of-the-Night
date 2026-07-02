@@ -14,14 +14,22 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::ItemData
   itemID: item_corvin_document
   itemName: Corvin's Document
+  itemNameTR: Corvin'in Belgesi
   icon: {fileID: 21300000, guid: de17b5f9f9a9d3d44ba1abdd9e95f023, type: 3}
   description: An old sealed document bearing a signature, slightly water-stained.
+  descriptionTR: "\u0130mza ta\u015F\u0131yan, hafif\xE7e su lekeli, eski ve m\xFCh\xFCrl\xFC
+    bir belge."
   itemType: 2
   stackable: 0
   maxStack: 1
   useable: 0
+  consumeOnUse: 1
   onUse:
     m_PersistentCalls:
       m_Calls: []
+  questObjectiveOnUse: 
+  readable: 0
+  readText: 
+  readTextTR: 
   basePrice: 0
   rarity: 0

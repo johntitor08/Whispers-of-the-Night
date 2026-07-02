@@ -17,8 +17,12 @@ MonoBehaviour:
   speakerNameColor: {r: 1, g: 0.92156863, b: 0.015686275, a: 1}
   lines:
   - Let's have sex.
+  speakerNameTR: 
+  linesTR:
+  - "Sevi\u015Felim."
   choices:
   - choiceText: Oh.
+    choiceTextTR: Ah.
     nextNode: {fileID: 11400000, guid: 0e8ac59a3d0f8574da5fad1a30c07347, type: 2}
     requiresItem: 0
     requiredItem: {fileID: 0}
@@ -33,6 +37,11 @@ MonoBehaviour:
     consumeItem: 0
     setFlag: 0
     flagToSet: 
+    affinityTarget: 
+    affinityDelta: 0
+    requiresAffinity: 0
+    affinityCharacter: 
+    requiredAffinity: 0
     giveReward: 0
     currencyRewards: []
     itemRewards: []
@@ -40,6 +49,7 @@ MonoBehaviour:
     choiceColor: {r: 0, g: 0, b: 0, a: 0}
     isDisabledChoice: 0
   - choiceText: No.
+    choiceTextTR: "Hay\u0131r."
     nextNode: {fileID: 11400000, guid: 1f0bf712d9160a14bb66e4d52e92aacf, type: 2}
     requiresItem: 0
     requiredItem: {fileID: 0}
@@ -54,6 +64,11 @@ MonoBehaviour:
     consumeItem: 0
     setFlag: 0
     flagToSet: 
+    affinityTarget: 
+    affinityDelta: 0
+    requiresAffinity: 0
+    affinityCharacter: 
+    requiredAffinity: 0
     giveReward: 0
     currencyRewards: []
     itemRewards: []
@@ -70,7 +85,9 @@ MonoBehaviour:
       m_Calls: []
   changeCameraOnEnter: 0
   cameraTargetTag: MainCamera
+  characterImage: {fileID: 0}
   backgroundImage: {fileID: 0}
   fadeToBlack: 0
   sceneContext: 5
+  flagsToSetOnExit: []
   isFinalNode: 0

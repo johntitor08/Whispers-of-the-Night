@@ -18,8 +18,14 @@ MonoBehaviour:
   lines:
   - So. The empty farms brought you to my door. I wondered how long it would take.
   - The orcs are a hammer, {playerName}. Someone's holding the handle.
+  speakerNameTR: 
+  linesTR:
+  - "Demek. Bo\u015F \xE7iftlikler seni kap\u0131ma getirdi. Ne kadar s\xFCrece\u011Fini
+    merak ediyordum."
+  - "Orklar bir \xE7eki\xE7 {playerName}. Birileri sap\u0131n\u0131 tutuyor."
   choices:
   - choiceText: You know who.
+    choiceTextTR: "Kimin tuttu\u011Funu biliyorsun."
     nextNode: {fileID: 11400000, guid: b902849a6c9a4ca4b8bafdf50c1b98e1, type: 2}
     requiresItem: 0
     requiredItem: {fileID: 0}
@@ -46,6 +52,7 @@ MonoBehaviour:
     choiceColor: {r: 0, g: 0, b: 0, a: 1}
     isDisabledChoice: 0
   - choiceText: Tell me everything.
+    choiceTextTR: "Bana her \u015Feyi anlat."
     nextNode: {fileID: 11400000, guid: b902849a6c9a4ca4b8bafdf50c1b98e1, type: 2}
     requiresItem: 0
     requiredItem: {fileID: 0}

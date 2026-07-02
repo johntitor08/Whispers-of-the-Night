@@ -18,8 +18,14 @@ MonoBehaviour:
   lines:
   - You came to the ruins. Few do, these days.
   - The prayers don't carry the way they once did... but will you kneel with me anyway?
+  speakerNameTR: Rahibe
+  linesTR:
+  - "Harabelere geldin. Bu g\xFCnlerde \xE7ok az\u0131 geliyor."
+  - "Dualar eskisi gibi ta\u015F\u0131m\u0131yor... yine de benimle diz \xE7\xF6ker
+    misin?"
   choices:
   - choiceText: Sure.
+    choiceTextTR: Olur.
     nextNode: {fileID: 0}
     requiresItem: 0
     requiredItem: {fileID: 0}
@@ -34,6 +40,11 @@ MonoBehaviour:
     consumeItem: 0
     setFlag: 0
     flagToSet: 
+    affinityTarget: 
+    affinityDelta: 0
+    requiresAffinity: 0
+    affinityCharacter: 
+    requiredAffinity: 0
     giveReward: 0
     currencyRewards: []
     itemRewards: []
@@ -41,6 +52,7 @@ MonoBehaviour:
     choiceColor: {r: 0, g: 0, b: 0, a: 0}
     isDisabledChoice: 0
   - choiceText: I don't pray.
+    choiceTextTR: Ben dua etmem.
     nextNode: {fileID: 0}
     requiresItem: 0
     requiredItem: {fileID: 0}
@@ -55,6 +67,11 @@ MonoBehaviour:
     consumeItem: 0
     setFlag: 0
     flagToSet: 
+    affinityTarget: 
+    affinityDelta: 0
+    requiresAffinity: 0
+    affinityCharacter: 
+    requiredAffinity: 0
     giveReward: 0
     currencyRewards: []
     itemRewards: []

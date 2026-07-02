@@ -14,17 +14,24 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::EquipmentData
   itemID: 13
   itemName: Dragon Slayer
+  itemNameTR: Ejderha Katili
   icon: {fileID: -6108245197104754950, guid: f1b1519556adf57458b084dc826e52e3, type: 3}
-  description: An immense greatsword built to fell monsters. Few can lift it, and fewer survive its arc.
+  description: An immense greatsword built to fell monsters. Few can lift it, and
+    fewer survive its arc.
+  descriptionTR: "Canavarlar\u0131 devirmek i\xE7in yap\u0131lm\u0131\u015F devasa
+    bir pala. \xC7ok az\u0131 kald\u0131rabilir, \xE7ok az\u0131 hak eder."
   itemType: 3
   stackable: 0
   maxStack: 1
   useable: 1
+  consumeOnUse: 1
   onUse:
     m_PersistentCalls:
       m_Calls: []
+  questObjectiveOnUse: 
   readable: 0
   readText: 
+  readTextTR: 
   basePrice: 1500
   rarity: 3
   slot: 0

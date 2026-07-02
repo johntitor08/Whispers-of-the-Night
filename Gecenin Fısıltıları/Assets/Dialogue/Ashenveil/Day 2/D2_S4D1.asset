@@ -18,8 +18,14 @@ MonoBehaviour:
   lines:
   - "You went west. Don't lie \u2014 you've got the road's dust on you."
   - Maren told you to keep me out of it, didn't she? She always does that.
+  speakerNameTR: 
+  linesTR:
+  - "Bat\u0131ya gittin. Yalan s\xF6yleme \u2014 \xFCzerinde yolun tozu var."
+  - "Maren beni bu i\u015Ften uzak tutman\u0131 s\xF6yledi, de\u011Fil mi? Hep bunu
+    yapar."
   choices:
   - choiceText: It's dangerous.
+    choiceTextTR: Tehlikeli.
     nextNode: {fileID: 11400000, guid: e0cb1480ae2d4475bd5a7c7d47b150c6, type: 2}
     requiresItem: 0
     requiredItem: {fileID: 0}
@@ -46,6 +52,7 @@ MonoBehaviour:
     choiceColor: {r: 0, g: 0, b: 0, a: 1}
     isDisabledChoice: 0
   - choiceText: I wanted you safe.
+    choiceTextTR: "Seni g\xFCvende istedim."
     nextNode: {fileID: 11400000, guid: e0cb1480ae2d4475bd5a7c7d47b150c6, type: 2}
     requiresItem: 0
     requiredItem: {fileID: 0}

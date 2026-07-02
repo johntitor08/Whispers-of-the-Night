@@ -18,8 +18,15 @@ MonoBehaviour:
   lines:
   - Then stop being the town's hunter for one night. Be mine.
   - Come home with me. No contracts. No clauses. Just us, and a door that locks.
+  speakerNameTR: 
+  linesTR:
+  - "O halde bir gecelik kasaban\u0131n avc\u0131s\u0131 olmay\u0131 b\u0131rak.
+    Benim ol."
+  - "Benimle eve gel. S\xF6zle\u015Fme yok. Madde yok. Sadece biz, ve kilitlenen
+    bir kap\u0131."
   choices:
   - choiceText: Take me home.
+    choiceTextTR: "Beni eve g\xF6t\xFCr."
     nextNode: {fileID: 11400000, guid: 3c35bdd2318c45e180f48fd6531fdd1b, type: 2}
     requiresItem: 0
     requiredItem: {fileID: 0}
@@ -46,6 +53,7 @@ MonoBehaviour:
     choiceColor: {r: 0, g: 0, b: 0, a: 1}
     isDisabledChoice: 0
   - choiceText: Lead the way.
+    choiceTextTR: "Yol g\xF6ster."
     nextNode: {fileID: 11400000, guid: 3c35bdd2318c45e180f48fd6531fdd1b, type: 2}
     requiresItem: 0
     requiredItem: {fileID: 0}

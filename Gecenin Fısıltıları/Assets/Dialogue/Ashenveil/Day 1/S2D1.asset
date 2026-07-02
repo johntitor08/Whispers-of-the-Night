@@ -20,8 +20,18 @@ MonoBehaviour:
   - They also kidnap women from the villages and r*pe them.
   - "Our plan is to strike back. Come with us as a knight \u2014 I'll mark their
     strongholds on your map when we set out."
+  speakerNameTR: 
+  linesTR:
+  - "Orklar ayda bir iki kez k\xF6y\xFCm\xFCze bask\u0131n yap\u0131yor, karanl\u0131ktan
+    sald\u0131rarak."
+  - "Ayr\u0131ca k\xF6ylerden kad\u0131nlar\u0131 ka\xE7\u0131r\u0131p onlara tecav\xFCz
+    ediyorlar."
+  - "Plan\u0131m\u0131z kar\u015F\u0131 sald\u0131r\u0131ya ge\xE7mek. Bir \u015F\xF6valye
+    olarak bizimle gel \u2014 yola \xE7\u0131kt\u0131\u011F\u0131m\u0131zda kalelerini
+    haritana i\u015Faretlerim."
   choices:
   - choiceText: I will join.
+    choiceTextTR: "Kat\u0131l\u0131r\u0131m."
     nextNode: {fileID: 11400000, guid: 93b6a0af3fe7b0e41ade90a5066e7cce, type: 2}
     requiresItem: 0
     requiredItem: {fileID: 0}
@@ -38,6 +48,9 @@ MonoBehaviour:
     flagToSet: 
     affinityTarget: Serena
     affinityDelta: 5
+    requiresAffinity: 0
+    affinityCharacter: 
+    requiredAffinity: 0
     giveReward: 0
     currencyRewards: []
     itemRewards: []
@@ -45,6 +58,7 @@ MonoBehaviour:
     choiceColor: {r: 0, g: 0, b: 0, a: 1}
     isDisabledChoice: 0
   - choiceText: What will my earnings be?
+    choiceTextTR: "Kazanc\u0131m ne olacak?"
     nextNode: {fileID: 11400000, guid: dbfe0275afaf98c44b4a6d84d2719569, type: 2}
     requiresItem: 0
     requiredItem: {fileID: 0}
@@ -61,6 +75,9 @@ MonoBehaviour:
     flagToSet: 
     affinityTarget: 
     affinityDelta: 0
+    requiresAffinity: 0
+    affinityCharacter: 
+    requiredAffinity: 0
     giveReward: 0
     currencyRewards: []
     itemRewards: []

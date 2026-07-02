@@ -19,8 +19,15 @@ MonoBehaviour:
   - "His name is Voss. He doesn't destroy what he takes \u2014 he collects it."
   - People, mostly. Folded into contracts and shelved like ledgers that breathe.
   - The farmers aren't dead. They're inventory.
+  speakerNameTR: 
+  linesTR:
+  - "Ad\u0131 Voss. Ald\u0131\u011F\u0131n\u0131 yok etmez \u2014 toplar."
+  - "\xC7o\u011Funlukla insanlar\u0131. S\xF6zle\u015Fmelere katlanm\u0131\u015F
+    ve nefes alan defterler gibi raflanm\u0131\u015F."
+  - "\xC7ift\xE7iler \xF6l\xFC de\u011Fil. Onlar envanter."
   choices:
   - choiceText: Then we get them back.
+    choiceTextTR: "O halde onlar\u0131 geri al\u0131r\u0131z."
     nextNode: {fileID: 11400000, guid: 00b8da2cb0e94c67829d2c5c91454596, type: 2}
     requiresItem: 0
     requiredItem: {fileID: 0}
@@ -47,6 +54,7 @@ MonoBehaviour:
     choiceColor: {r: 0, g: 0, b: 0, a: 1}
     isDisabledChoice: 0
   - choiceText: Why hasn't anyone stopped him?
+    choiceTextTR: "Onu neden kimse durdurmad\u0131?"
     nextNode: {fileID: 11400000, guid: 00b8da2cb0e94c67829d2c5c91454596, type: 2}
     requiresItem: 0
     requiredItem: {fileID: 0}

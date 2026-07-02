@@ -23,8 +23,19 @@ MonoBehaviour:
   - "There are monster lairs near the town, and we're looking for a hunter. But Ashenveil
     keeps older secrets than monsters \u2014 you'll feel them soon enough."
   - Stay a while. I'd be glad if you joined us.
+  speakerNameTR: 
+  linesTR:
+  - "Merhaba {playerName}! Karanl\u0131k bast\u0131ktan sonra geldin \u2014 \xE7o\u011Fu
+    yolcu Ashenveil'i geceleri hi\xE7 bulamaz."
+  - "Ben Serena. Buras\u0131 benim kasabam. Sessiz, de\u011Fil mi? Buras\u0131 hep
+    sessizdir... herkesin ilk fark etti\u011Fi \u015Fey budur. Gerisi daha uzun s\xFCrer."
+  - "Kasaban\u0131n yak\u0131n\u0131nda canavar inleri var ve bir avc\u0131 ar\u0131yoruz.
+    Ama Ashenveil canavarlardan daha eski s\u0131rlar saklar \u2014 onlar\u0131 yak\u0131nda
+    hissedeceksin."
+  - "Bir s\xFCre kal. Bize kat\u0131l\u0131rsan sevinirim."
   choices:
   - choiceText: I'll stay.
+    choiceTextTR: "Kal\u0131r\u0131m."
     nextNode: {fileID: 11400000, guid: f3fd501290c1b0149a330d1eb6157b2c, type: 2}
     requiresItem: 0
     requiredItem: {fileID: 0}
@@ -41,6 +52,9 @@ MonoBehaviour:
     flagToSet: 
     affinityTarget: Serena
     affinityDelta: 10
+    requiresAffinity: 0
+    affinityCharacter: 
+    requiredAffinity: 0
     giveReward: 0
     currencyRewards: []
     itemRewards: []
@@ -48,6 +62,7 @@ MonoBehaviour:
     choiceColor: {r: 0, g: 0, b: 0, a: 1}
     isDisabledChoice: 0
   - choiceText: I can't stay.
+    choiceTextTR: Kalamam.
     nextNode: {fileID: 0}
     requiresItem: 0
     requiredItem: {fileID: 0}
@@ -64,6 +79,9 @@ MonoBehaviour:
     flagToSet: 
     affinityTarget: 
     affinityDelta: 0
+    requiresAffinity: 0
+    affinityCharacter: 
+    requiredAffinity: 0
     giveReward: 0
     currencyRewards: []
     itemRewards: []

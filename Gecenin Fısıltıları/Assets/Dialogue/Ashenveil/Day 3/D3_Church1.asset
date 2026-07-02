@@ -16,10 +16,18 @@ MonoBehaviour:
   speakerPortrait: {fileID: 0}
   speakerNameColor: {r: 1, g: 0.92156863, b: 0.015686275, a: 1}
   lines:
-  - "The founder wrote that a debt freely refused unmakes the one who wrote it."
-  - "Refuse him, {playerName}. Whatever he offers, refuse \u2014 and the light comes back on its own."
+  - The founder wrote that a debt freely refused unmakes the one who wrote it.
+  - "Refuse him, {playerName}. Whatever he offers, refuse \u2014 and the light comes
+    back on its own."
+  speakerNameTR: Rahibe
+  linesTR:
+  - "Kurucu yazm\u0131\u015F ki \xF6zg\xFCrce reddedilen bir bor\xE7, onu yazan\u0131
+    yok eder."
+  - "Onu reddet {playerName}. Ne teklif ederse etsin, reddet \u2014 ve \u0131\u015F\u0131k
+    kendili\u011Finden geri gelir."
   choices:
-  - choiceText: "I'll refuse him."
+  - choiceText: I'll refuse him.
+    choiceTextTR: "Onu reddedece\u011Fim."
     nextNode: {fileID: 0}
     requiresItem: 0
     requiredItem: {fileID: 0}
@@ -30,17 +38,23 @@ MonoBehaviour:
     requiredCurrency: 0
     requiredCurrencyAmount: 0
     requiresFlag: 0
-    requiredFlag:
+    requiredFlag: 
     consumeItem: 0
     setFlag: 1
     flagToSet: elder_truth_known
+    affinityTarget: 
+    affinityDelta: 0
+    requiresAffinity: 0
+    affinityCharacter: 
+    requiredAffinity: 0
     giveReward: 0
     currencyRewards: []
     itemRewards: []
     experienceReward: 0
     choiceColor: {r: 0, g: 0, b: 0, a: 1}
     isDisabledChoice: 0
-  - choiceText: "Pray for us."
+  - choiceText: Pray for us.
+    choiceTextTR: "Bizim i\xE7in dua et."
     nextNode: {fileID: 0}
     requiresItem: 0
     requiredItem: {fileID: 0}
@@ -51,10 +65,15 @@ MonoBehaviour:
     requiredCurrency: 0
     requiredCurrencyAmount: 0
     requiresFlag: 0
-    requiredFlag:
+    requiredFlag: 
     consumeItem: 0
     setFlag: 0
     flagToSet: 
+    affinityTarget: 
+    affinityDelta: 0
+    requiresAffinity: 0
+    affinityCharacter: 
+    requiredAffinity: 0
     giveReward: 0
     currencyRewards: []
     itemRewards: []
@@ -71,7 +90,9 @@ MonoBehaviour:
       m_Calls: []
   changeCameraOnEnter: 0
   cameraTargetTag: MainCamera
+  characterImage: {fileID: 0}
   backgroundImage: {fileID: 0}
   fadeToBlack: 0
   sceneContext: 12
+  flagsToSetOnExit: []
   isFinalNode: 1

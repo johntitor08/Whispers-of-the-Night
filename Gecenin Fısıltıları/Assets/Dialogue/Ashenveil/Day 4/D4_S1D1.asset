@@ -20,8 +20,16 @@ MonoBehaviour:
   - The whole town slept past dawn for the first time in a month. Even the roosters
     took the hint.
   - ...You're still listening for carts, aren't you? They're not coming, {playerName}.
+  speakerNameTR: 
+  linesTR:
+  - "Hen\xFCz k\u0131m\u0131ldama. \xDC\xE7 g\xFCnl\xFCk sava\u015F sana bir yava\u015F
+    sabah kazand\u0131rd\u0131."
+  - "B\xFCt\xFCn kasaba bir ayda ilk kez \u015Fafa\u011F\u0131 ge\xE7irdi. Horozlar
+    bile ipucunu ald\u0131."
+  - "...H\xE2l\xE2 arabalar\u0131 dinliyorsun, de\u011Fil mi? Gelmiyorlar {playerName}."
   choices:
   - choiceText: Old habits.
+    choiceTextTR: "Eski al\u0131\u015Fkanl\u0131klar."
     nextNode: {fileID: 11400000, guid: bbfc1fbb0a674a7b83e082f39791d10f, type: 2}
     requiresItem: 0
     requiredItem: {fileID: 0}
@@ -48,6 +56,7 @@ MonoBehaviour:
     choiceColor: {r: 0, g: 0, b: 0, a: 1}
     isDisabledChoice: 0
   - choiceText: I can't help it.
+    choiceTextTR: "Elimde de\u011Fil."
     nextNode: {fileID: 11400000, guid: bbfc1fbb0a674a7b83e082f39791d10f, type: 2}
     requiresItem: 0
     requiredItem: {fileID: 0}

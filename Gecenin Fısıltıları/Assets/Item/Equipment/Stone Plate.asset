@@ -14,17 +14,24 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::EquipmentData
   itemID: 9
   itemName: Stone Plate
+  itemNameTR: "Ta\u015F Z\u0131rh"
   icon: {fileID: -69227483845238846, guid: e375666ae8328104f8a4449ec4c084a7, type: 3}
-  description: Dense stone slabs lashed to a harness. Heavy as guilt, but little gets through it.
+  description: Dense stone slabs lashed to a harness. Heavy as guilt, but little
+    gets through it.
+  descriptionTR: "Bir ko\u015Fuma ba\u011Flanm\u0131\u015F yo\u011Fun ta\u015F levhalar.
+    Su\xE7luluk kadar a\u011F\u0131r, ama \xE7ok az\u0131 i\xE7inden ge\xE7er."
   itemType: 3
   stackable: 0
   maxStack: 1
   useable: 1
+  consumeOnUse: 1
   onUse:
     m_PersistentCalls:
       m_Calls: []
+  questObjectiveOnUse: 
   readable: 0
   readText: 
+  readTextTR: 
   basePrice: 250
   rarity: 0
   slot: 1

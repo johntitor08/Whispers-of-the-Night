@@ -20,8 +20,15 @@ MonoBehaviour:
     lamp.
   - They come from the old well. Everyone else sleeps through it... I can't anymore.
   - Would you look into it? I'll keep the square lit for you.
+  speakerNameTR: Fenerci Mirel
+  linesTR:
+  - "Sen de duyuyorsun, de\u011Fil mi? F\u0131s\u0131lt\u0131lar\u0131. Son feneri
+    yakt\u0131\u011F\u0131mda ba\u015Fl\u0131yorlar."
+  - "Eski kuyudan geliyorlar. Herkes uykusunda duymuyor... ben art\u0131k duyam\u0131yorum."
+  - "Bir bakar m\u0131s\u0131n? Meydan\u0131 senin i\xE7in ayd\u0131nl\u0131k tutar\u0131m."
   choices:
   - choiceText: I'll see what's down there.
+    choiceTextTR: "A\u015Fa\u011F\u0131da ne var bakar\u0131m."
     nextNode: {fileID: 0}
     requiresItem: 0
     requiredItem: {fileID: 0}
@@ -36,6 +43,11 @@ MonoBehaviour:
     consumeItem: 0
     setFlag: 1
     flagToSet: night_whispers_start
+    affinityTarget: 
+    affinityDelta: 0
+    requiresAffinity: 0
+    affinityCharacter: 
+    requiredAffinity: 0
     giveReward: 0
     currencyRewards: []
     itemRewards: []
@@ -43,6 +55,7 @@ MonoBehaviour:
     choiceColor: {r: 0, g: 0, b: 0, a: 1}
     isDisabledChoice: 0
   - choiceText: Some whispers are best left alone.
+    choiceTextTR: "Baz\u0131 f\u0131s\u0131lt\u0131lara dokunmamak en iyisi."
     nextNode: {fileID: 0}
     requiresItem: 0
     requiredItem: {fileID: 0}
@@ -57,6 +70,11 @@ MonoBehaviour:
     consumeItem: 0
     setFlag: 0
     flagToSet: 
+    affinityTarget: 
+    affinityDelta: 0
+    requiresAffinity: 0
+    affinityCharacter: 
+    requiredAffinity: 0
     giveReward: 0
     currencyRewards: []
     itemRewards: []
@@ -71,10 +89,11 @@ MonoBehaviour:
   onExit:
     m_PersistentCalls:
       m_Calls: []
-  flagsToSetOnExit: []
   changeCameraOnEnter: 0
   cameraTargetTag: MainCamera
+  characterImage: {fileID: 0}
   backgroundImage: {fileID: 0}
   fadeToBlack: 0
   sceneContext: 0
+  flagsToSetOnExit: []
   isFinalNode: 0

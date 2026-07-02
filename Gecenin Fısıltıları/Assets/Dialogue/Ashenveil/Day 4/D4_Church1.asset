@@ -16,10 +16,21 @@ MonoBehaviour:
   speakerPortrait: {fileID: 0}
   speakerNameColor: {r: 1, g: 0.92156863, b: 0.015686275, a: 1}
   lines:
-  - "The founder's texts have a page I never dared read aloud. Eulogy wrote of a 'Court that buys what death won't take.'"
-  - "I thought it was scripture. Now I think it was a warning. Pray with me \u2014 for the days still coming."
+  - The founder's texts have a page I never dared read aloud. Eulogy wrote of a 'Court
+    that buys what death won't take.'
+  - "I thought it was scripture. Now I think it was a warning. Pray with me \u2014
+    for the days still coming."
+  speakerNameTR: Rahibe
+  linesTR:
+  - "Kurucunun metinlerinde asla y\xFCksek sesle okumaya cesaret edemedi\u011Fim
+    bir sayfa var. Eulogy '\xF6l\xFCm\xFCn almad\u0131\u011F\u0131n\u0131 sat\u0131n
+    alan bir Saray'dan yazm\u0131\u015F."
+  - "Kutsal metin sanm\u0131\u015Ft\u0131m. \u015Eimdi bir uyar\u0131 oldu\u011Funu
+    d\xFC\u015F\xFCn\xFCyorum. Benimle dua et \u2014 h\xE2l\xE2 gelecek g\xFCnler
+    i\xE7in."
   choices:
-  - choiceText: "Let's pray."
+  - choiceText: Let's pray.
+    choiceTextTR: Dua edelim.
     nextNode: {fileID: 0}
     requiresItem: 0
     requiredItem: {fileID: 0}
@@ -30,17 +41,23 @@ MonoBehaviour:
     requiredCurrency: 0
     requiredCurrencyAmount: 0
     requiresFlag: 0
-    requiredFlag:
+    requiredFlag: 
     consumeItem: 0
     setFlag: 1
     flagToSet: eulogy_secret_known
+    affinityTarget: 
+    affinityDelta: 0
+    requiresAffinity: 0
+    affinityCharacter: 
+    requiredAffinity: 0
     giveReward: 0
     currencyRewards: []
     itemRewards: []
     experienceReward: 0
     choiceColor: {r: 0, g: 0, b: 0, a: 1}
     isDisabledChoice: 0
-  - choiceText: "Another time."
+  - choiceText: Another time.
+    choiceTextTR: "Ba\u015Fka zaman."
     nextNode: {fileID: 0}
     requiresItem: 0
     requiredItem: {fileID: 0}
@@ -51,10 +68,15 @@ MonoBehaviour:
     requiredCurrency: 0
     requiredCurrencyAmount: 0
     requiresFlag: 0
-    requiredFlag:
+    requiredFlag: 
     consumeItem: 0
     setFlag: 0
     flagToSet: 
+    affinityTarget: 
+    affinityDelta: 0
+    requiresAffinity: 0
+    affinityCharacter: 
+    requiredAffinity: 0
     giveReward: 0
     currencyRewards: []
     itemRewards: []
@@ -71,7 +93,9 @@ MonoBehaviour:
       m_Calls: []
   changeCameraOnEnter: 0
   cameraTargetTag: MainCamera
+  characterImage: {fileID: 0}
   backgroundImage: {fileID: 0}
   fadeToBlack: 0
   sceneContext: 12
+  flagsToSetOnExit: []
   isFinalNode: 1

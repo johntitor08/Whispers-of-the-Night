@@ -14,16 +14,21 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::ItemData
   itemID: history_of_ashenveil_book
   itemName: Ash and Veil
+  itemNameTR: "K\xFCl ve Perde"
   icon: {fileID: 21300000, guid: 66ed42fbab86b734391ca1746558f77f, type: 3}
   description: 'First Book: Ash and Veil. The world, the Great Silence, Voss''s origin,
     and the founding of Ashenveil.'
+  descriptionTR: "\u0130lk Kitap: K\xFCl ve Perde. D\xFCnya, B\xFCy\xFCk Sessizlik,
+    Voss'un k\xF6keni ve Ashenveil'in kurulu\u015Fu."
   itemType: 1
   stackable: 1
   maxStack: 99
   useable: 0
+  consumeOnUse: 1
   onUse:
     m_PersistentCalls:
       m_Calls: []
+  questObjectiveOnUse: 
   readable: 1
   readText: "HISTORY OF ASHENVEIL\nFirst Book: Ash and Veil\n\nThe World \xB7 The
     Great Silence \xB7 Voss \xB7 The Village \xB7 The Old Legends\nThe Beginning
@@ -211,5 +216,225 @@ MonoBehaviour:
     have choices. But before your choices, someone else made a choice. That is your
     drama.\n\n\u2014 The End \u2014\nHistory of Ashenveil \xB7 First Book: Ash and
     Veil\n\nSecond Book: Garden of Shadows \u2014 where the surface is peeled away.\n"
+  readTextTR: "ASHENVEIL TAR\u0130H\u0130\nBirinci Kitap: K\xFCl ve Perde\n\nD\xFCnya
+    \xB7 B\xFCy\xFCk Sessizlik \xB7 Voss \xB7 K\xF6y \xB7 Eski Efsaneler\nAshenveil'de
+    Son Bulacak Her \u015Eeyin Ba\u015Flang\u0131c\u0131\n\n\xD6NS\xD6Z\nBuradan
+    ba\u015Fla. Bu ilk kitap \u2014 \u015Feylerin y\xFCzeyi. Dikkatle oku, \xE7\xFCnk\xFC
+    anlad\u0131\u011F\u0131n\u0131 sand\u0131\u011F\u0131n her \u015Fey sonra senden
+    al\u0131nacak.\n\u2014 Eulogy \u2014 Son S\xF6zlerin Bek\xE7isi\n\nD\xFCnyan\u0131n
+    bir ad\u0131 yok. Hi\xE7 olmad\u0131. \u0130nsanlar ya\u015Fad\u0131klar\u0131
+    yerden s\xF6z eder \u2014 \u015Fehir, k\xF6y, orman, da\u011F. Bir harita var,
+    ama onu kim \xE7izdi, ne zaman \xE7izdi, kimse bilmiyor. Haritadaki baz\u0131
+    isimler silinmi\u015F, \xFCzerlerine ba\u015Fka isimler yaz\u0131lm\u0131\u015F.
+    Bu, bir kereden fazla olmu\u015F.\n\nBu kitap bor\xE7lar hakk\u0131nda. G\xF6rebildiklerin
+    \u2014 ve g\xF6remediklerin.\n\nBirinci B\xF6l\xFCm\n\xD6NCEK\u0130 D\xDCNYA\nS\xF6zc\xFCkler
+    H\xE2l\xE2 Ba\u011Flarken \xB7 Dinleyen Toprak\n\nI.I \u2014 S\xF6z Ucuzlamadan
+    \xD6nce\nS\xF6z vermek, d\xFCnyaya bir \u015Fey b\u0131rakmakt\u0131r. D\xFCnya
+    onu tutar. Sen unutsan bile.\n\u2014 eski bir ta\u015F yaz\u0131t \u2014 \xE7evirisi
+    tart\u0131\u015Fmal\u0131\n\nBilinen en eski \u015Fey \u015Fudur: bir zamanlar
+    s\xF6zc\xFCkler ba\u011Flay\u0131c\u0131yd\u0131. Yaln\u0131zca insanlar aras\u0131nda
+    de\u011Fil \u2014 d\xFCnya da dinlerdi. Biri \"d\xF6nece\u011Fim\" der ve d\xF6nmezse,
+    bir \u015Fey de\u011Fi\u015Firdi. K\xFC\xE7\xFCk \u015Feyler. Hava, toprak, uyku.
+    D\xFCnya unutmazd\u0131.\n\nBu \xE7a\u011F ne kadar s\xFCrd\xFC? Anlat\u0131lar
+    farkl\u0131. Kimi metinler \"hep \xF6yleydi\" der. Kimi \"sonradan \xF6\u011Frendik\"
+    der. \u0130kisi de do\u011Fru olabilir.\n\nO \xE7a\u011Fda bir s\xF6z\xFCn a\u011F\u0131rl\u0131\u011F\u0131
+    vard\u0131. \u0130nsanlar, bir t\xFCccar\u0131n sikkeyi tartt\u0131\u011F\u0131
+    gibi, s\xF6ylemeden \xF6nce s\xF6zlerini tartard\u0131. Bir yemin, bir ses de\u011Fildi
+    \u2014 d\xFCnyaya b\u0131rakt\u0131\u011F\u0131n bir nesneydi ve bir daha asla
+    geri alamazd\u0131n.\n\nI.II \u2014 B\xFCy\xFCk Sessizlik\nBir noktada d\xFCnya
+    dinlemeyi b\u0131rakt\u0131. Ya da insanlar konu\u015Fmay\u0131 b\u0131rakt\u0131
+    \u2014 ikisi ayn\u0131 anda oldu ve hangisi \xF6nce oldu, kimse s\xF6yleyemez.\n\nBir
+    s\xF6z verildi\u011Finde art\u0131k hi\xE7bir \u015Fey de\u011Fi\u015Fmiyordu.
+    \u0130nsanlar rahatlad\u0131. S\xF6z vermek ucuzlad\u0131. Yeminler kolayla\u015Ft\u0131,
+    y\xFCk\xFCml\xFCl\xFCkler inceldi. Ticaret b\xFCy\xFCd\xFC. \u015Eehirler b\xFCy\xFCd\xFC.
+    Herkes \xE7ok mutluydu.\n\nKimse fark etmedi: d\xFCnya h\xE2l\xE2 tutuyordu.
+    Yaln\u0131zca art\u0131k sessizce tutuyordu. Birikiyordu.\n\nBu \xE7a\u011F\u0131n
+    kay\u0131tlarda bir ad\u0131 var \u2014 B\xFCy\xFCk Sessizlik. Ya\u015Fayan hi\xE7
+    kimse bu terimi kullanm\u0131yor. Ama belirli bir defterin son sayfas\u0131nda,
+    \xE7ok k\xFC\xE7\xFCk harflerle yaz\u0131l\u0131.\n\n\u0130kinci B\xF6l\xFCm\n\u0130LK
+    ALACAKLI\nA\xE7\u0131k Elli Olan \xB7 \u0130lk S\xF6zle\u015Fme\n\nII.I \u2014
+    Biri Fark Etti\nHer borcun bir sahibi vard\u0131r. D\xFCnyaya yaln\u0131zca sahibinin
+    kim oldu\u011Fu s\xF6ylenmemi\u015Fti. Ta ki biri s\xF6yleyene dek.\n\u2014 Ar\u015Fivler
+    \u2014 kenar notu\n\nBiri fark etti. Kim? Ad de\u011Fi\u015Fiyor \u2014 metinden
+    metine, k\xF6yden k\xF6ye. Kimi yerde ona A\xE7\u0131k El derler. Kimi yerde
+    yaln\u0131zca \"O.\" Birka\xE7 \xE7ok eski metinde bir ad ge\xE7er, ama harfler
+    tan\u0131d\u0131k de\u011Fildir.\n\nFark eden \u015Funu anlad\u0131: d\xFCnya
+    s\xF6zleri tutuyorsa ve insanlar s\xF6zlerini tutmuyorsa, o biriken bor\xE7lar\u0131n
+    bir sahibi olabilir. Alacakl\u0131 olmak i\xE7in tek yapman gereken hak iddia
+    etmekti.\n\n\u0130lk s\xF6zle\u015Fme o zaman yaz\u0131ld\u0131. M\xFCrekkep
+    \xF6zeldi \u2014 d\xFCnyan\u0131n tan\u0131yabilece\u011Fi bir m\xFCrekkep. \u0130mzalayan
+    tam olarak ne verdi\u011Fini bilmiyordu. Ama imzalad\u0131. Ve d\xFCnya kabul
+    etti.\n\nII.II \u2014 A\xE7\u0131k El Masal\u0131\nB\xF6lgenin en yayg\u0131n
+    masal\u0131. Anlat\u0131mlar farkl\u0131, ama \xF6z\xFC ayn\u0131:\n\nBir adam
+    ormanda kaybolur. G\xFCnlerce y\xFCr\xFCr ve \xE7\u0131k\u0131\u015F bulamaz.
+    A\xE7l\u0131k, bitkinlik, umutsuzluk. Sonunda bir yabanc\u0131yla kar\u015F\u0131la\u015F\u0131r
+    \u2014 elleri hep a\xE7\u0131k, asla yumruk olmayan. Yabanc\u0131 onu ormandan
+    \xE7\u0131kar\u0131r. Kar\u015F\u0131l\u0131\u011F\u0131nda bir \u015Fey ister.\n\nAdam,
+    \"ne istersen ver\" der. Yabanc\u0131 g\xFCl\xFCmser. \"S\xF6yledi\u011Fini tut,\"
+    der. Yaln\u0131zca bunu.\n\nAdam evine d\xF6ner. Mutlu. S\xF6z verdi\u011Fini
+    neredeyse unutur. Sonra yabanc\u0131 kap\u0131s\u0131na gelir. Ve adam o g\xFCn
+    s\xF6yledi\u011Fi her \u015Feyi tutmak zorundad\u0131r \u2014 her yemini, her
+    \"yapaca\u011F\u0131m\"\u0131, her \"gidece\u011Fim\"i.\n\nBurada hik\xE2ye ikiye
+    ayr\u0131l\u0131r. Kimi anlat\u0131mda adam ba\u015Far\u0131r \u2014 d\xFCr\xFCst
+    bir adamd\u0131r, zaten dedi\u011Fini yapmaya niyetliydi. Kimi anlat\u0131mda
+    adam \xE7\xF6ker \u2014 s\xF6ylediklerinin t\xFCm\xFCn\xFC tutamaz ve par\xE7a
+    par\xE7a kaybeder.\n\nA\xE7\u0131k el bir tuzak de\u011Fildir. A\xE7\u0131k el
+    bir aynad\u0131r \u2014 sana ne s\xF6yledi\u011Fini g\xF6sterir.\n\u2014 masal\u0131n
+    en eski anlat\u0131m\u0131n\u0131n sonu\n\n\xDC\xE7\xFCnc\xFC B\xF6l\xFCm\nVOSS\nT\xFCccar
+    \xB7 Sistem \xB7 Ne Toplad\u0131\u011F\u0131\n\nIII.I \u2014 \u0130nsan m\u0131yd\u0131?\nMuhtemelen
+    evet. Ba\u015Flang\u0131\xE7ta.\n\nEn eski anlat\u0131lar Voss'u s\u0131radan
+    bir t\xFCccar olarak betimler. K\xFC\xE7\xFCk bir kasabadan, s\u0131radan bir
+    aileden. Zekiydi \u2014 say\u0131lar\u0131 iyi g\xF6r\xFCr, insanlar\u0131 iyi
+    okurdu. \xD6d\xFCn\xE7 verir, tahsil ederdi. Normal bir hayat.\n\nSonra bir \u015Fey
+    oldu. Ne oldu\u011Fu belli de\u011Fil. Kimi kaynak \"b\xFCy\xFCk bir kay\u0131p\"
+    der \u2014 aile, bir a\u015Fk, para. Kimi \"b\xFCy\xFCk bir ke\u015Fif\" der.
+    Belki ikisi ayn\u0131 \u015Feydi.\n\nVoss d\xFCnyay\u0131 ke\u015Ffetti. Biriken
+    bor\xE7lar\u0131, tutulan s\xF6zleri, beklenen y\xFCk\xFCml\xFCl\xFCkleri. Ve
+    toplanan t\xFCm o a\u011F\u0131rl\u0131kta bir \u015Fey g\xF6rd\xFC: bir bo\u015Fluk.
+    Doldurulabilecek bir bo\u015Fluk.\n\n\u0130lk s\xF6zle\u015Fmesini imzalad\u0131\u011F\u0131
+    g\xFCn, Voss'tan geriye \xE7ok az \u015Fey kalm\u0131\u015Ft\u0131. Ama o g\xFCn
+    \xF6yle \xE7ok \u015Fey kazand\u0131 ki fark etmedi. Ya da fark etti ve umursamad\u0131.\n\nIII.II
+    \u2014 S\xF6zle\u015Fme Sistemi Nas\u0131l \u0130\u015Fler\nVoss'un s\xF6zle\u015Fmeleri
+    s\u0131radan s\xF6zle\u015Fmeler de\u011Fildir. K\xE2\u011F\u0131t, m\xFCrekkep,
+    m\xFCh\xFCr \u2014 bunlar yaln\u0131zca sembol. As\u0131l ba\u011Flayan \u015Fey
+    s\xF6zd\xFCr. D\xFCnyan\u0131n i\u015Fitti\u011Fi s\xF6z.\n\nBir insan Voss'la
+    anla\u015F\u0131p imzalad\u0131\u011F\u0131nda, s\xF6z d\xFCnyaya yaz\u0131l\u0131r.
+    Voss buna \"kay\u0131t\" der \u2014 sanki d\xFCnya bir defter tutuyor ve her
+    imza ona i\u015Fleniyormu\u015F gibi.\n\n\xDC\xE7 t\xFCr s\xF6zle\u015Fme vard\u0131r:\n\nMaddi
+    S\xF6zle\u015Fme \u2014 para, nesne, toprak. En basit t\xFCr. Voss bunlar\u0131
+    nadiren ister; maddi \u015Feyler ona yarars\u0131zd\u0131r.\n\nSoyut S\xF6zle\u015Fme
+    \u2014 zaman, yetenek, bir an\u0131, bir ili\u015Fki. Voss'un en s\u0131k istedi\u011Fi
+    t\xFCr. \u0130mzalayanlar ne verdiklerini nadiren tam anlar.\n\nVarolu\u015Fsal
+    S\xF6zle\u015Fme \u2014 kimlik, bir ad, varolu\u015Fun kendisi. Voss bunlar\u0131
+    \xE7ok nadiren ister. En tehlikelileridir \u2014 iki taraf i\xE7in de.\n\nBir
+    s\xF6zle\u015Fme iptal edilebilir mi? Evet \u2014 ama iptal maddesi her biri
+    i\xE7in farkl\u0131d\u0131r. Voss bunu bilerek yapar. Tek, genel bir iptal y\xF6ntemi
+    sistemi \xE7\xF6kertirdi.\n\nIII.III \u2014 Voss Ne \u0130ster?\nVoss maddi hi\xE7bir
+    \u015Fey istemez \u2014 servet, g\xFC\xE7, toprak, bunlar\u0131 \xE7oktan a\u015Ft\u0131.
+    Korku da de\u011Fil; insanlar\u0131n korkusu onu e\u011Flendirmez, yaln\u0131zca
+    i\u015Fini zorla\u015Ft\u0131r\u0131r.\n\nEn yak\u0131n cevap \u015Fudur: Voss
+    toplar. Ne toplad\u0131\u011F\u0131 tam olarak belli de\u011Fil. Ama defterdeki
+    isimler, verilen \u015Feyler, imzalanan s\xF6zc\xFCkler \u2014 hepsi bir yere
+    gider. Bir birikime.\n\n\u0130nsanlar biriktirir, dedi Voss bir keresinde. Para.
+    Toprak. An\u0131. Ben de biriktiririm. Yaln\u0131zca benimki farkl\u0131.\n\u2014
+    Voss\n\nIII.IV \u2014 Voss'un Zay\u0131fl\u0131\u011F\u0131\nVoss'un korktu\u011Fu
+    tek \u015Fey iptaldir. Bir s\xF6zle\u015Fme ge\xE7ersiz olursa, ondan ald\u0131\u011F\u0131
+    \u015Fey geri d\xF6ner. Yaln\u0131zca o tek s\xF6zle\u015Fme i\xE7in \u2014 ama
+    Voss i\xE7in bu bile y\u0131k\u0131c\u0131d\u0131r.\n\nDaha derin bir zay\u0131fl\u0131k
+    vard\u0131r, hi\xE7bir kay\u0131tta a\xE7\u0131k\xE7a s\xF6ylenmeyen: Voss'un
+    kendi s\xF6zle\u015Fmesi vard\u0131r. \u0130lk s\xF6zle\u015Fme. \u0130mzalad\u0131\u011F\u0131
+    g\xFCn ne verdi\u011Fi ve ne ald\u0131\u011F\u0131 bilinmiyor. Ama o s\xF6zle\u015Fme
+    h\xE2l\xE2 etkin. Ve birinin onu iptal etmesinden korkuyor.\n\nBu kitap o soruyu
+    yan\u0131tlamaz. Onu yaln\u0131zca kayda ge\xE7irir, hat\u0131rlayas\u0131n diye.\n\nD\xF6rd\xFCnc\xFC
+    B\xF6l\xFCm\nASHENVEIL\nK\xF6y \xB7 Maren \xB7 Corvin \xB7 Y\u0131k\u0131k Kilise\n\nIV.I
+    \u2014 Kurulu\u015F\nK\xFCl\xFCn \xFCst\xFCne k\xFCl serilir. K\xFCl\xFCn alt\u0131nda
+    ne yatt\u0131\u011F\u0131 sorulmaz.\n\u2014 Ashenveil'in kurulu\u015F \xF6yk\xFCs\xFCn\xFCn
+    son sat\u0131r\u0131\n\nAshenveil kurulmad\u0131 \u2014 olu\u015Ftu. Bir grup
+    insan bir k\u0131\u015F\u0131 ge\xE7irmek i\xE7in bir vadide kamp kurdu. Kamp
+    kald\u0131. \xC7ad\u0131rlar eve d\xF6n\xFC\u015Ft\xFC. Evler soka\u011Fa d\xF6n\xFC\u015Ft\xFC.
+    Ad sonradan geldi.\n\nAd nereden geliyor? \"Ashen\" \u2014 k\xFCl. \"Veil\" \u2014
+    bir \xF6rt\xFC, bir perde. \u0130ki a\xE7\u0131klama var. \u0130lki: kurulu\u015F
+    k\u0131\u015F\u0131nda b\xFCy\xFCk bir yang\u0131n \xE7\u0131kt\u0131 ve k\xF6y
+    k\xFCl\xFCn \xFCst\xFCne kuruldu. \u0130kincisi: k\xF6y ge\xE7mi\u015Fini \xF6rterek
+    ya\u015Far \u2014 her ku\u015Fak, bir \xF6ncekinin yapt\u0131\u011F\u0131n\u0131
+    perdeleyerek devam eder.\n\nK\xF6yde bir ki\u015Fi ikinci a\xE7\u0131klaman\u0131n
+    do\u011Fru oldu\u011Funu biliyor. Kimseye s\xF6ylemiyor.\n\nIV.II \u2014 Maren
+    ve K\u0131rk Y\u0131l\nK\u0131rk y\u0131l \xF6nce Ashenveil farkl\u0131 bir k\xF6yd\xFC.
+    Daha b\xFCy\xFCk, daha g\xFCr\xFClt\xFCl\xFC, daha canl\u0131. Bir pazar vard\u0131
+    \u2014 yaln\u0131zca k\xF6y i\xE7in de\u011Fil, \xE7evredeki k\xF6yler i\xE7in
+    de. Bir kilise vard\u0131 \u2014 \u015Fimdi y\u0131k\u0131k.\n\nO y\u0131l Voss
+    geldi. \u0130lk ziyareti.\n\nMaren gen\xE7 bir kad\u0131nd\u0131. Evli, merakl\u0131.
+    Voss'un tezg\xE2h\u0131na yakla\u015Ft\u0131. Konu\u015Ftular. Voss bir \u015Fey
+    teklif etti \u2014 neyi, Maren hi\xE7 s\xF6ylemez. \u0130mzalad\u0131.\n\nSabah
+    oldu\u011Funda Maren'in kocas\u0131 yoktu. Kom\u015Fu aile yoktu. \xDC\xE7 \xE7ocuk
+    yoktu. Kimse onlar\u0131 hat\u0131rlam\u0131yordu \u2014 yaln\u0131zca Maren
+    hat\u0131rl\u0131yordu. Ve Maren onlar\u0131 geri istiyordu.\n\nVoss, \"Bu s\xF6zle\u015Fmenin
+    par\xE7as\u0131 de\u011Fildi,\" dedi. Maren ona inanmad\u0131. Ama kan\u0131tlayamad\u0131.\n\nO
+    g\xFCnden beri Maren k\xF6yde kald\u0131. Bekliyor. Voss her \xFC\xE7 y\u0131lda
+    bir gelir. Her seferinde Maren onu izler. Bir a\xE7\u0131k ar\u0131yor \u2014
+    iptal etmenin bir yolunu.\n\nHen\xFCz bulamad\u0131.\n\nIV.III \u2014 Corvin
+    ve Eski Bor\xE7\nCorvin Ashenveil'de do\u011Fdu. Babas\u0131 k\xF6y\xFCn ihtiyar\u0131yd\u0131,
+    ondan \xF6nce de dedesi. Makam se\xE7imle de\u011Fil, gelenekle geliyordu \u2014
+    ve Corvin buna al\u0131\u015Fm\u0131\u015Ft\u0131. Bir \u015Feye al\u0131\u015Fmak,
+    bazen onu sorgulamay\u0131 unutturur.\n\nOtuz y\u0131l \xF6nce Corvin'in k\xFC\xE7\xFCk
+    o\u011Flu hastaland\u0131. \u015Eehir doktorlar\u0131 gelip gitti, para t\xFCkendi,
+    \xE7ocuk iyile\u015Fmedi.\n\nVoss'un ad\u0131n\u0131 ilk nerede duydu? S\xF6ylemiyor.
+    Ama duydu ve onu buldu. Teklifi kabul etti \u2014 \xE7ocuk iyile\u015Fecek ve
+    kar\u015F\u0131l\u0131\u011F\u0131nda \"bir g\xFCn, bir \u015Fey\" k\xF6yden
+    al\u0131nacakt\u0131.\n\nO g\xFCn bu y\u0131l geldi. Voss \xFC\xE7 aile istedi.
+    Corvin se\xE7ti. Bunun en yal\u0131n anlat\u0131s\u0131 budur \u2014 ve en a\u011F\u0131r\u0131.\n\nCorvin
+    pi\u015Fman m\u0131? Evet. Ama pi\u015Fmanl\u0131k ge\xE7mi\u015Fi de\u011Fi\u015Ftirmez.
+    Corvin bunu biliyor. Belki bu y\xFCzden hi\xE7bir \u015Fey yapmad\u0131 \u2014
+    pi\u015Fmanl\u0131k, k\u0131p\u0131rdamadan durmak isteyen bir adam i\xE7in \xE7ok
+    rahat bir duygudur.\n\nIV.IV \u2014 Kilise ve Y\u0131k\u0131nt\u0131lar\nK\xF6yde
+    eski bir kilise var \u2014 \u015Fimdi y\u0131k\u0131k. Kim in\u015Fa etti, hangi
+    inanca hizmet etti? Cevaplar birbiriyle \xE7eli\u015Fiyor.\n\nEn olas\u0131 anlat\u0131:
+    kilise Voss'un ilk ziyaretinden \xF6nce in\u015Fa edildi. O \xE7a\u011Fda k\xF6y\xFCn
+    bir inanc\u0131 vard\u0131 \u2014 s\xF6z\xFCn kutsall\u0131\u011F\u0131, edilen
+    yeminlerin a\u011F\u0131rl\u0131\u011F\u0131. Kilise o inanc\u0131n merkezi yap\u0131ld\u0131.\n\nSonra
+    Voss geldi. Ve k\xF6yl\xFCler anlad\u0131: s\xF6z\xFCn kutsall\u0131\u011F\u0131na
+    inanmak, Voss'un sisteminin tam merkezine d\xFC\u015Fmektir. \u0130nan\xE7 tehlikeli
+    oldu.\n\nKilise yava\u015F\xE7a terk edildi. Kimse onu y\u0131kmad\u0131 \u2014
+    y\u0131kmak da bir eylemdir, bir t\xFCr s\xF6z. Yaln\u0131zca b\u0131rakt\u0131lar.
+    Kendi kendine d\xFC\u015Fs\xFCn diye.\n\nD\xFC\u015Fmedi. H\xE2l\xE2 ayakta.
+    Bu bile bir \u015Fey s\xF6yl\xFCyor.\n\nBe\u015Finci B\xF6l\xFCm\nESK\u0130 EFSANELER\n\xDC\xE7\xFCnc\xFC
+    Gece \xB7 G\xF6lgeler \xB7 M\xFCh\xFCr Masal\u0131\n\nV.I \u2014 \xDC\xE7\xFCnc\xFC
+    Gece\n\"\xDC\xE7\xFCnc\xFC gece i\xE7eri gir, kap\u0131n\u0131 kilitle, ate\u015Fini
+    s\xF6nd\xFCr.\"\n\nB\xF6lgede yayg\u0131n bir inan\xE7. Tam olarak nereden geldi\u011Fini
+    kimse bilmiyor. Nineler s\xF6yler; \xE7ocuklar \"neden?\" diye sorar; nineler
+    \"bilmiyorum ama \xF6yle deniyor\" der.\n\nGer\xE7ek \u015Fudur: Voss \xFC\xE7\xFCnc\xFC
+    gece gelir. Her zaman. Neden \xFC\xE7\xFCnc\xFC gece? A\xE7\u0131klamalar var.\n\n\u0130lk
+    gece insanlar geleni g\xF6r\xFCr. \u0130kinci gece geleni d\xFC\u015F\xFCn\xFCr.
+    \xDC\xE7\xFCnc\xFC gece gelen hakk\u0131nda karar verir \u2014 ve en k\u0131r\u0131lgan
+    an, karar an\u0131d\u0131r.\n\nVoss bunu bilir. Ve buna g\xF6re planlar.\n\n\xDC\xE7\xFCnc\xFC
+    gece ne ister? Dinlemeye haz\u0131r olman\u0131. Ba\u015Fka bir \u015Fey de\u011Fil.
+    Yaln\u0131zca dinlemeye haz\u0131r ol \u2014 gerisi kendili\u011Finden olur.\n\u2014
+    Maren\n\nV.II \u2014 G\xF6lgeler ve Sinsiler\nG\xF6lge Sinsileri nedir? Voss'un
+    yarat\u0131klar\u0131 de\u011Fil \u2014 en az\u0131ndan ba\u015Flang\u0131\xE7ta
+    de\u011Fil.\n\nMasallara g\xF6re G\xF6lge Sinsileri, tutulmam\u0131\u015F s\xF6zlerin
+    cisimle\u015Fmi\u015F halidir. Biri s\xF6z verir ve tutmaz \u2014 o s\xF6z d\xFCnyada
+    as\u0131l\u0131 kal\u0131r. Zamanla, yeterince birikti\u011Finde, bi\xE7im al\u0131r.\n\nBilimsel
+    bir a\xE7\u0131klamas\u0131 yok. Ama \u015Fu kadar\u0131 biliniyor: Sinsiler
+    Voss belirdi\u011Finde belirir. Ve Voss gitmedi\u011Finde kal\u0131rlar. Bu ili\u015Fki
+    nas\u0131l i\u015Fler \u2014 Voss mu onlar\u0131 \xE7a\u011F\u0131r\u0131r, yoksa
+    s\xF6zle\u015Fme enerjisi mi onlar\u0131 \xE7eker \u2014 anla\u015F\u0131lm\u0131yor.\n\nDikkatli
+    bir yolcunun fark etti\u011Fi \u015Fudur: Sinsiler orman kokusu ta\u015F\u0131maz.
+    Orman\u0131n yarat\u0131klar\u0131 de\u011Fildir. K\xF6yden gelirler \u2014 k\xF6y\xFCn
+    i\xE7inden, k\xF6y\xFCn ge\xE7mi\u015Finden.\n\nV.III \u2014 M\xFCh\xFCr Masal\u0131\n\xC7ok
+    eski bir masal, az bilinen. Kimi k\xF6yde anlat\u0131l\u0131r, ama Ashenveil'de
+    de\u011Fil \u2014 ya bilmiyorlar ya biliyor ve s\xF6ylemiyorlar.\n\nMasala g\xF6re
+    Voss'tan \xF6nce bir alacakl\u0131 vard\u0131. Farkl\u0131 biri \u2014 daha insani,
+    daha anla\u015F\u0131l\u0131r. O da s\xF6zle\u015Fme yapard\u0131, ama iptal
+    maddesi standartt\u0131 ve herkese a\xE7\u0131kt\u0131: imzalayan, imza an\u0131nda
+    s\xF6ylenen tek bir iyi s\xF6zle s\xF6zle\u015Fmeyi ge\xE7ersiz k\u0131labilirdi
+    \u2014 ger\xE7ek, i\xE7ten, \xF6zg\xFCrce verilmi\u015F bir s\xF6z.\n\nBu sistem
+    i\u015Fledi. \u0130nsanlar kendi \xF6zg\xFCr iradeleriyle iyilik yapt\u0131\u011F\u0131nda
+    bor\xE7lar\u0131 d\xFC\u015Ferdi. Alacakl\u0131 bundan rahats\u0131z de\u011Fildi
+    \u2014 sistemin b\xF6yle i\u015Flemesini istemi\u015Fti.\n\nSonra Voss geldi.
+    Eski alacakl\u0131ya ne oldu? Hik\xE2yeler farkl\u0131. Biri h\xE2l\xE2 hayatta
+    der \u2014 \xE7ok ya\u015Fl\u0131, \xE7ok yorgun, nerede oldu\u011Fu bilinmez.
+    Biri Voss onu sat\u0131n ald\u0131 der \u2014 bir s\xF6zle\u015Fmeyle. Biri \"en
+    ba\u015F\u0131ndan beri Voss'tu, yaln\u0131zca de\u011Fi\u015Fti\" der.\n\nHer
+    alacakl\u0131 bir zamanlar bor\xE7luydu. Her yarg\u0131\xE7 bir zamanlar san\u0131kt\u0131.
+    Ba\u015Flang\u0131ca yeterince geriye bak \u2014 hep ayn\u0131 ki\u015Fidir.\n\u2014
+    kilise y\u0131k\u0131nt\u0131s\u0131n\u0131n duvar\u0131na, eski bir dilde kaz\u0131nm\u0131\u015F\n\nSONS\xD6Z\nY\xFCzeyi
+    okudun. \u0130yi hat\u0131rla. \xC7\xFCnk\xFC ikinci kitap sana buradaki neredeyse
+    her \u015Feyin ger\xE7e\u011Fin yaln\u0131zca yar\u0131s\u0131 oldu\u011Funu
+    s\xF6yleyecek.\n\u2014 Eulogy\n\nAshenveil bir vadideki k\xFC\xE7\xFCk bir k\xF6yd\xFCr.
+    Kuzeyde bir orman \u2014 karanl\u0131k, s\u0131k, girildikten sonra \xE7\u0131kmas\u0131
+    zor. G\xFCneyde ma\u011Faralar. Do\u011Fuda kilise y\u0131k\u0131nt\u0131s\u0131.
+    Bat\u0131da yol \u2014 en yak\u0131n \u015Fehre iki g\xFCn.\n\nK\xF6y k\xFC\xE7\xFCk.
+    Voss'un ziyaretinden \xF6nce yakla\u015F\u0131k altm\u0131\u015F can. Sonra:
+    daha az.\n\nHer \u015Feyin bir bedeli vard\u0131r. Ama bedel her zaman g\xF6r\xFCn\xFCr
+    de\u011Fildir. Ashenveil d\xFCnyas\u0131n\u0131n \xFCzerine kuruldu\u011Fu tek
+    ilke budur. Voss o ilkenin ki\u015File\u015Fmi\u015F halidir \u2014 k\xF6t\xFC
+    de\u011Fil, yaln\u0131zca tutarl\u0131. Maren onun insani y\xFCz\xFCd\xFCr \u2014
+    ne yapt\u0131\u011F\u0131n\u0131n fark\u0131nda, pi\u015Fmanl\u0131kla dolu,
+    ama k\u0131p\u0131rt\u0131s\u0131z de\u011Fil.\n\nVe sen \u2014 bu kitab\u0131
+    elinde tutan her kimsen \u2014 bu d\xFCnyan\u0131n ortas\u0131na d\xFC\u015Ft\xFCn.
+    Se\xE7imlerin var. Ama senin se\xE7imlerinden \xF6nce, bir ba\u015Fkas\u0131
+    bir se\xE7im yapt\u0131. Senin dram\u0131n budur.\n\n\u2014 Son \u2014\nAshenveil
+    Tarihi \xB7 Birinci Kitap: K\xFCl ve Perde\n\n\u0130kinci Kitap: G\xF6lgeler
+    Bah\xE7esi \u2014 y\xFCzeyin soyuldu\u011Fu yer.\n"
   basePrice: 10
   rarity: 0

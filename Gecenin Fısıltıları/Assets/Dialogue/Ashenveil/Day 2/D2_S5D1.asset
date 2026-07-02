@@ -19,8 +19,16 @@ MonoBehaviour:
   - (A folded paper waits on the sill, sealed in black wax. The hand is unfamiliar.)
   - '"{playerName}. You''ve been counting my carts. How quaint.'
   - Tomorrow I collect what Ashenveil owes me. Stay home, and you keep what's yours."
+  speakerNameTR: 
+  linesTR:
+  - "(Pencere pervaz\u0131nda katlanm\u0131\u015F bir k\xE2\u011F\u0131t bekliyor,
+    siyah mumla m\xFCh\xFCrl\xFC. El yaz\u0131s\u0131 tan\u0131d\u0131k de\u011Fil.)"
+  - "\"{playerName}. Arabalar\u0131m\u0131 say\u0131yormu\u015Fsun. Ne \u015Firin."
+  - "Yar\u0131n Ashenveil'in bana borcunu tahsil ederim. Evde kal, ki neyin varsa
+    koruyabilesin.\""
   choices:
   - choiceText: He knows about Serena.
+    choiceTextTR: Serena'dan haberi var.
     nextNode: {fileID: 11400000, guid: d88a778f7b8848e3bafb83d49b703c65, type: 2}
     requiresItem: 0
     requiredItem: {fileID: 0}
@@ -47,6 +55,7 @@ MonoBehaviour:
     choiceColor: {r: 0, g: 0, b: 0, a: 1}
     isDisabledChoice: 0
   - choiceText: Burn it.
+    choiceTextTR: Yak onu.
     nextNode: {fileID: 11400000, guid: d88a778f7b8848e3bafb83d49b703c65, type: 2}
     requiresItem: 0
     requiredItem: {fileID: 0}

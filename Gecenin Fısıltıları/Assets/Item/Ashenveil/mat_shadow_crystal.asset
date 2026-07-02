@@ -14,15 +14,23 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::ItemData
   itemID: mat_shadow_crystal
   itemName: Shadow Crystal
+  itemNameTR: "G\xF6lge Kristali"
   icon: {fileID: 21300000, guid: a004d96b02a17774fa5955a4db429c13, type: 3}
   description: Drops from Shadow Guards. Melts in sunlight, endures in the pack.
     Crafting.
+  descriptionTR: "G\xF6lge Muhaf\u0131zlar\u0131ndan d\xFC\u015Fer. G\xFCne\u015Fte
+    erir, \xE7antada dayan\u0131r. \xDCretim malzemesi."
   itemType: 1
   stackable: 1
   maxStack: 20
   useable: 0
+  consumeOnUse: 1
   onUse:
     m_PersistentCalls:
       m_Calls: []
+  questObjectiveOnUse: 
+  readable: 0
+  readText: 
+  readTextTR: 
   basePrice: 40
   rarity: 1

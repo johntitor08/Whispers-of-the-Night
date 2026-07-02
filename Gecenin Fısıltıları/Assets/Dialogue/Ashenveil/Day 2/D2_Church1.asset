@@ -16,10 +16,19 @@ MonoBehaviour:
   speakerPortrait: {fileID: 0}
   speakerNameColor: {r: 1, g: 0.92156863, b: 0.015686275, a: 1}
   lines:
-  - "The taken aren't dead, the founder's texts say \u2014 only 'shelved beyond the light.'"
-  - "Pray with me for them tonight. Tomorrow you'll need steadier hands than prayer can give."
+  - "The taken aren't dead, the founder's texts say \u2014 only 'shelved beyond the
+    light.'"
+  - Pray with me for them tonight. Tomorrow you'll need steadier hands than prayer
+    can give.
+  speakerNameTR: Rahibe
+  linesTR:
+  - "Al\u0131nanlar \xF6l\xFC de\u011Fil, diyor kurucunun metinleri \u2014 yaln\u0131zca
+    '\u0131\u015F\u0131\u011F\u0131n \xF6tesine kald\u0131r\u0131lm\u0131\u015F'."
+  - "Bu gece onlar i\xE7in benimle dua et. Yar\u0131n duan\u0131n verebilece\u011Finden
+    daha sa\u011Flam ellere ihtiyac\u0131n olacak."
   choices:
-  - choiceText: "Let's pray."
+  - choiceText: Let's pray.
+    choiceTextTR: Dua edelim.
     nextNode: {fileID: 0}
     requiresItem: 0
     requiredItem: {fileID: 0}
@@ -30,17 +39,23 @@ MonoBehaviour:
     requiredCurrency: 0
     requiredCurrencyAmount: 0
     requiresFlag: 0
-    requiredFlag:
+    requiredFlag: 
     consumeItem: 0
     setFlag: 0
     flagToSet: 
+    affinityTarget: 
+    affinityDelta: 0
+    requiresAffinity: 0
+    affinityCharacter: 
+    requiredAffinity: 0
     giveReward: 0
     currencyRewards: []
     itemRewards: []
     experienceReward: 0
     choiceColor: {r: 0, g: 0, b: 0, a: 1}
     isDisabledChoice: 0
-  - choiceText: "Another time."
+  - choiceText: Another time.
+    choiceTextTR: "Ba\u015Fka zaman."
     nextNode: {fileID: 0}
     requiresItem: 0
     requiredItem: {fileID: 0}
@@ -51,10 +66,15 @@ MonoBehaviour:
     requiredCurrency: 0
     requiredCurrencyAmount: 0
     requiresFlag: 0
-    requiredFlag:
+    requiredFlag: 
     consumeItem: 0
     setFlag: 0
     flagToSet: 
+    affinityTarget: 
+    affinityDelta: 0
+    requiresAffinity: 0
+    affinityCharacter: 
+    requiredAffinity: 0
     giveReward: 0
     currencyRewards: []
     itemRewards: []
@@ -71,7 +91,9 @@ MonoBehaviour:
       m_Calls: []
   changeCameraOnEnter: 0
   cameraTargetTag: MainCamera
+  characterImage: {fileID: 0}
   backgroundImage: {fileID: 0}
   fadeToBlack: 0
   sceneContext: 12
+  flagsToSetOnExit: []
   isFinalNode: 1

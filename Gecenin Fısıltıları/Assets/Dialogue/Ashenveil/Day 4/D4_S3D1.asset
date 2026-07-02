@@ -20,8 +20,15 @@ MonoBehaviour:
     west.
   - Past the dead orchard there's a road on no map. The carts took it empty and came
     back paid.
+  speakerNameTR: 
+  linesTR:
+  - "Arabalar\u0131n beni ge\xE7tikten sonra nereye gitti\u011Fini bilmek istiyorsun.
+    Bat\u0131ya, sonra bat\u0131n\u0131n bat\u0131s\u0131na."
+  - "\xD6l\xFC meyve bah\xE7esinin \xF6tesinde hi\xE7bir haritada olmayan bir yol
+    var. Arabalar oraya bo\u015F gidip \xF6denmi\u015F d\xF6nd\xFC."
   choices:
   - choiceText: Paid in what?
+    choiceTextTR: "Neyle \xF6denmi\u015F?"
     nextNode: {fileID: 11400000, guid: f641fe98192544fcbe983a8d7885de39, type: 2}
     requiresItem: 0
     requiredItem: {fileID: 0}
@@ -36,6 +43,11 @@ MonoBehaviour:
     consumeItem: 0
     setFlag: 0
     flagToSet: 
+    affinityTarget: 
+    affinityDelta: 0
+    requiresAffinity: 0
+    affinityCharacter: 
+    requiredAffinity: 0
     giveReward: 0
     currencyRewards: []
     itemRewards: []

@@ -16,10 +16,18 @@ MonoBehaviour:
   speakerPortrait: {fileID: 0}
   speakerNameColor: {r: 1, g: 0.92156863, b: 0.015686275, a: 1}
   lines:
-  - "Half my stock came from the east farms. Now there's no east farms."
-  - "If you're the hunter everyone's whispering about \u2014 fix this. I'll keep prices fair for you."
+  - Half my stock came from the east farms. Now there's no east farms.
+  - "If you're the hunter everyone's whispering about \u2014 fix this. I'll keep
+    prices fair for you."
+  speakerNameTR: Kasiyer
+  linesTR:
+  - "Sto\u011Fumun yar\u0131s\u0131 do\u011Fu \xE7iftliklerinden gelirdi. \u015Eimdi
+    do\u011Fu \xE7iftlikleri yok."
+  - "Herkesin f\u0131s\u0131ldad\u0131\u011F\u0131 avc\u0131 sensen \u2014 bunu d\xFCzelt.
+    Sana fiyatlar\u0131 adil tutar\u0131m."
   choices:
-  - choiceText: "I'm on it."
+  - choiceText: I'm on it.
+    choiceTextTR: "Halledece\u011Fim."
     nextNode: {fileID: 0}
     requiresItem: 0
     requiredItem: {fileID: 0}
@@ -30,10 +38,15 @@ MonoBehaviour:
     requiredCurrency: 0
     requiredCurrencyAmount: 0
     requiresFlag: 0
-    requiredFlag:
+    requiredFlag: 
     consumeItem: 0
     setFlag: 0
     flagToSet: 
+    affinityTarget: 
+    affinityDelta: 0
+    requiresAffinity: 0
+    affinityCharacter: 
+    requiredAffinity: 0
     giveReward: 0
     currencyRewards: []
     itemRewards: []
@@ -50,7 +63,9 @@ MonoBehaviour:
       m_Calls: []
   changeCameraOnEnter: 0
   cameraTargetTag: MainCamera
+  characterImage: {fileID: 0}
   backgroundImage: {fileID: 0}
   fadeToBlack: 0
   sceneContext: 8
+  flagsToSetOnExit: []
   isFinalNode: 1

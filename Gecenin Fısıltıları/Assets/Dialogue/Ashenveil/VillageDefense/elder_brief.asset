@@ -19,6 +19,12 @@ MonoBehaviour:
   - They come from the eastern woods after dark. Last night they took our grain stores.
   - Drive them off, and bring me a goblin ear as proof. The village will not forget
     this.
+  speakerNameTR: "K\xF6y \u0130htiyar\u0131"
+  linesTR:
+  - "Karanl\u0131k bast\u0131ktan sonra do\u011Fu ormanlar\u0131ndan geliyorlar.
+    D\xFCn gece tah\u0131l ambarlar\u0131m\u0131z\u0131 ald\u0131lar."
+  - "Onlar\u0131 p\xFCsk\xFCrt ve kan\u0131t olarak bana bir goblin kula\u011F\u0131
+    getir. K\xF6y bunu unutmayacak."
   choices: []
   autoAdvance: 0
   autoAdvanceDelay: 3
@@ -28,10 +34,11 @@ MonoBehaviour:
   onExit:
     m_PersistentCalls:
       m_Calls: []
-  flagsToSetOnExit: []
   changeCameraOnEnter: 0
   cameraTargetTag: MainCamera
+  characterImage: {fileID: 0}
   backgroundImage: {fileID: 0}
   fadeToBlack: 0
   sceneContext: 0
+  flagsToSetOnExit: []
   isFinalNode: 1

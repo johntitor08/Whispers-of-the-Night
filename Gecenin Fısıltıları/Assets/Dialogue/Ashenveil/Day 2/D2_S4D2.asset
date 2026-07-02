@@ -18,8 +18,14 @@ MonoBehaviour:
   lines:
   - I didn't ask to be safe. I asked to be with you.
   - Tomorrow we might not get the chance to say things. So I'll say it now.
+  speakerNameTR: 
+  linesTR:
+  - "G\xFCvende olmay\u0131 istemedim. Seninle olmay\u0131 istedim."
+  - "Yar\u0131n bir \u015Feyler s\xF6yleme f\u0131rsat\u0131n\u0131 bulamayabiliriz.
+    O y\xFCzden \u015Fimdi s\xF6yleyece\u011Fim."
   choices:
   - choiceText: Then say it.
+    choiceTextTR: "O halde s\xF6yle."
     nextNode: {fileID: 11400000, guid: f6cc5a572c204493bc7daba85ee7e1ad, type: 2}
     requiresItem: 0
     requiredItem: {fileID: 0}
@@ -46,6 +52,7 @@ MonoBehaviour:
     choiceColor: {r: 0, g: 0, b: 0, a: 1}
     isDisabledChoice: 0
   - choiceText: Serena...
+    choiceTextTR: Serena...
     nextNode: {fileID: 11400000, guid: f6cc5a572c204493bc7daba85ee7e1ad, type: 2}
     requiresItem: 0
     requiredItem: {fileID: 0}

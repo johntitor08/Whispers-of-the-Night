@@ -19,8 +19,16 @@ MonoBehaviour:
   - Three farms on the east road were emptied. No bodies. No blood. Just... gone.
   - Orcs don't take prisoners, {playerName}. They kill, they burn, they leave.
   - Someone else is doing the taking. And they're using the raids as cover.
+  speakerNameTR: 
+  linesTR:
+  - "Do\u011Fu yolundaki \xFC\xE7 \xE7iftlik bo\u015Falt\u0131ld\u0131. Ceset yok.
+    Kan yok. Sadece... yok oldular."
+  - "Orklar tutsak almaz {playerName}. \xD6ld\xFCr\xFCr, yakar, giderler."
+  - "Bu alma i\u015Fini ba\u015Fka biri yap\u0131yor. Ve bask\u0131nlar\u0131 perde
+    olarak kullan\u0131yorlar."
   choices:
   - choiceText: Who would do that?
+    choiceTextTR: "Kim yapard\u0131 bunu?"
     nextNode: {fileID: 11400000, guid: a9ceadb147634554801df43b14d147b1, type: 2}
     requiresItem: 0
     requiredItem: {fileID: 0}
@@ -47,6 +55,7 @@ MonoBehaviour:
     choiceColor: {r: 0, g: 0, b: 0, a: 1}
     isDisabledChoice: 0
   - choiceText: We'll find them.
+    choiceTextTR: "Onlar\u0131 bulaca\u011F\u0131z."
     nextNode: {fileID: 11400000, guid: a9ceadb147634554801df43b14d147b1, type: 2}
     requiresItem: 0
     requiredItem: {fileID: 0}

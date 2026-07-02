@@ -17,8 +17,12 @@ MonoBehaviour:
   speakerNameColor: {r: 1, g: 0.92156863, b: 0.015686275, a: 1}
   lines:
   - Yes sir!
+  speakerNameTR: 
+  linesTR:
+  - Emredersiniz efendim!
   choices:
   - choiceText: Good girl...
+    choiceTextTR: "Aferin k\u0131z\u0131ma..."
     nextNode: {fileID: 11400000, guid: 03623044103e29d43a536fefd902571d, type: 2}
     requiresItem: 0
     requiredItem: {fileID: 0}
@@ -33,6 +37,11 @@ MonoBehaviour:
     consumeItem: 0
     setFlag: 0
     flagToSet: 
+    affinityTarget: 
+    affinityDelta: 0
+    requiresAffinity: 0
+    affinityCharacter: 
+    requiredAffinity: 0
     giveReward: 0
     currencyRewards: []
     itemRewards: []
@@ -40,6 +49,7 @@ MonoBehaviour:
     choiceColor: {r: 0, g: 0, b: 0, a: 0}
     isDisabledChoice: 0
   - choiceText: Oh, I'm gonna cum inside you.
+    choiceTextTR: "Ah, i\xE7ine bo\u015Falaca\u011F\u0131m."
     nextNode: {fileID: 11400000, guid: 03623044103e29d43a536fefd902571d, type: 2}
     requiresItem: 0
     requiredItem: {fileID: 0}
@@ -54,6 +64,11 @@ MonoBehaviour:
     consumeItem: 0
     setFlag: 0
     flagToSet: 
+    affinityTarget: 
+    affinityDelta: 0
+    requiresAffinity: 0
+    affinityCharacter: 
+    requiredAffinity: 0
     giveReward: 0
     currencyRewards: []
     itemRewards: []
@@ -61,6 +76,7 @@ MonoBehaviour:
     choiceColor: {r: 0, g: 0, b: 0, a: 0}
     isDisabledChoice: 0
   - choiceText: Oh, I'm gonna cum on your stupid face.
+    choiceTextTR: "Ah, o aptal y\xFCz\xFCne bo\u015Falaca\u011F\u0131m."
     nextNode: {fileID: 11400000, guid: 03623044103e29d43a536fefd902571d, type: 2}
     requiresItem: 0
     requiredItem: {fileID: 0}
@@ -75,6 +91,11 @@ MonoBehaviour:
     consumeItem: 0
     setFlag: 0
     flagToSet: 
+    affinityTarget: 
+    affinityDelta: 0
+    requiresAffinity: 0
+    affinityCharacter: 
+    requiredAffinity: 0
     giveReward: 0
     currencyRewards: []
     itemRewards: []
@@ -89,10 +110,11 @@ MonoBehaviour:
   onExit:
     m_PersistentCalls:
       m_Calls: []
-  flagsToSetOnExit: []
   changeCameraOnEnter: 0
   cameraTargetTag: MainCamera
+  characterImage: {fileID: 0}
   backgroundImage: {fileID: 0}
   fadeToBlack: 0
   sceneContext: 8
+  flagsToSetOnExit: []
   isFinalNode: 0

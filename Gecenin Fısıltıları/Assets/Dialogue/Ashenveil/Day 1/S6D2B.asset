@@ -19,8 +19,14 @@ MonoBehaviour:
   - Me too.
   - Life isn't fair.
   - I don't believe in ethics.
+  speakerNameTR: 
+  linesTR:
+  - Ben de.
+  - "Hayat adil de\u011Fil."
+  - "Ahlaka inanm\u0131yorum."
   choices:
   - choiceText: Same.
+    choiceTextTR: Aynen.
     nextNode: {fileID: 11400000, guid: 07f047d2dfc1a8d41b36d58497b01e5b, type: 2}
     requiresItem: 0
     requiredItem: {fileID: 0}
@@ -35,6 +41,11 @@ MonoBehaviour:
     consumeItem: 0
     setFlag: 0
     flagToSet: 
+    affinityTarget: 
+    affinityDelta: 0
+    requiresAffinity: 0
+    affinityCharacter: 
+    requiredAffinity: 0
     giveReward: 0
     currencyRewards: []
     itemRewards: []
@@ -42,6 +53,7 @@ MonoBehaviour:
     choiceColor: {r: 0, g: 0, b: 0, a: 0}
     isDisabledChoice: 0
   - choiceText: I think it's objective.
+    choiceTextTR: "Bence nesnel bir \u015Fey."
     nextNode: {fileID: 11400000, guid: 07f047d2dfc1a8d41b36d58497b01e5b, type: 2}
     requiresItem: 0
     requiredItem: {fileID: 0}
@@ -56,6 +68,11 @@ MonoBehaviour:
     consumeItem: 0
     setFlag: 0
     flagToSet: 
+    affinityTarget: 
+    affinityDelta: 0
+    requiresAffinity: 0
+    affinityCharacter: 
+    requiredAffinity: 0
     giveReward: 0
     currencyRewards: []
     itemRewards: []
@@ -72,7 +89,9 @@ MonoBehaviour:
       m_Calls: []
   changeCameraOnEnter: 0
   cameraTargetTag: MainCamera
+  characterImage: {fileID: 0}
   backgroundImage: {fileID: 0}
   fadeToBlack: 0
   sceneContext: 5
+  flagsToSetOnExit: []
   isFinalNode: 0

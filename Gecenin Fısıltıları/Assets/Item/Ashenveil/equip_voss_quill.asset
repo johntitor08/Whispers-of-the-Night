@@ -14,17 +14,23 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::ItemData
   itemID: equip_voss_quill
   itemName: Voss's Quills
+  itemNameTR: "Voss'un T\xFCy Kalemleri"
   icon: {fileID: 21300000, guid: 9e0bcdf67f25cdc4c8cf8f20a3032ff5, type: 3}
   description: 'Voss''s contract pens, ink still flowing. [placeholder - EquipmentData]'
+  descriptionTR: "Voss'un s\xF6zle\u015Fme kalemleri, m\xFCrekkebi h\xE2l\xE2 ak\u0131yor.
+    [placeholder - EquipmentData]"
   itemType: 3
   stackable: 0
   maxStack: 1
   useable: 0
+  consumeOnUse: 1
   onUse:
     m_PersistentCalls:
       m_Calls: []
+  questObjectiveOnUse: 
   readable: 0
   readText: 
+  readTextTR: 
   basePrice: 500
   rarity: 3
   slot: 0

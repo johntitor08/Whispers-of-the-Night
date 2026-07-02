@@ -19,8 +19,14 @@ MonoBehaviour:
   - 'Known species are humans, orcs, fenrirs, ashurais, hollowborns, voids, seraphims,
     veilwalkers, templeborns, embers, saints, giants. '
   - For more information, you can read the book *History of Ashweil*.
+  speakerNameTR: 
+  linesTR:
+  - "Bilinen t\xFCrler: insanlar, orklar, fenrirler, ashurailer, hollowbornlar, voidler,
+    seraphimler, veilwalkerlar, templebornlar, emberlar, azizler, devler. "
+  - "Daha fazla bilgi i\xE7in *Ashweil Tarihi* kitab\u0131n\u0131 okuyabilirsin."
   choices:
   - choiceText: Thanks.
+    choiceTextTR: "Te\u015Fekk\xFCrler."
     nextNode: {fileID: 0}
     requiresItem: 0
     requiredItem: {fileID: 0}
@@ -35,6 +41,11 @@ MonoBehaviour:
     consumeItem: 0
     setFlag: 0
     flagToSet: 
+    affinityTarget: 
+    affinityDelta: 0
+    requiresAffinity: 0
+    affinityCharacter: 
+    requiredAffinity: 0
     giveReward: 0
     currencyRewards: []
     itemRewards: []
@@ -51,7 +62,9 @@ MonoBehaviour:
       m_Calls: []
   changeCameraOnEnter: 0
   cameraTargetTag: MainCamera
+  characterImage: {fileID: 0}
   backgroundImage: {fileID: 0}
   fadeToBlack: 0
   sceneContext: 7
+  flagsToSetOnExit: []
   isFinalNode: 1

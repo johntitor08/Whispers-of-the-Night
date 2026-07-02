@@ -22,8 +22,17 @@ MonoBehaviour:
     a kill.
   - ...Or we climb to the old temple. There's something up there I've wanted to show
     someone.
+  speakerNameTR: 
+  linesTR:
+  - "\xD6ld\xFC. \u0130yi d\xF6v\xFC\u015Ft\xFCn \u2014 g\xFCvendi\u011Fimiz son
+    avc\u0131dan daha iyi."
+  - "Gidecek yerin yoksa biraz dinlenebiliriz. Bir avdan sonra kasaba daha rahat
+    nefes al\u0131r."
+  - "...Ya da eski tap\u0131na\u011Fa \xE7\u0131kar\u0131z. Orada birine g\xF6stermek
+    istedi\u011Fim bir \u015Fey var."
   choices:
   - choiceText: Let's go.
+    choiceTextTR: Gidelim.
     nextNode: {fileID: 0}
     requiresItem: 0
     requiredItem: {fileID: 0}
@@ -40,6 +49,9 @@ MonoBehaviour:
     flagToSet: 
     affinityTarget: Serena
     affinityDelta: 5
+    requiresAffinity: 0
+    affinityCharacter: 
+    requiredAffinity: 0
     giveReward: 0
     currencyRewards: []
     itemRewards: []
@@ -47,6 +59,7 @@ MonoBehaviour:
     choiceColor: {r: 0, g: 0, b: 0, a: 0}
     isDisabledChoice: 0
   - choiceText: I have another plan...
+    choiceTextTR: "Ba\u015Fka bir plan\u0131m var..."
     nextNode: {fileID: 11400000, guid: 2064755f6fc47054cbafacf4afcef6c7, type: 2}
     requiresItem: 0
     requiredItem: {fileID: 0}
@@ -63,6 +76,9 @@ MonoBehaviour:
     flagToSet: 
     affinityTarget: 
     affinityDelta: 0
+    requiresAffinity: 0
+    affinityCharacter: 
+    requiredAffinity: 0
     giveReward: 0
     currencyRewards: []
     itemRewards: []

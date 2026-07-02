@@ -23,8 +23,19 @@ MonoBehaviour:
     with these species."
   - Eulogy was an archivist and scholar. This story takes place about 200 years ago.
   - Do you have any question?
+  speakerNameTR: 
+  linesTR:
+  - "Bu kasaban\u0131n kurucusunun ad\u0131 Eulogy. \u0130nsan-d\u0131\u015F\u0131
+    t\xFCrleri incelemek i\xE7in bilimsel bir enstit\xFC kuruldu.  "
+  - "Zamanla, burada vakit ge\xE7iren merakl\u0131 ziyaret\xE7iler yerle\u015Fip
+    bir kasaba kurdu. Ara\u015Ft\u0131rma hi\xE7 durmad\u0131. Halk\u0131n amac\u0131
+    bu t\xFCrlerle uyum sa\u011Flamak."
+  - "Eulogy bir ar\u015Fivci ve bilgindi. Bu hik\xE2ye yakla\u015F\u0131k 200 y\u0131l
+    \xF6nce ge\xE7iyor."
+  - "Bir sorun var m\u0131?"
   choices:
   - choiceText: No, thanks.
+    choiceTextTR: "Yok, te\u015Fekk\xFCrler."
     nextNode: {fileID: 0}
     requiresItem: 0
     requiredItem: {fileID: 0}
@@ -39,6 +50,11 @@ MonoBehaviour:
     consumeItem: 0
     setFlag: 0
     flagToSet: 
+    affinityTarget: 
+    affinityDelta: 0
+    requiresAffinity: 0
+    affinityCharacter: 
+    requiredAffinity: 0
     giveReward: 0
     currencyRewards: []
     itemRewards: []
@@ -46,6 +62,7 @@ MonoBehaviour:
     choiceColor: {r: 0, g: 0, b: 0, a: 0}
     isDisabledChoice: 0
   - choiceText: What are the other species?
+    choiceTextTR: "Di\u011Fer t\xFCrler neler?"
     nextNode: {fileID: 11400000, guid: 33268d9a83da1cc49a0c6b74e136be5b, type: 2}
     requiresItem: 0
     requiredItem: {fileID: 0}
@@ -60,6 +77,11 @@ MonoBehaviour:
     consumeItem: 0
     setFlag: 0
     flagToSet: 
+    affinityTarget: 
+    affinityDelta: 0
+    requiresAffinity: 0
+    affinityCharacter: 
+    requiredAffinity: 0
     giveReward: 0
     currencyRewards: []
     itemRewards: []
@@ -76,7 +98,9 @@ MonoBehaviour:
       m_Calls: []
   changeCameraOnEnter: 0
   cameraTargetTag: MainCamera
+  characterImage: {fileID: 0}
   backgroundImage: {fileID: 0}
   fadeToBlack: 0
   sceneContext: 7
+  flagsToSetOnExit: []
   isFinalNode: 1

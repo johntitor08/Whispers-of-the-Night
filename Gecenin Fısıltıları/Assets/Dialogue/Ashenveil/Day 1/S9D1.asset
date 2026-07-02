@@ -18,8 +18,13 @@ MonoBehaviour:
   lines:
   - I think I'll sleep soon. The day has caught up with me.
   - But the night's still young... stay a little. We've earned a little quiet.
+  speakerNameTR: 
+  linesTR:
+  - "San\u0131r\u0131m birazdan uyuyaca\u011F\u0131m. G\xFCn beni yakalad\u0131."
+  - "Ama gece h\xE2l\xE2 gen\xE7... biraz kal. Biraz sessizli\u011Fi hak ettik."
   choices:
   - choiceText: Sure.
+    choiceTextTR: Olur.
     nextNode: {fileID: 11400000, guid: 40ea12196256d21469147339f8551077, type: 2}
     requiresItem: 0
     requiredItem: {fileID: 0}
@@ -46,6 +51,7 @@ MonoBehaviour:
     choiceColor: {r: 0, g: 0, b: 0, a: 0}
     isDisabledChoice: 0
   - choiceText: Undress.
+    choiceTextTR: Soyun.
     nextNode: {fileID: 11400000, guid: 40ea12196256d21469147339f8551077, type: 2}
     requiresItem: 0
     requiredItem: {fileID: 0}

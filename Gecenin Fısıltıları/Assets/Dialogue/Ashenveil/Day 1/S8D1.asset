@@ -18,8 +18,15 @@ MonoBehaviour:
   lines:
   - "Since you're resting anyway \u2014 want me to tell you the town's history?"
   - I mean the real one. Not the version we tell strangers at the gate.
+  speakerNameTR: 
+  linesTR:
+  - "Zaten dinleniyorsun \u2014 sana kasaban\u0131n tarihini anlatmam\u0131 ister
+    misin?"
+  - "Ger\xE7e\u011Fini yani. Kap\u0131da yabanc\u0131lara anlatt\u0131\u011F\u0131m\u0131z
+    versiyonu de\u011Fil."
   choices:
   - choiceText: Sure.
+    choiceTextTR: Olur.
     nextNode: {fileID: 11400000, guid: 20e3d89748437374cbdf43836363ff1d, type: 2}
     requiresItem: 0
     requiredItem: {fileID: 0}
@@ -36,6 +43,9 @@ MonoBehaviour:
     flagToSet: 
     affinityTarget: Serena
     affinityDelta: 5
+    requiresAffinity: 0
+    affinityCharacter: 
+    requiredAffinity: 0
     giveReward: 0
     currencyRewards: []
     itemRewards: []
@@ -43,6 +53,7 @@ MonoBehaviour:
     choiceColor: {r: 0, g: 0, b: 0, a: 0}
     isDisabledChoice: 0
   - choiceText: 'No need. '
+    choiceTextTR: 'Gerek yok. '
     nextNode: {fileID: 11400000, guid: 9f3310800707ae14ba8490bd83c8e438, type: 2}
     requiresItem: 0
     requiredItem: {fileID: 0}
@@ -59,6 +70,9 @@ MonoBehaviour:
     flagToSet: 
     affinityTarget: 
     affinityDelta: 0
+    requiresAffinity: 0
+    affinityCharacter: 
+    requiredAffinity: 0
     giveReward: 0
     currencyRewards: []
     itemRewards: []

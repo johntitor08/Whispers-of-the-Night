@@ -14,8 +14,11 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::QuestData
   questID: quest_night_whispers
   questName: Whispers at the Well
+  questNameTR: "Kuyudaki F\u0131s\u0131lt\u0131lar"
   description: Mirel the lamplighter hears whispers from the old well at night. Find
     their source.
+  descriptionTR: "Fenerci Mirel geceleri eski kuyudan f\u0131s\u0131lt\u0131lar duyuyor.
+    Kayna\u011F\u0131n\u0131 bul."
   icon: {fileID: 21300000, guid: ca1a045eeffe31a4b8c79fc29cefe13c, type: 3}
   questType: 1
   difficulty: 1
@@ -37,6 +40,7 @@ MonoBehaviour:
     currencyAmount: 100
     objectiveID: nw_listen
     description: Listen at the well with Mirel
+    descriptionTR: Mirel ile kuyuyu dinle
     type: 7
     targetEnemy: {fileID: 0}
     targetCount: 1
@@ -60,6 +64,7 @@ MonoBehaviour:
     currencyAmount: 100
     objectiveID: nw_shade
     description: Destroy what climbs out
+    descriptionTR: "D\u0131\u015Far\u0131 t\u0131rmanan\u0131 yok et"
     type: 7
     targetEnemy: {fileID: 0}
     targetCount: 1
@@ -83,6 +88,7 @@ MonoBehaviour:
     currencyAmount: 100
     objectiveID: nw_report
     description: Tell Mirel what you found
+    descriptionTR: "Buldu\u011Funu Mirel'e anlat"
     type: 7
     targetEnemy: {fileID: 0}
     targetCount: 1

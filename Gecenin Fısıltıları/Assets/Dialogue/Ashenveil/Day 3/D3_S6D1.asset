@@ -18,8 +18,14 @@ MonoBehaviour:
   lines:
   - The slot won't fill itself, and your reversal is a candle in a storm.
   - Enough talk. Let me show you what a contract that breathes can do.
+  speakerNameTR: 
+  linesTR:
+  - "Yuva kendi kendini doldurmaz, ve senin geri alman f\u0131rt\u0131nada bir mum."
+  - "Yeterince konu\u015Ftuk. Nefes alan bir s\xF6zle\u015Fmenin neler yapabilece\u011Fini
+    g\xF6stereyim sana."
   choices:
   - choiceText: (Confront Voss.)
+    choiceTextTR: "(Voss'la y\xFCzle\u015F.)"
     nextNode: {fileID: 0}
     requiresItem: 0
     requiredItem: {fileID: 0}
@@ -34,6 +40,11 @@ MonoBehaviour:
     consumeItem: 0
     setFlag: 1
     flagToSet: q09_voss_warehouse_found
+    affinityTarget: 
+    affinityDelta: 0
+    requiresAffinity: 0
+    affinityCharacter: 
+    requiredAffinity: 0
     giveReward: 0
     currencyRewards: []
     itemRewards: []

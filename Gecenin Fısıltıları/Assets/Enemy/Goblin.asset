@@ -13,8 +13,10 @@ MonoBehaviour:
   m_Name: Goblin
   m_EditorClassIdentifier: Assembly-CSharp::EnemyData
   enemyName: Goblin
+  enemyNameTR: Goblin
   sprite: {fileID: 21300000, guid: 7ae9eb40b9c5c314c95cf1a6a3b3a023, type: 3}
   description: 
+  descriptionTR: 
   maxHealth: 120
   attack: 15
   defense: 8
@@ -33,6 +35,9 @@ MonoBehaviour:
   defendChance: 0.2
   specialAttackChance: 0.3
   equipmentLootTable: {fileID: 11400000, guid: 6d6eb1cfc865cfd4b87d8e7492eb5045, type: 2}
+  combatAbility: {fileID: 0}
+  abilityChance: 0
+  abilityTargetsSelf: 1
   aiPattern: 0
   lowHealthThreshold: 0.3
   finisherThreshold: 0.25

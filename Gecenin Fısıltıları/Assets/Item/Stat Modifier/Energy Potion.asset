@@ -14,15 +14,22 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   itemID: energy_potion
   itemName: Energy Potion
+  itemNameTR: "Enerji \u0130ksiri"
   icon: {fileID: -227398099809153907, guid: a506f63b086ed024bad40ee4276c81c9, type: 3}
-  description: 25 puan enerji verir.
+  description: Restores 25 energy.
+  descriptionTR: 25 puan enerji verir.
   itemType: 0
   stackable: 1
   maxStack: 99
   useable: 1
+  consumeOnUse: 1
   onUse:
     m_PersistentCalls:
       m_Calls: []
+  questObjectiveOnUse: 
+  readable: 0
+  readText: 
+  readTextTR: 
   basePrice: 25
   rarity: 0
   targetStat: 2

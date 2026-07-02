@@ -14,9 +14,12 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::ItemData
   itemID: apple_tea
   itemName: Apple Tea
+  itemNameTR: "Elma \xC7ay\u0131"
   icon: {fileID: 2857876112513756310, guid: 3155f658b240bac46a603841d270e39e, type: 3}
   description: A warm cup of apple tea brewed for Maren. Deliver it with "Use" from
     the inventory.
+  descriptionTR: "Maren'e g\xF6t\xFCrmek i\xE7in demlenmi\u015F s\u0131cak bir fincan
+    elma \xE7ay\u0131. Envanterden \"Kullan\" ile teslim et."
   itemType: 0
   stackable: 1
   maxStack: 99
@@ -25,8 +28,9 @@ MonoBehaviour:
   onUse:
     m_PersistentCalls:
       m_Calls: []
-  questObjectiveOnUse:
+  questObjectiveOnUse: 
   readable: 0
   readText: 
+  readTextTR: 
   basePrice: 10
   rarity: 0

@@ -14,18 +14,24 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::ItemData
   itemID: equip_shadow_blade
   itemName: Shadow Blade
+  itemNameTR: "G\xF6lge K\u0131l\u0131c\u0131"
   icon: {fileID: 21300000, guid: a8b67e9f42087a64aa43d7735c81b31e, type: 3}
   description: 'A dagger of frozen darkness. +5% damage in night scenes. [placeholder
     - convert to EquipmentData for stats]'
+  descriptionTR: "Donmu\u015F karanl\u0131ktan bir han\xE7er. Gece sahnelerinde +%5
+    hasar. [placeholder - EquipmentData]"
   itemType: 3
   stackable: 0
   maxStack: 1
   useable: 0
+  consumeOnUse: 1
   onUse:
     m_PersistentCalls:
       m_Calls: []
+  questObjectiveOnUse: 
   readable: 0
   readText: 
+  readTextTR: 
   basePrice: 120
   rarity: 1
   slot: 0

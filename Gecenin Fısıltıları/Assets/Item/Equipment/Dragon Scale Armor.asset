@@ -14,17 +14,24 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::EquipmentData
   itemID: 8
   itemName: Dragon Scale Armor
+  itemNameTR: "Ejderha Pulu Z\u0131rh\u0131"
   icon: {fileID: -368320175610325686, guid: fd5b8abc31b82244089d886e81ad997e, type: 3}
-  description: Armor scaled from a fallen wyrm. Fire breaks against it like water on rock.
+  description: Armor scaled from a fallen wyrm. Fire breaks against it like water
+    on rock.
+  descriptionTR: "D\xFC\u015Fm\xFC\u015F bir ejderin pullar\u0131ndan yap\u0131lma
+    z\u0131rh. Ate\u015F, ona ta\u015Fa \xE7arpan su gibi \xE7arpar."
   itemType: 3
   stackable: 0
   maxStack: 1
   useable: 1
+  consumeOnUse: 1
   onUse:
     m_PersistentCalls:
       m_Calls: []
+  questObjectiveOnUse: 
   readable: 0
   readText: 
+  readTextTR: 
   basePrice: 1000
   rarity: 2
   slot: 1

@@ -18,8 +18,14 @@ MonoBehaviour:
   lines:
   - Your hands are warm.
   - It's strange. The nights here chill everyone to the bone... everyone but you.
+  speakerNameTR: 
+  linesTR:
+  - "Ellerin s\u0131cak."
+  - "Tuhaf. Buran\u0131n geceleri herkesi iliklerine kadar \xFC\u015F\xFCt\xFCr...
+    senin d\u0131\u015F\u0131nda herkesi."
   choices:
   - choiceText: It feels so good.
+    choiceTextTR: "\xC7ok g\xFCzel hissettiriyor."
     nextNode: {fileID: 11400000, guid: 156c21cae02fd6c4991bc07bf5035b5c, type: 2}
     requiresItem: 0
     requiredItem: {fileID: 0}
@@ -46,6 +52,7 @@ MonoBehaviour:
     choiceColor: {r: 0, g: 0, b: 0, a: 0}
     isDisabledChoice: 0
   - choiceText: I need more...
+    choiceTextTR: "Daha fazlas\u0131na ihtiyac\u0131m var..."
     nextNode: {fileID: 11400000, guid: 156c21cae02fd6c4991bc07bf5035b5c, type: 2}
     requiresItem: 0
     requiredItem: {fileID: 0}

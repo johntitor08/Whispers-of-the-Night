@@ -20,8 +20,15 @@ MonoBehaviour:
     its voice here.
   - "They say the old families sealed their promises on this very bench \u2014 back
     when a promise still meant something."
+  speakerNameTR: 
+  linesTR:
+  - "Buras\u0131 Ashenveil'in en sessiz k\xF6\u015Felerinden biri. R\xFCzg\xE2r bile
+    burada sesini k\u0131sar sanki."
+  - "Derler ki eski aileler s\xF6zlerini tam bu bankta m\xFCh\xFCrlermi\u015F \u2014
+    bir s\xF6z\xFCn h\xE2l\xE2 bir anlam ta\u015F\u0131d\u0131\u011F\u0131 zamanlarda."
   choices:
   - choiceText: Yeah.
+    choiceTextTR: Evet.
     nextNode: {fileID: 11400000, guid: d3a6bcf2c6019fe4fb6bd8d7755e037f, type: 2}
     requiresItem: 0
     requiredItem: {fileID: 0}
@@ -38,6 +45,9 @@ MonoBehaviour:
     flagToSet: 
     affinityTarget: 
     affinityDelta: 0
+    requiresAffinity: 0
+    affinityCharacter: 
+    requiredAffinity: 0
     giveReward: 0
     currencyRewards: []
     itemRewards: []
@@ -45,6 +55,7 @@ MonoBehaviour:
     choiceColor: {r: 0, g: 0, b: 0, a: 0}
     isDisabledChoice: 0
   - choiceText: Everywhere is beautiful with you.
+    choiceTextTR: "Seninle her yer g\xFCzel."
     nextNode: {fileID: 11400000, guid: df523d5ee72caa247a0d49f67fc2083a, type: 2}
     requiresItem: 0
     requiredItem: {fileID: 0}
@@ -61,6 +72,9 @@ MonoBehaviour:
     flagToSet: 
     affinityTarget: Serena
     affinityDelta: 10
+    requiresAffinity: 0
+    affinityCharacter: 
+    requiredAffinity: 0
     giveReward: 0
     currencyRewards: []
     itemRewards: []

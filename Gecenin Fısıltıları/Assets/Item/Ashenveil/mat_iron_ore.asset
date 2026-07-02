@@ -14,14 +14,22 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::ItemData
   itemID: mat_iron_ore
   itemName: Iron Ore
+  itemNameTR: Demir Cevheri
   icon: {fileID: 21300000, guid: 278e82d7b28267d4fb83473125b57098, type: 3}
   description: Raw ore from the closed village mine. Crafting material.
+  descriptionTR: "Kapat\u0131lm\u0131\u015F k\xF6y madeninden \xE7\u0131kan ham cevher.
+    \xDCretim malzemesi."
   itemType: 1
   stackable: 1
   maxStack: 99
   useable: 0
+  consumeOnUse: 1
   onUse:
     m_PersistentCalls:
       m_Calls: []
+  questObjectiveOnUse: 
+  readable: 0
+  readText: 
+  readTextTR: 
   basePrice: 5
   rarity: 0

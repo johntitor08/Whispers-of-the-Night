@@ -19,8 +19,17 @@ MonoBehaviour:
   - The farmers are home. Shaken, thinner, but home. You gave them that.
   - But I've been reading what Voss left behind, and there's a problem.
   - Voss collected. He never kept. Everything he took, he was shipping to a buyer.
+  speakerNameTR: 
+  linesTR:
+  - "\xC7ift\xE7iler evinde. Sars\u0131lm\u0131\u015F, zay\u0131flam\u0131\u015F
+    ama evinde. Bunu onlara sen verdin."
+  - "Ama Voss'un ard\u0131nda b\u0131rakt\u0131klar\u0131n\u0131 okuyorum ve bir
+    sorun var."
+  - "Voss toplad\u0131. Asla saklamad\u0131. Ald\u0131\u011F\u0131 her \u015Feyi
+    bir al\u0131c\u0131ya g\xF6nderiyordu."
   choices:
   - choiceText: A buyer?
+    choiceTextTR: "Bir al\u0131c\u0131 m\u0131?"
     nextNode: {fileID: 11400000, guid: 8543376e42044e9d97668e97fcddbd46, type: 2}
     requiresItem: 0
     requiredItem: {fileID: 0}
@@ -35,6 +44,11 @@ MonoBehaviour:
     consumeItem: 0
     setFlag: 0
     flagToSet: 
+    affinityTarget: 
+    affinityDelta: 0
+    requiresAffinity: 0
+    affinityCharacter: 
+    requiredAffinity: 0
     giveReward: 0
     currencyRewards: []
     itemRewards: []
@@ -42,6 +56,7 @@ MonoBehaviour:
     choiceColor: {r: 0, g: 0, b: 0, a: 1}
     isDisabledChoice: 0
   - choiceText: Then it isn't over.
+    choiceTextTR: O halde bitmedi.
     nextNode: {fileID: 11400000, guid: 8543376e42044e9d97668e97fcddbd46, type: 2}
     requiresItem: 0
     requiredItem: {fileID: 0}
@@ -56,6 +71,11 @@ MonoBehaviour:
     consumeItem: 0
     setFlag: 1
     flagToSet: new_patron_known
+    affinityTarget: 
+    affinityDelta: 0
+    requiresAffinity: 0
+    affinityCharacter: 
+    requiredAffinity: 0
     giveReward: 0
     currencyRewards: []
     itemRewards: []

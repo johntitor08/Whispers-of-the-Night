@@ -14,15 +14,23 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::ItemData
   itemID: item_corvin_seal
   itemName: Corvin's Seal
+  itemNameTR: "Corvin'in M\xFChr\xFC"
   icon: {fileID: 21300000, guid: 3482ab4f9673282489c3262ca7a13cc7, type: 3}
   description: A signet from Corvin's youth. Can void one Voss contract - once, then
     crumbles to dust.
+  descriptionTR: "Corvin'in gen\xE7li\u011Finden bir m\xFCh\xFCr. Bir Voss s\xF6zle\u015Fmesini
+    iptal edebilir \u2014 bir kez, sonra kaybolur."
   itemType: 2
   stackable: 0
   maxStack: 1
   useable: 0
+  consumeOnUse: 1
   onUse:
     m_PersistentCalls:
       m_Calls: []
+  questObjectiveOnUse: 
+  readable: 0
+  readText: 
+  readTextTR: 
   basePrice: 0
   rarity: 1

@@ -19,8 +19,15 @@ MonoBehaviour:
   - "Can I ask you something strange? Do you still believe in anything \u2014 a god,
     a fate, a kind hand in the dark?"
   - Ashenveil used to believe. There's a reason it stopped.
+  speakerNameTR: 
+  linesTR:
+  - "Sana tuhaf bir \u015Fey sorabilir miyim? H\xE2l\xE2 bir \u015Feye inan\u0131yor
+    musun \u2014 bir tanr\u0131ya, kadere, karanl\u0131kta uzanan \u015Fefkatli bir
+    ele?"
+  - "Ashenveil eskiden inan\u0131rd\u0131. Vazge\xE7mesinin bir sebebi var."
   choices:
   - choiceText: Yes.
+    choiceTextTR: Evet.
     nextNode: {fileID: 11400000, guid: 8cc214559ea5fa4498697ca9ddc7d4b0, type: 2}
     requiresItem: 0
     requiredItem: {fileID: 0}
@@ -37,6 +44,9 @@ MonoBehaviour:
     flagToSet: 
     affinityTarget: Serena
     affinityDelta: 5
+    requiresAffinity: 0
+    affinityCharacter: 
+    requiredAffinity: 0
     giveReward: 0
     currencyRewards: []
     itemRewards: []
@@ -44,6 +54,7 @@ MonoBehaviour:
     choiceColor: {r: 0, g: 0, b: 0, a: 0}
     isDisabledChoice: 0
   - choiceText: No.
+    choiceTextTR: "Hay\u0131r."
     nextNode: {fileID: 11400000, guid: e14a1e88b2e403046872eb91bd7373ed, type: 2}
     requiresItem: 0
     requiredItem: {fileID: 0}
@@ -60,6 +71,9 @@ MonoBehaviour:
     flagToSet: 
     affinityTarget: 
     affinityDelta: 0
+    requiresAffinity: 0
+    affinityCharacter: 
+    requiredAffinity: 0
     giveReward: 0
     currencyRewards: []
     itemRewards: []

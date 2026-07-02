@@ -16,10 +16,17 @@ MonoBehaviour:
   speakerPortrait: {fileID: 0}
   speakerNameColor: {r: 1, g: 0.92156863, b: 0.015686275, a: 1}
   lines:
-  - "Word is the hunter's marching on the western wall today. Half the town's holding its breath."
+  - Word is the hunter's marching on the western wall today. Half the town's holding
+    its breath.
   - "Here \u2014 supplies, on the house. Just this once. Make them count."
+  speakerNameTR: Kasiyer
+  linesTR:
+  - "S\xF6ylentiye g\xF6re avc\u0131 bug\xFCn bat\u0131 surunun \xFCzerine y\xFCr\xFCyor.
+    Kasaban\u0131n yar\u0131s\u0131 nefesini tutmu\u015F."
+  - "Al \u2014 malzeme, benden. Sadece bu seferlik. \u0130yi kullan."
   choices:
-  - choiceText: "Thank you."
+  - choiceText: Thank you.
+    choiceTextTR: "Te\u015Fekk\xFCrler."
     nextNode: {fileID: 0}
     requiresItem: 0
     requiredItem: {fileID: 0}
@@ -30,10 +37,15 @@ MonoBehaviour:
     requiredCurrency: 0
     requiredCurrencyAmount: 0
     requiresFlag: 0
-    requiredFlag:
+    requiredFlag: 
     consumeItem: 0
     setFlag: 0
     flagToSet: 
+    affinityTarget: 
+    affinityDelta: 0
+    requiresAffinity: 0
+    affinityCharacter: 
+    requiredAffinity: 0
     giveReward: 0
     currencyRewards: []
     itemRewards: []
@@ -50,7 +62,9 @@ MonoBehaviour:
       m_Calls: []
   changeCameraOnEnter: 0
   cameraTargetTag: MainCamera
+  characterImage: {fileID: 0}
   backgroundImage: {fileID: 0}
   fadeToBlack: 0
   sceneContext: 8
+  flagsToSetOnExit: []
   isFinalNode: 1

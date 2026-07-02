@@ -14,15 +14,23 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::ItemData
   itemID: axios_crystal
   itemName: Axios Crystal
+  itemNameTR: Axios Kristali
   icon: {fileID: -1763318055191131350, guid: 91f4d4574d953b849b0dc55dd4f8d77f, type: 3}
   description: A rare shard of crystallized aether, cold to the touch and humming
     faintly. Smiths covet it for the finest reforging.
+  descriptionTR: "Kristalle\u015Fmi\u015F aetherin nadir bir par\xE7as\u0131; dokunu\u015Fa
+    so\u011Fuk ve hafif\xE7e u\u011Fulduyor."
   itemType: 0
   stackable: 1
   maxStack: 99
   useable: 0
+  consumeOnUse: 1
   onUse:
     m_PersistentCalls:
       m_Calls: []
+  questObjectiveOnUse: 
+  readable: 0
+  readText: 
+  readTextTR: 
   basePrice: 10
   rarity: 3

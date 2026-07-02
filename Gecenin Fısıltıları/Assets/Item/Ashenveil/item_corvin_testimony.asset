@@ -14,16 +14,22 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::ItemData
   itemID: item_corvin_testimony
   itemName: Corvin's Testimony
+  itemNameTR: "Corvin'in \u0130fadesi"
   icon: {fileID: 21300000, guid: de17b5f9f9a9d3d44ba1abdd9e95f023, type: 3}
   description: Corvin's written confession naming the names behind Ashenveil's contracts.
+  descriptionTR: "Corvin'in, Ashenveil'in s\xF6zle\u015Fmelerinin ard\u0131ndaki
+    isimleri a\xE7\u0131klayan yaz\u0131l\u0131 itiraf\u0131."
   itemType: 2
   stackable: 0
   maxStack: 1
   useable: 0
+  consumeOnUse: 1
   onUse:
     m_PersistentCalls:
       m_Calls: []
+  questObjectiveOnUse: 
   readable: 0
   readText: 
+  readTextTR: 
   basePrice: 0
   rarity: 0

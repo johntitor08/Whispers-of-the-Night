@@ -17,6 +17,9 @@ MonoBehaviour:
   speakerNameColor: {r: 1, g: 0.92156863, b: 0.015686275, a: 1}
   lines:
   - Thanks a lot! How about we clear our heads a little first?
+  speakerNameTR: 
+  linesTR:
+  - "\xC7ok te\u015Fekk\xFCrler! \xD6nce biraz kafa da\u011F\u0131tmaya ne dersin?"
   choices: []
   autoAdvance: 0
   autoAdvanceDelay: 3
@@ -28,7 +31,9 @@ MonoBehaviour:
       m_Calls: []
   changeCameraOnEnter: 0
   cameraTargetTag: MainCamera
+  characterImage: {fileID: 0}
   backgroundImage: {fileID: 0}
   fadeToBlack: 0
   sceneContext: 1
+  flagsToSetOnExit: []
   isFinalNode: 1

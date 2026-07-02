@@ -18,8 +18,14 @@ MonoBehaviour:
   lines:
   - You came home in one piece. I'm not crying, you're crying.
   - ...The town's saying you're a hero now. Just stay one that comes home, okay?
+  speakerNameTR: "\xDCvey K\u0131z Karde\u015F"
+  linesTR:
+  - "Tek par\xE7a halinde eve geldin. Ben a\u011Flam\u0131yorum, sen a\u011Fl\u0131yorsun."
+  - "...Kasaba art\u0131k sana kahraman diyor. Sadece eve d\xF6nen bir kahraman kal,
+    olur mu?"
   choices:
   - choiceText: Always.
+    choiceTextTR: Her zaman.
     nextNode: {fileID: 0}
     requiresItem: 0
     requiredItem: {fileID: 0}
@@ -46,6 +52,7 @@ MonoBehaviour:
     choiceColor: {r: 0, g: 0, b: 0, a: 1}
     isDisabledChoice: 0
   - choiceText: I'm not going anywhere.
+    choiceTextTR: "Hi\xE7bir yere gitmiyorum."
     nextNode: {fileID: 0}
     requiresItem: 0
     requiredItem: {fileID: 0}

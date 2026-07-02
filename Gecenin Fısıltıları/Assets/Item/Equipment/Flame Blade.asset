@@ -14,17 +14,24 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::EquipmentData
   itemID: 3
   itemName: Flame Blade
+  itemNameTR: "Alev K\u0131l\u0131c\u0131"
   icon: {fileID: 2369233922792269014, guid: 4a68396b70a11a942997a737e5e13177, type: 3}
-  description: A sword sheathed in living fire. Each strike sears flesh long after it lands.
+  description: A sword sheathed in living fire. Each strike sears flesh long after
+    it lands.
+  descriptionTR: "Canl\u0131 ate\u015Fe sar\u0131l\u0131 bir k\u0131l\u0131\xE7.
+    Her darbe, \xE7ok sonra bile teni da\u011Flar."
   itemType: 3
   stackable: 0
   maxStack: 1
   useable: 1
+  consumeOnUse: 1
   onUse:
     m_PersistentCalls:
       m_Calls: []
+  questObjectiveOnUse: 
   readable: 0
   readText: 
+  readTextTR: 
   basePrice: 450
   rarity: 2
   slot: 0

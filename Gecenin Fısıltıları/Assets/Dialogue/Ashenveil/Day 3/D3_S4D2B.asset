@@ -18,8 +18,14 @@ MonoBehaviour:
   lines:
   - The farmers are line items, not bargaining chips.
   - But I'm not unreasonable. Name a substitute. Yourself, perhaps? Or her?
+  speakerNameTR: 
+  linesTR:
+  - "\xC7ift\xE7iler kalem sat\u0131r\u0131, pazarl\u0131k kozu de\u011Fil."
+  - "Ama mant\u0131ks\u0131z de\u011Filim. Bir yedek s\xF6yle. Kendin, belki? Ya
+    da o?"
   choices:
   - choiceText: Name it yourself. Out loud.
+    choiceTextTR: "Kendin s\xF6yle. Y\xFCksek sesle."
     nextNode: {fileID: 11400000, guid: 19182c8963e340a2bcc6f2b33b9c860e, type: 2}
     requiresItem: 0
     requiredItem: {fileID: 0}
@@ -34,6 +40,11 @@ MonoBehaviour:
     consumeItem: 0
     setFlag: 0
     flagToSet: 
+    affinityTarget: 
+    affinityDelta: 0
+    requiresAffinity: 0
+    affinityCharacter: 
+    requiredAffinity: 0
     giveReward: 0
     currencyRewards: []
     itemRewards: []

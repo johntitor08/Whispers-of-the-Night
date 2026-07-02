@@ -17,8 +17,12 @@ MonoBehaviour:
   speakerNameColor: {r: 1, g: 0.92156863, b: 0.015686275, a: 1}
   lines:
   - Are you ready to fight the orcs?
+  speakerNameTR: 
+  linesTR:
+  - "Orklarla sava\u015Fmaya haz\u0131r m\u0131s\u0131n?"
   choices:
   - choiceText: Yes, woof!
+    choiceTextTR: Evet, hav!
     nextNode: {fileID: 11400000, guid: 117ac2f4b86519e498f89d54bb6562ae, type: 2}
     requiresItem: 0
     requiredItem: {fileID: 0}
@@ -33,6 +37,11 @@ MonoBehaviour:
     consumeItem: 0
     setFlag: 0
     flagToSet: 
+    affinityTarget: 
+    affinityDelta: 0
+    requiresAffinity: 0
+    affinityCharacter: 
+    requiredAffinity: 0
     giveReward: 0
     currencyRewards: []
     itemRewards: []
@@ -40,6 +49,7 @@ MonoBehaviour:
     choiceColor: {r: 0, g: 0, b: 0, a: 0}
     isDisabledChoice: 0
   - choiceText: I'm scared...
+    choiceTextTR: Korkuyorum...
     nextNode: {fileID: 11400000, guid: 117ac2f4b86519e498f89d54bb6562ae, type: 2}
     requiresItem: 0
     requiredItem: {fileID: 0}
@@ -54,6 +64,11 @@ MonoBehaviour:
     consumeItem: 0
     setFlag: 0
     flagToSet: 
+    affinityTarget: 
+    affinityDelta: 0
+    requiresAffinity: 0
+    affinityCharacter: 
+    requiredAffinity: 0
     giveReward: 0
     currencyRewards: []
     itemRewards: []
@@ -70,7 +85,9 @@ MonoBehaviour:
       m_Calls: []
   changeCameraOnEnter: 0
   cameraTargetTag: MainCamera
+  characterImage: {fileID: 0}
   backgroundImage: {fileID: 0}
   fadeToBlack: 0
   sceneContext: 3
+  flagsToSetOnExit: []
   isFinalNode: 0

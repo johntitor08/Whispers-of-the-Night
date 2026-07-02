@@ -14,14 +14,22 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::ItemData
   itemID: mat_voss_ink
   itemName: Voss's Ink
+  itemNameTR: "Voss'un M\xFCrekkebi"
   icon: {fileID: 21300000, guid: 901e287605f1baf4a80dcf96567eaaa5, type: 3}
   description: Not normal ink - words shift inside it. Needed for legendary crafting.
+  descriptionTR: "S\u0131radan bir m\xFCrekkep de\u011Fil \u2014 i\xE7inde s\xF6zc\xFCkler
+    yer de\u011Fi\u015Ftirir. Efsanevi \xFCretim i\xE7in gerekli."
   itemType: 1
   stackable: 1
   maxStack: 10
   useable: 0
+  consumeOnUse: 1
   onUse:
     m_PersistentCalls:
       m_Calls: []
+  questObjectiveOnUse: 
+  readable: 0
+  readText: 
+  readTextTR: 
   basePrice: 80
   rarity: 2

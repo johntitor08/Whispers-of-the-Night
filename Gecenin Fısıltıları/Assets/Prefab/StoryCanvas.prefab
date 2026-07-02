@@ -88,6 +88,7 @@ GameObject:
   - component: {fileID: 6389522492893194820}
   - component: {fileID: 6595784722826104003}
   - component: {fileID: 6002453547001620949}
+  - component: {fileID: 7069856582463328470}
   m_Layer: 5
   m_Name: SelectOriginText
   m_TagString: Untagged
@@ -214,6 +215,20 @@ MonoBehaviour:
   m_hasFontAssetChanged: 0
   m_baseMaterial: {fileID: 0}
   m_maskOffset: {x: 0, y: 0, z: 0, w: 0}
+--- !u!114 &7069856582463328470
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 274207205248781902}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 2cb605dcf95e9a4499d4e8ef2d4fea32, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::LocalizedText
+  en: Select your origin
+  tr: "K\xF6kenini se\xE7"
 --- !u!1 &391584872150431655
 GameObject:
   m_ObjectHideFlags: 0
@@ -225,6 +240,7 @@ GameObject:
   - component: {fileID: 5524232622772297332}
   - component: {fileID: 4352346338477909899}
   - component: {fileID: 8675708748290746978}
+  - component: {fileID: 7975862717594685399}
   m_Layer: 5
   m_Name: StoryAText
   m_TagString: Untagged
@@ -356,6 +372,32 @@ MonoBehaviour:
   m_hasFontAssetChanged: 0
   m_baseMaterial: {fileID: 0}
   m_maskOffset: {x: 0, y: 0, z: 0, w: 0}
+--- !u!114 &7975862717594685399
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 391584872150431655}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 2cb605dcf95e9a4499d4e8ef2d4fea32, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::LocalizedText
+  en: "Story A - The Bound Archivist:\n\nYou were a keeper of records in Eyes of
+    Wisdom's archive - until a sealed contract file bore your name. Not as author.
+    As subject. Voss signed you into his system before you were born. You carry the
+    archive's knowledge and its deepest secret: the location of Voss's first contract.\n\nWhisper:
+    \"Every record has a keeper. Every keeper has a price.\"\n\nStats: MANA 90 \xB7
+    RP 85 \xB7 ATK 45 \xB7 HP 55"
+  tr: "K\xF6ken A - Ba\u011Fl\u0131 Ar\u015Fivci:\n\nEyes of Wisdom'\u0131n ar\u015Fivinde
+    bir kay\u0131t bek\xE7isiydin \u2014 ta ki m\xFCh\xFCrl\xFC bir s\xF6zle\u015Fme
+    dosyas\u0131 senin ad\u0131n\u0131 ta\u015F\u0131yana dek. Yazar olarak de\u011Fil.
+    Konu olarak. Voss seni do\u011Fmadan \xF6nce sistemine imzalad\u0131. Ar\u015Fivin
+    bilgisini ve en derin s\u0131rr\u0131n\u0131 ta\u015F\u0131yorsun: Voss'un ilk
+    s\xF6zle\u015Fmesinin yerini.\n\nF\u0131s\u0131lt\u0131: \"Her kayd\u0131n bir
+    bek\xE7isi vard\u0131r. Her bek\xE7inin bir bedeli.\"\n\n\u0130statistikler:
+    MANA 90 \xB7 RP 85 \xB7 ATK 45 \xB7 HP 55"
 --- !u!1 &515920407357071682
 GameObject:
   m_ObjectHideFlags: 0
@@ -526,6 +568,7 @@ GameObject:
   - component: {fileID: 3078223137585477384}
   - component: {fileID: 7062926456158880597}
   - component: {fileID: 3783276770189481026}
+  - component: {fileID: 1748219544910720671}
   m_Layer: 5
   m_Name: Text (TMP)
   m_TagString: Untagged
@@ -652,6 +695,20 @@ MonoBehaviour:
   m_hasFontAssetChanged: 0
   m_baseMaterial: {fileID: 0}
   m_maskOffset: {x: 0, y: 0, z: 0, w: 0}
+--- !u!114 &1748219544910720671
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 851407151657369219}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 2cb605dcf95e9a4499d4e8ef2d4fea32, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::LocalizedText
+  en: Continue
+  tr: Devam Et
 --- !u!1 &1443577022155715904
 GameObject:
   m_ObjectHideFlags: 0
@@ -909,6 +966,7 @@ GameObject:
   - component: {fileID: 2612846148192124097}
   - component: {fileID: 2161522024754253011}
   - component: {fileID: 8815703352728275906}
+  - component: {fileID: -8127745401121866344}
   m_Layer: 5
   m_Name: Text (TMP)
   m_TagString: Untagged
@@ -1035,6 +1093,20 @@ MonoBehaviour:
   m_hasFontAssetChanged: 0
   m_baseMaterial: {fileID: 0}
   m_maskOffset: {x: 0, y: 0, z: 0, w: 0}
+--- !u!114 &-8127745401121866344
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2772276423343981411}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 2cb605dcf95e9a4499d4e8ef2d4fea32, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::LocalizedText
+  en: Origin B - The Foreign Echo
+  tr: "K\xF6ken B - Yabanc\u0131 Yank\u0131"
 --- !u!1 &3507826575816134249
 GameObject:
   m_ObjectHideFlags: 0
@@ -1441,6 +1513,7 @@ GameObject:
   - component: {fileID: 8608492004682999513}
   - component: {fileID: 2703583814946080441}
   - component: {fileID: 425968246701679831}
+  - component: {fileID: -7334884654148498058}
   m_Layer: 5
   m_Name: MainStoryText
   m_TagString: Untagged
@@ -1573,6 +1646,35 @@ MonoBehaviour:
   m_hasFontAssetChanged: 0
   m_baseMaterial: {fileID: 0}
   m_maskOffset: {x: 0, y: 0, z: 0, w: 0}
+--- !u!114 &-7334884654148498058
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 4154947364969760854}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 2cb605dcf95e9a4499d4e8ef2d4fea32, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::LocalizedText
+  en: "The world has no name, but it has rules. Once, the world listened to human
+    words and held them binding. After a long period known as the Great Silence,
+    a mysterious figure named Voss introduced a binding \"Contract System\" to shape
+    reality. But in this new order, every gain demands a hidden, soul-consuming price
+    paid in Axios energy. In Whispers of the Night, players navigate the foggy paths
+    of Ashenveil. At the start of the game, you must choose your origin, determining
+    how you perceive the whispers and how you will face Voss\u2019s inescapable system."
+  tr: "D\xFCnyan\u0131n bir ad\u0131 yok ama kurallar\u0131 var. Bir zamanlar d\xFCnya
+    insan s\xF6zlerini dinler ve onlar\u0131 ba\u011Flay\u0131c\u0131 tutard\u0131.
+    B\xFCy\xFCk Sessizlik olarak bilinen uzun bir d\xF6nemin ard\u0131ndan, Voss
+    ad\u0131nda gizemli bir fig\xFCr ger\xE7ekli\u011Fi \u015Fekillendirmek i\xE7in
+    ba\u011Flay\u0131c\u0131 bir \"S\xF6zle\u015Fme Sistemi\" getirdi. Ama bu yeni
+    d\xFCzende her kazan\xE7, Axios enerjisiyle \xF6denen gizli, ruh t\xFCketen bir
+    bedel ister. Whispers of the Night'ta oyuncular Ashenveil'in sisli yollar\u0131nda
+    ilerler. Oyunun ba\u015F\u0131nda k\xF6kenini se\xE7melisin; bu, f\u0131s\u0131lt\u0131lar\u0131
+    nas\u0131l alg\u0131lad\u0131\u011F\u0131n\u0131 ve Voss'un ka\xE7\u0131n\u0131lmaz
+    sistemiyle nas\u0131l y\xFCzle\u015Fece\u011Fini belirler."
 --- !u!1 &4601657685206965078
 GameObject:
   m_ObjectHideFlags: 0
@@ -1584,6 +1686,7 @@ GameObject:
   - component: {fileID: 7650860899619564976}
   - component: {fileID: 2217121837815110581}
   - component: {fileID: 1053109867108359126}
+  - component: {fileID: 5474078142872591914}
   m_Layer: 5
   m_Name: StoryCText
   m_TagString: Untagged
@@ -1715,6 +1818,31 @@ MonoBehaviour:
   m_hasFontAssetChanged: 0
   m_baseMaterial: {fileID: 0}
   m_maskOffset: {x: 0, y: 0, z: 0, w: 0}
+--- !u!114 &5474078142872591914
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 4601657685206965078}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 2cb605dcf95e9a4499d4e8ef2d4fea32, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::LocalizedText
+  en: "Story C - The Sinned Guardian:\n\nYou were Ashenveil's protector - until you
+    made a deal with Voss to save the village from plague. The village survived.
+    Three families did not. You chose them. Shadow Garden recruited you not for your
+    strength - but for your guilt.\n\nWhisper: \"The ones you gave away - they are
+    still out there. Voss does not destroy. He collects.\" - Maren\n\nStats: HP 85
+    \xB7 ATK 80 \xB7 DEF 65 \xB7 MANA 35"
+  tr: "K\xF6ken C - G\xFCnahk\xE2r Muhaf\u0131z:\n\nAshenveil'in koruyucusuydun \u2014
+    ta ki k\xF6y\xFC vebadan kurtarmak i\xE7in Voss'la bir anla\u015Fma yapana dek.
+    K\xF6y hayatta kald\u0131. \xDC\xE7 aile kalmad\u0131. Onlar\u0131 sen se\xE7tin.
+    Shadow Garden seni g\xFCc\xFCn i\xE7in de\u011Fil \u2014 su\xE7lulu\u011Fun i\xE7in
+    toplad\u0131.\n\nF\u0131s\u0131lt\u0131: \"Verdi\u011Fin ki\u015Filer \u2014
+    h\xE2l\xE2 d\u0131\u015Far\u0131dalar. Voss yok etmez. Toplar.\" - Maren\n\n\u0130statistikler:
+    HP 85 \xB7 ATK 80 \xB7 DEF 65 \xB7 MANA 35"
 --- !u!1 &5002627733194036133
 GameObject:
   m_ObjectHideFlags: 0
@@ -1863,6 +1991,7 @@ GameObject:
   - component: {fileID: 8962113438919030696}
   - component: {fileID: 8923379857598290468}
   - component: {fileID: 5966452322277100928}
+  - component: {fileID: 7331441344019773018}
   m_Layer: 5
   m_Name: Text (TMP)
   m_TagString: Untagged
@@ -1989,6 +2118,20 @@ MonoBehaviour:
   m_hasFontAssetChanged: 0
   m_baseMaterial: {fileID: 0}
   m_maskOffset: {x: 0, y: 0, z: 0, w: 0}
+--- !u!114 &7331441344019773018
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 5023956106651990950}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 2cb605dcf95e9a4499d4e8ef2d4fea32, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::LocalizedText
+  en: Origin A - The Bound Archivist
+  tr: "K\xF6ken A - Ba\u011Fl\u0131 Ar\u015Fivci"
 --- !u!1 &5025664596651915954
 GameObject:
   m_ObjectHideFlags: 0
@@ -2159,6 +2302,7 @@ GameObject:
   - component: {fileID: 6580476733360319441}
   - component: {fileID: 6819873777629327805}
   - component: {fileID: 531577947692584141}
+  - component: {fileID: 6800729486618098286}
   m_Layer: 5
   m_Name: MainStoryTitle
   m_TagString: Untagged
@@ -2285,6 +2429,20 @@ MonoBehaviour:
   m_hasFontAssetChanged: 0
   m_baseMaterial: {fileID: 0}
   m_maskOffset: {x: 0, y: 0, z: 0, w: 0}
+--- !u!114 &6800729486618098286
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 5043884028539629222}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 2cb605dcf95e9a4499d4e8ef2d4fea32, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::LocalizedText
+  en: Story of the Game
+  tr: "Oyunun Hik\xE2yesi"
 --- !u!1 &5178740243266281073
 GameObject:
   m_ObjectHideFlags: 0
@@ -2296,6 +2454,7 @@ GameObject:
   - component: {fileID: 9047902766909439930}
   - component: {fileID: 6638955126241282272}
   - component: {fileID: 4821694596442028728}
+  - component: {fileID: 9148643034522510328}
   m_Layer: 5
   m_Name: StoryBText
   m_TagString: Untagged
@@ -2428,6 +2587,34 @@ MonoBehaviour:
   m_hasFontAssetChanged: 0
   m_baseMaterial: {fileID: 0}
   m_maskOffset: {x: 0, y: 0, z: 0, w: 0}
+--- !u!114 &9148643034522510328
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 5178740243266281073}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 2cb605dcf95e9a4499d4e8ef2d4fea32, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::LocalizedText
+  en: "Story B - The Foreign Echo:\n\nYou arrived in Ashenveil from a dimension you
+    can no longer name. The crossing left you fractured - you exist between spaces,
+    hearing whispers no one else can. You don't know why Ashenveil pulled you here.
+    But every whisper carries the same name: Voss. A stranger in every world - which
+    makes you the only one who can see the system from outside.\n\nWhisper: \"You
+    are not from here. That is exactly why you matter.\"\n\nStats: SPD 90 \xB7 MANA
+    80 \xB7 ATK 55 \xB7 HP 40"
+  tr: "K\xF6ken B - Yabanc\u0131 Yank\u0131:\n\nArt\u0131k ad\u0131n\u0131 koyamad\u0131\u011F\u0131n
+    bir boyuttan Ashenveil'e geldin. Ge\xE7i\u015F seni par\xE7alad\u0131 \u2014
+    mek\xE2nlar aras\u0131nda var oluyorsun, ba\u015Fkas\u0131n\u0131n duyamad\u0131\u011F\u0131
+    f\u0131s\u0131lt\u0131lar\u0131 duyuyorsun. Ashenveil'in seni buraya neden \xE7ekti\u011Fini
+    bilmiyorsun. Ama her f\u0131s\u0131lt\u0131 ayn\u0131 ad\u0131 ta\u015F\u0131yor:
+    Voss. Her d\xFCnyada bir yabanc\u0131 \u2014 bu da seni sistemi d\u0131\u015Far\u0131dan
+    g\xF6rebilen tek ki\u015Fi yap\u0131yor.\n\nF\u0131s\u0131lt\u0131: \"Bural\u0131
+    de\u011Filsin. \u0130\u015Fte tam da bu y\xFCzden \xF6nemlisin.\"\n\n\u0130statistikler:
+    SPD 90 \xB7 MANA 80 \xB7 ATK 55 \xB7 HP 40"
 --- !u!1 &5514746018993809222
 GameObject:
   m_ObjectHideFlags: 0
@@ -2679,6 +2866,7 @@ GameObject:
   - component: {fileID: 3180467370330001801}
   - component: {fileID: 1912216399162231994}
   - component: {fileID: 3709053765942266496}
+  - component: {fileID: -6455089887970481427}
   m_Layer: 5
   m_Name: Text (TMP)
   m_TagString: Untagged
@@ -2805,6 +2993,20 @@ MonoBehaviour:
   m_hasFontAssetChanged: 0
   m_baseMaterial: {fileID: 0}
   m_maskOffset: {x: 0, y: 0, z: 0, w: 0}
+--- !u!114 &-6455089887970481427
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 7386197484357159614}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 2cb605dcf95e9a4499d4e8ef2d4fea32, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::LocalizedText
+  en: Continue
+  tr: Devam Et
 --- !u!1 &7576830085591815258
 GameObject:
   m_ObjectHideFlags: 0
@@ -2816,6 +3018,7 @@ GameObject:
   - component: {fileID: 58002343230914432}
   - component: {fileID: 3702157469747164456}
   - component: {fileID: 7416988370784017346}
+  - component: {fileID: 3535630940575650296}
   m_Layer: 5
   m_Name: Text (TMP)
   m_TagString: Untagged
@@ -2942,6 +3145,20 @@ MonoBehaviour:
   m_hasFontAssetChanged: 0
   m_baseMaterial: {fileID: 0}
   m_maskOffset: {x: 0, y: 0, z: 0, w: 0}
+--- !u!114 &3535630940575650296
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 7576830085591815258}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 2cb605dcf95e9a4499d4e8ef2d4fea32, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::LocalizedText
+  en: Origin C - The Sinned Guardian
+  tr: "K\xF6ken C - G\xFCnahk\xE2r Muhaf\u0131z"
 --- !u!1 &7891978693252060839
 GameObject:
   m_ObjectHideFlags: 0
@@ -3112,6 +3329,7 @@ GameObject:
   - component: {fileID: 9168417321311409950}
   - component: {fileID: 2744035882976341694}
   - component: {fileID: 5658999025500407177}
+  - component: {fileID: 3180317743153854418}
   m_Layer: 5
   m_Name: Text (TMP)
   m_TagString: Untagged
@@ -3238,3 +3456,17 @@ MonoBehaviour:
   m_hasFontAssetChanged: 0
   m_baseMaterial: {fileID: 0}
   m_maskOffset: {x: 0, y: 0, z: 0, w: 0}
+--- !u!114 &3180317743153854418
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 8609922276441447303}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 2cb605dcf95e9a4499d4e8ef2d4fea32, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::LocalizedText
+  en: Continue
+  tr: Devam Et

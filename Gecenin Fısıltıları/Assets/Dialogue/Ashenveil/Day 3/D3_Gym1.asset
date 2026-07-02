@@ -16,10 +16,17 @@ MonoBehaviour:
   speakerPortrait: {fileID: 0}
   speakerNameColor: {r: 1, g: 0.92156863, b: 0.015686275, a: 1}
   lines:
-  - "No drills today. Today's the real thing, and you're as ready as I can make you."
-  - "Keep your guard up and your feet moving. Now go end it."
+  - No drills today. Today's the real thing, and you're as ready as I can make you.
+  - Keep your guard up and your feet moving. Now go end it.
+  speakerNameTR: "Antren\xF6r"
+  linesTR:
+  - "Bug\xFCn idman yok. Bug\xFCn ger\xE7e\u011Fi, ve seni haz\u0131rlayabildi\u011Fim
+    kadar haz\u0131rs\u0131n."
+  - "Savunman\u0131 yukar\u0131da, ayaklar\u0131n\u0131 hareketli tut. \u015Eimdi
+    git ve bitir."
   choices:
-  - choiceText: "Counting on the training."
+  - choiceText: Counting on the training.
+    choiceTextTR: "Antrenmana g\xFCveniyorum."
     nextNode: {fileID: 0}
     requiresItem: 0
     requiredItem: {fileID: 0}
@@ -30,10 +37,15 @@ MonoBehaviour:
     requiredCurrency: 0
     requiredCurrencyAmount: 0
     requiresFlag: 0
-    requiredFlag:
+    requiredFlag: 
     consumeItem: 0
     setFlag: 0
     flagToSet: 
+    affinityTarget: 
+    affinityDelta: 0
+    requiresAffinity: 0
+    affinityCharacter: 
+    requiredAffinity: 0
     giveReward: 0
     currencyRewards: []
     itemRewards: []
@@ -50,7 +62,9 @@ MonoBehaviour:
       m_Calls: []
   changeCameraOnEnter: 0
   cameraTargetTag: MainCamera
+  characterImage: {fileID: 0}
   backgroundImage: {fileID: 0}
   fadeToBlack: 0
   sceneContext: 10
+  flagsToSetOnExit: []
   isFinalNode: 1

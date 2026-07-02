@@ -20,8 +20,16 @@ MonoBehaviour:
   - "Three slots of cold light burn back there \u2014 and a fourth, empty, waiting
     for a name."
   - Don't let it be yours. Or hers.
+  speakerNameTR: 
+  linesTR:
+  - "Arabalar bir saat \xF6nce a\u011F\u0131r geldi. O burada. Bat\u0131 surunun
+    arkas\u0131nda."
+  - "Orada \xFC\xE7 so\u011Fuk \u0131\u015F\u0131k yuvas\u0131 yan\u0131yor \u2014
+    ve d\xF6rd\xFCnc\xFCs\xFC, bo\u015F, bir isim bekliyor."
+  - "Seninki olmas\u0131na izin verme. Ya da onunki."
   choices:
   - choiceText: It won't be.
+    choiceTextTR: Olmayacak.
     nextNode: {fileID: 11400000, guid: 375fdbcf5a5b4d0d8c3dc8e965b5d061, type: 2}
     requiresItem: 0
     requiredItem: {fileID: 0}
@@ -36,6 +44,11 @@ MonoBehaviour:
     consumeItem: 0
     setFlag: 1
     flagToSet: voss_tracked_guardian
+    affinityTarget: 
+    affinityDelta: 0
+    requiresAffinity: 0
+    affinityCharacter: 
+    requiredAffinity: 0
     giveReward: 0
     currencyRewards: []
     itemRewards: []

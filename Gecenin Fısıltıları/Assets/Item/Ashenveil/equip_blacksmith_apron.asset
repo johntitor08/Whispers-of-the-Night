@@ -14,22 +14,30 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::ItemData
   itemID: equip_blacksmith_apron
   itemName: Blacksmith's Apron
+  itemNameTR: "Demircinin \xD6nl\xFC\u011F\xFC"
   icon: {fileID: 21300000, guid: cea710bd4fb5c474091c427f4a9d04a4, type: 3}
   description: 'Aldric''s work apron, given in thanks. [placeholder - EquipmentData]'
+  descriptionTR: "Aldric'in i\u015F \xF6nl\xFC\u011F\xFC, te\u015Fekk\xFCr olarak
+    verildi. [placeholder - EquipmentData]"
   itemType: 3
   stackable: 0
   maxStack: 1
   useable: 0
+  consumeOnUse: 1
   onUse:
     m_PersistentCalls:
       m_Calls: []
+  questObjectiveOnUse: 
   readable: 0
   readText: 
+  readTextTR: 
   basePrice: 60
   rarity: 1
   slot: 1
   damageBonus: 0
   defenseBonus: 8
+  onHitEffect: {fileID: 0}
+  onHitChance: 0
   primaryStat: 5
   primaryStatBonus: 3
   secondaryStat: 8

@@ -18,8 +18,14 @@ MonoBehaviour:
   lines:
   - The well's dry, but I still come. Habit older than the water leaving.
   - You're Maren's new pair of legs. Good. Mine are done walking.
+  speakerNameTR: 
+  linesTR:
+  - "Kuyu kurudu ama ben yine de gelirim. Suyun gitmesinden daha eski bir al\u0131\u015Fkanl\u0131k."
+  - "Sen Maren'in yeni bacaklar\u0131s\u0131n. G\xFCzel. Benimkiler y\xFCr\xFCmeyi
+    b\u0131rakt\u0131."
   choices:
   - choiceText: What have you seen?
+    choiceTextTR: "Ne g\xF6rd\xFCn?"
     nextNode: {fileID: 11400000, guid: a73d7698acca42049e967e9169221cd3, type: 2}
     requiresItem: 0
     requiredItem: {fileID: 0}
@@ -34,6 +40,11 @@ MonoBehaviour:
     consumeItem: 0
     setFlag: 0
     flagToSet: 
+    affinityTarget: 
+    affinityDelta: 0
+    requiresAffinity: 0
+    affinityCharacter: 
+    requiredAffinity: 0
     giveReward: 0
     currencyRewards: []
     itemRewards: []
