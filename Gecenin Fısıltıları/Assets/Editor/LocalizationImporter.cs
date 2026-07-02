@@ -67,6 +67,29 @@ public static class LocalizationImporter
         return $"changed={changed} missing={missing} total={root.nodes.Length}";
     }
 
+    // ---- Guide entry (books/characters/lore) TR importer ----
+    [System.Serializable] public class GuideTR { public string path; public string titleTR; public string bodyTR; }
+    [System.Serializable] public class GuideRoot { public GuideTR[] entries; }
+
+    public static string ImportGuide(string jsonPath)
+    {
+        if (!File.Exists(jsonPath)) return "JSON not found: " + jsonPath;
+        var root = JsonUtility.FromJson<GuideRoot>(File.ReadAllText(jsonPath));
+        if (root == null || root.entries == null) return "parse failed";
+        int changed = 0, missing = 0;
+        foreach (var e in root.entries)
+        {
+            var g = AssetDatabase.LoadAssetAtPath<GuideEntry>(e.path);
+            if (g == null) { missing++; Debug.LogWarning("[GuideImport] missing " + e.path); continue; }
+            bool dirty = false;
+            dirty |= Set(ref g.titleTR, e.titleTR);
+            dirty |= Set(ref g.bodyTR, e.bodyTR);
+            if (dirty) { EditorUtility.SetDirty(g); changed++; }
+        }
+        AssetDatabase.SaveAssets();
+        return $"changed={changed} missing={missing} total={root.entries.Length}";
+    }
+
     [MenuItem("Tools/Localization/Import TR Batch")]
     public static void ImportBatch()
     {
