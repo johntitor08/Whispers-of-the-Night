@@ -16,10 +16,15 @@ MonoBehaviour:
   speakerPortrait: {fileID: 0}
   speakerNameColor: {r: 1, g: 0.92156863, b: 0.015686275, a: 1}
   lines:
-  - "Bat\u0131 yolunda bekledin. Voss'un arabas\u0131 karanl\u0131kta ge\u00e7ip gitti, tekerlekleri a\u011f\u0131rl\u0131ktan al\u00e7akt\u0131."
-  - "Sessiz ad\u0131mlarla takip ettin \u2014 ta ki yol do\u011fuya k\u0131vr\u0131l\u0131p hava so\u011fuyana dek."
+  - "Bat\u0131 yolunda bekledin. Voss'un arabas\u0131 karanl\u0131kta ge\xE7ip gitti,
+    tekerlekleri a\u011F\u0131rl\u0131ktan al\xE7akt\u0131."
+  - "Sessiz ad\u0131mlarla takip ettin \u2014 ta ki yol do\u011Fuya k\u0131vr\u0131l\u0131p
+    hava so\u011Fuyana dek."
+  speakerNameTR: 
+  linesTR: []
   choices:
-  - choiceText: "Takibe devam et."
+  - choiceText: Takibe devam et.
+    choiceTextTR: 
     nextNode: {fileID: 0}
     requiresItem: 0
     requiredItem: {fileID: 0}
@@ -30,10 +35,15 @@ MonoBehaviour:
     requiredCurrency: 0
     requiredCurrencyAmount: 0
     requiresFlag: 0
-    requiredFlag:
+    requiredFlag: 
     consumeItem: 0
     setFlag: 1
     flagToSet: voss_tracked_guardian
+    affinityTarget: 
+    affinityDelta: 0
+    requiresAffinity: 0
+    affinityCharacter: 
+    requiredAffinity: 0
     giveReward: 0
     currencyRewards: []
     itemRewards: []
@@ -50,7 +60,9 @@ MonoBehaviour:
       m_Calls: []
   changeCameraOnEnter: 0
   cameraTargetTag: MainCamera
-  backgroundImage: {fileID: -8348763391933346618, guid: 0a209db5d688b5d42a8cee6b30b822b0, type: 3}
+  characterImage: {fileID: 0}
+  backgroundImage: {fileID: 21300000, guid: 3307defffcebf4d449e14aad2e2fdbc6, type: 3}
   fadeToBlack: 0
   sceneContext: 0
+  flagsToSetOnExit: []
   isFinalNode: 0

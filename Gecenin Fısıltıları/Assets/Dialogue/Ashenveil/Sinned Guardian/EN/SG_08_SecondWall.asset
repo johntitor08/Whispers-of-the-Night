@@ -16,11 +16,15 @@ MonoBehaviour:
   speakerPortrait: {fileID: 0}
   speakerNameColor: {r: 1, g: 0.92156863, b: 0.015686275, a: 1}
   lines:
-  - "East of Dragsimo the false wall opened on a hinge of shadow."
-  - "Behind it: a second wall, and set into it four slots \u2014 three filled with cold light, one empty and waiting."
-  - "Voss has already prepared the contract. Your name is the only blank left."
+  - East of Dragsimo the false wall opened on a hinge of shadow.
+  - "Behind it: a second wall, and set into it four slots \u2014 three filled with
+    cold light, one empty and waiting."
+  - Voss has already prepared the contract. Your name is the only blank left.
+  speakerNameTR: 
+  linesTR: []
   choices:
-  - choiceText: "Examine the empty slot."
+  - choiceText: Examine the empty slot.
+    choiceTextTR: 
     nextNode: {fileID: 11400000, guid: d81f13dbed1942fba8113fcdbcce64ad, type: 2}
     requiresItem: 0
     requiredItem: {fileID: 0}
@@ -31,17 +35,23 @@ MonoBehaviour:
     requiredCurrency: 0
     requiredCurrencyAmount: 0
     requiresFlag: 0
-    requiredFlag:
+    requiredFlag: 
     consumeItem: 0
     setFlag: 0
     flagToSet: 
+    affinityTarget: 
+    affinityDelta: 0
+    requiresAffinity: 0
+    affinityCharacter: 
+    requiredAffinity: 0
     giveReward: 0
     currencyRewards: []
     itemRewards: []
     experienceReward: 0
     choiceColor: {r: 0, g: 0, b: 0, a: 1}
     isDisabledChoice: 0
-  - choiceText: "Back away."
+  - choiceText: Back away.
+    choiceTextTR: 
     nextNode: {fileID: 0}
     requiresItem: 0
     requiredItem: {fileID: 0}
@@ -52,10 +62,15 @@ MonoBehaviour:
     requiredCurrency: 0
     requiredCurrencyAmount: 0
     requiresFlag: 0
-    requiredFlag:
+    requiredFlag: 
     consumeItem: 0
     setFlag: 1
     flagToSet: dragsimo_second_wall_known
+    affinityTarget: 
+    affinityDelta: 0
+    requiresAffinity: 0
+    affinityCharacter: 
+    requiredAffinity: 0
     giveReward: 0
     currencyRewards: []
     itemRewards: []
@@ -72,7 +87,9 @@ MonoBehaviour:
       m_Calls: []
   changeCameraOnEnter: 0
   cameraTargetTag: MainCamera
-  backgroundImage: {fileID: -8348763391933346618, guid: 0a209db5d688b5d42a8cee6b30b822b0, type: 3}
+  characterImage: {fileID: 0}
+  backgroundImage: {fileID: 21300000, guid: db551fbe103310c4fa5df205289dd4df, type: 3}
   fadeToBlack: 0
   sceneContext: 0
+  flagsToSetOnExit: []
   isFinalNode: 0

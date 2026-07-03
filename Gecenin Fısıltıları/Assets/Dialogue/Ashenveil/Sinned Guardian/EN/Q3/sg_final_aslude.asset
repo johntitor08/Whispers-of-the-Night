@@ -18,8 +18,11 @@ MonoBehaviour:
   lines:
   - From the side. "Rank 3. The formal offer still stands.
   - It's waiting for you.
+  speakerNameTR: 
+  linesTR: []
   choices:
   - choiceText: I accept.
+    choiceTextTR: 
     nextNode: {fileID: 11400000, guid: 4a4b04b770539b84cae5f169f7e9c5b6, type: 2}
     requiresItem: 0
     requiredItem: {fileID: 0}
@@ -34,6 +37,11 @@ MonoBehaviour:
     consumeItem: 0
     setFlag: 0
     flagToSet: 
+    affinityTarget: 
+    affinityDelta: 0
+    requiresAffinity: 0
+    affinityCharacter: 
+    requiredAffinity: 0
     giveReward: 0
     currencyRewards: []
     itemRewards: []
@@ -41,6 +49,7 @@ MonoBehaviour:
     choiceColor: {r: 0, g: 0, b: 0, a: 1}
     isDisabledChoice: 0
   - choiceText: Not yet.
+    choiceTextTR: 
     nextNode: {fileID: 11400000, guid: 29f6b91dae438ea4eba339423b899961, type: 2}
     requiresItem: 0
     requiredItem: {fileID: 0}
@@ -55,6 +64,11 @@ MonoBehaviour:
     consumeItem: 0
     setFlag: 0
     flagToSet: 
+    affinityTarget: 
+    affinityDelta: 0
+    requiresAffinity: 0
+    affinityCharacter: 
+    requiredAffinity: 0
     giveReward: 0
     currencyRewards: []
     itemRewards: []
@@ -72,7 +86,7 @@ MonoBehaviour:
   changeCameraOnEnter: 0
   cameraTargetTag: MainCamera
   characterImage: {fileID: 21300000, guid: b77850f87d9e32440873cd0a1652f3e6, type: 3}
-  backgroundImage: {fileID: 21300000, guid: 4b632e573cc9be741ba0216511806522, type: 3}
+  backgroundImage: {fileID: 21300000, guid: f9d54b6c755f01746a0dbbe40eaa847a, type: 3}
   fadeToBlack: 0
   sceneContext: 0
   flagsToSetOnExit: []

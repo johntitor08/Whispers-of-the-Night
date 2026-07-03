@@ -20,8 +20,11 @@ MonoBehaviour:
     that doesn't match."
   - Line them up and they point east of Dragsimo.
   - That's where the carts get heavy.
+  speakerNameTR: 
+  linesTR: []
   choices:
   - choiceText: I'll follow them.
+    choiceTextTR: 
     nextNode: {fileID: 0}
     requiresItem: 0
     requiredItem: {fileID: 0}
@@ -36,6 +39,11 @@ MonoBehaviour:
     consumeItem: 0
     setFlag: 1
     flagToSet: dragsimo_east_clue
+    affinityTarget: 
+    affinityDelta: 0
+    requiresAffinity: 0
+    affinityCharacter: 
+    requiredAffinity: 0
     giveReward: 0
     currencyRewards: []
     itemRewards: []
@@ -53,7 +61,7 @@ MonoBehaviour:
   changeCameraOnEnter: 0
   cameraTargetTag: MainCamera
   characterImage: {fileID: 21300000, guid: b77850f87d9e32440873cd0a1652f3e6, type: 3}
-  backgroundImage: {fileID: 21300000, guid: 4b632e573cc9be741ba0216511806522, type: 3}
+  backgroundImage: {fileID: 21300000, guid: 3307defffcebf4d449e14aad2e2fdbc6, type: 3}
   fadeToBlack: 0
   sceneContext: 0
   flagsToSetOnExit: []

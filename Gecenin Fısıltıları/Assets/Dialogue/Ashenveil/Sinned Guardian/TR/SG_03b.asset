@@ -17,8 +17,11 @@ MonoBehaviour:
   speakerNameColor: {r: 1, g: 0.92156863, b: 0.015686275, a: 1}
   lines:
   - "\u0130simler. A\u011F\u0131r \u015Feylerdir isimler."
+  speakerNameTR: 
+  linesTR: []
   choices:
   - choiceText: "Yolu g\xF6zleyece\u011Fim."
+    choiceTextTR: 
     nextNode: {fileID: 0}
     requiresItem: 0
     requiredItem: {fileID: 0}
@@ -33,6 +36,11 @@ MonoBehaviour:
     consumeItem: 0
     setFlag: 1
     flagToSet: voss_returns_day3_known
+    affinityTarget: 
+    affinityDelta: 0
+    requiresAffinity: 0
+    affinityCharacter: 
+    requiredAffinity: 0
     giveReward: 0
     currencyRewards: []
     itemRewards: []
@@ -50,7 +58,7 @@ MonoBehaviour:
   changeCameraOnEnter: 0
   cameraTargetTag: MainCamera
   characterImage: {fileID: 21300000, guid: b77850f87d9e32440873cd0a1652f3e6, type: 3}
-  backgroundImage: {fileID: 21300000, guid: 4b632e573cc9be741ba0216511806522, type: 3}
+  backgroundImage: {fileID: 21300000, guid: f9d54b6c755f01746a0dbbe40eaa847a, type: 3}
   fadeToBlack: 0
   sceneContext: 0
   flagsToSetOnExit: []

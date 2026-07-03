@@ -19,8 +19,11 @@ MonoBehaviour:
   - "Einherjar ekibi yar\u0131n geliyor. \xDC\xE7 ki\u015Fi. Shadow Garden'\u0131n
     tutumu: Voss ile do\u011Frudan y\xFCzle\u015Fmiyoruz. S\xF6zle\u015Fmeleri yasal
     olarak k\u0131rabildi\u011Fimiz yerde k\u0131r\u0131yoruz."
+  speakerNameTR: 
+  linesTR: []
   choices:
   - choiceText: "S\xF6zle\u015Fmeleri k\u0131rmak yeterli olmazsa?"
+    choiceTextTR: 
     nextNode: {fileID: 11400000, guid: 9c408517222e59f4587013ce0ca01fcb, type: 2}
     requiresItem: 0
     requiredItem: {fileID: 0}
@@ -35,6 +38,11 @@ MonoBehaviour:
     consumeItem: 0
     setFlag: 0
     flagToSet: 
+    affinityTarget: 
+    affinityDelta: 0
+    requiresAffinity: 0
+    affinityCharacter: 
+    requiredAffinity: 0
     giveReward: 0
     currencyRewards: []
     itemRewards: []
@@ -43,6 +51,7 @@ MonoBehaviour:
     isDisabledChoice: 0
   - choiceText: "Madde okumalar\u0131 s\u0131ras\u0131nda Voss m\xFCdahale ederse
       plan ne?"
+    choiceTextTR: 
     nextNode: {fileID: 11400000, guid: 8310b1f5236df304dbb10827de462c6e, type: 2}
     requiresItem: 0
     requiredItem: {fileID: 0}
@@ -57,6 +66,11 @@ MonoBehaviour:
     consumeItem: 0
     setFlag: 0
     flagToSet: 
+    affinityTarget: 
+    affinityDelta: 0
+    requiresAffinity: 0
+    affinityCharacter: 
+    requiredAffinity: 0
     giveReward: 0
     currencyRewards: []
     itemRewards: []
@@ -65,6 +79,7 @@ MonoBehaviour:
     isDisabledChoice: 0
   - choiceText: "D\xF6rd\xFCnc\xFC pedestal \u2014 Voss onu benim i\xE7in haz\u0131rlad\u0131.
       Bu hesab\u0131n\u0131 de\u011Fi\u015Ftiriyor."
+    choiceTextTR: 
     nextNode: {fileID: 11400000, guid: c4880a62d23cd1f4aa2480319c4462b3, type: 2}
     requiresItem: 0
     requiredItem: {fileID: 0}
@@ -79,6 +94,11 @@ MonoBehaviour:
     consumeItem: 0
     setFlag: 0
     flagToSet: 
+    affinityTarget: 
+    affinityDelta: 0
+    requiresAffinity: 0
+    affinityCharacter: 
+    requiredAffinity: 0
     giveReward: 0
     currencyRewards: []
     itemRewards: []
@@ -96,7 +116,7 @@ MonoBehaviour:
   changeCameraOnEnter: 0
   cameraTargetTag: MainCamera
   characterImage: {fileID: 21300000, guid: b77850f87d9e32440873cd0a1652f3e6, type: 3}
-  backgroundImage: {fileID: 21300000, guid: 4b632e573cc9be741ba0216511806522, type: 3}
+  backgroundImage: {fileID: 21300000, guid: f9d54b6c755f01746a0dbbe40eaa847a, type: 3}
   fadeToBlack: 0
   sceneContext: 0
   flagsToSetOnExit: []

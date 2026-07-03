@@ -16,9 +16,13 @@ MonoBehaviour:
   speakerPortrait: {fileID: 0}
   speakerNameColor: {r: 1, g: 0.92156863, b: 0.015686275, a: 1}
   lines:
-  - "Bo\u015f yuva dokunu\u015funla u\u011fuldar. Hen\u00fcz yap\u0131lmam\u0131\u015f bir borcun \u015feklini \u015fimdiden biliyor."
+  - "Bo\u015F yuva dokunu\u015Funla u\u011Fuldar. Hen\xFCz yap\u0131lmam\u0131\u015F
+    bir borcun \u015Feklini \u015Fimdiden biliyor."
+  speakerNameTR: 
+  linesTR: []
   choices:
-  - choiceText: "Elini \u00e7ek."
+  - choiceText: "Elini \xE7ek."
+    choiceTextTR: 
     nextNode: {fileID: 0}
     requiresItem: 0
     requiredItem: {fileID: 0}
@@ -29,10 +33,15 @@ MonoBehaviour:
     requiredCurrency: 0
     requiredCurrencyAmount: 0
     requiresFlag: 0
-    requiredFlag:
+    requiredFlag: 
     consumeItem: 0
     setFlag: 1
     flagToSet: fourth_crystal_slot_seen
+    affinityTarget: 
+    affinityDelta: 0
+    requiresAffinity: 0
+    affinityCharacter: 
+    requiredAffinity: 0
     giveReward: 0
     currencyRewards: []
     itemRewards: []
@@ -49,7 +58,9 @@ MonoBehaviour:
       m_Calls: []
   changeCameraOnEnter: 0
   cameraTargetTag: MainCamera
-  backgroundImage: {fileID: -8348763391933346618, guid: 0a209db5d688b5d42a8cee6b30b822b0, type: 3}
+  characterImage: {fileID: 0}
+  backgroundImage: {fileID: 21300000, guid: db551fbe103310c4fa5df205289dd4df, type: 3}
   fadeToBlack: 0
   sceneContext: 0
+  flagsToSetOnExit: []
   isFinalNode: 0

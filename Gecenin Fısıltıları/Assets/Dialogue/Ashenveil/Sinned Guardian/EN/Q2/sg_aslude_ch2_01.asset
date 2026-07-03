@@ -19,8 +19,11 @@ MonoBehaviour:
   - 'The Einherjar team arrives tomorrow. Three of them. Shadow Garden''s stance:
     we don''t confront Voss directly. Where we can break the contracts lawfully,
     we break them.'
+  speakerNameTR: 
+  linesTR: []
   choices:
   - choiceText: And if breaking the contracts isn't enough?
+    choiceTextTR: 
     nextNode: {fileID: 11400000, guid: 6b689dc3084e3664190e2bc82967f750, type: 2}
     requiresItem: 0
     requiredItem: {fileID: 0}
@@ -35,6 +38,11 @@ MonoBehaviour:
     consumeItem: 0
     setFlag: 0
     flagToSet: 
+    affinityTarget: 
+    affinityDelta: 0
+    requiresAffinity: 0
+    affinityCharacter: 
+    requiredAffinity: 0
     giveReward: 0
     currencyRewards: []
     itemRewards: []
@@ -42,6 +50,7 @@ MonoBehaviour:
     choiceColor: {r: 0, g: 0, b: 0, a: 1}
     isDisabledChoice: 0
   - choiceText: What's the plan if Voss intervenes during the clause readings?
+    choiceTextTR: 
     nextNode: {fileID: 11400000, guid: 91b73739433eff34d964ece0c9b7ef48, type: 2}
     requiresItem: 0
     requiredItem: {fileID: 0}
@@ -56,6 +65,11 @@ MonoBehaviour:
     consumeItem: 0
     setFlag: 0
     flagToSet: 
+    affinityTarget: 
+    affinityDelta: 0
+    requiresAffinity: 0
+    affinityCharacter: 
+    requiredAffinity: 0
     giveReward: 0
     currencyRewards: []
     itemRewards: []
@@ -64,6 +78,7 @@ MonoBehaviour:
     isDisabledChoice: 0
   - choiceText: "The fourth pedestal \u2014 Voss prepared it for me. That changes
       your calculation."
+    choiceTextTR: 
     nextNode: {fileID: 11400000, guid: c033f8f079a5e1744bcaf2b3bf542575, type: 2}
     requiresItem: 0
     requiredItem: {fileID: 0}
@@ -78,6 +93,11 @@ MonoBehaviour:
     consumeItem: 0
     setFlag: 0
     flagToSet: 
+    affinityTarget: 
+    affinityDelta: 0
+    requiresAffinity: 0
+    affinityCharacter: 
+    requiredAffinity: 0
     giveReward: 0
     currencyRewards: []
     itemRewards: []
@@ -95,7 +115,7 @@ MonoBehaviour:
   changeCameraOnEnter: 0
   cameraTargetTag: MainCamera
   characterImage: {fileID: 21300000, guid: b77850f87d9e32440873cd0a1652f3e6, type: 3}
-  backgroundImage: {fileID: 21300000, guid: 4b632e573cc9be741ba0216511806522, type: 3}
+  backgroundImage: {fileID: 21300000, guid: f9d54b6c755f01746a0dbbe40eaa847a, type: 3}
   fadeToBlack: 0
   sceneContext: 0
   flagsToSetOnExit: []

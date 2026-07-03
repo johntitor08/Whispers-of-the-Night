@@ -20,8 +20,11 @@ MonoBehaviour:
   - "Voss's carts go west full and come back empty \u2014 except every third day,
     they come back heavier."
   - He returns on Day 3. Always Day 3.
+  speakerNameTR: 
+  linesTR: []
   choices:
   - choiceText: What's he carrying?
+    choiceTextTR: 
     nextNode: {fileID: 11400000, guid: b70799e5c089425b974f677ddf81e94b, type: 2}
     requiresItem: 0
     requiredItem: {fileID: 0}
@@ -36,6 +39,11 @@ MonoBehaviour:
     consumeItem: 0
     setFlag: 0
     flagToSet: 
+    affinityTarget: 
+    affinityDelta: 0
+    requiresAffinity: 0
+    affinityCharacter: 
+    requiredAffinity: 0
     giveReward: 0
     currencyRewards: []
     itemRewards: []
@@ -53,7 +61,7 @@ MonoBehaviour:
   changeCameraOnEnter: 0
   cameraTargetTag: MainCamera
   characterImage: {fileID: 21300000, guid: b77850f87d9e32440873cd0a1652f3e6, type: 3}
-  backgroundImage: {fileID: 21300000, guid: 4b632e573cc9be741ba0216511806522, type: 3}
+  backgroundImage: {fileID: 21300000, guid: f9d54b6c755f01746a0dbbe40eaa847a, type: 3}
   fadeToBlack: 0
   sceneContext: 0
   flagsToSetOnExit: []
