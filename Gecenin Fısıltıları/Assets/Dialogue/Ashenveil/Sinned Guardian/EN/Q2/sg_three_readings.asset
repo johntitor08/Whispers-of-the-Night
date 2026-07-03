@@ -18,6 +18,8 @@ MonoBehaviour:
   lines:
   - '[Afterward: the fourth pedestal''s place within the crystal array draws you
     in. Your frequency resonates. Three freed crystals. It activates.]'
+  speakerNameTR: 
+  linesTR: []
   choices: []
   autoAdvance: 1
   autoAdvanceDelay: 3
@@ -27,13 +29,13 @@ MonoBehaviour:
   onExit:
     m_PersistentCalls:
       m_Calls: []
-  flagsToSetOnExit:
-  - three_families_released
-  - fourth_pedestal_activated
-  - sinned_guardian_quest2_done
   changeCameraOnEnter: 0
   cameraTargetTag: MainCamera
+  characterImage: {fileID: 0}
   backgroundImage: {fileID: -2640827426715783551, guid: 5803bfb099db16f4eaa8fb753dd66ef1, type: 3}
   fadeToBlack: 0
   sceneContext: 0
+  flagsToSetOnExit:
+  - three_families_released
+  - fourth_pedestal_activated
   isFinalNode: 0
