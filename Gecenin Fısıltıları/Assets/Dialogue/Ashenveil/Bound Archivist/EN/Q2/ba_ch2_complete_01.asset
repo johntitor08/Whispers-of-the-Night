@@ -18,8 +18,11 @@ MonoBehaviour:
   lines:
   - For a long while she says nothing. She looks at the surface.
   - It's done.
+  speakerNameTR: 
+  linesTR: []
   choices:
   - choiceText: "My bloodline contract \u2014 is it broken?"
+    choiceTextTR: 
     nextNode: {fileID: 11400000, guid: e27bfa4f928fe2a47a04ef1e3624e762, type: 2}
     requiresItem: 0
     requiredItem: {fileID: 0}
@@ -46,6 +49,7 @@ MonoBehaviour:
     choiceColor: {r: 0, g: 0, b: 0, a: 1}
     isDisabledChoice: 0
   - choiceText: There are still people in Voss's system who aren't free.
+    choiceTextTR: 
     nextNode: {fileID: 11400000, guid: 663d0c4f325b11942a46f39693885ebb, type: 2}
     requiresItem: 0
     requiredItem: {fileID: 0}
@@ -72,6 +76,7 @@ MonoBehaviour:
     choiceColor: {r: 0, g: 0, b: 0, a: 1}
     isDisabledChoice: 0
   - choiceText: The name of the entity in the record. Who is it?
+    choiceTextTR: 
     nextNode: {fileID: 11400000, guid: 523f27be875fa6b49810cce3b0ab7ed7, type: 2}
     requiresItem: 0
     requiredItem: {fileID: 0}
@@ -108,7 +113,7 @@ MonoBehaviour:
   changeCameraOnEnter: 0
   cameraTargetTag: MainCamera
   characterImage: {fileID: 21300000, guid: a47323adc058c3945b214d83048e7157, type: 3}
-  backgroundImage: {fileID: 21300000, guid: aafe7073336d29040bdfc4b607bd3e93, type: 3}
+  backgroundImage: {fileID: 21300000, guid: 46d80b8e0245851419a49e78c449fbfe, type: 3}
   fadeToBlack: 0
   sceneContext: 0
   flagsToSetOnExit: []

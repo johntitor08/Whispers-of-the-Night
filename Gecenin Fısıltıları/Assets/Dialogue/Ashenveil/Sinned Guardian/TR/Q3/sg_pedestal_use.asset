@@ -12,7 +12,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 23345ab65be3446448624519f7191c10, type: 3}
   m_Name: sg_pedestal_use
   m_EditorClassIdentifier: Assembly-CSharp::DialogueNode
-  speakerName: speakerNameColor
+  speakerName: 
   speakerPortrait: {fileID: 0}
   speakerNameColor: {r: 1, g: 0.8431373, b: 0, a: 1}
   lines:
@@ -21,6 +21,8 @@ MonoBehaviour:
   - "[Yay\u0131m tamamlan\u0131yor. Denetim doldurulmu\u015F bir do\u011Frulama slotunu
     not ediyor.]"
   - "[Maren sana bak\u0131yor. Hi\xE7bir \u015Fey s\xF6ylemiyor. Bu yeterli.]"
+  speakerNameTR: 
+  linesTR: []
   choices: []
   autoAdvance: 1
   autoAdvanceDelay: 3
@@ -30,12 +32,13 @@ MonoBehaviour:
   onExit:
     m_PersistentCalls:
       m_Calls: []
-  flagsToSetOnExit:
-  - pedestal_used
-  - sinned_guardian_quest3_done
   changeCameraOnEnter: 0
   cameraTargetTag: MainCamera
+  characterImage: {fileID: 0}
   backgroundImage: {fileID: 21300000, guid: 2b186fe1ef535244e96297e64bc4ff8a, type: 3}
   fadeToBlack: 0
   sceneContext: 0
+  flagsToSetOnExit:
+  - pedestal_used
+  - sinned_guardian_quest3_done
   isFinalNode: 0

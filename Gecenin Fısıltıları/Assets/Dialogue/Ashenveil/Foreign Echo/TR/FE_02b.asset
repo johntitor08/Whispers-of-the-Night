@@ -18,8 +18,11 @@ MonoBehaviour:
   lines:
   - "G\xF6m\xFCl\xFC bir dil. \xC7evrilmez \u2014 titre\u015Fir."
   - "Yan\u0131nda fazla durursan sana cevap vermeye ba\u015Flar."
+  speakerNameTR: 
+  linesTR: []
   choices:
   - choiceText: "Anla\u015F\u0131ld\u0131."
+    choiceTextTR: 
     nextNode: {fileID: 11400000, guid: a2829ca7286245fa908c0553bcf00ab6, type: 2}
     requiresItem: 0
     requiredItem: {fileID: 0}
@@ -34,6 +37,11 @@ MonoBehaviour:
     consumeItem: 0
     setFlag: 1
     flagToSet: axios_resonance_explained
+    affinityTarget: 
+    affinityDelta: 0
+    requiresAffinity: 0
+    affinityCharacter: 
+    requiredAffinity: 0
     giveReward: 0
     currencyRewards: []
     itemRewards: []
@@ -51,7 +59,7 @@ MonoBehaviour:
   changeCameraOnEnter: 0
   cameraTargetTag: MainCamera
   characterImage: {fileID: 21300000, guid: a47323adc058c3945b214d83048e7157, type: 3}
-  backgroundImage: {fileID: 21300000, guid: aafe7073336d29040bdfc4b607bd3e93, type: 3}
+  backgroundImage: {fileID: 21300000, guid: 46d80b8e0245851419a49e78c449fbfe, type: 3}
   fadeToBlack: 0
   sceneContext: 9
   flagsToSetOnExit: []

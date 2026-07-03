@@ -18,8 +18,11 @@ MonoBehaviour:
   lines:
   - "It's a binding record \u2014 a contract that won't burn."
   - Reversal clauses like this don't get filed. They get buried.
+  speakerNameTR: 
+  linesTR: []
   choices:
   - choiceText: Then I'll dig it up.
+    choiceTextTR: 
     nextNode: {fileID: 11400000, guid: 1bc18b1490eb4205858f3d70aa9536ac, type: 2}
     requiresItem: 0
     requiredItem: {fileID: 0}
@@ -34,6 +37,11 @@ MonoBehaviour:
     consumeItem: 0
     setFlag: 0
     flagToSet: 
+    affinityTarget: 
+    affinityDelta: 0
+    requiresAffinity: 0
+    affinityCharacter: 
+    requiredAffinity: 0
     giveReward: 0
     currencyRewards: []
     itemRewards: []
@@ -51,7 +59,7 @@ MonoBehaviour:
   changeCameraOnEnter: 0
   cameraTargetTag: MainCamera
   characterImage: {fileID: 21300000, guid: a47323adc058c3945b214d83048e7157, type: 3}
-  backgroundImage: {fileID: 21300000, guid: aafe7073336d29040bdfc4b607bd3e93, type: 3}
+  backgroundImage: {fileID: 21300000, guid: 46d80b8e0245851419a49e78c449fbfe, type: 3}
   fadeToBlack: 0
   sceneContext: 9
   flagsToSetOnExit: []

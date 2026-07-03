@@ -12,12 +12,14 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 23345ab65be3446448624519f7191c10, type: 3}
   m_Name: sg_zhen_final
   m_EditorClassIdentifier: Assembly-CSharp::DialogueNode
-  speakerName: speakerNameColor
+  speakerName: 
   speakerPortrait: {fileID: 0}
   speakerNameColor: {r: 1, g: 0.8431373, b: 0, a: 1}
   lines:
   - "[Shadow Garden sizi se\xE7ime zorlam\u0131yor. Bu \xE7ok az organizasyonun yapabilece\u011Fi
     bir \u015Fey.]"
+  speakerNameTR: 
+  linesTR: []
   choices: []
   autoAdvance: 1
   autoAdvanceDelay: 3
@@ -27,13 +29,14 @@ MonoBehaviour:
   onExit:
     m_PersistentCalls:
       m_Calls: []
+  changeCameraOnEnter: 0
+  cameraTargetTag: MainCamera
+  characterImage: {fileID: 0}
+  backgroundImage: {fileID: 21300000, guid: 2b186fe1ef535244e96297e64bc4ff8a, type: 3}
+  fadeToBlack: 0
+  sceneContext: 0
   flagsToSetOnExit:
   - zhen_met
   - sg_rank3_offered
   - shadow_garden_choice_respected
-  changeCameraOnEnter: 0
-  cameraTargetTag: MainCamera
-  backgroundImage: {fileID: 21300000, guid: 2b186fe1ef535244e96297e64bc4ff8a, type: 3}
-  fadeToBlack: 0
-  sceneContext: 0
   isFinalNode: 0

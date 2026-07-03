@@ -21,8 +21,11 @@ MonoBehaviour:
   - "Onlar\u0131 nefes al\u0131r h\xE2lde tuttu\u011Fu bir g\xF6lgeler bah\xE7esi
     var."
   - "Muhaf\u0131z'\u0131n borcu \u015Fu: defter kapanmadan onlar\u0131 \xE7\u0131kar."
+  speakerNameTR: 
+  linesTR: []
   choices:
   - choiceText: "Bah\xE7e nerede?"
+    choiceTextTR: 
     nextNode: {fileID: 11400000, guid: a938bb52d3004b79bbc05d880510d54c, type: 2}
     requiresItem: 0
     requiredItem: {fileID: 0}
@@ -37,6 +40,11 @@ MonoBehaviour:
     consumeItem: 0
     setFlag: 0
     flagToSet: 
+    affinityTarget: 
+    affinityDelta: 0
+    requiresAffinity: 0
+    affinityCharacter: 
+    requiredAffinity: 0
     giveReward: 0
     currencyRewards: []
     itemRewards: []
@@ -44,6 +52,7 @@ MonoBehaviour:
     choiceColor: {r: 0, g: 0, b: 0, a: 1}
     isDisabledChoice: 0
   - choiceText: Neden ben?
+    choiceTextTR: 
     nextNode: {fileID: 11400000, guid: f08f464c6e5d4e49a3086addf7a350dd, type: 2}
     requiresItem: 0
     requiredItem: {fileID: 0}
@@ -58,6 +67,11 @@ MonoBehaviour:
     consumeItem: 0
     setFlag: 0
     flagToSet: 
+    affinityTarget: 
+    affinityDelta: 0
+    requiresAffinity: 0
+    affinityCharacter: 
+    requiredAffinity: 0
     giveReward: 0
     currencyRewards: []
     itemRewards: []
@@ -75,7 +89,7 @@ MonoBehaviour:
   changeCameraOnEnter: 0
   cameraTargetTag: MainCamera
   characterImage: {fileID: 21300000, guid: a47323adc058c3945b214d83048e7157, type: 3}
-  backgroundImage: {fileID: 21300000, guid: aafe7073336d29040bdfc4b607bd3e93, type: 3}
+  backgroundImage: {fileID: 21300000, guid: 46d80b8e0245851419a49e78c449fbfe, type: 3}
   fadeToBlack: 0
   sceneContext: 9
   flagsToSetOnExit: []

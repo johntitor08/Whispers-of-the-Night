@@ -12,13 +12,16 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 23345ab65be3446448624519f7191c10, type: 3}
   m_Name: sg_final_choice
   m_EditorClassIdentifier: Assembly-CSharp::DialogueNode
-  speakerName: speakerNameColor
+  speakerName: 
   speakerPortrait: {fileID: 0}
   speakerNameColor: {r: 1, g: 0.8431373, b: 0, a: 1}
   lines:
   - "[KARAR ANLARI \u2014 oyuncu se\xE7iyor]"
+  speakerNameTR: 
+  linesTR: []
   choices:
   - choiceText: "Kullan\u0131yorum."
+    choiceTextTR: 
     nextNode: {fileID: 11400000, guid: a5319b4f169b3cc4e83a94392d8f0513, type: 2}
     requiresItem: 0
     requiredItem: {fileID: 0}
@@ -33,6 +36,11 @@ MonoBehaviour:
     consumeItem: 0
     setFlag: 0
     flagToSet: 
+    affinityTarget: 
+    affinityDelta: 0
+    requiresAffinity: 0
+    affinityCharacter: 
+    requiredAffinity: 0
     giveReward: 0
     currencyRewards: []
     itemRewards: []
@@ -40,6 +48,7 @@ MonoBehaviour:
     choiceColor: {r: 0, g: 0, b: 0, a: 1}
     isDisabledChoice: 0
   - choiceText: Reddediyorum.
+    choiceTextTR: 
     nextNode: {fileID: 11400000, guid: bea43301eb25cef4196e9d9fcf405f65, type: 2}
     requiresItem: 0
     requiredItem: {fileID: 0}
@@ -54,6 +63,11 @@ MonoBehaviour:
     consumeItem: 0
     setFlag: 0
     flagToSet: 
+    affinityTarget: 
+    affinityDelta: 0
+    requiresAffinity: 0
+    affinityCharacter: 
+    requiredAffinity: 0
     giveReward: 0
     currencyRewards: []
     itemRewards: []
@@ -68,10 +82,11 @@ MonoBehaviour:
   onExit:
     m_PersistentCalls:
       m_Calls: []
-  flagsToSetOnExit: []
   changeCameraOnEnter: 0
   cameraTargetTag: MainCamera
+  characterImage: {fileID: 0}
   backgroundImage: {fileID: 21300000, guid: 2b186fe1ef535244e96297e64bc4ff8a, type: 3}
   fadeToBlack: 0
   sceneContext: 0
+  flagsToSetOnExit: []
   isFinalNode: 0

@@ -19,8 +19,11 @@ MonoBehaviour:
   - Rho stayed six months." You said that. She remembers. "They made a decision and
     left when they were ready to leave.
   - They're waiting for you.
+  speakerNameTR: 
+  linesTR: []
   choices:
   - choiceText: I'm going.
+    choiceTextTR: 
     nextNode: {fileID: 11400000, guid: 7dddf751e738bbf4d94b8acfffb0292c, type: 2}
     requiresItem: 0
     requiredItem: {fileID: 0}
@@ -47,6 +50,7 @@ MonoBehaviour:
     choiceColor: {r: 0, g: 0, b: 0, a: 1}
     isDisabledChoice: 0
   - choiceText: I'm staying.
+    choiceTextTR: 
     nextNode: {fileID: 11400000, guid: 8fcea854bd16eb84e8d954cb07de1625, type: 2}
     requiresItem: 0
     requiredItem: {fileID: 0}
@@ -83,7 +87,7 @@ MonoBehaviour:
   changeCameraOnEnter: 0
   cameraTargetTag: MainCamera
   characterImage: {fileID: 21300000, guid: a47323adc058c3945b214d83048e7157, type: 3}
-  backgroundImage: {fileID: 21300000, guid: aafe7073336d29040bdfc4b607bd3e93, type: 3}
+  backgroundImage: {fileID: 21300000, guid: 46d80b8e0245851419a49e78c449fbfe, type: 3}
   fadeToBlack: 0
   sceneContext: 0
   flagsToSetOnExit: []

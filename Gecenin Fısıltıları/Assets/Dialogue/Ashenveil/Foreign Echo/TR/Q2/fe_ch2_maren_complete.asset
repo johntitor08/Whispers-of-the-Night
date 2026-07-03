@@ -19,8 +19,11 @@ MonoBehaviour:
   - "\xDC\xE7 sat\u0131r. D\xF6rt, be\u015F, alt\u0131 hen\xFCz yok. Bunu tekrar
     yapman gerekecek."
   - Geri geleceksin.
+  speakerNameTR: 
+  linesTR: []
   choices:
   - choiceText: Evet. Daha uzun pencereyle.
+    choiceTextTR: 
     nextNode: {fileID: 11400000, guid: 0aedc4ccfd924884ca0ab7b181fb8dc9, type: 2}
     requiresItem: 0
     requiredItem: {fileID: 0}
@@ -35,6 +38,11 @@ MonoBehaviour:
     consumeItem: 0
     setFlag: 0
     flagToSet: 
+    affinityTarget: 
+    affinityDelta: 0
+    requiresAffinity: 0
+    affinityCharacter: 
+    requiredAffinity: 0
     giveReward: 0
     currencyRewards: []
     itemRewards: []
@@ -42,6 +50,7 @@ MonoBehaviour:
     choiceColor: {r: 0, g: 0, b: 0, a: 1}
     isDisabledChoice: 0
   - choiceText: "Kalan sat\u0131rlar geri yolumu s\xF6yl\xFCyor."
+    choiceTextTR: 
     nextNode: {fileID: 11400000, guid: 41f1c51b7798bc34196475ff73755ee3, type: 2}
     requiresItem: 0
     requiredItem: {fileID: 0}
@@ -56,6 +65,11 @@ MonoBehaviour:
     consumeItem: 0
     setFlag: 0
     flagToSet: 
+    affinityTarget: 
+    affinityDelta: 0
+    requiresAffinity: 0
+    affinityCharacter: 
+    requiredAffinity: 0
     giveReward: 0
     currencyRewards: []
     itemRewards: []
@@ -73,7 +87,7 @@ MonoBehaviour:
   changeCameraOnEnter: 0
   cameraTargetTag: MainCamera
   characterImage: {fileID: 21300000, guid: a47323adc058c3945b214d83048e7157, type: 3}
-  backgroundImage: {fileID: 21300000, guid: aafe7073336d29040bdfc4b607bd3e93, type: 3}
+  backgroundImage: {fileID: 21300000, guid: 46d80b8e0245851419a49e78c449fbfe, type: 3}
   fadeToBlack: 0
   sceneContext: 0
   flagsToSetOnExit: []

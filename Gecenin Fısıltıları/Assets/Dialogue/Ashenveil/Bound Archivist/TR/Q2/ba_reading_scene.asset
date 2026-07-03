@@ -12,7 +12,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 23345ab65be3446448624519f7191c10, type: 3}
   m_Name: ba_reading_scene
   m_EditorClassIdentifier: Assembly-CSharp::DialogueNode
-  speakerName: speakerNameColor
+  speakerName: 
   speakerPortrait: {fileID: 0}
   speakerNameColor: {r: 1, g: 0.8431373, b: 0, a: 1}
   lines:
@@ -24,6 +24,8 @@ MonoBehaviour:
     yanl\u0131\u015F telaffuz etti\u011Fin bir kelimeyi aniden d\xFCzeltilmi\u015F
     halde duyar gibi hissediyorsun \u2014 k\xFC\xE7\xFCk, a\xE7\u0131k ve tamamen
     geri d\xF6n\xFClemez."
+  speakerNameTR: 
+  linesTR: []
   choices: []
   autoAdvance: 1
   autoAdvanceDelay: 3
@@ -33,13 +35,14 @@ MonoBehaviour:
   onExit:
     m_PersistentCalls:
       m_Calls: []
+  changeCameraOnEnter: 0
+  cameraTargetTag: MainCamera
+  characterImage: {fileID: 0}
+  backgroundImage: {fileID: -2640827426715783551, guid: 5803bfb099db16f4eaa8fb753dd66ef1, type: 3}
+  fadeToBlack: 0
+  sceneContext: 0
   flagsToSetOnExit:
   - originating_record_read
   - bloodline_contract_broken
   - three_crystals_status_changed
-  changeCameraOnEnter: 0
-  cameraTargetTag: MainCamera
-  backgroundImage: {fileID: -2640827426715783551, guid: 5803bfb099db16f4eaa8fb753dd66ef1, type: 3}
-  fadeToBlack: 0
-  sceneContext: 0
   isFinalNode: 0

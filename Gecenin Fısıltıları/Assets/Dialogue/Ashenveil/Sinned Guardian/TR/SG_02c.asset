@@ -18,8 +18,11 @@ MonoBehaviour:
   lines:
   - "\xC7\xFCnk\xFC hen\xFCz hi\xE7bir borcun yok. Voss, yapmad\u0131\u011F\u0131n
     bir borca fiyat bi\xE7emez."
+  speakerNameTR: 
+  linesTR: []
   choices:
   - choiceText: "\xD6yleyse b\xF6yle tutar\u0131m."
+    choiceTextTR: 
     nextNode: {fileID: 0}
     requiresItem: 0
     requiredItem: {fileID: 0}
@@ -34,6 +37,11 @@ MonoBehaviour:
     consumeItem: 0
     setFlag: 1
     flagToSet: voss_collects_not_destroys_known
+    affinityTarget: 
+    affinityDelta: 0
+    requiresAffinity: 0
+    affinityCharacter: 
+    requiredAffinity: 0
     giveReward: 0
     currencyRewards: []
     itemRewards: []
@@ -51,7 +59,7 @@ MonoBehaviour:
   changeCameraOnEnter: 0
   cameraTargetTag: MainCamera
   characterImage: {fileID: 21300000, guid: a47323adc058c3945b214d83048e7157, type: 3}
-  backgroundImage: {fileID: 21300000, guid: aafe7073336d29040bdfc4b607bd3e93, type: 3}
+  backgroundImage: {fileID: 21300000, guid: 46d80b8e0245851419a49e78c449fbfe, type: 3}
   fadeToBlack: 0
   sceneContext: 9
   flagsToSetOnExit: []

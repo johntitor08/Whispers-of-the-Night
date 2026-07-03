@@ -12,12 +12,14 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 23345ab65be3446448624519f7191c10, type: 3}
   m_Name: sg_corvin_ch2_done
   m_EditorClassIdentifier: Assembly-CSharp::DialogueNode
-  speakerName: speakerNameColor
+  speakerName: 
   speakerPortrait: {fileID: 0}
   speakerNameColor: {r: 1, g: 0.8431373, b: 0, a: 1}
   lines:
   - "[Corvin Maren'i bulmaya gidiyor. Onu meydan\u0131 ge\xE7erken izliyorsun \u2014
     yere de\u011Fil, ileri bakarak.]"
+  speakerNameTR: 
+  linesTR: []
   choices: []
   autoAdvance: 1
   autoAdvanceDelay: 3
@@ -27,12 +29,13 @@ MonoBehaviour:
   onExit:
     m_PersistentCalls:
       m_Calls: []
-  flagsToSetOnExit:
-  - corvin_ch2_spoken
-  - corvin_kessler_reading_confirmed
   changeCameraOnEnter: 0
   cameraTargetTag: MainCamera
+  characterImage: {fileID: 0}
   backgroundImage: {fileID: -8348763391933346618, guid: 0a209db5d688b5d42a8cee6b30b822b0, type: 3}
   fadeToBlack: 0
   sceneContext: 0
+  flagsToSetOnExit:
+  - corvin_ch2_spoken
+  - corvin_kessler_reading_confirmed
   isFinalNode: 0

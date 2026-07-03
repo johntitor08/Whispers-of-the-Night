@@ -12,7 +12,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 23345ab65be3446448624519f7191c10, type: 3}
   m_Name: eulogy_quest1_complete
   m_EditorClassIdentifier: Assembly-CSharp::DialogueNode
-  speakerName: speakerNameColor
+  speakerName: 
   speakerPortrait: {fileID: 0}
   speakerNameColor: {r: 1, g: 0.8431373, b: 0, a: 1}
   lines:
@@ -23,6 +23,8 @@ MonoBehaviour:
   - "[Ve alt katta \u2014 kayd\u0131n oldu\u011Fu yerde \u2014 Xevelyr'in b\u0131rakt\u0131\u011F\u0131
     yaz\u0131 var. Bunu biliyorsun art\u0131k. B\xF6l\xFCm 2'de \xF6\u011Freneceksin
     ne s\xF6yledi\u011Fini.]"
+  speakerNameTR: 
+  linesTR: []
   choices: []
   autoAdvance: 0
   autoAdvanceDelay: 3
@@ -32,14 +34,15 @@ MonoBehaviour:
   onExit:
     m_PersistentCalls:
       m_Calls: []
+  changeCameraOnEnter: 0
+  cameraTargetTag: MainCamera
+  characterImage: {fileID: 0}
+  backgroundImage: {fileID: -2640827426715783551, guid: 5803bfb099db16f4eaa8fb753dd66ef1, type: 3}
+  fadeToBlack: 0
+  sceneContext: 0
   flagsToSetOnExit:
   - eulogy_quest1_done
   - three_testimonies_in_progress
   - archives_updated
   - rho_inscription_known
-  changeCameraOnEnter: 0
-  cameraTargetTag: MainCamera
-  backgroundImage: {fileID: -2640827426715783551, guid: 5803bfb099db16f4eaa8fb753dd66ef1, type: 3}
-  fadeToBlack: 0
-  sceneContext: 0
   isFinalNode: 0

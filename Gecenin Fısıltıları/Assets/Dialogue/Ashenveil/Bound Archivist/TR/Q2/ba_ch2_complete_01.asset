@@ -18,9 +18,12 @@ MonoBehaviour:
   lines:
   - "Uzun bir s\xFCre hi\xE7bir \u015Fey s\xF6ylemiyor. Y\xFCzeye bak\u0131yor."
   - Bitti.
+  speakerNameTR: 
+  linesTR: []
   choices:
   - choiceText: "Kan ba\u011F\u0131 s\xF6zle\u015Fmem \u2014 k\u0131r\u0131ld\u0131
       m\u0131?"
+    choiceTextTR: 
     nextNode: {fileID: 11400000, guid: 7a588629c85913d4986fa9254b30c4de, type: 2}
     requiresItem: 0
     requiredItem: {fileID: 0}
@@ -47,6 +50,7 @@ MonoBehaviour:
     choiceColor: {r: 0, g: 0, b: 0, a: 1}
     isDisabledChoice: 0
   - choiceText: "Voss'un sisteminde h\xE2l\xE2 serbest olmayanlar var."
+    choiceTextTR: 
     nextNode: {fileID: 11400000, guid: 2bc087f3a263c194b8031ed3cbf1bd9f, type: 2}
     requiresItem: 0
     requiredItem: {fileID: 0}
@@ -73,6 +77,7 @@ MonoBehaviour:
     choiceColor: {r: 0, g: 0, b: 0, a: 1}
     isDisabledChoice: 0
   - choiceText: "Kay\u0131ttaki varl\u0131\u011F\u0131n ad\u0131. Kim?"
+    choiceTextTR: 
     nextNode: {fileID: 11400000, guid: aa890fd72fdd2aa49ba1042827c5a976, type: 2}
     requiresItem: 0
     requiredItem: {fileID: 0}
@@ -109,7 +114,7 @@ MonoBehaviour:
   changeCameraOnEnter: 0
   cameraTargetTag: MainCamera
   characterImage: {fileID: 21300000, guid: a47323adc058c3945b214d83048e7157, type: 3}
-  backgroundImage: {fileID: 21300000, guid: aafe7073336d29040bdfc4b607bd3e93, type: 3}
+  backgroundImage: {fileID: 21300000, guid: 46d80b8e0245851419a49e78c449fbfe, type: 3}
   fadeToBlack: 0
   sceneContext: 0
   flagsToSetOnExit: []
