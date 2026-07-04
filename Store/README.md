@@ -12,6 +12,7 @@ Draft store-page copy for launch. Review, tweak the voice, and fill the `[[PLACE
 - **[press_kit.md](press_kit.md)** — fact sheet, one-liner, elevator pitch, 150-word description, key features, credits (EN + TR).
 - **[social_media.md](social_media.md)** — launch announcement, X/Twitter, Instagram/Facebook, wishlist nudge, feature spotlights (EN + TR).
 - **[steam_short_description_variants.md](steam_short_description_variants.md)** — 4 short-description options each in EN + TR for A/B testing.
+- **[kagura_games_pitch.md](kagura_games_pitch.md)** — ready-to-send publishing/localization pitch for Kagura Games' contact form (EN + TR).
 - **screenshots/** — captured in-game shots for store listings (see that folder).
 
 ## Before you publish — read this
