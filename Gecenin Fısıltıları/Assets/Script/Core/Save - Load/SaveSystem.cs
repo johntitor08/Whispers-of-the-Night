@@ -22,32 +22,87 @@ public static class SaveSystem
 
     public static bool HasSaveFile(int slotIndex)
     {
-        return File.Exists(GetSavePath(slotIndex));
+        string path = GetSavePath(slotIndex);
+        return File.Exists(path) || File.Exists(path + ".bak");
     }
 
     public static SaveData PeekSlot(int slotIndex)
     {
-        string path = GetSavePath(slotIndex);
+        return ReadSave(GetSavePath(slotIndex));
+    }
 
+    public static void DeleteSave(int slotIndex)
+    {
+        DeleteSaveFiles(GetSavePath(slotIndex));
+    }
+
+    private static void DeleteSaveFiles(string path)
+    {
+        foreach (string p in new[] { path, path + ".bak", path + ".tmp" })
+        {
+            if (File.Exists(p))
+                File.Delete(p);
+        }
+    }
+
+    // Ana kayıt yoksa ya da bozuksa bir önceki kayda (.bak) döner.
+    private static SaveData ReadSave(string path)
+    {
+        return ReadSaveFile(path) ?? ReadSaveFile(path + ".bak");
+    }
+
+    private static SaveData ReadSaveFile(string path)
+    {
         if (!File.Exists(path))
             return null;
 
         try
         {
-            return JsonUtility.FromJson<SaveData>(File.ReadAllText(path));
+            string json = File.ReadAllText(path);
+            if (string.IsNullOrWhiteSpace(json))
+                return null;
+            SaveData data = JsonUtility.FromJson<SaveData>(json);
+            return data != null && !string.IsNullOrEmpty(data.currentScene) ? data : null;
         }
-        catch
+        catch (System.Exception e)
         {
+            Debug.LogWarning($"Kayıt okunamadı ({path}): {e.Message}");
             return null;
         }
     }
 
-    public static void DeleteSave(int slotIndex)
+    // Önce .tmp'ye yazar, sonra yerine taşır; yazma yarıda kalırsa eski kayıt bozulmaz.
+    // Bir önceki kayıt .bak olarak tutulur.
+    private static void WriteSave(string path, string json)
     {
-        string path = GetSavePath(slotIndex);
+        string tmp = path + ".tmp";
+        string bak = path + ".bak";
 
-        if (File.Exists(path))
-            File.Delete(path);
+        try
+        {
+            File.WriteAllText(tmp, json);
+
+            if (!File.Exists(path))
+            {
+                File.Move(tmp, path);
+                return;
+            }
+
+            try
+            {
+                File.Replace(tmp, path, bak);
+            }
+            catch (System.PlatformNotSupportedException)
+            {
+                File.Copy(path, bak, true);
+                File.Copy(tmp, path, true);
+                File.Delete(tmp);
+            }
+        }
+        catch (System.Exception e)
+        {
+            Debug.LogWarning($"Kayıt yazılamadı ({path}): {e.Message}");
+        }
     }
 
     public static void SaveGame(int slotIndex)
@@ -62,12 +117,11 @@ public static class SaveSystem
         LoadGame();
     }
 
-    public static bool HasSaveFile() => File.Exists(SavePath);
+    public static bool HasSaveFile() => HasSaveFile(activeSlot);
 
     public static void DeleteSave()
     {
-        if (File.Exists(SavePath))
-            File.Delete(SavePath);
+        DeleteSaveFiles(SavePath);
     }
 
     public static void SaveGame(bool isManual = false)
@@ -201,7 +255,7 @@ public static class SaveSystem
             }
         }
 
-        File.WriteAllText(SavePath, JsonUtility.ToJson(data, true));
+        WriteSave(SavePath, JsonUtility.ToJson(data, true));
     }
 
     public static void LoadGame()
@@ -209,8 +263,15 @@ public static class SaveSystem
         if (!HasSaveFile())
             return;
 
+        SaveData data = ReadSave(SavePath);
+        if (data == null)
+        {
+            Debug.LogWarning("Kayıt yüklenemedi: dosya bozuk ya da eksik.");
+            return;
+        }
+
         SavingEnabled = true;
-        CachedData = JsonUtility.FromJson<SaveData>(File.ReadAllText(SavePath));
+        CachedData = data;
         IsLoading = true;
         SceneManager.sceneLoaded += OnSceneLoaded;
         SceneManager.LoadScene(CachedData.currentScene);
